@@ -1,0 +1,57 @@
+# Black Daisy Closet → Yoco sync on GitHub Actions (free, no server).
+# Runs when the website asks (a product was saved or an order was paid),
+# every 3 hours as a backup, or by hand (Actions → Yoco sync → Run workflow).
+name: Yoco sync
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "17 */3 * * *" # every 3 hours (backup)
+
+# One run at a time; saves arriving during a run are picked up by the next one.
+concurrency:
+  group: yoco-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write # to save data/state.json (which products are already in Yoco — no secrets)
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --omit=dev
+
+      - name: Cache the browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ hashFiles('package-lock.json') }}
+
+      - name: Install the browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Copy new and changed products to Yoco
+        env:
+          YOCO_EMAIL: ${{ secrets.YOCO_EMAIL }}
+          YOCO_PASSWORD: ${{ secrets.YOCO_PASSWORD }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          SHOW_BROWSER: "false"
+        run: node sync.mjs --once
+
+      - name: Remember what was copied
+        if: always()
+        run: |
+          git config user.name "yoco-sync-bot"
+          git config user.email "yoco-sync-bot@users.noreply.github.com"
+          git add data/state.json
+          git diff --cached --quiet || (git commit -m "Update Yoco sync memory" && git push)

@@ -1,0 +1,17 @@
+{
+  "name": "black-daisy-yoco-sync",
+  "private": true,
+  "type": "module",
+  "description": "Copies products from the Black Daisy Closet website into the Yoco store.",
+  "scripts": {
+    "start": "node sync.mjs",
+    "once": "node sync.mjs --once",
+    "all": "node sync.mjs --once --all",
+    "code": "node sync.mjs --code"
+  },
+  "dependencies": {
+    "dotenv": "16.4.5",
+    "otplib": "12.0.1",
+    "playwright": "1.51.1"
+  }
+}

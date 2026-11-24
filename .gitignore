@@ -1,0 +1,6 @@
+﻿# Never upload these: the Yoco login, the saved Yoco session, logs and screenshots.
+.env
+node_modules/
+data/*
+!data/state.json
+space-upload/
