@@ -4,3 +4,4 @@ node_modules/
 data/*
 !data/state.json
 space-upload/
+session.enc

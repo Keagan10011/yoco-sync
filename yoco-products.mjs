@@ -134,21 +134,61 @@ async function setPhoto(page, imageUrl, log) {
 }
 
 /** Picks a Yoco category whose name matches (Yoco only has its own categories). */
-async function setCategory(page, names, log) {
+// Names seen in Yoco's category picker during this run, so a category Yoco
+// doesn't have is skipped straight away next time (instead of opening the picker).
+let yocoCategoryNames = null;
+export async function setCategory(page, names, log) {
   const wanted = names.map((n) => n.trim().toLowerCase()).filter(Boolean);
   if (!wanted.length) return;
+  if (yocoCategoryNames && !wanted.some((w) => yocoCategoryNames.has(w))) return;
   await buttonStarting(page, "Category").click();
   await settle(page);
-  const options = await page.locator("button, [role=checkbox], [role=option], label, li").filter({ visible: true }).all();
-  for (const option of options) {
-    const lines = ((await option.innerText().catch(() => "")) || "").split("\n").map((l) => l.trim().toLowerCase());
-    if (lines.some((line) => wanted.includes(line))) {
-      await option.click();
-      await pause(400, 800);
-      await page.getByRole("button", { name: /^Confirm$/ }).filter({ visible: true }).first().click();
-      await settle(page);
-      return;
+  // The category rows arrive a moment after the picker opens: wait until the
+  // list stops growing (max ~5 s) before reading it.
+  const countOptions = () =>
+    page.evaluate(
+      () =>
+        [...document.querySelectorAll("button, [role=checkbox], [role=option], label, li")].filter((el) => el.getClientRects().length)
+          .length,
+    );
+  let previous = -1;
+  for (let i = 0, count = await countOptions(); i < 16 && (i < 4 || count !== previous); i += 1) {
+    previous = count;
+    await pause(300, 350);
+    count = await countOptions();
+  }
+  // Read every option in one go; for the best match (subcategory first), scroll
+  // it into view and return where to click — only a row that is really on top
+  // (the product list behind the picker shows category names too).
+  const { seen, point } = await page.evaluate((wantedNames) => {
+    const all = new Set();
+    const rows = [];
+    for (const el of document.querySelectorAll("button, [role=checkbox], [role=option], label, li")) {
+      if (!el.getClientRects().length) continue;
+      const lines = (el.innerText || "").split("\n").map((l) => l.trim().toLowerCase()).filter(Boolean);
+      lines.forEach((line) => all.add(line));
+      rows.push({ el, lines });
     }
+    for (const name of wantedNames) {
+      for (const { el, lines } of rows) {
+        if (!lines.includes(name)) continue;
+        el.scrollIntoView({ block: "center" });
+        const r = el.getBoundingClientRect();
+        const x = r.left + r.width / 2;
+        const y = r.top + r.height / 2;
+        const top = document.elementFromPoint(x, y);
+        if (top && (top === el || el.contains(top))) return { seen: [...all], point: { x, y } };
+      }
+    }
+    return { seen: [...all], point: null };
+  }, wanted);
+  yocoCategoryNames = new Set(seen);
+  if (point) {
+    await page.mouse.click(point.x, point.y);
+    await pause(400, 800);
+    await page.getByRole("button", { name: /^Confirm$/ }).filter({ visible: true }).first().click();
+    await settle(page);
+    return;
   }
   log(`  (no Yoco category called "${names.filter(Boolean).join('" or "')}" — left without category)`);
   await page.getByRole("button", { name: /^Confirm$/ }).filter({ visible: true }).first().click().catch(async () => {
@@ -275,7 +315,10 @@ export async function createYocoProduct(page, p, { log }) {
   if (p.barcode) await fill(page, "Barcode", p.barcode);
 
   await setPhoto(page, p.image, log);
-  await setCategory(page, [p.subcategory ?? "", p.category], log);
+  // Website "Tops" is "Ladies Tops" in Yoco, "Blouses" is "Ladies Blouses", etc.
+  const sub = (p.subcategory ?? "").trim();
+  const cat = (p.category ?? "").trim();
+  await setCategory(page, [sub, cat, cat && `Ladies ${cat}`], log);
 
   if (p.stock > 0) {
     await page.locator('[role="radio"]').filter({ hasText: /^Product$/ }).first().click();

@@ -35,14 +35,27 @@ jobs:
 
       - run: npm ci --omit=dev
 
-      - name: Cache the browser
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/ms-playwright
-          key: playwright-${{ hashFiles('package-lock.json') }}
+      # GitHub's server already has Google Chrome: use it (saves ~20 s). Only if it's
+      # missing is Playwright's own browser installed.
+      - name: Browser
+        run: command -v google-chrome >/dev/null || npx playwright install --with-deps chromium
 
-      - name: Install the browser
-        run: npx playwright install --with-deps chromium
+      # Reuse the last Yoco sign-in (saves ~17 s). It is stored encrypted with
+      # YOCO_BOT_KEY, so the saved copy is useless without that secret.
+      - name: Restore the Yoco sign-in (encrypted)
+        uses: actions/cache/restore@v4
+        with:
+          path: session.enc
+          key: yoco-session-${{ github.run_id }}
+          restore-keys: yoco-session-
+      - name: Unlock the Yoco sign-in
+        env:
+          YOCO_BOT_KEY: ${{ secrets.YOCO_BOT_KEY }}
+        run: |
+          mkdir -p data
+          if [ -f session.enc ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -pass env:YOCO_BOT_KEY -in session.enc -out data/yoco-session.json 2>/dev/null || rm -f data/yoco-session.json
+          fi
 
       - name: Copy new and changed products to Yoco
         env:
@@ -53,9 +66,28 @@ jobs:
           YOCO_BOT_KEY: ${{ secrets.YOCO_BOT_KEY }}
           SHOW_BROWSER: "false"
           POLL_SECONDS: "5"
-          WATCH_MINUTES: "3"
-        # Backup runs check once; website-started runs keep watching for 3 quiet minutes.
-        run: node sync.mjs ${{ github.event_name == 'schedule' && '--once' || '' }}
+          WATCH_MINUTES: "5"
+        # Backup runs check once; website-started runs keep watching for 5 quiet minutes.
+        run: |
+          if command -v google-chrome >/dev/null; then export BROWSER_CHANNEL=chrome; fi
+          node sync.mjs ${{ github.event_name == 'schedule' && '--once' || '' }}
+
+      - name: Lock the Yoco sign-in for next time
+        if: always()
+        env:
+          YOCO_BOT_KEY: ${{ secrets.YOCO_BOT_KEY }}
+        run: |
+          rm -f session.enc
+          if [ -s data/yoco-session.json ]; then
+            openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:YOCO_BOT_KEY -in data/yoco-session.json -out session.enc
+          fi
+          rm -f data/yoco-session.json
+      - name: Keep the locked sign-in
+        if: always() && hashFiles('session.enc') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: session.enc
+          key: yoco-session-${{ github.run_id }}
 
       - name: Remember what was copied
         if: always()
