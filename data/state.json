@@ -5861,7 +5861,7 @@
       "syncedAt": "2026-11-25T05:49:01.969Z"
     },
     "prod-f2a54236-504f-40a3-ad1d-60b809f92b35::Black::6": {
-      "hash": "{\"name\":\"Hicorp Group - Black - 6\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
+      "hash": "{\"name\":\"Hicorp Group - Black - 6\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
       "fields": {
         "name": "Hicorp Group - Black - 6",
         "description": "Beautiful Comfortable Ladies Sneakers",
@@ -5869,12 +5869,12 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585763480-10d3834f-1718-4ec3-97d0-d8ddbe217dd1",
       "name": "Hicorp Group - Black - 6",
-      "syncedAt": "2026-11-25T05:49:33.155Z"
+      "syncedAt": "2026-11-25T11:44:12.600Z"
     },
     "prod-f2a54236-504f-40a3-ad1d-60b809f92b35::Black::7": {
       "hash": "{\"name\":\"Hicorp Group - Black - 7\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
