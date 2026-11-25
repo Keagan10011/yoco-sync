@@ -44,6 +44,8 @@ const env = {
   botKey: (process.env.YOCO_BOT_KEY ?? "").trim(),
   // Stop starting new products after this long; the rest go in the next run.
   maxRunMs: Math.max(5, Number(process.env.MAX_RUN_MINUTES) || 50) * 60 * 1000,
+  // GitHub: after the last change, keep watching this long, then stop (0 = never stop).
+  watchMs: Math.max(0, Number(process.env.WATCH_MINUTES) || 0) * 60 * 1000,
 };
 const argv = process.argv.slice(2);
 const onlyProduct = argv.includes("--product") ? (argv[argv.indexOf("--product") + 1] ?? "").trim().toLowerCase() : "";
@@ -298,9 +300,30 @@ async function withRetries(label, task) {
   }
 }
 
-// ── One sync pass ─────────────────────────────────────────────────────────────
-async function syncOnce(state) {
+// ── Website change check (tiny, every few seconds) ────────────────────────────
+// A fingerprint of all products + barcodes (one short text). The full catalogue
+// is only downloaded again when it changes.
+async function fetchFingerprint() {
+  const response = await fetch(`${env.supabaseUrl}/rest/v1/rpc/catalog_fingerprint`, {
+    method: "POST",
+    headers: { apikey: env.anonKey, Authorization: `Bearer ${env.anonKey}`, "Content-Type": "application/json" },
+    body: "{}",
+  });
+  if (!response.ok) return null;
+  return String(await response.json());
+}
+let catalogCache = null;
+async function fetchCatalog() {
+  const fingerprint = await fetchFingerprint().catch(() => null);
+  if (fingerprint && catalogCache?.fingerprint === fingerprint) return catalogCache;
   const [products, labelsByProduct] = await Promise.all([fetchWebsiteProducts(), fetchBarcodeLabels()]);
+  catalogCache = { fingerprint, products, labelsByProduct };
+  return catalogCache;
+}
+
+// ── Planning: what needs doing right now ──────────────────────────────────────
+async function planJobs(state) {
+  const { products, labelsByProduct } = await fetchCatalog();
   const firstRun = !state.startedAt;
   if (firstRun) state.startedAt = new Date().toISOString();
 
@@ -367,84 +390,119 @@ async function syncOnce(state) {
   if (firstRun && !args.has("--all")) {
     log(`First run: ${Object.keys(state.products).length} existing products noted. Only new or changed products will be copied (run "node sync.mjs --all" to copy the existing ones too).`);
   }
-  if (args.has("--dry-run")) {
-    // Show what would happen; open nothing, change nothing, save nothing.
-    log(`DRY RUN — ${products.length} website products read, ${jobs.length} job(s) would run:`);
-    for (const job of jobs.slice(0, args.has("--all-lines") ? Infinity : 20)) {
-      const f = job.fields;
-      log(
-        job.type === "delete"
-          ? `  would remove "${job.known.name}"`
-          : `  would ${job.type} "${f.name}" (#${String(job.product.id).replace(/[^a-z0-9]/gi, "").slice(-6).toUpperCase()}) — R${f.price.toFixed(2)}, stock ${f.stock}, barcode ${f.barcode || "–"}, category ${[f.subcategory, f.category].filter(Boolean).join(" / ")}, photo ${f.image ? "yes" : "no"}, description ${f.description.length} chars${f.description.length > 260 ? " (cut to 260)" : ""}`,
-      );
+  return { jobs, products };
+}
+
+/** New products first, then new colours/sizes, then updates (stock, price…), then removals. */
+function priority(job, state) {
+  if (job.type === "delete") return 3;
+  if (job.type === "update") return 2;
+  const id = String(job.product.id);
+  const copiedBefore = Object.entries(state.products).some(
+    ([key, known]) => (key === id || key.startsWith(`${id}::`)) && known.yocoUrl,
+  );
+  return copiedBefore ? 1 : 0;
+}
+
+async function runJob(page, job, state) {
+  if (job.type === "delete") {
+    try {
+      await withRetries(`Remove "${job.known.name}"`, () => deleteYocoProduct(page, job.known.yocoUrl, { log }));
+      delete state.products[job.id];
+      log(`✓ Removed from Yoco: ${job.known.name}`);
+    } catch {
+      state.products[job.id].error = "delete failed";
     }
-    if (jobs.length > 20) log(`  …and ${jobs.length - 20} more`);
     return;
   }
-  if (jobs.length === 0) return saveState(state);
+  const { key, fields } = job;
+  try {
+    const yocoUrl = await withRetries(`${job.type === "create" ? "Add" : "Update"} "${fields.name}"`, async () => {
+      await ensureLoggedIn(page, { email: env.email, password: env.password, twoFactorCode, log });
+      const before = state.products[key]?.fields ?? {};
+      if (job.type === "create") return createYocoProduct(page, fields, { log });
+      try {
+        return await updateYocoProduct(
+          page,
+          state.products[key].yocoUrl,
+          { ...fields, imageChanged: before.image !== fields.image, stockChanged: before.stock !== fields.stock },
+          { log },
+        );
+      } catch (error) {
+        // Deleted inside Yoco? Add it again instead of failing every time.
+        if (error instanceof Error && /not found/i.test(error.message)) {
+          log(`  "${fields.name}" is no longer in Yoco — adding it again.`);
+          return createYocoProduct(page, fields, { log });
+        }
+        throw error;
+      }
+    });
+    state.products[key] = {
+      hash: hashOf(fields),
+      fields,
+      yocoUrl: yocoUrl ?? state.products[key]?.yocoUrl ?? null,
+      name: fields.name,
+      syncedAt: new Date().toISOString(),
+    };
+    log(`✓ ${job.type === "create" ? "Added to" : "Updated in"} Yoco: ${fields.name} (R${fields.price})`);
+    status.lastAdded = `${fields.name} (R${fields.price}) at ${new Date().toISOString()}`;
+  } catch (error) {
+    state.products[key] = {
+      ...(state.products[key] ?? { hash: null, yocoUrl: null }),
+      name: fields.name,
+      error: error instanceof Error ? error.message : String(error),
+    };
+  }
+}
 
-  const page = await getPage();
-  await ensureLoggedIn(page, { email: env.email, password: env.password, twoFactorCode, log });
-  await saveSession();
-
+// ── One sync pass: re-checks the website after every product, so a product
+// added meanwhile goes next instead of waiting for the whole list. ────────────
+const processStarted = Date.now();
+async function syncOnce(state) {
   const passStarted = Date.now();
-  for (const [index, job] of jobs.entries()) {
-    if (Date.now() - passStarted > env.maxRunMs) {
-      log(`Time limit reached — ${jobs.length - index} product(s) left for the next run.`);
+  const attempted = new Set();
+  let page = null;
+  let done = 0;
+  for (;;) {
+    const { jobs, products } = await planJobs(state);
+    const todo = jobs.filter((job) => !attempted.has(job.key ?? job.id));
+    if (args.has("--dry-run")) {
+      // Show what would happen; open nothing, change nothing, save nothing.
+      todo.sort((a, b) => priority(a, state) - priority(b, state));
+      log(`DRY RUN — ${products.length} website products read, ${todo.length} job(s) would run (in this order):`);
+      for (const job of todo.slice(0, args.has("--all-lines") ? Infinity : 20)) {
+        const f = job.fields;
+        log(
+          job.type === "delete"
+            ? `  would remove "${job.known.name}"`
+            : `  would ${job.type} "${f.name}" (#${String(job.product.id).replace(/[^a-z0-9]/gi, "").slice(-6).toUpperCase()}) — R${f.price.toFixed(2)}, stock ${f.stock}, barcode ${f.barcode || "–"}, category ${[f.subcategory, f.category].filter(Boolean).join(" / ")}, photo ${f.image ? "yes" : "no"}, description ${f.description.length} chars${f.description.length > 260 ? " (cut to 260)" : ""}`,
+        );
+      }
+      if (todo.length > 20 && !args.has("--all-lines")) log(`  …and ${todo.length - 20} more`);
+      return 0;
+    }
+    if (todo.length === 0) break;
+    // On GitHub the whole run has a time limit; on an always-on server each pass has.
+    if (Date.now() - (env.watchMs ? processStarted : passStarted) > env.maxRunMs) {
+      log(`Time limit reached — ${todo.length} product(s) left for the next run.`);
       break;
     }
-    if (job.type === "delete") {
-      try {
-        await withRetries(`Remove "${job.known.name}"`, () => deleteYocoProduct(page, job.known.yocoUrl, { log }));
-        delete state.products[job.id];
-        log(`✓ Removed from Yoco: ${job.known.name}`);
-      } catch {
-        state.products[job.id].error = "delete failed";
-      }
-      saveState(state);
-      continue;
+    todo.sort((a, b) => priority(a, state) - priority(b, state));
+    if (!page) {
+      log(`${todo.length} product(s) to copy — new products first.`);
+      page = await getPage();
+      await ensureLoggedIn(page, { email: env.email, password: env.password, twoFactorCode, log });
+      await saveSession();
     }
-    const { key, fields } = job;
-    try {
-      const yocoUrl = await withRetries(`${job.type === "create" ? "Add" : "Update"} "${fields.name}"`, async () => {
-        await ensureLoggedIn(page, { email: env.email, password: env.password, twoFactorCode, log });
-        const before = state.products[key]?.fields ?? {};
-        if (job.type === "create") return createYocoProduct(page, fields, { log });
-        try {
-          return await updateYocoProduct(
-            page,
-            state.products[key].yocoUrl,
-            { ...fields, imageChanged: before.image !== fields.image, stockChanged: before.stock !== fields.stock },
-            { log },
-          );
-        } catch (error) {
-          // Deleted inside Yoco? Add it again instead of failing every time.
-          if (error instanceof Error && /not found/i.test(error.message)) {
-            log(`  "${fields.name}" is no longer in Yoco — adding it again.`);
-            return createYocoProduct(page, fields, { log });
-          }
-          throw error;
-        }
-      });
-      state.products[key] = {
-        hash: hashOf(fields),
-        fields,
-        yocoUrl: yocoUrl ?? state.products[key]?.yocoUrl ?? null,
-        name: fields.name,
-        syncedAt: new Date().toISOString(),
-      };
-      log(`✓ ${job.type === "create" ? "Added to" : "Updated in"} Yoco: ${fields.name} (R${fields.price})`);
-      status.lastAdded = `${fields.name} (R${fields.price}) at ${new Date().toISOString()}`;
-    } catch (error) {
-      state.products[key] = {
-        ...(state.products[key] ?? { hash: null, yocoUrl: null }),
-        name: fields.name,
-        error: error instanceof Error ? error.message : String(error),
-      };
-    }
+    const job = todo[0];
+    attempted.add(job.key ?? job.id);
+    await runJob(page, job, state);
+    done += 1;
     saveState(state); // save after every product, so a crash never causes doubles
   }
-  await saveSession();
+  saveState(state);
+  if (page) await saveSession();
+  return done;
 }
 
 // ── Main loop ─────────────────────────────────────────────────────────────────
@@ -456,25 +514,47 @@ if (cloudStateEnabled()) {
     log(`(couldn't load the sync memory online: ${error instanceof Error ? error.message : error})`);
   }
 }
-log(`Yoco sync started — checking the website every ${env.pollMs / 1000} s.`);
+log(
+  `Yoco sync started — checking the website every ${env.pollMs / 1000} s` +
+    (env.watchMs && !args.has("--once") ? `, until nothing changes for ${env.watchMs / 60000} min.` : "."),
+);
 process.on("SIGINT", async () => {
   log("Yoco sync stopped.");
   await browser?.close().catch(() => undefined);
   process.exit(0);
 });
 
+let lastFingerprint = null;
+let lastPass = 0;
+let quietSince = Date.now();
 do {
-  try {
-    await syncOnce(state);
-    status.lastError = null;
-  } catch (error) {
-    status.lastError = error instanceof Error ? error.message : String(error);
-    log(`Sync pass failed: ${status.lastError}`);
+  const fingerprint = await fetchFingerprint().catch(() => null);
+  const hasErrors = Object.values(state.products).some((p) => p.error);
+  const due =
+    !fingerprint ||
+    fingerprint !== lastFingerprint ||
+    (hasErrors && Date.now() - lastPass > 60_000) || // retry failed ones every minute
+    Date.now() - lastPass > 10 * 60_000; // and a full check every 10 min anyway
+  if (due) {
+    lastPass = Date.now();
+    try {
+      if ((await syncOnce(state)) > 0) quietSince = Date.now();
+      lastFingerprint = fingerprint;
+      status.lastError = null;
+    } catch (error) {
+      status.lastError = error instanceof Error ? error.message : String(error);
+      log(`Sync pass failed: ${status.lastError}`);
+    }
+    status.productsInYoco = Object.values(state.products).filter((p) => p.yocoUrl).length;
+    await pushStateIfChanged(state);
   }
   status.lastCheck = new Date().toISOString();
-  status.productsInYoco = Object.values(state.products).filter((p) => p.yocoUrl).length;
-  await pushStateIfChanged(state);
   if (args.has("--once") || args.has("--all") || args.has("--dry-run") || onlyProduct) break;
+  if (env.watchMs && Date.now() - quietSince > env.watchMs) {
+    log(`Nothing new for ${env.watchMs / 60000} min — stopping. The website starts me again when something changes.`);
+    break;
+  }
+  if (env.watchMs && Date.now() - processStarted > env.maxRunMs) break;
   await sleep(env.pollMs);
 } while (true);
 

@@ -1,14 +1,16 @@
 # Black Daisy Closet → Yoco sync on GitHub Actions (free, no server).
 # Runs when the website asks (a product was saved or an order was paid),
-# every 3 hours as a backup, or by hand (Actions → Yoco sync → Run workflow).
+# every 6 hours as a backup, or by hand (Actions → Yoco sync → Run workflow).
+# After the website starts it, it keeps checking every 5 seconds and stops
+# when nothing has changed for 3 minutes (to stay inside the free minutes).
 name: Yoco sync
 
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "17 */3 * * *" # every 3 hours (backup)
+    - cron: "17 */6 * * *" # every 6 hours (backup)
 
-# One run at a time; saves arriving during a run are picked up by the next one.
+# One run at a time; a running bot sees new saves itself within 5 seconds.
 concurrency:
   group: yoco-sync
   cancel-in-progress: false
@@ -47,7 +49,10 @@ jobs:
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
           YOCO_BOT_KEY: ${{ secrets.YOCO_BOT_KEY }}
           SHOW_BROWSER: "false"
-        run: node sync.mjs --once
+          POLL_SECONDS: "5"
+          WATCH_MINUTES: "3"
+        # Backup runs check once; website-started runs keep watching for 3 quiet minutes.
+        run: node sync.mjs ${{ github.event_name == 'schedule' && '--once' || '' }}
 
       - name: Remember what was copied
         if: always()
@@ -55,4 +60,4 @@ jobs:
           git config user.name "yoco-sync-bot"
           git config user.email "yoco-sync-bot@users.noreply.github.com"
           git add data/state.json
-          git diff --cached --quiet || (git commit -m "Update Yoco sync memory" && git push)
+          git diff --cached --quiet || (git commit -m "Update Yoco sync memory" && git pull --rebase -X theirs && git push)
