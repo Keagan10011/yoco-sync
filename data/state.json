@@ -5347,10 +5347,20 @@
       "syncedAt": "2026-11-25T05:56:19.448Z"
     },
     "prod-2ed41c62-298d-4616-9aec-ba4ff9a39771": {
-      "hash": null,
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Test\",\"description\":\"Women\\nDesigners\\nJohanna Ortiz\\nClothing\\nBeachwear \\nSwimsuits\\nJohanna Ortiz\",\"price\":280,\"barcode\":\"tests251126280red\",\"category\":\"Swimwear\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f151be7c-6dbd-4a6d-a3fe-3943d3ea72a5.png\"}",
+      "fields": {
+        "name": "Test",
+        "description": "Women\nDesigners\nJohanna Ortiz\nClothing\nBeachwear \nSwimsuits\nJohanna Ortiz",
+        "price": 280,
+        "barcode": "tests251126280red",
+        "category": "Swimwear",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f151be7c-6dbd-4a6d-a3fe-3943d3ea72a5.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586268245-095c92aa-a7c8-474f-9ccb-94cc2d335168",
       "name": "Test",
-      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('button').nth(44)\n    - locator resolved to <button tabindex=\"0\" role=\"button\" type=\"button\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1mlwlqe r-18u37iz r-105ug2t\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"css-g5y9jx r-eqz5dr\">…</div> from <div class=\"css-g5y9jx\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"css-g5y9jx r-eqz5dr\">…</div> from <div class=\"css-g5y9jx\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"css-g5y9jx r-eqz5dr\">…</div> from <div class=\"css-g5y9jx\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n"
+      "syncedAt": "2026-11-25T06:45:14.521Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
