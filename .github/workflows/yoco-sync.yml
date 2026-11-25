@@ -23,7 +23,10 @@ jobs:
     runs-on: ubuntu-24.04 # Playwright 1.51 supports 24.04, not the newer ubuntu-latest
     timeout-minutes: 75 # the bot itself stops starting new products after 50 min
     steps:
+      # Always the newest code and memory (not the version from when the run was queued).
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
