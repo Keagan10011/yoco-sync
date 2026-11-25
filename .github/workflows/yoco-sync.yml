@@ -19,7 +19,7 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 75 # the bot itself stops starting new products after 50 min
     steps:
       - uses: actions/checkout@v4
 
@@ -45,6 +45,7 @@ jobs:
           YOCO_PASSWORD: ${{ secrets.YOCO_PASSWORD }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          YOCO_BOT_KEY: ${{ secrets.YOCO_BOT_KEY }}
           SHOW_BROWSER: "false"
         run: node sync.mjs --once
 

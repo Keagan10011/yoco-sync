@@ -1,7 +1,8 @@
 // Black Daisy Closet → Yoco store sync.
 //
 // Checks the website catalogue every few seconds and copies new or changed
-// products into the Yoco store (photo, name, description, price, barcode,
+// products into the Yoco store — one Yoco product per colour + size, each with
+// its own barcode and colour photo (plus name, description, price, category,
 // stock). Runs on this computer in a normal Chrome window, logs in to Yoco by
 // itself (password + 2FA code from your setup key) and remembers which
 // products it already copied, so nothing is added twice.
@@ -40,6 +41,9 @@ const env = {
   // Always hidden (no window opens anywhere) unless SHOW_BROWSER=true.
   headless: !/^true$/i.test(process.env.SHOW_BROWSER ?? ""),
   deleteInYoco: /^true$/i.test(process.env.DELETE_IN_YOCO ?? ""),
+  botKey: (process.env.YOCO_BOT_KEY ?? "").trim(),
+  // Stop starting new products after this long; the rest go in the next run.
+  maxRunMs: Math.max(5, Number(process.env.MAX_RUN_MINUTES) || 50) * 60 * 1000,
 };
 const argv = process.argv.slice(2);
 const onlyProduct = argv.includes("--product") ? (argv[argv.indexOf("--product") + 1] ?? "").trim().toLowerCase() : "";
@@ -121,7 +125,39 @@ async function fetchWebsiteProducts() {
   return rows.map((row) => ({ id: row.id, ...row.data }));
 }
 
-/** What gets copied to Yoco — a change in any of these triggers an update. */
+/**
+ * Barcodes per colour + size (made in the admin's "Generate barcode"). They are
+ * admin-only on the website, so the bot reads them through its private feed
+ * with its own key (YOCO_BOT_KEY). Returns { [productId]: label[] }, oldest first.
+ */
+let warnedNoBotKey = false;
+async function fetchBarcodeLabels() {
+  if (!env.botKey) {
+    if (!warnedNoBotKey) log("YOCO_BOT_KEY is missing — colour/size barcodes can't be read, so variants are copied without them.");
+    warnedNoBotKey = true;
+    return {};
+  }
+  const response = await fetch(`${env.supabaseUrl}/functions/v1/yoco-bot-data`, {
+    method: "POST",
+    headers: { "x-bot-key": env.botKey, apikey: env.anonKey, Authorization: `Bearer ${env.anonKey}` },
+  });
+  if (!response.ok) throw new Error(`Barcode feed returned ${response.status} (check YOCO_BOT_KEY)`);
+  const { labels = [] } = await response.json();
+  const byProduct = {};
+  for (const label of labels) (byProduct[label.product_id] ??= []).push(label);
+  return byProduct;
+}
+
+const norm = (value) => String(value ?? "").trim().toLowerCase();
+const httpUrl = (src) => (typeof src === "string" && src.startsWith("http") ? src : "");
+/** Looks up a value in a { name: value } map, ignoring letter case. */
+const pick = (map, name) => {
+  if (!map) return undefined;
+  const key = Object.keys(map).find((k) => norm(k) === norm(name));
+  return key === undefined ? undefined : map[key];
+};
+
+/** Fields shared by every Yoco product made from one website product. */
 export function yocoFields(product) {
   const stock =
     typeof product.stock === "number"
@@ -135,10 +171,88 @@ export function yocoFields(product) {
     category: String(product.category ?? "").trim(),
     subcategory: String(product.subcategory ?? "").trim(),
     stock,
-    image: (product.images ?? []).find((src) => typeof src === "string" && src.startsWith("http")) ?? "",
+    image: (product.images ?? []).map(httpUrl).find(Boolean) ?? "",
   };
 }
 const hashOf = (fields) => JSON.stringify(fields);
+
+/** Key of one colour + size in the sync memory: "<productId>::<colour>::<size>". */
+const variantKey = (productId, color, size) => `${productId}::${color}::${size}`;
+const parseVariantKey = (key) => {
+  const parts = key.split("::");
+  const size = parts.pop();
+  const color = parts.pop();
+  return { color, size };
+};
+
+/**
+ * The colour + size combinations of a product: those in stock, those with a
+ * barcode, and those already copied before (so a sold-out size still gets its
+ * stock set to 0 in Yoco). Only colours/sizes the product still has count.
+ */
+export function variantsOf(product, labels = [], knownKeys = []) {
+  const colors = product.colors ?? [];
+  const sizes = product.sizes ?? [];
+  const colorOf = (c) => colors.find((x) => norm(x) === norm(c));
+  const sizeOf = (s) => (!norm(s) ? "" : sizes.length ? sizes.find((x) => norm(x) === norm(s)) : String(s).trim());
+  const combos = new Map();
+  const add = (color, size) => {
+    if (color === undefined || size === undefined) return;
+    const key = `${norm(color)}::${norm(size)}`;
+    if (!combos.has(key)) combos.set(key, { color, size });
+  };
+  for (const [c, bySize] of Object.entries(product.variantStock ?? {})) {
+    for (const [s, qty] of Object.entries(bySize ?? {})) if (Number(qty) > 0) add(colorOf(c), sizeOf(s));
+  }
+  if (!product.variantStock) {
+    for (const [c, qty] of Object.entries(product.colorStock ?? {})) if (Number(qty) > 0) add(colorOf(c), "");
+  }
+  for (const label of labels) add(colorOf(label.color), sizeOf(label.size));
+  for (const key of knownKeys) {
+    const { color, size } = parseVariantKey(key);
+    add(colorOf(color), sizeOf(size));
+  }
+  return [...combos.values()];
+}
+
+/** Newest barcode made for this colour + size (any size when the item has none). */
+function barcodeFor(labels, color, size) {
+  const matches = labels.filter((l) => norm(l.color) === norm(color) && (!size || norm(l.size) === norm(size)));
+  return String(matches.at(-1)?.code ?? "").trim();
+}
+
+/**
+ * What gets copied to Yoco. A product with several colours/sizes becomes one
+ * Yoco product per colour + size ("Dress - Blue - M"), each with its own
+ * barcode, that colour's photo, the price and its own stock count, so every
+ * barcode scans at the till. A product with one (or no) variant stays one.
+ */
+export function yocoItems(product, labels, state) {
+  const base = yocoFields(product);
+  const prefix = `${product.id}::`;
+  const knownKeys = Object.keys(state.products).filter((k) => k.startsWith(prefix));
+  const variants = variantsOf(product, labels, knownKeys);
+  if (variants.length <= 1) {
+    const only = variants[0];
+    const barcode = base.barcode || (only ? barcodeFor(labels, only.color, only.size) : "");
+    return [{ key: product.id, product, fields: { ...base, barcode } }];
+  }
+  return variants.map(({ color, size }) => {
+    const sizeStock = pick(product.variantStock, color);
+    const stock = sizeStock ? Number(pick(sizeStock, size)) || 0 : size ? 0 : Number(pick(product.colorStock, color)) || 0;
+    return {
+      key: variantKey(product.id, color, size),
+      product,
+      fields: {
+        ...base,
+        name: [base.name, color, size].filter(Boolean).join(" - "),
+        barcode: barcodeFor(labels, color, size),
+        stock,
+        image: httpUrl(pick(product.colorPatterns, color)) || base.image,
+      },
+    };
+  });
+}
 
 // ── Browser with a saved, portable Yoco login (data/yoco-session.json) ────────
 // The session file works on any computer or server, so you can sign in once
@@ -186,42 +300,60 @@ async function withRetries(label, task) {
 
 // ── One sync pass ─────────────────────────────────────────────────────────────
 async function syncOnce(state) {
-  const products = await fetchWebsiteProducts();
+  const [products, labelsByProduct] = await Promise.all([fetchWebsiteProducts(), fetchBarcodeLabels()]);
   const firstRun = !state.startedAt;
   if (firstRun) state.startedAt = new Date().toISOString();
 
   const jobs = [];
   const seen = new Set();
   for (const product of products) {
-    seen.add(product.id);
-    const fields = yocoFields(product);
-    const known = state.products[product.id];
-    if (!fields.name || fields.price <= 0) continue;
-    if (onlyProduct) {
-      // --product takes the website #code (e.g. A1B2C3) or the exact name.
-      const code = String(product.id).replace(/[^a-z0-9]/gi, "").slice(-6).toLowerCase();
-      const matches = onlyProduct.replace(/^#/, "") === code || fields.name.toLowerCase() === onlyProduct;
-      if (matches && !known?.yocoUrl) jobs.push({ type: "create", product, fields });
-      else if (matches) jobs.push({ type: "update", product, fields });
-      else if (!known && firstRun) {
-        // Note the others as existing, so a later normal run doesn't copy them all.
-        state.products[product.id] = { hash: hashOf(fields), fields, yocoUrl: null, name: fields.name, baseline: true };
+    const items = yocoItems(product, labelsByProduct[product.id] ?? [], state);
+    const whole = state.products[product.id];
+    if (items.length > 1 && whole) {
+      // This product now has several colours/sizes: its Yoco product becomes
+      // the first colour + size (renamed on the next update), so nothing is doubled.
+      if (whole.yocoUrl && !state.products[items[0].key]) state.products[items[0].key] = { ...whole, hash: null };
+      if (whole.baseline) {
+        for (const item of items) {
+          state.products[item.key] ??= { hash: hashOf(item.fields), yocoUrl: null, name: item.fields.name, baseline: true };
+        }
       }
-      continue;
+      delete state.products[product.id];
     }
-    if (!known) {
-      // Products that already existed on the first run are only copied with --all.
-      if (firstRun && !args.has("--all")) {
-        state.products[product.id] = { hash: hashOf(fields), yocoUrl: null, name: fields.name, baseline: true };
+    for (const { key, fields } of items) {
+      seen.add(key);
+      const known = state.products[key];
+      // Once, when colour/size barcodes were added: products never copied keep
+      // waiting quietly instead of all being added because a barcode appeared.
+      if (state.format !== 2 && known?.baseline && !known.yocoUrl) known.hash = hashOf(fields);
+      if (!fields.name || fields.price <= 0) continue;
+      const job = { key, product, fields };
+      if (onlyProduct) {
+        // --product takes the website #code (e.g. A1B2C3) or the exact name.
+        const code = String(product.id).replace(/[^a-z0-9]/gi, "").slice(-6).toLowerCase();
+        const matches = onlyProduct.replace(/^#/, "") === code || norm(product.name) === onlyProduct || norm(fields.name) === onlyProduct;
+        if (matches) jobs.push({ ...job, type: known?.yocoUrl ? "update" : "create" });
+        else if (!known && firstRun) {
+          // Note the others as existing, so a later normal run doesn't copy them all.
+          state.products[key] = { hash: hashOf(fields), fields, yocoUrl: null, name: fields.name, baseline: true };
+        }
         continue;
       }
-      jobs.push({ type: "create", product, fields });
-    } else if (known.baseline && args.has("--all")) {
-      jobs.push({ type: "create", product, fields });
-    } else if (known.hash !== hashOf(fields) || known.error) {
-      jobs.push({ type: known.yocoUrl ? "update" : "create", product, fields });
+      if (!known) {
+        // Products that already existed on the first run are only copied with --all.
+        if (firstRun && !args.has("--all")) {
+          state.products[key] = { hash: hashOf(fields), yocoUrl: null, name: fields.name, baseline: true };
+          continue;
+        }
+        jobs.push({ ...job, type: "create" });
+      } else if (known.baseline && args.has("--all")) {
+        jobs.push({ ...job, type: "create" });
+      } else if (known.hash !== hashOf(fields) || known.error) {
+        jobs.push({ ...job, type: known.yocoUrl ? "update" : "create" });
+      }
     }
   }
+  if (!onlyProduct) state.format = 2;
   for (const [id, known] of Object.entries(state.products)) {
     if (seen.has(id) || onlyProduct) continue;
     if (known.yocoUrl && env.deleteInYoco) jobs.push({ type: "delete", id, known });
@@ -238,7 +370,7 @@ async function syncOnce(state) {
   if (args.has("--dry-run")) {
     // Show what would happen; open nothing, change nothing, save nothing.
     log(`DRY RUN — ${products.length} website products read, ${jobs.length} job(s) would run:`);
-    for (const job of jobs.slice(0, 20)) {
+    for (const job of jobs.slice(0, args.has("--all-lines") ? Infinity : 20)) {
       const f = job.fields;
       log(
         job.type === "delete"
@@ -255,7 +387,12 @@ async function syncOnce(state) {
   await ensureLoggedIn(page, { email: env.email, password: env.password, twoFactorCode, log });
   await saveSession();
 
-  for (const job of jobs) {
+  const passStarted = Date.now();
+  for (const [index, job] of jobs.entries()) {
+    if (Date.now() - passStarted > env.maxRunMs) {
+      log(`Time limit reached — ${jobs.length - index} product(s) left for the next run.`);
+      break;
+    }
     if (job.type === "delete") {
       try {
         await withRetries(`Remove "${job.known.name}"`, () => deleteYocoProduct(page, job.known.yocoUrl, { log }));
@@ -267,16 +404,16 @@ async function syncOnce(state) {
       saveState(state);
       continue;
     }
-    const { product, fields } = job;
+    const { key, fields } = job;
     try {
       const yocoUrl = await withRetries(`${job.type === "create" ? "Add" : "Update"} "${fields.name}"`, async () => {
         await ensureLoggedIn(page, { email: env.email, password: env.password, twoFactorCode, log });
-        const before = state.products[product.id]?.fields ?? {};
+        const before = state.products[key]?.fields ?? {};
         if (job.type === "create") return createYocoProduct(page, fields, { log });
         try {
           return await updateYocoProduct(
             page,
-            state.products[product.id].yocoUrl,
+            state.products[key].yocoUrl,
             { ...fields, imageChanged: before.image !== fields.image, stockChanged: before.stock !== fields.stock },
             { log },
           );
@@ -289,18 +426,18 @@ async function syncOnce(state) {
           throw error;
         }
       });
-      state.products[product.id] = {
+      state.products[key] = {
         hash: hashOf(fields),
         fields,
-        yocoUrl: yocoUrl ?? state.products[product.id]?.yocoUrl ?? null,
+        yocoUrl: yocoUrl ?? state.products[key]?.yocoUrl ?? null,
         name: fields.name,
         syncedAt: new Date().toISOString(),
       };
       log(`✓ ${job.type === "create" ? "Added to" : "Updated in"} Yoco: ${fields.name} (R${fields.price})`);
       status.lastAdded = `${fields.name} (R${fields.price}) at ${new Date().toISOString()}`;
     } catch (error) {
-      state.products[product.id] = {
-        ...(state.products[product.id] ?? { hash: null, yocoUrl: null }),
+      state.products[key] = {
+        ...(state.products[key] ?? { hash: null, yocoUrl: null }),
         name: fields.name,
         error: error instanceof Error ? error.message : String(error),
       };
