@@ -410,10 +410,11 @@ async function runJob(page, job, state) {
       await withRetries(`Remove "${job.known.name}"`, () => deleteYocoProduct(page, job.known.yocoUrl, { log }));
       delete state.products[job.id];
       log(`✓ Removed from Yoco: ${job.known.name}`);
+      return true;
     } catch {
       state.products[job.id].error = "delete failed";
+      return false;
     }
-    return;
   }
   const { key, fields } = job;
   try {
@@ -446,12 +447,14 @@ async function runJob(page, job, state) {
     };
     log(`✓ ${job.type === "create" ? "Added to" : "Updated in"} Yoco: ${fields.name} (R${fields.price})`);
     status.lastAdded = `${fields.name} (R${fields.price}) at ${new Date().toISOString()}`;
+    return true;
   } catch (error) {
     state.products[key] = {
       ...(state.products[key] ?? { hash: null, yocoUrl: null }),
       name: fields.name,
       error: error instanceof Error ? error.message : String(error),
     };
+    return false;
   }
 }
 
@@ -496,8 +499,8 @@ async function syncOnce(state) {
     }
     const job = todo[0];
     attempted.add(job.key ?? job.id);
-    await runJob(page, job, state);
-    done += 1;
+    // Only real successes count, so a product that keeps failing doesn't keep the run awake.
+    if (await runJob(page, job, state)) done += 1;
     saveState(state); // save after every product, so a crash never causes doubles
   }
   saveState(state);

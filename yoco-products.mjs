@@ -23,6 +23,7 @@ const editUrl = (uuid) => `${APP}/products/product/edit?uuid=${uuid}`;
 async function settle(page) {
   await page.waitForLoadState("domcontentloaded").catch(() => undefined);
   await pause(250, 450);
+  await hideCookieNotice(page);
 }
 /**
  * Yoco only opens a product's page once its product list has loaded in the
@@ -57,6 +58,32 @@ async function openProduct(page, uuid, mode /* "edit" | "view" */) {
     await loadCatalogue(page); // list not loaded yet (or product really gone) — reload once and retry
   }
   return false;
+}
+
+/**
+ * Yoco's "Cookie notice" banner covers the bottom of the page (and the product
+ * rows under it), so clicks there fail. Hide it on screen only — the bot does
+ * not press "I understand" for you.
+ */
+async function hideCookieNotice(page) {
+  await page
+    .evaluate(() => {
+      // Yoco renders the notice more than once (one copy may be off screen): hide every copy.
+      let hidden = 0;
+      for (const label of document.querySelectorAll("div, span, p")) {
+        if (label.textContent?.trim() !== "Cookie notice") continue;
+        for (let box = label; box && box !== document.body; box = box.parentElement) {
+          const position = getComputedStyle(box).position;
+          if (position === "fixed" || position === "absolute") {
+            box.style.setProperty("display", "none", "important");
+            hidden += 1;
+            break;
+          }
+        }
+      }
+      return hidden > 0;
+    })
+    .catch(() => false);
 }
 
 async function waitForField(page, ariaLabel, timeout = 20000) {
@@ -159,21 +186,28 @@ export async function findYocoProduct(page, name, price) {
             .replace(/\s+/g, " ")
             .trim()
             .toLowerCase();
-        return [...document.querySelectorAll("button")].findIndex((button) => {
+        document.querySelectorAll("[data-bdc-match]").forEach((el) => el.removeAttribute("data-bdc-match"));
+        // Only rows that are actually on screen (Yoco also keeps hidden copies).
+        const row = [...document.querySelectorAll("button")].find((button) => {
+          if (!button.getClientRects().length) return false;
           const parts = (button.innerText || "").split(/[\n\t]+/).map(clean).filter(Boolean);
           return parts[0] === wantedName && parts.some((part) => part.replace(/\s/g, "") === wantedPrice);
         });
+        row?.setAttribute("data-bdc-match", "1");
+        return Boolean(row);
       },
       { wantedName: name.trim().toLowerCase().replace(/\s+/g, " "), wantedPrice: priceText.toLowerCase() },
     );
   // Results arrive a moment after typing: keep looking for up to ~12 seconds.
-  let index = -1;
-  for (let tries = 0; tries < 12 && index < 0; tries += 1) {
-    index = await findRow();
-    if (index < 0) await pause(500, 700);
+  let found = false;
+  for (let tries = 0; tries < 12 && !found; tries += 1) {
+    found = await findRow();
+    if (!found) await pause(500, 700);
   }
-  if (index < 0) return null;
-  await page.locator("button").nth(index).click();
+  if (!found) return null;
+  await hideCookieNotice(page);
+  // Click exactly the row that matched (marked above), not "the n-th button".
+  await page.locator('[data-bdc-match="1"]').first().click();
   await page.waitForURL(/uuid=/, { timeout: 15000 });
   return uuidOf(page.url());
 }
