@@ -6927,6 +6927,54 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602410043-355f675e-3e01-4c5b-bb19-9e6a17e63d9d",
       "name": "JieHang - Navy Blue - 8",
       "syncedAt": "2026-11-25T10:26:59.026Z"
+    },
+    "prod-c760273f-edb8-4180-95a5-66f406bb1c7e::Black::3": {
+      "hash": "{\"name\":\"Fashion - Black - 3\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black - 3",
+        "description": "Cheap and Comfy Sandals",
+        "price": 35,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795605387103-e3dee9df-531a-4a6a-a0ab-a7953787d0a7",
+      "name": "Fashion - Black - 3",
+      "syncedAt": "2026-11-25T11:16:35.415Z"
+    },
+    "prod-c760273f-edb8-4180-95a5-66f406bb1c7e::Black::4": {
+      "hash": "{\"name\":\"Fashion - Black - 4\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black - 4",
+        "description": "Cheap and Comfy Sandals",
+        "price": 35,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795605414311-1ea31778-505b-4815-b5e9-d99530a26c47",
+      "name": "Fashion - Black - 4",
+      "syncedAt": "2026-11-25T11:17:02.614Z"
+    },
+    "prod-c760273f-edb8-4180-95a5-66f406bb1c7e::Black::5": {
+      "hash": "{\"name\":\"Fashion - Black - 5\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black - 5",
+        "description": "Cheap and Comfy Sandals",
+        "price": 35,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795605442018-5ccae2b5-b877-4205-9237-8b66423b0868",
+      "name": "Fashion - Black - 5",
+      "syncedAt": "2026-11-25T11:17:30.893Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
