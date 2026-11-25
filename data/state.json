@@ -337,20 +337,20 @@
       "baseline": true
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::4": {
-      "hash": "{\"name\":\"Safari Vellies - Fig - 4\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Kids Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
+      "hash": "{\"name\":\"Safari Vellies - Fig - 4\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
       "fields": {
         "name": "Safari Vellies - Fig - 4",
-        "description": "Kids vellies\nStock Code",
+        "description": "Kids vellies\nStock Code 7016k",
         "price": 280,
         "barcode": "",
-        "category": "Shoes",
-        "subcategory": "Kids Vellies",
+        "category": "Kids",
+        "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599371190-d3e09cd3-e6e2-42d1-a32b-433221338d93",
       "name": "Safari Vellies - Fig - 4",
-      "syncedAt": "2026-11-25T09:36:20.467Z"
+      "syncedAt": "2026-11-25T10:27:06.864Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::5": {
       "hash": "{\"name\":\"Safari Vellies - Fig - 5\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
@@ -3579,20 +3579,20 @@
       "syncedAt": "2026-11-25T10:13:19.413Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::3": {
-      "hash": "{\"name\":\"Direct - Black - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
+      "hash": "{\"name\":\"Direct - Black - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
       "fields": {
         "name": "Direct - Black - 3",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795528480394-4e75992e-a61d-4362-9dc0-dce1608b8102",
       "name": "Direct - Black - 3",
-      "syncedAt": "2026-11-25T05:21:27.901Z"
+      "syncedAt": "2026-11-25T10:29:17.848Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::4": {
       "hash": "{\"name\":\"Anna - Tan - 4\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
@@ -4081,28 +4081,68 @@
       "syncedAt": "2026-11-25T10:20:42.807Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::4": {
-      "hash": "{\"name\":\"PAIER - White - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - White - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
+      "fields": {
+        "name": "PAIER - White - 4",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602092013-e3bb65a7-e468-475f-a435-3af5e5d44b83",
       "name": "PAIER - White - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:21:40.929Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::5": {
-      "hash": "{\"name\":\"PAIER - White - 5\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - White - 5\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
+      "fields": {
+        "name": "PAIER - White - 5",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602120393-5a91b0b8-1754-40ec-9eaf-8cead4424d2a",
       "name": "PAIER - White - 5",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:22:09.095Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::6": {
-      "hash": "{\"name\":\"PAIER - White - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - White - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
+      "fields": {
+        "name": "PAIER - White - 6",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602149209-a1d89169-bc7e-4904-a755-cb0276e1dfb1",
       "name": "PAIER - White - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:22:38.089Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::7": {
-      "hash": "{\"name\":\"PAIER - White - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - White - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
+      "fields": {
+        "name": "PAIER - White - 7",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602176875-8d8e667a-577c-45cd-8840-4c1e4986ec79",
       "name": "PAIER - White - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:23:06.243Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Gold::4": {
       "hash": "{\"name\":\"PAIER - Gold - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8f45e71-e9bb-4695-b5a0-6b93405dfd89.jpg\"}",
@@ -4979,308 +5019,308 @@
       "syncedAt": "2026-11-25T05:21:14.856Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::5": {
-      "hash": "{\"name\":\"Direct - Black - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
+      "hash": "{\"name\":\"Direct - Black - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
       "fields": {
         "name": "Direct - Black - 5",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584109662-82a52fa1-7c15-4fee-8c30-c9421755ee3b",
       "name": "Direct - Black - 5",
-      "syncedAt": "2026-11-25T05:21:59.004Z"
+      "syncedAt": "2026-11-25T10:29:26.109Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::6": {
-      "hash": "{\"name\":\"Direct - Black - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
+      "hash": "{\"name\":\"Direct - Black - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
       "fields": {
         "name": "Direct - Black - 6",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584139846-59763d49-ceff-4a4c-9079-8f1ef4d97591",
       "name": "Direct - Black - 6",
-      "syncedAt": "2026-11-25T05:22:28.822Z"
+      "syncedAt": "2026-11-25T10:29:35.080Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::7": {
-      "hash": "{\"name\":\"Direct - Black - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
+      "hash": "{\"name\":\"Direct - Black - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
       "fields": {
         "name": "Direct - Black - 7",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584168377-f8605119-509b-49fc-8f95-ed7df4fb38cf",
       "name": "Direct - Black - 7",
-      "syncedAt": "2026-11-25T05:22:57.838Z"
+      "syncedAt": "2026-11-25T10:29:43.863Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::3": {
-      "hash": "{\"name\":\"Direct - Khaki - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
+      "hash": "{\"name\":\"Direct - Khaki - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
       "fields": {
         "name": "Direct - Khaki - 3",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584199814-96edf12b-cd66-4f78-832d-2edaba6f625f",
       "name": "Direct - Khaki - 3",
-      "syncedAt": "2026-11-25T05:23:28.943Z"
+      "syncedAt": "2026-11-25T10:29:52.524Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::4": {
-      "hash": "{\"name\":\"Direct - Khaki - 4\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
+      "hash": "{\"name\":\"Direct - Khaki - 4\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
       "fields": {
         "name": "Direct - Khaki - 4",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584230029-9780beee-f659-410d-8d1a-f2a74bcd62fe",
       "name": "Direct - Khaki - 4",
-      "syncedAt": "2026-11-25T05:23:59.226Z"
+      "syncedAt": "2026-11-25T10:30:01.143Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::5": {
-      "hash": "{\"name\":\"Direct - Khaki - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
+      "hash": "{\"name\":\"Direct - Khaki - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
       "fields": {
         "name": "Direct - Khaki - 5",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584260301-d6d26f08-55ee-489c-9b20-ef4f9a161299",
       "name": "Direct - Khaki - 5",
-      "syncedAt": "2026-11-25T05:24:29.537Z"
+      "syncedAt": "2026-11-25T10:30:08.919Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::6": {
-      "hash": "{\"name\":\"Direct - Khaki - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
+      "hash": "{\"name\":\"Direct - Khaki - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
       "fields": {
         "name": "Direct - Khaki - 6",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584290757-3b2c8c49-b608-4555-9696-92252b95d90a",
       "name": "Direct - Khaki - 6",
-      "syncedAt": "2026-11-25T05:24:59.752Z"
+      "syncedAt": "2026-11-25T10:30:16.950Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::7": {
-      "hash": "{\"name\":\"Direct - Khaki - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
+      "hash": "{\"name\":\"Direct - Khaki - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
       "fields": {
         "name": "Direct - Khaki - 7",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584320861-e7c6d706-21e9-4ebb-8797-e2c5ebaa645b",
       "name": "Direct - Khaki - 7",
-      "syncedAt": "2026-11-25T05:25:29.882Z"
+      "syncedAt": "2026-11-25T10:30:25.025Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::3": {
-      "hash": "{\"name\":\"Direct - Hot Pink - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
+      "hash": "{\"name\":\"Direct - Hot Pink - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
       "fields": {
         "name": "Direct - Hot Pink - 3",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584351461-9c97765c-7e6c-4fe5-a3e4-ba083aebba08",
       "name": "Direct - Hot Pink - 3",
-      "syncedAt": "2026-11-25T05:26:00.728Z"
+      "syncedAt": "2026-11-25T10:30:33.125Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::4": {
-      "hash": "{\"name\":\"Direct - Hot Pink - 4\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
+      "hash": "{\"name\":\"Direct - Hot Pink - 4\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
       "fields": {
         "name": "Direct - Hot Pink - 4",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584381074-8606b4a7-6a65-4118-b5c4-7ff98bec9b1f",
       "name": "Direct - Hot Pink - 4",
-      "syncedAt": "2026-11-25T05:26:30.280Z"
+      "syncedAt": "2026-11-25T10:30:41.256Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::5": {
-      "hash": "{\"name\":\"Direct - Hot Pink - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
+      "hash": "{\"name\":\"Direct - Hot Pink - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
       "fields": {
         "name": "Direct - Hot Pink - 5",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584410777-f8544f61-0a36-4ac3-93fd-c9b9c6a2b636",
       "name": "Direct - Hot Pink - 5",
-      "syncedAt": "2026-11-25T05:26:59.829Z"
+      "syncedAt": "2026-11-25T10:30:49.832Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::6": {
-      "hash": "{\"name\":\"Direct - Hot Pink - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
+      "hash": "{\"name\":\"Direct - Hot Pink - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
       "fields": {
         "name": "Direct - Hot Pink - 6",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584441029-f2d3c4c6-c062-4558-98f4-3bc1db0990f5",
       "name": "Direct - Hot Pink - 6",
-      "syncedAt": "2026-11-25T05:27:30.205Z"
+      "syncedAt": "2026-11-25T10:30:59.237Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::7": {
-      "hash": "{\"name\":\"Direct - Hot Pink - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
+      "hash": "{\"name\":\"Direct - Hot Pink - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
       "fields": {
         "name": "Direct - Hot Pink - 7",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584471316-05fa51a9-c7c5-4220-87c4-3fb58238ba30",
       "name": "Direct - Hot Pink - 7",
-      "syncedAt": "2026-11-25T05:28:00.475Z"
+      "syncedAt": "2026-11-25T10:31:08.554Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Forest Green::3": {
-      "hash": "{\"name\":\"Direct - Forest Green - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
+      "hash": "{\"name\":\"Direct - Forest Green - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
       "fields": {
         "name": "Direct - Forest Green - 3",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584503172-0c9a4b47-8074-4633-b8a1-1179008b6739",
       "name": "Direct - Forest Green - 3",
-      "syncedAt": "2026-11-25T05:28:32.588Z"
+      "syncedAt": "2026-11-25T10:31:17.021Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Forest Green::4": {
-      "hash": "{\"name\":\"Direct - Forest Green - 4\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
+      "hash": "{\"name\":\"Direct - Forest Green - 4\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
       "fields": {
         "name": "Direct - Forest Green - 4",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584534413-c99c9734-dde2-4592-b33c-e76b32536ec2",
       "name": "Direct - Forest Green - 4",
-      "syncedAt": "2026-11-25T05:29:05.040Z"
+      "syncedAt": "2026-11-25T10:31:24.793Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Forest Green::5": {
-      "hash": "{\"name\":\"Direct - Forest Green - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
+      "hash": "{\"name\":\"Direct - Forest Green - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
       "fields": {
         "name": "Direct - Forest Green - 5",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584566611-1390fd34-c453-4cc3-b51d-c496d2b1fbe5",
       "name": "Direct - Forest Green - 5",
-      "syncedAt": "2026-11-25T05:29:35.755Z"
+      "syncedAt": "2026-11-25T10:31:32.439Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Forest Green::6": {
-      "hash": "{\"name\":\"Direct - Forest Green - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
+      "hash": "{\"name\":\"Direct - Forest Green - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
       "fields": {
         "name": "Direct - Forest Green - 6",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584597691-488fde46-3286-49c1-b011-556c4980dd14",
       "name": "Direct - Forest Green - 6",
-      "syncedAt": "2026-11-25T05:30:07.432Z"
+      "syncedAt": "2026-11-25T10:31:40.728Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Forest Green::7": {
-      "hash": "{\"name\":\"Direct - Forest Green - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
+      "hash": "{\"name\":\"Direct - Forest Green - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
       "fields": {
         "name": "Direct - Forest Green - 7",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584628692-34141724-b8df-40be-9e00-479a194ddce7",
       "name": "Direct - Forest Green - 7",
-      "syncedAt": "2026-11-25T05:30:38.317Z"
+      "syncedAt": "2026-11-25T10:31:48.845Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Forest Green::8": {
-      "hash": "{\"name\":\"Direct - Forest Green - 8\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
+      "hash": "{\"name\":\"Direct - Forest Green - 8\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
       "fields": {
         "name": "Direct - Forest Green - 8",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
         "price": 200,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "",
+        "subcategory": "Ladies Sneakers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584659633-f1aaa7d1-7f19-43b9-9e0e-83a8f7021c27",
       "name": "Direct - Forest Green - 8",
-      "syncedAt": "2026-11-25T05:31:08.992Z"
+      "syncedAt": "2026-11-25T10:31:57.907Z"
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Black::4": {
       "hash": "{\"name\":\"Fliegen - Black - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
@@ -6067,7 +6107,7 @@
       "syncedAt": "2026-11-25T07:20:13.313Z"
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::3": {
-      "hash": "{\"name\":\"Square Life - Black/Gold - 3\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg\"}",
+      "hash": "{\"name\":\"Square Life - Black/Gold - 3\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
       "fields": {
         "name": "Square Life - Black/Gold - 3",
         "description": "Beautiful Comfortable Stylish Ladies Sneakers",
@@ -6076,11 +6116,11 @@
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591234280-772c2680-e2ae-4ee1-9b4a-66b247d18893",
       "name": "Square Life - Black/Gold - 3",
-      "syncedAt": "2026-11-25T07:20:42.893Z"
+      "syncedAt": "2026-11-25T10:32:11.706Z"
     },
     "prod-9fe8df60-7c0c-4034-9376-57443b4ac4af::Black::3": {
       "hash": "{\"name\":\"Blakes - Black - 3\",\"description\":\"High Sole Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg\"}",
@@ -6115,7 +6155,7 @@
       "syncedAt": "2026-11-25T07:21:40.085Z"
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::7": {
-      "hash": "{\"name\":\"Square Life - Black/Gold - 7\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg\"}",
+      "hash": "{\"name\":\"Square Life - Black/Gold - 7\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
       "fields": {
         "name": "Square Life - Black/Gold - 7",
         "description": "Beautiful Comfortable Stylish Ladies Sneakers",
@@ -6124,14 +6164,14 @@
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591319988-5c4d903b-39d5-49fb-bca8-930e52b8c74a",
       "name": "Square Life - Black/Gold - 7",
-      "syncedAt": "2026-11-25T07:22:08.081Z"
+      "syncedAt": "2026-11-25T10:32:26.557Z"
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::8": {
-      "hash": "{\"name\":\"Square Life - Black/Gold - 8\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg\"}",
+      "hash": "{\"name\":\"Square Life - Black/Gold - 8\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
       "fields": {
         "name": "Square Life - Black/Gold - 8",
         "description": "Beautiful Comfortable Stylish Ladies Sneakers",
@@ -6140,14 +6180,14 @@
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591347575-b65c0ee8-70cc-4d98-9774-74cf70362536",
       "name": "Square Life - Black/Gold - 8",
-      "syncedAt": "2026-11-25T07:22:35.978Z"
+      "syncedAt": "2026-11-25T10:32:37.152Z"
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::White/Silver::4": {
-      "hash": "{\"name\":\"Square Life - White/Silver - 4\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/76589080-1582-4637-aa1f-bb56dfda40b8.jpg\"}",
+      "hash": "{\"name\":\"Square Life - White/Silver - 4\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/45b0ce33-880e-49ed-ba7a-6b87f727e968.jpg\"}",
       "fields": {
         "name": "Square Life - White/Silver - 4",
         "description": "Beautiful Comfortable Stylish Ladies Sneakers",
@@ -6156,14 +6196,14 @@
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/76589080-1582-4637-aa1f-bb56dfda40b8.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/45b0ce33-880e-49ed-ba7a-6b87f727e968.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591376571-d73db2dc-4343-4558-b50c-7d3c276d5709",
       "name": "Square Life - White/Silver - 4",
-      "syncedAt": "2026-11-25T07:23:05.269Z"
+      "syncedAt": "2026-11-25T10:32:49.986Z"
     },
     "prod-8df97a59-98c7-44eb-8937-65f6bcd80efd::White/Black::4": {
-      "hash": "{\"name\":\"Honeymoon - White/Black - 4\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/502a4b6a-a995-4c24-82e3-e64513125b9c.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - White/Black - 4\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4acecb04-fbe0-465d-abeb-c30d92b113fe.jpg\"}",
       "fields": {
         "name": "Honeymoon - White/Black - 4",
         "description": "Comfortable Ladies Sneakers",
@@ -6172,14 +6212,14 @@
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/502a4b6a-a995-4c24-82e3-e64513125b9c.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4acecb04-fbe0-465d-abeb-c30d92b113fe.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592250684-dbf58df0-1132-461c-9080-d8507121dfa9",
       "name": "Honeymoon - White/Black - 4",
-      "syncedAt": "2026-11-25T07:37:39.240Z"
+      "syncedAt": "2026-11-25T10:33:02.185Z"
     },
     "prod-8df97a59-98c7-44eb-8937-65f6bcd80efd::White/Khaki::6": {
-      "hash": "{\"name\":\"Honeymoon - White/Khaki - 6\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3db3dd23-c72f-4a54-ac40-f12ba13e37a2.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - White/Khaki - 6\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b159bc0d-c8c8-4e87-b93a-bfff82d688d0.jpg\"}",
       "fields": {
         "name": "Honeymoon - White/Khaki - 6",
         "description": "Comfortable Ladies Sneakers",
@@ -6188,14 +6228,14 @@
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3db3dd23-c72f-4a54-ac40-f12ba13e37a2.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b159bc0d-c8c8-4e87-b93a-bfff82d688d0.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592279911-f758d92d-f7f4-4e21-a63d-b91fe2368cd6",
       "name": "Honeymoon - White/Khaki - 6",
-      "syncedAt": "2026-11-25T07:38:09.807Z"
+      "syncedAt": "2026-11-25T10:33:17.995Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Silver::4": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 4\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Silver - 4\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg\"}",
       "fields": {
         "name": "Chun Sen - Silver - 4",
         "description": "Beautiful Comfortable Wedges",
@@ -6204,14 +6244,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592473419-d18bfab1-9930-4ef8-84a7-8d1f36d92e1b",
       "name": "Chun Sen - Silver - 4",
-      "syncedAt": "2026-11-25T07:41:22.511Z"
+      "syncedAt": "2026-11-25T10:27:18.736Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Silver::5": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 5\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Silver - 5\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg\"}",
       "fields": {
         "name": "Chun Sen - Silver - 5",
         "description": "Beautiful Comfortable Wedges",
@@ -6220,14 +6260,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592501759-ebdb5670-e153-4f40-b397-767350e3b009",
       "name": "Chun Sen - Silver - 5",
-      "syncedAt": "2026-11-25T07:41:50.533Z"
+      "syncedAt": "2026-11-25T10:27:29.632Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Silver::6": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 6\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Silver - 6\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg\"}",
       "fields": {
         "name": "Chun Sen - Silver - 6",
         "description": "Beautiful Comfortable Wedges",
@@ -6236,14 +6276,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 3,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592530117-28981af6-82a7-4447-985f-43beb41fe487",
       "name": "Chun Sen - Silver - 6",
-      "syncedAt": "2026-11-25T07:42:18.750Z"
+      "syncedAt": "2026-11-25T10:27:41.581Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Silver::7": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 7\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Silver - 7\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg\"}",
       "fields": {
         "name": "Chun Sen - Silver - 7",
         "description": "Beautiful Comfortable Wedges",
@@ -6252,14 +6292,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592557400-5953598d-3171-4d52-87b1-dae459ebb00a",
       "name": "Chun Sen - Silver - 7",
-      "syncedAt": "2026-11-25T07:42:46.189Z"
+      "syncedAt": "2026-11-25T10:27:52.849Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Silver::8": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 8\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Silver - 8\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg\"}",
       "fields": {
         "name": "Chun Sen - Silver - 8",
         "description": "Beautiful Comfortable Wedges",
@@ -6268,14 +6308,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04e99eea-ca0b-49e6-8f7e-56d370049e3b.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592586009-9784b299-2d12-4c0b-a3fd-4fd14da64c6e",
       "name": "Chun Sen - Silver - 8",
-      "syncedAt": "2026-11-25T07:43:14.259Z"
+      "syncedAt": "2026-11-25T10:28:03.329Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::3": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 3\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Champaign - 3\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
         "name": "Chun Sen - Champaign - 3",
         "description": "Beautiful Comfortable Wedges",
@@ -6284,14 +6324,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592614365-864014f2-f8f1-442c-ab53-259853285d17",
       "name": "Chun Sen - Champaign - 3",
-      "syncedAt": "2026-11-25T07:43:43.032Z"
+      "syncedAt": "2026-11-25T10:28:14.902Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::4": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 4\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Champaign - 4\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
         "name": "Chun Sen - Champaign - 4",
         "description": "Beautiful Comfortable Wedges",
@@ -6300,14 +6340,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592642438-9a9f304c-dd3d-49b2-8235-c096659ae081",
       "name": "Chun Sen - Champaign - 4",
-      "syncedAt": "2026-11-25T07:44:11.651Z"
+      "syncedAt": "2026-11-25T10:28:26.645Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::5": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 5\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Champaign - 5\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
         "name": "Chun Sen - Champaign - 5",
         "description": "Beautiful Comfortable Wedges",
@@ -6316,14 +6356,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 3,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592671135-2c0a77e3-c82a-4fce-8b66-4e9fde0f6209",
       "name": "Chun Sen - Champaign - 5",
-      "syncedAt": "2026-11-25T07:44:39.735Z"
+      "syncedAt": "2026-11-25T10:28:37.105Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::6": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 6\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Champaign - 6\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
         "name": "Chun Sen - Champaign - 6",
         "description": "Beautiful Comfortable Wedges",
@@ -6332,14 +6372,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 3,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592700195-4d0d7af8-425c-4c7e-b159-7fc3e2f433d2",
       "name": "Chun Sen - Champaign - 6",
-      "syncedAt": "2026-11-25T07:45:08.770Z"
+      "syncedAt": "2026-11-25T10:28:48.580Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::7": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 7\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Champaign - 7\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
         "name": "Chun Sen - Champaign - 7",
         "description": "Beautiful Comfortable Wedges",
@@ -6348,14 +6388,14 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592728316-075d5991-f6de-4a49-92e8-56c24e37b88e",
       "name": "Chun Sen - Champaign - 7",
-      "syncedAt": "2026-11-25T07:45:37.127Z"
+      "syncedAt": "2026-11-25T10:28:59.256Z"
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::8": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 8\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Champaign - 8\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
         "name": "Chun Sen - Champaign - 8",
         "description": "Beautiful Comfortable Wedges",
@@ -6364,11 +6404,11 @@
         "category": "Sandals",
         "subcategory": "Wedges",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3d2ea82c-07bf-4d24-83af-08429b8ed4eb.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592756128-a3993629-2e81-42b0-9153-c5880371063d",
       "name": "Chun Sen - Champaign - 8",
-      "syncedAt": "2026-11-25T07:46:05.179Z"
+      "syncedAt": "2026-11-25T10:29:09.664Z"
     },
     "prod-aff3ecff-6077-4155-9791-ea744f199438::Leopard::3": {
       "hash": "{\"name\":\"Safari - Leopard - 3\",\"description\":\"Comfortable and durable safari Ladies Vellies\\nStock Code: 6023\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/671409fe-18ff-4219-a997-9324cbc639eb.jpg\"}",
@@ -6749,6 +6789,134 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601841604-4cebf9f9-502b-41f8-b850-0e01bd869c73",
       "name": "JieHang - Pink - 5",
       "syncedAt": "2026-11-25T10:17:30.206Z"
+    },
+    "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Teal::9": {
+      "hash": "{\"name\":\"QING - Teal - 9\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
+      "fields": {
+        "name": "QING - Teal - 9",
+        "description": "Very comfortable Ladies Sandle",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602206838-0ec2de08-18a0-4919-9ef4-1c4064cddf19",
+      "name": "QING - Teal - 9",
+      "syncedAt": "2026-11-25T10:23:36.210Z"
+    },
+    "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::4": {
+      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
+      "fields": {
+        "name": "QING - Black - 4",
+        "description": "Very comfortable Ladies Sandle",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
+      "name": "QING - Black - 4",
+      "syncedAt": "2026-11-25T10:24:05.634Z"
+    },
+    "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::5": {
+      "hash": "{\"name\":\"QING - Black - 5\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
+      "fields": {
+        "name": "QING - Black - 5",
+        "description": "Very comfortable Ladies Sandle",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602265187-8cca0131-132c-4324-b340-c7e19a51bd90",
+      "name": "QING - Black - 5",
+      "syncedAt": "2026-11-25T10:24:34.441Z"
+    },
+    "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Dusty Pink::5": {
+      "hash": "{\"name\":\"QING - Dusty Pink - 5\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3291c886-be88-4d74-90e0-b8a8670ac93d.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 5",
+        "description": "Very comfortable Ladies Sandle",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3291c886-be88-4d74-90e0-b8a8670ac93d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602295415-31a65b28-b33b-4446-8fc9-bfc35986b523",
+      "name": "QING - Dusty Pink - 5",
+      "syncedAt": "2026-11-25T10:25:04.250Z"
+    },
+    "prod-33550ea4-00ce-4871-aa0d-87398287a75f::White::4": {
+      "hash": "{\"name\":\"Filo - White - 4\",\"description\":\"Last 2 Comfortable Ladies Sandals\",\"price\":160,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c2ea6d7-4c1d-4fb0-9605-2412b757684e.jpg\"}",
+      "fields": {
+        "name": "Filo - White - 4",
+        "description": "Last 2 Comfortable Ladies Sandals",
+        "price": 160,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c2ea6d7-4c1d-4fb0-9605-2412b757684e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602323644-e5587195-37d6-4e58-a16c-df5c343fab66",
+      "name": "Filo - White - 4",
+      "syncedAt": "2026-11-25T10:25:32.654Z"
+    },
+    "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Navy Blue::6": {
+      "hash": "{\"name\":\"JieHang - Navy Blue - 6\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
+      "fields": {
+        "name": "JieHang - Navy Blue - 6",
+        "description": "Leopard print comfy sandals",
+        "price": 40,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602353572-7bab4629-c326-4255-9993-0bc5dd071a04",
+      "name": "JieHang - Navy Blue - 6",
+      "syncedAt": "2026-11-25T10:26:02.347Z"
+    },
+    "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Navy Blue::7": {
+      "hash": "{\"name\":\"JieHang - Navy Blue - 7\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
+      "fields": {
+        "name": "JieHang - Navy Blue - 7",
+        "description": "Leopard print comfy sandals",
+        "price": 40,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602381806-4927a881-70c8-44f7-9453-01b246954d9a",
+      "name": "JieHang - Navy Blue - 7",
+      "syncedAt": "2026-11-25T10:26:31.087Z"
+    },
+    "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Navy Blue::8": {
+      "hash": "{\"name\":\"JieHang - Navy Blue - 8\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
+      "fields": {
+        "name": "JieHang - Navy Blue - 8",
+        "description": "Leopard print comfy sandals",
+        "price": 40,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602410043-355f675e-3e01-4c5b-bb19-9e6a17e63d9d",
+      "name": "JieHang - Navy Blue - 8",
+      "syncedAt": "2026-11-25T10:26:59.026Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
