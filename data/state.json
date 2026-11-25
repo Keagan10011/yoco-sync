@@ -5347,9 +5347,9 @@
       "syncedAt": "2026-11-25T05:56:19.448Z"
     },
     "prod-2ed41c62-298d-4616-9aec-ba4ff9a39771": {
-      "hash": "{\"name\":\"Test\",\"description\":\"Women\\nDesigners\\nJohanna Ortiz\\nClothing\\nBeachwear \\nSwimsuits\\nJohanna Ortiz\",\"price\":280,\"barcode\":\"tests251126280red\",\"category\":\"Swimwear\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f151be7c-6dbd-4a6d-a3fe-3943d3ea72a5.png\"}",
+      "hash": "{\"name\":\"Test2\",\"description\":\"Women\\nDesigners\\nJohanna Ortiz\\nClothing\\nBeachwear \\nSwimsuits\\nJohanna Ortiz\",\"price\":280,\"barcode\":\"tests251126280red\",\"category\":\"Swimwear\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f151be7c-6dbd-4a6d-a3fe-3943d3ea72a5.png\"}",
       "fields": {
-        "name": "Test",
+        "name": "Test2",
         "description": "Women\nDesigners\nJohanna Ortiz\nClothing\nBeachwear \nSwimsuits\nJohanna Ortiz",
         "price": 280,
         "barcode": "tests251126280red",
@@ -5358,9 +5358,137 @@
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f151be7c-6dbd-4a6d-a3fe-3943d3ea72a5.png"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586268245-095c92aa-a7c8-474f-9ccb-94cc2d335168",
-      "name": "Test",
-      "syncedAt": "2026-11-25T06:45:14.521Z"
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591412237-e786360f-a037-411b-b3fb-e9789f3865ac",
+      "name": "Test2",
+      "syncedAt": "2026-11-25T07:23:39.687Z"
+    },
+    "prod-3e893be0-64d3-4598-91d8-545d4bc23744": {
+      "hash": "{\"name\":\"Six Seven\",\"description\":\"Comfortable All Black Ladies Sneakers\",\"price\":200,\"barcode\":\"W22103\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e5dba995-932c-4f60-a2f2-0248f5682e7a.webp\"}",
+      "fields": {
+        "name": "Six Seven",
+        "description": "Comfortable All Black Ladies Sneakers",
+        "price": 200,
+        "barcode": "W22103",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e5dba995-932c-4f60-a2f2-0248f5682e7a.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591176023-581a55af-c984-4716-98e8-7af84d2d9221",
+      "name": "Six Seven",
+      "syncedAt": "2026-11-25T07:19:44.107Z"
+    },
+    "prod-9fe8df60-7c0c-4034-9376-57443b4ac4af::Beige::4": {
+      "hash": "{\"name\":\"Blakes - Beige - 4\",\"description\":\"High Sole Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/14f4550d-a8ad-463e-a8b1-bf80f1b8d710.jpg\"}",
+      "fields": {
+        "name": "Blakes - Beige - 4",
+        "description": "High Sole Ladies Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/14f4550d-a8ad-463e-a8b1-bf80f1b8d710.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591205401-6c3e9018-74c2-47b9-be92-5f981430942c",
+      "name": "Blakes - Beige - 4",
+      "syncedAt": "2026-11-25T07:20:13.313Z"
+    },
+    "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::3": {
+      "hash": "{\"name\":\"Square Life - Black/Gold - 3\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg\"}",
+      "fields": {
+        "name": "Square Life - Black/Gold - 3",
+        "description": "Beautiful Comfortable Stylish Ladies Sneakers",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591234280-772c2680-e2ae-4ee1-9b4a-66b247d18893",
+      "name": "Square Life - Black/Gold - 3",
+      "syncedAt": "2026-11-25T07:20:42.893Z"
+    },
+    "prod-9fe8df60-7c0c-4034-9376-57443b4ac4af::Black::3": {
+      "hash": "{\"name\":\"Blakes - Black - 3\",\"description\":\"High Sole Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg\"}",
+      "fields": {
+        "name": "Blakes - Black - 3",
+        "description": "High Sole Ladies Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591264517-bc1a6088-5fe7-41b2-8f30-6411b04f68cc",
+      "name": "Blakes - Black - 3",
+      "syncedAt": "2026-11-25T07:21:12.385Z"
+    },
+    "prod-9fe8df60-7c0c-4034-9376-57443b4ac4af::Black::4": {
+      "hash": "{\"name\":\"Blakes - Black - 4\",\"description\":\"High Sole Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg\"}",
+      "fields": {
+        "name": "Blakes - Black - 4",
+        "description": "High Sole Ladies Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591292336-cf734c28-98dc-4d1b-9983-64e1ca965a92",
+      "name": "Blakes - Black - 4",
+      "syncedAt": "2026-11-25T07:21:40.085Z"
+    },
+    "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::7": {
+      "hash": "{\"name\":\"Square Life - Black/Gold - 7\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg\"}",
+      "fields": {
+        "name": "Square Life - Black/Gold - 7",
+        "description": "Beautiful Comfortable Stylish Ladies Sneakers",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591319988-5c4d903b-39d5-49fb-bca8-930e52b8c74a",
+      "name": "Square Life - Black/Gold - 7",
+      "syncedAt": "2026-11-25T07:22:08.081Z"
+    },
+    "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::8": {
+      "hash": "{\"name\":\"Square Life - Black/Gold - 8\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg\"}",
+      "fields": {
+        "name": "Square Life - Black/Gold - 8",
+        "description": "Beautiful Comfortable Stylish Ladies Sneakers",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/758f9a75-d219-49d7-9c1c-eb32b6fa26ea.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591347575-b65c0ee8-70cc-4d98-9774-74cf70362536",
+      "name": "Square Life - Black/Gold - 8",
+      "syncedAt": "2026-11-25T07:22:35.978Z"
+    },
+    "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::White/Silver::4": {
+      "hash": "{\"name\":\"Square Life - White/Silver - 4\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/76589080-1582-4637-aa1f-bb56dfda40b8.jpg\"}",
+      "fields": {
+        "name": "Square Life - White/Silver - 4",
+        "description": "Beautiful Comfortable Stylish Ladies Sneakers",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/76589080-1582-4637-aa1f-bb56dfda40b8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591376571-d73db2dc-4343-4558-b50c-7d3c276d5709",
+      "name": "Square Life - White/Silver - 4",
+      "syncedAt": "2026-11-25T07:23:05.269Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
