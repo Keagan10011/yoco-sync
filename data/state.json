@@ -1,21 +1,5 @@
 {
   "products": {
-    "prod-aff3ecff-6077-4155-9791-ea744f199438": {
-      "hash": "{\"name\":\"Safari\",\"description\":\"Comfortable and durable safari Women's Vellies\\nStock Code: 6023\",\"price\":320,\"barcode\":\"6023110926320007Z\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ca64af7c-1321-40af-9b95-d9a78be4e495.jpg\"}",
-      "fields": {
-        "name": "Safari",
-        "description": "Comfortable and durable safari Women's Vellies\nStock Code: 6023",
-        "price": 320,
-        "barcode": "6023110926320007Z",
-        "category": "Women's Vellies",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ca64af7c-1321-40af-9b95-d9a78be4e495.jpg"
-      },
-      "yocoUrl": null,
-      "name": "Safari",
-      "baseline": true
-    },
     "prod-3c10a0f5-ad9b-4054-8d8f-84cdd7562d1e": {
       "hash": "{\"name\":\"Cotton Road\",\"description\":\"Cotton Road bag\",\"price\":300,\"barcode\":\"\",\"category\":\"Bags\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/237233c2-7f9a-4ff4-bc5c-fc2e9feb208a.jpg\"}",
       "fields": {
@@ -129,36 +113,36 @@
       "baseline": true
     },
     "prod-6f85d119-78a6-42dd-9467-f9190748251e": {
-      "hash": "{\"name\":\"AIXIR\",\"description\":\"AIXIR Sandals\",\"price\":130,\"barcode\":\"Sand01\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d319e339-6d4a-4ea7-9237-faeb84a33def.webp\"}",
+      "hash": "{\"name\":\"AIXIR\",\"description\":\"AIXIR Sandals\",\"price\":130,\"barcode\":\"Sand01\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d319e339-6d4a-4ea7-9237-faeb84a33def.webp\"}",
       "fields": {
         "name": "AIXIR",
         "description": "AIXIR Sandals",
         "price": 130,
         "barcode": "Sand01",
-        "category": "Sandals",
+        "category": "Sale",
         "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d319e339-6d4a-4ea7-9237-faeb84a33def.webp"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599836152-626765da-f13d-447f-80e7-e41a50881fdf",
       "name": "AIXIR",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:44:04.743Z"
     },
     "prod-ad7e29f1-8f0f-479c-baff-80e015e5275f": {
-      "hash": "{\"name\":\"Direct\",\"description\":\"White leopard print shoes\",\"price\":170,\"barcode\":\"qy165c\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/85a0621f-aba2-4925-b0b3-7d2863e75b82.png\"}",
+      "hash": "{\"name\":\"Direct\",\"description\":\"White leopard print shoes\",\"price\":170,\"barcode\":\"qy165c\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/85a0621f-aba2-4925-b0b3-7d2863e75b82.png\"}",
       "fields": {
         "name": "Direct",
         "description": "White leopard print shoes",
         "price": 170,
         "barcode": "qy165c",
-        "category": "Shoes",
+        "category": "Sale",
         "subcategory": "",
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/85a0621f-aba2-4925-b0b3-7d2863e75b82.png"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599207007-7a90955b-0c55-4c45-bfb6-71d1baa7653d",
       "name": "Direct",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:33:34.878Z"
     },
     "prod-c68b1999-7103-4550-91d4-7ab318d16123": {
       "hash": "{\"name\":\"FASHION\",\"description\":\"Fashion T Shirt\",\"price\":125,\"barcode\":\"2028m100926125green\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e6b3b857-015e-4d8a-8782-76effbe951fa.png\"}",
@@ -225,20 +209,20 @@
       "baseline": true
     },
     "prod-50a818f6-f197-40ab-bb27-0a4658c0f602": {
-      "hash": "{\"name\":\"Anna\",\"description\":\"Anna Women's Slip-On Vellies\\nStock Code: 9015-C\",\"price\":370,\"barcode\":\"9015\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1fea9ed1-001d-4cc4-83a1-2261de72c704.jpg\"}",
+      "hash": "{\"name\":\"Anna\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 9015-C\",\"price\":370,\"barcode\":\"9015\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1fea9ed1-001d-4cc4-83a1-2261de72c704.jpg\"}",
       "fields": {
         "name": "Anna",
-        "description": "Anna Women's Slip-On Vellies\nStock Code: 9015-C",
+        "description": "Anna Ladies Slip-On Vellies\nStock Code: 9015-C",
         "price": 370,
         "barcode": "9015",
-        "category": "Women's Vellies",
-        "subcategory": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1fea9ed1-001d-4cc4-83a1-2261de72c704.jpg"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599404345-5d3f8093-332e-4566-9cb8-a5992bc1552d",
       "name": "Anna",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:36:52.757Z"
     },
     "prod-304edd65-ee3d-4b83-a33f-ba2921ef6f48": {
       "hash": "{\"name\":\"R&S\",\"description\":\"Girls Crop Top\",\"price\":30,\"barcode\":\"girlstopl20112630pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/04aed0d0-6459-423f-a7ee-7ff5df97e25d.png\"}",
@@ -305,20 +289,20 @@
       "baseline": true
     },
     "prod-81d07ff9-66dd-46a3-a7ff-d1e937327a5c": {
-      "hash": "{\"name\":\"Safari\",\"description\":\"Comfortable Men's Vellies.\\nStock Code: 7018\",\"price\":370,\"barcode\":\"7018\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/38c06728-b513-4f6d-91a0-3dd5002983b2.jpg\"}",
+      "hash": "{\"name\":\"Safari\",\"description\":\"Comfortable Men's Vellies.\\nStock Code: 7018\",\"price\":370,\"barcode\":\"7018\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/38c06728-b513-4f6d-91a0-3dd5002983b2.jpg\"}",
       "fields": {
         "name": "Safari",
         "description": "Comfortable Men's Vellies.\nStock Code: 7018",
         "price": 370,
         "barcode": "7018",
-        "category": "Men's Vellies",
-        "subcategory": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/38c06728-b513-4f6d-91a0-3dd5002983b2.jpg"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599624143-49a35f27-5581-474a-9963-64a8f69a9846",
       "name": "Safari",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:40:32.566Z"
     },
     "prod-040d8c2e-9664-4cbd-9e0c-3ec577cf1a04": {
       "hash": "{\"name\":\"H.Twenty One Fashion\",\"description\":\"Comfy Denim Pants.\",\"price\":170,\"barcode\":\"OY330S\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/44d38941-7dc1-4567-9869-ba0ae5570246.jpg\"}",
@@ -353,76 +337,196 @@
       "baseline": true
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::4": {
-      "hash": "{\"name\":\"Safari Vellies - Fig - 4\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Fig - 4\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Kids Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Fig - 4",
+        "description": "Kids vellies\nStock Code",
+        "price": 280,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Kids Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599371190-d3e09cd3-e6e2-42d1-a32b-433221338d93",
       "name": "Safari Vellies - Fig - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:36:20.467Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::5": {
-      "hash": "{\"name\":\"Safari Vellies - Fig - 5\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Fig - 5\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Fig - 5",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599952750-eafe4e91-1974-4f1c-a4a6-3656fad4317a",
       "name": "Safari Vellies - Fig - 5",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:46:02.380Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::9": {
-      "hash": "{\"name\":\"Safari Vellies - Fig - 9\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Fig - 9\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Fig - 9",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599981077-f4ead412-d64a-4615-b7bf-3c80665f34c1",
       "name": "Safari Vellies - Fig - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:46:29.985Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::10": {
-      "hash": "{\"name\":\"Safari Vellies - Fig - 10\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Fig - 10\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Fig - 10",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600008793-820380ce-d0f8-44fe-8be1-5088aca75601",
       "name": "Safari Vellies - Fig - 10",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:46:57.306Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::11": {
-      "hash": "{\"name\":\"Safari Vellies - Fig - 11\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Fig - 11\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Fig - 11",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600036062-b2839c50-bb83-45e9-82a9-c0d7f838efe0",
       "name": "Safari Vellies - Fig - 11",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:47:24.767Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::1": {
-      "hash": "{\"name\":\"Safari Vellies - Black - 1\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Black - 1\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Black - 1",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600066291-86e61e59-2aec-4c60-a487-e3bb6674378a",
       "name": "Safari Vellies - Black - 1",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:47:55.250Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::2": {
-      "hash": "{\"name\":\"Safari Vellies - Black - 2\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Black - 2\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Black - 2",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600094918-a58f7181-d7ba-4e6b-b952-2a8d1084f9a6",
       "name": "Safari Vellies - Black - 2",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:48:24.076Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::3": {
-      "hash": "{\"name\":\"Safari Vellies - Black - 3\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Black - 3\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Black - 3",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600123788-9aeb5b01-065e-4ece-a633-668ee5a94f85",
       "name": "Safari Vellies - Black - 3",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:48:52.228Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::4": {
-      "hash": "{\"name\":\"Safari Vellies - Black - 4\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Black - 4\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Black - 4",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600152088-13f6a83f-2fd1-4429-91ab-8a7d40dd335b",
       "name": "Safari Vellies - Black - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:49:21.844Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::5": {
-      "hash": "{\"name\":\"Safari Vellies - Black - 5\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Black - 5\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Black - 5",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600181022-0421debb-88d5-478d-9587-87b46fb4c070",
       "name": "Safari Vellies - Black - 5",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:49:49.547Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::12": {
-      "hash": "{\"name\":\"Safari Vellies - Black - 12\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Black - 12\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Black - 12",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600209212-10768461-7681-4f69-92c2-ba8a700e7150",
       "name": "Safari Vellies - Black - 12",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:50:17.955Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::13": {
-      "hash": "{\"name\":\"Safari Vellies - Black - 13\",\"description\":\"Kids vellies\\nStock Code\",\"price\":280,\"barcode\":\"\",\"category\":\"Kid's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari Vellies - Black - 13\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Black - 13",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600237893-316f7d13-f55a-467d-b68e-0e0e0dc71851",
       "name": "Safari Vellies - Black - 13",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:50:46.368Z"
     },
     "prod-60120359-bf4d-42e3-9e66-8f586c71d9cb::Pattern::2XL/3XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern - 2XL/3XL\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpants2xl3xl181126120pattern\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79af839b-053a-41e4-b539-9c00c34e28c3.jpg\"}",
@@ -491,40 +595,100 @@
       "baseline": true
     },
     "prod-76a98651-2407-46b7-9be5-48135d0e335d::Burgandy::4": {
-      "hash": "{\"name\":\"Safari - Burgandy - 4\",\"description\":\"Safari Women's Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari - Burgandy - 4\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
+      "fields": {
+        "name": "Safari - Burgandy - 4",
+        "description": "Safari Ladies Valvet Vellies",
+        "price": 240,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599435801-807e387d-5975-47ed-98b1-9e85ec71ec61",
       "name": "Safari - Burgandy - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:37:24.491Z"
     },
     "prod-76a98651-2407-46b7-9be5-48135d0e335d::Burgandy::5": {
-      "hash": "{\"name\":\"Safari - Burgandy - 5\",\"description\":\"Safari Women's Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari - Burgandy - 5\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
+      "fields": {
+        "name": "Safari - Burgandy - 5",
+        "description": "Safari Ladies Valvet Vellies",
+        "price": 240,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600610086-65cac527-1602-4f3b-8a44-d0b6aa992110",
       "name": "Safari - Burgandy - 5",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:56:58.771Z"
     },
     "prod-76a98651-2407-46b7-9be5-48135d0e335d::Burgandy::6": {
-      "hash": "{\"name\":\"Safari - Burgandy - 6\",\"description\":\"Safari Women's Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari - Burgandy - 6\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
+      "fields": {
+        "name": "Safari - Burgandy - 6",
+        "description": "Safari Ladies Valvet Vellies",
+        "price": 240,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600641073-9ec08d82-591a-4647-b215-6028c3763f1e",
       "name": "Safari - Burgandy - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:57:37.087Z"
     },
     "prod-76a98651-2407-46b7-9be5-48135d0e335d::Burgandy::7": {
-      "hash": "{\"name\":\"Safari - Burgandy - 7\",\"description\":\"Safari Women's Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari - Burgandy - 7\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
+      "fields": {
+        "name": "Safari - Burgandy - 7",
+        "description": "Safari Ladies Valvet Vellies",
+        "price": 240,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600680363-7835f755-7d74-4022-8118-141b5a258b91",
       "name": "Safari - Burgandy - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:58:19.055Z"
     },
     "prod-4af19c25-af2d-4f52-9723-2e080822a7c4::Fawn::7": {
-      "hash": "{\"name\":\"Anna - Fawn - 7\",\"description\":\"Anna Women's Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Fawn - 7\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
+      "fields": {
+        "name": "Anna - Fawn - 7",
+        "description": "Anna Ladies Slip-On Vellies\nStock Code: 2012S",
+        "price": 400,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599085182-0819980d-1a31-4300-b3ec-f559cd03aae5",
       "name": "Anna - Fawn - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:31:33.601Z"
     },
     "prod-4af19c25-af2d-4f52-9723-2e080822a7c4::Fawn::9": {
-      "hash": "{\"name\":\"Anna - Fawn - 9\",\"description\":\"Anna Women's Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Fawn - 9\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
+      "fields": {
+        "name": "Anna - Fawn - 9",
+        "description": "Anna Ladies Slip-On Vellies\nStock Code: 2012S",
+        "price": 400,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599924345-29e3d9d2-9d8f-48b8-bfc1-bb113dfec129",
       "name": "Anna - Fawn - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:45:32.554Z"
     },
     "prod-d5a16494-55eb-42c3-af7a-1f780d884aab::Brown::L": {
       "hash": "{\"name\":\"Lunah Palazzo Pants - Brown - L\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf9a1ce4-3cd0-4bc2-9d42-39dbf471ed6e.jpg\"}",
@@ -1059,34 +1223,84 @@
       "baseline": true
     },
     "prod-4b7a2470-d892-4b6c-8a85-b4c9add9dca7::Beige::3": {
-      "hash": "{\"name\":\"Havana - Beige - 3\",\"description\":\"Havana comfortable Flip-Flip\",\"price\":45,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3c3fc503-9218-4c2f-a441-71807ebef994.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Havana - Beige - 3\",\"description\":\"Havana comfortable Flip-Flip\",\"price\":45,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3c3fc503-9218-4c2f-a441-71807ebef994.jpg\"}",
+      "fields": {
+        "name": "Havana - Beige - 3",
+        "description": "Havana comfortable Flip-Flip",
+        "price": 45,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3c3fc503-9218-4c2f-a441-71807ebef994.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599684285-48e1e1b2-a787-490a-bee2-433e516f4d4e",
       "name": "Havana - Beige - 3",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:41:33.078Z"
     },
     "prod-4b7a2470-d892-4b6c-8a85-b4c9add9dca7::Black::3": {
-      "hash": "{\"name\":\"Havana - Black - 3\",\"description\":\"Havana comfortable Flip-Flip\",\"price\":45,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4bf2f261-2655-4173-ade6-5ccd4911e443.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Havana - Black - 3\",\"description\":\"Havana comfortable Flip-Flip\",\"price\":45,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4bf2f261-2655-4173-ade6-5ccd4911e443.jpg\"}",
+      "fields": {
+        "name": "Havana - Black - 3",
+        "description": "Havana comfortable Flip-Flip",
+        "price": 45,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4bf2f261-2655-4173-ade6-5ccd4911e443.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601276516-8c7cea7b-bfbe-4da5-95bd-c596921dd9a7",
       "name": "Havana - Black - 3",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:08:05.006Z"
     },
     "prod-4b7a2470-d892-4b6c-8a85-b4c9add9dca7::Black::4": {
-      "hash": "{\"name\":\"Havana - Black - 4\",\"description\":\"Havana comfortable Flip-Flip\",\"price\":45,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4bf2f261-2655-4173-ade6-5ccd4911e443.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Havana - Black - 4\",\"description\":\"Havana comfortable Flip-Flip\",\"price\":45,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4bf2f261-2655-4173-ade6-5ccd4911e443.jpg\"}",
+      "fields": {
+        "name": "Havana - Black - 4",
+        "description": "Havana comfortable Flip-Flip",
+        "price": 45,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4bf2f261-2655-4173-ade6-5ccd4911e443.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601305407-08951815-2905-45ed-b432-1f19155d49f1",
       "name": "Havana - Black - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:08:33.885Z"
     },
     "prod-e766b1ef-27a9-4c86-9082-9ee853f8fd4b::White::3": {
-      "hash": "{\"name\":\"Chun Sen - White - 3\",\"description\":\"White and brown sandals\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62d0f3d6-cd4f-4d22-95e3-fb82497553d1.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Chun Sen - White - 3\",\"description\":\"White and brown sandals\",\"price\":230,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62d0f3d6-cd4f-4d22-95e3-fb82497553d1.jpg\"}",
+      "fields": {
+        "name": "Chun Sen - White - 3",
+        "description": "White and brown sandals",
+        "price": 230,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62d0f3d6-cd4f-4d22-95e3-fb82497553d1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599147420-65358422-0fe6-4c4b-9626-c9f34097cf77",
       "name": "Chun Sen - White - 3",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:32:35.728Z"
     },
     "prod-e766b1ef-27a9-4c86-9082-9ee853f8fd4b::White::4": {
-      "hash": "{\"name\":\"Chun Sen - White - 4\",\"description\":\"White and brown sandals\",\"price\":230,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62d0f3d6-cd4f-4d22-95e3-fb82497553d1.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Chun Sen - White - 4\",\"description\":\"White and brown sandals\",\"price\":230,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62d0f3d6-cd4f-4d22-95e3-fb82497553d1.jpg\"}",
+      "fields": {
+        "name": "Chun Sen - White - 4",
+        "description": "White and brown sandals",
+        "price": 230,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62d0f3d6-cd4f-4d22-95e3-fb82497553d1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600295062-31093a89-102d-4403-95e3-c946f04a6749",
       "name": "Chun Sen - White - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:51:43.402Z"
     },
     "prod-9e71958f-e330-417c-8060-05ec674718b0::White::M": {
       "hash": "{\"name\":\"Lunah - White - M\",\"description\":\"Modern lunah skirt\",\"price\":200,\"barcode\":\"\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/967a4f43-cdfa-4f91-817d-e3c844674d13.jpg\"}",
@@ -1251,16 +1465,36 @@
       "baseline": true
     },
     "prod-14c59207-8a0e-4376-ab99-11d74048af63::Wax Tan::3": {
-      "hash": "{\"name\":\"Anna - Wax Tan - 3\",\"description\":\"Comfortable & Durable Women's Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Wax Tan - 3\",\"description\":\"Comfortable & Durable Ladies Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
+      "fields": {
+        "name": "Anna - Wax Tan - 3",
+        "description": "Comfortable & Durable Ladies Vellies.\nStock Code: A2001C",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599338751-424cd351-48ac-4b88-9fa7-e0ec8d6e5e92",
       "name": "Anna - Wax Tan - 3",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:35:50.091Z"
     },
     "prod-14c59207-8a0e-4376-ab99-11d74048af63::Wax Tan::4": {
-      "hash": "{\"name\":\"Anna - Wax Tan - 4\",\"description\":\"Comfortable & Durable Women's Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Wax Tan - 4\",\"description\":\"Comfortable & Durable Ladies Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
+      "fields": {
+        "name": "Anna - Wax Tan - 4",
+        "description": "Comfortable & Durable Ladies Vellies.\nStock Code: A2001C",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600578310-60d634a5-fa92-4515-99bc-ce8277f30a1b",
       "name": "Anna - Wax Tan - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:56:26.960Z"
     },
     "prod-a367c815-4a4b-43c4-be01-b04f62f1d34c::Blue::XL": {
       "hash": "{\"name\":\"Lunah - Blue - XL\",\"description\":\"Fashioned and comfortable top\",\"price\":170,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea4d0753-25de-405a-8a0d-e3b11b300a48.jpg\"}",
@@ -2127,28 +2361,68 @@
       "baseline": true
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::6": {
-      "hash": "{\"name\":\"Safari - Brown - 6\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari - Brown - 6\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "fields": {
+        "name": "Safari - Brown - 6",
+        "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
+        "price": 520,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599592175-8ad35442-dc60-416c-97e5-71b9edf3470e",
       "name": "Safari - Brown - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:40:01.162Z"
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::7": {
-      "hash": "{\"name\":\"Safari - Brown - 7\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari - Brown - 7\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "fields": {
+        "name": "Safari - Brown - 7",
+        "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
+        "price": 520,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601073124-cba1a67d-5abd-4468-8920-c486dc74571a",
       "name": "Safari - Brown - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:04:41.795Z"
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::8": {
-      "hash": "{\"name\":\"Safari - Brown - 8\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari - Brown - 8\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "fields": {
+        "name": "Safari - Brown - 8",
+        "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
+        "price": 520,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601100440-d217a248-c575-4c4a-803b-c0583ddc468d",
       "name": "Safari - Brown - 8",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:05:40.617Z"
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::9": {
-      "hash": "{\"name\":\"Safari - Brown - 9\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Vellies\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari - Brown - 9\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "fields": {
+        "name": "Safari - Brown - 9",
+        "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
+        "price": 520,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601190084-c56df424-28fb-46c0-8618-88dd3bb3d857",
       "name": "Safari - Brown - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:06:39.725Z"
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Black::S/M": {
       "hash": "{\"name\":\"Buloss - Black - S/M\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53sm231126140black\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":12,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a8d871f-55c6-4c4e-83eb-175a31a3db3a.jpg\"}",
@@ -2931,22 +3205,52 @@
       "baseline": true
     },
     "prod-dab29bb5-1d8f-4c45-b5ef-43b5144dfa70::Brown::9": {
-      "hash": "{\"name\":\"Mears - Brown - 9\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Mears - Brown - 9\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
+      "fields": {
+        "name": "Mears - Brown - 9",
+        "description": "Men's Slip-On Vellies\nStock Code: 8014",
+        "price": 530,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599655827-dc82f390-7310-4a5a-b002-b0546a5dbda5",
       "name": "Mears - Brown - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:41:04.723Z"
     },
     "prod-dab29bb5-1d8f-4c45-b5ef-43b5144dfa70::Brown::10": {
-      "hash": "{\"name\":\"Mears - Brown - 10\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Mears - Brown - 10\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
+      "fields": {
+        "name": "Mears - Brown - 10",
+        "description": "Men's Slip-On Vellies\nStock Code: 8014",
+        "price": 530,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601219688-2fd4086d-c800-48c8-9ab8-0379b9a96b3f",
       "name": "Mears - Brown - 10",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:07:08.288Z"
     },
     "prod-dab29bb5-1d8f-4c45-b5ef-43b5144dfa70::Brown::11": {
-      "hash": "{\"name\":\"Mears - Brown - 11\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Mears - Brown - 11\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
+      "fields": {
+        "name": "Mears - Brown - 11",
+        "description": "Men's Slip-On Vellies\nStock Code: 8014",
+        "price": 530,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601248227-6469ffd3-c6a6-40db-8773-49bf34b92dd4",
       "name": "Mears - Brown - 11",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:07:36.928Z"
     },
     "prod-8d55166f-bcda-4a8f-9306-5a88b6116f0f::Light Blue::34": {
       "hash": "{\"name\":\"Blue Sky - Light Blue - 34\",\"description\":\"Straight Leg Light Lue Denim\\nPlease note that this style runs one size larger than standard sizing.\\nWe recommend ordering ONE SIZE SMALLER than your usual size to ensure the best fit.\",\"price\":260,\"barcode\":\"23086634201126260lightblue\",\"category\":\"Denims\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/39c62aa7-a286-4f09-8c0b-831c1bb70d38.jpg\"}",
@@ -3099,70 +3403,180 @@
       "baseline": true
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Coco::7": {
-      "hash": "{\"name\":\"Safari vellies - Coco - 7\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Coco - 7\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Coco - 7",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599716781-5d7e74dd-9734-4439-94c6-b198eed05668",
       "name": "Safari vellies - Coco - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:42:05.928Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Coco::9": {
-      "hash": "{\"name\":\"Safari vellies - Coco - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Coco - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Coco - 9",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601333643-04b84085-b3a1-4241-8c1f-674a5c3372b7",
       "name": "Safari vellies - Coco - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:09:02.419Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Fawn::9": {
-      "hash": "{\"name\":\"Safari vellies - Fawn - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/34a61242-8337-4563-9cf9-1154b1f3b429.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Fawn - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/34a61242-8337-4563-9cf9-1154b1f3b429.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Fawn - 9",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/34a61242-8337-4563-9cf9-1154b1f3b429.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601362387-003f6fd0-19ae-4953-99a9-917afb9ed6ff",
       "name": "Safari vellies - Fawn - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:09:30.866Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Fawn::13": {
-      "hash": "{\"name\":\"Safari vellies - Fawn - 13\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/34a61242-8337-4563-9cf9-1154b1f3b429.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Fawn - 13\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/34a61242-8337-4563-9cf9-1154b1f3b429.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Fawn - 13",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/34a61242-8337-4563-9cf9-1154b1f3b429.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601389851-0d210fc6-27f0-446b-87b0-018d9cfb38ff",
       "name": "Safari vellies - Fawn - 13",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:09:58.548Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Black::8": {
-      "hash": "{\"name\":\"Safari vellies - Black - 8\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d5b7fb3b-89ce-44a2-b679-b5da0446661c.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Black - 8\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d5b7fb3b-89ce-44a2-b679-b5da0446661c.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Black - 8",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d5b7fb3b-89ce-44a2-b679-b5da0446661c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601418307-76a845f4-23e5-4c7c-b224-f53b4b45717f",
       "name": "Safari vellies - Black - 8",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:10:27.437Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Black::9": {
-      "hash": "{\"name\":\"Safari vellies - Black - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d5b7fb3b-89ce-44a2-b679-b5da0446661c.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Black - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d5b7fb3b-89ce-44a2-b679-b5da0446661c.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Black - 9",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d5b7fb3b-89ce-44a2-b679-b5da0446661c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601447852-f9eac2d6-31cb-4d96-b417-88a661924160",
       "name": "Safari vellies - Black - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:10:56.308Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Brown::6": {
-      "hash": "{\"name\":\"Safari vellies - Brown - 6\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Brown - 6\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Brown - 6",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601476797-249c627d-127f-4343-9c22-d84d59ffea42",
       "name": "Safari vellies - Brown - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:11:25.446Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Brown::7": {
-      "hash": "{\"name\":\"Safari vellies - Brown - 7\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Brown - 7\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Brown - 7",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601504941-80f96681-896c-4596-8ec3-52a0a516ee8b",
       "name": "Safari vellies - Brown - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:11:53.560Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Brown::8": {
-      "hash": "{\"name\":\"Safari vellies - Brown - 8\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Brown - 8\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Brown - 8",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601532717-9dcecc5f-5eb4-4896-9fde-2101456255af",
       "name": "Safari vellies - Brown - 8",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:12:21.762Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Brown::9": {
-      "hash": "{\"name\":\"Safari vellies - Brown - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Brown - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Brown - 9",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601561316-2281a070-fff3-4eb9-8a4d-003b5fdc123f",
       "name": "Safari vellies - Brown - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:12:50.574Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Brown::10": {
-      "hash": "{\"name\":\"Safari vellies - Brown - 10\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Men's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Safari vellies - Brown - 10\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
+      "fields": {
+        "name": "Safari vellies - Brown - 10",
+        "description": "Comfortable Safari Vellies for Men.",
+        "price": 370,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601589918-1864f16c-0a9b-4b31-bf8b-1d945681ad1b",
       "name": "Safari vellies - Brown - 10",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:13:19.413Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::3": {
       "hash": "{\"name\":\"Direct - Black - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
@@ -3181,58 +3595,148 @@
       "syncedAt": "2026-11-25T05:21:27.901Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::4": {
-      "hash": "{\"name\":\"Anna - Tan - 4\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Tan - 4\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "fields": {
+        "name": "Anna - Tan - 4",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599748294-ba39c641-69ce-423d-8665-d9003a6ea6d3",
       "name": "Anna - Tan - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:42:36.971Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::5": {
-      "hash": "{\"name\":\"Anna - Tan - 5\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Tan - 5\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "fields": {
+        "name": "Anna - Tan - 5",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601618296-23d6d89c-dfee-4b38-a538-1064cd49d917",
       "name": "Anna - Tan - 5",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:13:46.998Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::6": {
-      "hash": "{\"name\":\"Anna - Tan - 6\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Tan - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "fields": {
+        "name": "Anna - Tan - 6",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601646106-391ddf02-1386-4e7d-ae66-3a13c66e75d7",
       "name": "Anna - Tan - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:14:15.421Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::9": {
-      "hash": "{\"name\":\"Anna - Tan - 9\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Tan - 9\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "fields": {
+        "name": "Anna - Tan - 9",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601673995-5c2ff060-1210-43a5-8036-32be7474ddf5",
       "name": "Anna - Tan - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:14:42.189Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::4": {
-      "hash": "{\"name\":\"Anna - Khaki - 4\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Khaki - 4\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "fields": {
+        "name": "Anna - Khaki - 4",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601702103-b2a0a9a6-d520-4787-a747-c0c4b8510be0",
       "name": "Anna - Khaki - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:15:10.500Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::5": {
-      "hash": "{\"name\":\"Anna - Khaki - 5\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Khaki - 5\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "fields": {
+        "name": "Anna - Khaki - 5",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601730437-8eef9e8e-d1fe-4a57-bea7-4656e8e0e5a4",
       "name": "Anna - Khaki - 5",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:15:38.734Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::6": {
-      "hash": "{\"name\":\"Anna - Khaki - 6\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Khaki - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "fields": {
+        "name": "Anna - Khaki - 6",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601758530-b31acc76-3fd8-4d3d-94a7-8312a1154304",
       "name": "Anna - Khaki - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:16:07.134Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::7": {
-      "hash": "{\"name\":\"Anna - Khaki - 7\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Khaki - 7\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "fields": {
+        "name": "Anna - Khaki - 7",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601786364-d4ce1fc1-9e86-4ad9-8da8-967f2ccdf7c3",
       "name": "Anna - Khaki - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:16:35.216Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::8": {
-      "hash": "{\"name\":\"Anna - Khaki - 8\",\"description\":\"Comfortable & Durable Anna Women's Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Anna - Khaki - 8\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "fields": {
+        "name": "Anna - Khaki - 8",
+        "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
+        "price": 380,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601813901-a655f357-5d05-4f47-8634-e8f1aeb843f8",
       "name": "Anna - Khaki - 8",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:17:02.532Z"
     },
     "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern::One Size": {
       "hash": "{\"name\":\"BonBon Dresses - Pattern - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3e130b6-4ee8-49a8-9fd1-bf4c11567f77.jpg\"}",
@@ -3289,112 +3793,292 @@
       "baseline": true
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Tan::3": {
-      "hash": "{\"name\":\"Hygrade - Tan - 3\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Tan - 3\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Tan - 3",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599497532-4d9d84c9-ff39-497a-9320-3216870a5b8e",
       "name": "Hygrade - Tan - 3",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:38:26.173Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Tan::4": {
-      "hash": "{\"name\":\"Hygrade - Tan - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Tan - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Tan - 4",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600718918-1fba8908-1899-4d4a-8076-fe7419d8553b",
       "name": "Hygrade - Tan - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:58:48.143Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Tan::5": {
-      "hash": "{\"name\":\"Hygrade - Tan - 5\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Tan - 5\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Tan - 5",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600748484-096394ca-1935-4ff8-8acd-007bfd5d1ce2",
       "name": "Hygrade - Tan - 5",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:59:19.278Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Tan::6": {
-      "hash": "{\"name\":\"Hygrade - Tan - 6\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Tan - 6\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Tan - 6",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600778848-8d8c1f08-f33c-4782-83c6-f394a30759a6",
       "name": "Hygrade - Tan - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:59:47.874Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Brown::4": {
-      "hash": "{\"name\":\"Hygrade - Brown - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d9590c2-e574-432b-8f7e-7c037e943540.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Brown - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d9590c2-e574-432b-8f7e-7c037e943540.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Brown - 4",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d9590c2-e574-432b-8f7e-7c037e943540.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600807636-057af252-b29b-46c3-b6c1-240b6ea95fb4",
       "name": "Hygrade - Brown - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:00:16.850Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Donkey::3": {
-      "hash": "{\"name\":\"Hygrade - Donkey - 3\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Donkey - 3\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Donkey - 3",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600837416-843b061e-6eed-4a1f-9ec2-34b99683fb8d",
       "name": "Hygrade - Donkey - 3",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:00:45.951Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Donkey::4": {
-      "hash": "{\"name\":\"Hygrade - Donkey - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Donkey - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Donkey - 4",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600865650-bae948df-1b02-4403-a7fa-3e579b360407",
       "name": "Hygrade - Donkey - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:01:14.305Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Donkey::5": {
-      "hash": "{\"name\":\"Hygrade - Donkey - 5\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Donkey - 5\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Donkey - 5",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600894322-53d8f2e4-a3c3-4c0e-9613-4c383e9f1dbf",
       "name": "Hygrade - Donkey - 5",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:01:43.368Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Donkey::6": {
-      "hash": "{\"name\":\"Hygrade - Donkey - 6\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Donkey - 6\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Donkey - 6",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/17ef060a-3bc8-4fa5-9fcc-b69ed376103f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600922537-abbbb80c-2ca9-44f8-90d4-7facc737b0d2",
       "name": "Hygrade - Donkey - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:02:12.130Z"
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Olive Green::4": {
-      "hash": "{\"name\":\"Hygrade - Olive Green - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Women's Vellies\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/622195d0-6802-4624-a17b-608d90323761.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Hygrade - Olive Green - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/622195d0-6802-4624-a17b-608d90323761.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Olive Green - 4",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/622195d0-6802-4624-a17b-608d90323761.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600952762-2e8a5be4-5330-4675-9fb3-452b1e31927b",
       "name": "Hygrade - Olive Green - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:02:41.761Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::4": {
-      "hash": "{\"name\":\"PAIER - Beige - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Beige - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
+      "fields": {
+        "name": "PAIER - Beige - 4",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599806864-ee0b39d7-7f79-46d6-bfe3-45c2378b85c1",
       "name": "PAIER - Beige - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T09:43:35.891Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::6": {
-      "hash": "{\"name\":\"PAIER - Beige - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Beige - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
+      "fields": {
+        "name": "PAIER - Beige - 6",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601868945-464f08cb-9012-4460-9c15-4da75112348b",
       "name": "PAIER - Beige - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:17:57.560Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::7": {
-      "hash": "{\"name\":\"PAIER - Beige - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Beige - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
+      "fields": {
+        "name": "PAIER - Beige - 7",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601896559-0cecc728-883d-4df4-b399-0889d5e069bd",
       "name": "PAIER - Beige - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:18:25.095Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::8": {
-      "hash": "{\"name\":\"PAIER - Beige - 8\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Beige - 8\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
+      "fields": {
+        "name": "PAIER - Beige - 8",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601924126-b9d6aaf9-d39e-4def-b50e-ac5a3863f51b",
       "name": "PAIER - Beige - 8",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:18:52.361Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::4": {
-      "hash": "{\"name\":\"PAIER - Black - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Black - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
+      "fields": {
+        "name": "PAIER - Black - 4",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601952126-7fc7c92b-7f66-4ef3-9f62-df7b7fb33062",
       "name": "PAIER - Black - 4",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:19:21.143Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::6": {
-      "hash": "{\"name\":\"PAIER - Black - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Black - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
+      "fields": {
+        "name": "PAIER - Black - 6",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601980039-4661d32f-28ce-49ec-bd0c-a230ef77ae10",
       "name": "PAIER - Black - 6",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:19:48.580Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::7": {
-      "hash": "{\"name\":\"PAIER - Black - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Black - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
+      "fields": {
+        "name": "PAIER - Black - 7",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602007056-d3505520-8e42-4e7f-8859-6b3923fbeb60",
       "name": "PAIER - Black - 7",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:20:15.535Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::8": {
-      "hash": "{\"name\":\"PAIER - Black - 8\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Black - 8\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
+      "fields": {
+        "name": "PAIER - Black - 8",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602034504-62e40d0c-420e-432e-ab28-fc5e154ce101",
       "name": "PAIER - Black - 8",
-      "baseline": true
+      "syncedAt": "2026-11-25T10:20:42.807Z"
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::4": {
       "hash": "{\"name\":\"PAIER - White - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":80,\"barcode\":\"\",\"category\":\"Flip-Flop\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
@@ -4182,12 +4866,6 @@
       "name": "Fliegen - Grey - 11",
       "baseline": true
     },
-    "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::5": {
-      "hash": "{\"name\":\"Fliegen - White - 5\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fliegen - White - 5",
-      "baseline": true
-    },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::6": {
       "hash": "{\"name\":\"Fliegen - White - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
       "yocoUrl": null,
@@ -4222,12 +4900,6 @@
       "hash": "{\"name\":\"Fliegen - White - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
       "yocoUrl": null,
       "name": "Fliegen - White - 11",
-      "baseline": true
-    },
-    "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::5": {
-      "hash": "{\"name\":\"Fliegen - Navy Blue - 5\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fliegen - Navy Blue - 5",
       "baseline": true
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::8": {
@@ -5697,6 +6369,386 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592756128-a3993629-2e81-42b0-9153-c5880371063d",
       "name": "Chun Sen - Champaign - 8",
       "syncedAt": "2026-11-25T07:46:05.179Z"
+    },
+    "prod-aff3ecff-6077-4155-9791-ea744f199438::Leopard::3": {
+      "hash": "{\"name\":\"Safari - Leopard - 3\",\"description\":\"Comfortable and durable safari Ladies Vellies\\nStock Code: 6023\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/671409fe-18ff-4219-a997-9324cbc639eb.jpg\"}",
+      "yocoUrl": null,
+      "name": "Safari - Leopard - 3",
+      "baseline": true
+    },
+    "prod-aff3ecff-6077-4155-9791-ea744f199438::Leopard::7": {
+      "hash": "{\"name\":\"Safari - Leopard - 7\",\"description\":\"Comfortable and durable safari Ladies Vellies\\nStock Code: 6023\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/671409fe-18ff-4219-a997-9324cbc639eb.jpg\"}",
+      "yocoUrl": null,
+      "name": "Safari - Leopard - 7",
+      "baseline": true
+    },
+    "prod-02fea804-812d-4b7a-915c-735b16948c21::Leopard::4": {
+      "hash": "{\"name\":\"Totto - Leopard - 4\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg\"}",
+      "fields": {
+        "name": "Totto - Leopard - 4",
+        "description": "Leopard Print Ladies Sneakers",
+        "price": 170,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599115369-2552aa86-ec1e-493f-aae6-4dd3d200f90b",
+      "name": "Totto - Leopard - 4",
+      "syncedAt": "2026-11-25T09:32:04.200Z"
+    },
+    "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::7": {
+      "hash": "{\"name\":\"Totto - Grey - 7\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "fields": {
+        "name": "Totto - Grey - 7",
+        "description": "Comfortable Tekkies for Men",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599176747-f5feb53b-2be6-47b3-8d40-7ca60702d037",
+      "name": "Totto - Grey - 7",
+      "syncedAt": "2026-11-25T09:33:05.742Z"
+    },
+    "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::7": {
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 7\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Dark Grey - 7",
+        "description": "Comfortable Men's Tekkies",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599243945-0690e40e-4ef8-42b6-9eb9-3bfea43831c7",
+      "name": "Fliegen - Dark Grey - 7",
+      "syncedAt": "2026-11-25T09:35:08.145Z"
+    },
+    "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::9": {
+      "hash": "{\"name\":\"Fliegen - Navy Blue - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Navy Blue - 9",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599465466-3913e588-400a-43f6-9edd-c8d0f061f38c",
+      "name": "Fliegen - Navy Blue - 9",
+      "syncedAt": "2026-11-25T09:37:54.814Z"
+    },
+    "prod-ca072338-ab85-4b1b-b720-49ab89026ab5": {
+      "hash": "{\"name\":\"Filo\",\"description\":\"Last pair of comfortable navy blue sandals.\",\"price\":160,\"barcode\":\"ALI002\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a715b3d7-6814-4295-85c8-aeee872de1ad.jpg\"}",
+      "fields": {
+        "name": "Filo",
+        "description": "Last pair of comfortable navy blue sandals.",
+        "price": 160,
+        "barcode": "ALI002",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a715b3d7-6814-4295-85c8-aeee872de1ad.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599527853-5c6a4fc5-5b61-48d5-9718-91009b1d56dc",
+      "name": "Filo",
+      "syncedAt": "2026-11-25T09:38:55.941Z"
+    },
+    "prod-7cdbcf45-7aee-4c63-8cab-abfc3d9c9592::Camel::3": {
+      "hash": "{\"name\":\"Safari - Camel - 3\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
+      "fields": {
+        "name": "Safari - Camel - 3",
+        "description": "Last 3 pairs 9f this comfortable Ladies Vellies",
+        "price": 350,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599560439-9f4a4dc6-3e5f-4dad-91b5-cb412150c133",
+      "name": "Safari - Camel - 3",
+      "syncedAt": "2026-11-25T09:39:29.038Z"
+    },
+    "prod-e7c1922c-87b4-4bf6-918f-4d0818ea10ae::Pink::4": {
+      "hash": "{\"name\":\"JieHang - Pink - 4\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
+      "fields": {
+        "name": "JieHang - Pink - 4",
+        "description": "Last 2 bright and confy sandals",
+        "price": 120,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599777362-c394a403-3052-495e-8d73-5f34b6167c08",
+      "name": "JieHang - Pink - 4",
+      "syncedAt": "2026-11-25T09:43:06.877Z"
+    },
+    "prod-33550ea4-00ce-4871-aa0d-87398287a75f::Nude::4": {
+      "hash": "{\"name\":\"Filo - Nude - 4\",\"description\":\"Last 2 Comfortable Ladies Sandals\",\"price\":160,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/667eafab-f6a9-4b86-b68c-2eede44cd218.jpg\"}",
+      "fields": {
+        "name": "Filo - Nude - 4",
+        "description": "Last 2 Comfortable Ladies Sandals",
+        "price": 160,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/667eafab-f6a9-4b86-b68c-2eede44cd218.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599865033-c129eb3e-731c-4842-a5fa-cfa5107d7e51",
+      "name": "Filo - Nude - 4",
+      "syncedAt": "2026-11-25T09:44:33.243Z"
+    },
+    "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Leopard::5": {
+      "hash": "{\"name\":\"JieHang - Leopard - 5\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31fcfad3-c42e-446e-9e5c-7e0d6a39b843.jpg\"}",
+      "fields": {
+        "name": "JieHang - Leopard - 5",
+        "description": "Leopard print comfy sandals",
+        "price": 40,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31fcfad3-c42e-446e-9e5c-7e0d6a39b843.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599893427-6cf4620d-ad4b-4766-ae9e-c302ee6801bf",
+      "name": "JieHang - Leopard - 5",
+      "syncedAt": "2026-11-25T09:45:02.035Z"
+    },
+    "prod-02fea804-812d-4b7a-915c-735b16948c21::Leopard Black::3": {
+      "hash": "{\"name\":\"Totto - Leopard Black - 3\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg\"}",
+      "fields": {
+        "name": "Totto - Leopard Black - 3",
+        "description": "Leopard Print Ladies Sneakers",
+        "price": 170,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600266642-e7b36e43-46ed-448e-a1ad-297140e5369d",
+      "name": "Totto - Leopard Black - 3",
+      "syncedAt": "2026-11-25T09:51:15.470Z"
+    },
+    "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::8": {
+      "hash": "{\"name\":\"Totto - Grey - 8\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "fields": {
+        "name": "Totto - Grey - 8",
+        "description": "Comfortable Tekkies for Men",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600323196-30d33f66-6f6d-4395-94c3-463e55faf0b6",
+      "name": "Totto - Grey - 8",
+      "syncedAt": "2026-11-25T09:52:11.643Z"
+    },
+    "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::9": {
+      "hash": "{\"name\":\"Totto - Grey - 9\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "fields": {
+        "name": "Totto - Grey - 9",
+        "description": "Comfortable Tekkies for Men",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600350578-36023c2a-400d-4746-a121-f1a3df4fb61d",
+      "name": "Totto - Grey - 9",
+      "syncedAt": "2026-11-25T09:52:39.050Z"
+    },
+    "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::10": {
+      "hash": "{\"name\":\"Totto - Grey - 10\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "fields": {
+        "name": "Totto - Grey - 10",
+        "description": "Comfortable Tekkies for Men",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600378787-9073809d-446e-4f21-8af9-a203efc96ff7",
+      "name": "Totto - Grey - 10",
+      "syncedAt": "2026-11-25T09:53:07.757Z"
+    },
+    "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::11": {
+      "hash": "{\"name\":\"Totto - Grey - 11\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "fields": {
+        "name": "Totto - Grey - 11",
+        "description": "Comfortable Tekkies for Men",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600407279-9af53b56-9c9e-44a3-87d3-4eae706215bf",
+      "name": "Totto - Grey - 11",
+      "syncedAt": "2026-11-25T09:53:35.916Z"
+    },
+    "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::8": {
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 8\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Dark Grey - 8",
+        "description": "Comfortable Men's Tekkies",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600435429-415ae7fc-688b-4fa5-af60-7a9836d38901",
+      "name": "Fliegen - Dark Grey - 8",
+      "syncedAt": "2026-11-25T09:54:03.832Z"
+    },
+    "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::9": {
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 9\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Dark Grey - 9",
+        "description": "Comfortable Men's Tekkies",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600462806-cb87f359-d73c-4d9a-9378-01df51ffc3a8",
+      "name": "Fliegen - Dark Grey - 9",
+      "syncedAt": "2026-11-25T09:54:31.202Z"
+    },
+    "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::10": {
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 10\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Dark Grey - 10",
+        "description": "Comfortable Men's Tekkies",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600490580-308d3744-84dc-4c49-8005-c2a997413e7b",
+      "name": "Fliegen - Dark Grey - 10",
+      "syncedAt": "2026-11-25T09:54:59.991Z"
+    },
+    "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::11": {
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 11\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Dark Grey - 11",
+        "description": "Comfortable Men's Tekkies",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600519428-98199fa7-7060-4c3a-9f9b-84c215d1a6e8",
+      "name": "Fliegen - Dark Grey - 11",
+      "syncedAt": "2026-11-25T09:55:28.576Z"
+    },
+    "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::12": {
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 12\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Dark Grey - 12",
+        "description": "Comfortable Men's Tekkies",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Men's Tekkies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600547952-f31588d6-0de3-4eb0-b2d5-f0dab38f5cfc",
+      "name": "Fliegen - Dark Grey - 12",
+      "syncedAt": "2026-11-25T09:55:56.542Z"
+    },
+    "prod-7cdbcf45-7aee-4c63-8cab-abfc3d9c9592::Camel::7": {
+      "hash": "{\"name\":\"Safari - Camel - 7\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
+      "fields": {
+        "name": "Safari - Camel - 7",
+        "description": "Last 3 pairs 9f this comfortable Ladies Vellies",
+        "price": 350,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600981106-57db426a-a183-47e0-a238-1258761469a0",
+      "name": "Safari - Camel - 7",
+      "syncedAt": "2026-11-25T10:03:10.183Z"
+    },
+    "prod-7cdbcf45-7aee-4c63-8cab-abfc3d9c9592::Camel::8": {
+      "hash": "{\"name\":\"Safari - Camel - 8\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
+      "fields": {
+        "name": "Safari - Camel - 8",
+        "description": "Last 3 pairs 9f this comfortable Ladies Vellies",
+        "price": 350,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601021314-2f35e7cc-c63d-4f43-87f3-9119f1bff7b7",
+      "name": "Safari - Camel - 8",
+      "syncedAt": "2026-11-25T10:04:00.540Z"
+    },
+    "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Teal::6": {
+      "hash": "{\"name\":\"QING - Teal - 6\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
+      "fields": {
+        "name": "QING - Teal - 6",
+        "description": "Very comfortable Ladies Sandle",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601162117-d35b3e83-ce1c-413a-bd46-1a0831e23873",
+      "name": "QING - Teal - 6",
+      "syncedAt": "2026-11-25T10:06:10.703Z"
+    },
+    "prod-e7c1922c-87b4-4bf6-918f-4d0818ea10ae::Pink::5": {
+      "hash": "{\"name\":\"JieHang - Pink - 5\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
+      "fields": {
+        "name": "JieHang - Pink - 5",
+        "description": "Last 2 bright and confy sandals",
+        "price": 120,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601841604-4cebf9f9-502b-41f8-b850-0e01bd869c73",
+      "name": "JieHang - Pink - 5",
+      "syncedAt": "2026-11-25T10:17:30.206Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
