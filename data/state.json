@@ -8783,6 +8783,70 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615363922-0ad0187e-1309-477c-a6c6-ce0c8022d1d5",
       "name": "Linda's Fashion - Black - XL",
       "syncedAt": "2026-11-25T14:02:52.923Z"
+    },
+    "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::": {
+      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "fields": {
+        "name": "Nail Kit - Blue",
+        "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643014014-0196857a-1635-4f27-b087-11ef1177a4c5",
+      "name": "Nail Kit - Blue",
+      "syncedAt": "2026-11-25T21:43:43.038Z"
+    },
+    "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::": {
+      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
+      "fields": {
+        "name": "Nail Kit - Mint",
+        "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643047048-41510db6-330f-4c55-b682-7f3f40eb69a7",
+      "name": "Nail Kit - Mint",
+      "syncedAt": "2026-11-25T21:44:15.380Z"
+    },
+    "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::": {
+      "hash": "{\"name\":\"Nail Kit - Peach\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
+      "fields": {
+        "name": "Nail Kit - Peach",
+        "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643079845-0b6f1d2e-239a-46cb-b8e7-4545f70822c4",
+      "name": "Nail Kit - Peach",
+      "syncedAt": "2026-11-25T21:44:48.939Z"
+    },
+    "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::": {
+      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
+      "fields": {
+        "name": "Nail Kit - Purple",
+        "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643112227-7dad6883-2047-447c-9f1a-a17fd59dcca0",
+      "name": "Nail Kit - Purple",
+      "syncedAt": "2026-11-25T21:45:21.271Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
