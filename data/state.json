@@ -6068,22 +6068,6 @@
       "name": "Fashion Love Rose - Light Blue - 8",
       "syncedAt": "2026-11-25T05:56:19.448Z"
     },
-    "prod-2ed41c62-298d-4616-9aec-ba4ff9a39771": {
-      "hash": "{\"name\":\"Test2\",\"description\":\"Women\\nDesigners\\nJohanna Ortiz\\nClothing\\nBeachwear \\nSwimsuits\\nJohanna Ortiz\",\"price\":280,\"barcode\":\"tests251126280red\",\"category\":\"Swimwear\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f151be7c-6dbd-4a6d-a3fe-3943d3ea72a5.png\"}",
-      "fields": {
-        "name": "Test2",
-        "description": "Women\nDesigners\nJohanna Ortiz\nClothing\nBeachwear \nSwimsuits\nJohanna Ortiz",
-        "price": 280,
-        "barcode": "tests251126280red",
-        "category": "Swimwear",
-        "subcategory": "",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f151be7c-6dbd-4a6d-a3fe-3943d3ea72a5.png"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591412237-e786360f-a037-411b-b3fb-e9789f3865ac",
-      "name": "Test2",
-      "syncedAt": "2026-11-25T07:23:39.687Z"
-    },
     "prod-3e893be0-64d3-4598-91d8-545d4bc23744": {
       "hash": "{\"name\":\"Six Seven\",\"description\":\"Comfortable All Black Ladies Sneakers\",\"price\":200,\"barcode\":\"W22103\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e5dba995-932c-4f60-a2f2-0248f5682e7a.webp\"}",
       "fields": {
@@ -8479,6 +8463,326 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613562734-273ab216-fc54-46e5-b6af-edc40b549759",
       "name": "Linda's Fashion - Olive Green - 3XL",
       "syncedAt": "2026-11-25T13:32:51.520Z"
+    },
+    "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Pink::L": {
+      "hash": "{\"name\":\"Linda's Fashion - Pink - L\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Pink - L",
+        "description": "Daisy pattern ladies swim shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614543773-4ef9324d-ecb7-4f84-bd97-16753934dcfe",
+      "name": "Linda's Fashion - Pink - L",
+      "syncedAt": "2026-11-25T13:53:15.528Z"
+    },
+    "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Pink::M": {
+      "hash": "{\"name\":\"Linda's Fashion - Pink - M\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Pink - M",
+        "description": "Daisy pattern ladies swim shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614571782-9777bc81-527d-48ab-8b29-8ffd8b30ab54",
+      "name": "Linda's Fashion - Pink - M",
+      "syncedAt": "2026-11-25T13:53:23.606Z"
+    },
+    "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Pink::S": {
+      "hash": "{\"name\":\"Linda's Fashion - Pink - S\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Pink - S",
+        "description": "Daisy pattern ladies swim shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614600082-ab7ffa43-c189-40c0-be00-ad679d062a72",
+      "name": "Linda's Fashion - Pink - S",
+      "syncedAt": "2026-11-25T13:53:31.642Z"
+    },
+    "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Pink::XL": {
+      "hash": "{\"name\":\"Linda's Fashion - Pink - XL\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Pink - XL",
+        "description": "Daisy pattern ladies swim shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614629841-8f382d73-c17e-4a80-89a8-b5e9bb736486",
+      "name": "Linda's Fashion - Pink - XL",
+      "syncedAt": "2026-11-25T13:53:39.504Z"
+    },
+    "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Green::L": {
+      "hash": "{\"name\":\"Linda's Fashion - Green - L\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/25146b40-3a1a-47c8-ba65-06d902a344b3.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Green - L",
+        "description": "Daisy pattern ladies swim shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/25146b40-3a1a-47c8-ba65-06d902a344b3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614675258-50729aed-8b0b-4b00-851a-07fe537beed1",
+      "name": "Linda's Fashion - Green - L",
+      "syncedAt": "2026-11-25T13:53:47.762Z"
+    },
+    "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Green::M": {
+      "hash": "{\"name\":\"Linda's Fashion - Green - M\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/25146b40-3a1a-47c8-ba65-06d902a344b3.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Green - M",
+        "description": "Daisy pattern ladies swim shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/25146b40-3a1a-47c8-ba65-06d902a344b3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614706992-aab041b5-a505-497f-bba2-fe91302a686c",
+      "name": "Linda's Fashion - Green - M",
+      "syncedAt": "2026-11-25T13:52:02.450Z"
+    },
+    "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Green::S": {
+      "hash": "{\"name\":\"Linda's Fashion - Green - S\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/25146b40-3a1a-47c8-ba65-06d902a344b3.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Green - S",
+        "description": "Daisy pattern ladies swim shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/25146b40-3a1a-47c8-ba65-06d902a344b3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614742394-13756797-fa3d-4644-946e-5e019d0575cd",
+      "name": "Linda's Fashion - Green - S",
+      "syncedAt": "2026-11-25T13:52:31.785Z"
+    },
+    "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Green::XL": {
+      "hash": "{\"name\":\"Linda's Fashion - Green - XL\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/25146b40-3a1a-47c8-ba65-06d902a344b3.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Green - XL",
+        "description": "Daisy pattern ladies swim shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/25146b40-3a1a-47c8-ba65-06d902a344b3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614771558-9be11d0f-3c17-46d6-a985-06429ff23449",
+      "name": "Linda's Fashion - Green - XL",
+      "syncedAt": "2026-11-25T13:53:01.095Z"
+    },
+    "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::White/Blue::L": {
+      "hash": "{\"name\":\"Linda's Fashion - White/Blue - L\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - White/Blue - L",
+        "description": "Loose Fit Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615011350-b4e2be95-f7cb-40f3-99e0-05311712edac",
+      "name": "Linda's Fashion - White/Blue - L",
+      "syncedAt": "2026-11-25T13:57:01.686Z"
+    },
+    "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::White/Blue::M": {
+      "hash": "{\"name\":\"Linda's Fashion - White/Blue - M\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - White/Blue - M",
+        "description": "Loose Fit Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615042821-946e8b7b-bffd-49e0-a74d-409e27d44f8c",
+      "name": "Linda's Fashion - White/Blue - M",
+      "syncedAt": "2026-11-25T13:57:32.165Z"
+    },
+    "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::White/Blue::S": {
+      "hash": "{\"name\":\"Linda's Fashion - White/Blue - S\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - White/Blue - S",
+        "description": "Loose Fit Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615072330-78ff6e27-e67a-46cf-9f27-5a3e8d3ae496",
+      "name": "Linda's Fashion - White/Blue - S",
+      "syncedAt": "2026-11-25T13:58:01.386Z"
+    },
+    "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::White/Blue::XL": {
+      "hash": "{\"name\":\"Linda's Fashion - White/Blue - XL\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - White/Blue - XL",
+        "description": "Loose Fit Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615100698-70676bb0-3803-4247-9f8f-5dc2ca26d49e",
+      "name": "Linda's Fashion - White/Blue - XL",
+      "syncedAt": "2026-11-25T13:58:29.583Z"
+    },
+    "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::L": {
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - L\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Navy Blue/Red - L",
+        "description": "Loose Fit Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615131021-b753ad9f-7d61-4f2d-967b-b5d99e3a2473",
+      "name": "Linda's Fashion - Navy Blue/Red - L",
+      "syncedAt": "2026-11-25T13:59:00.198Z"
+    },
+    "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::M": {
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - M\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Navy Blue/Red - M",
+        "description": "Loose Fit Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615161174-95ba487b-8088-4559-bffe-eba3b2df5899",
+      "name": "Linda's Fashion - Navy Blue/Red - M",
+      "syncedAt": "2026-11-25T13:59:30.397Z"
+    },
+    "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::S": {
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - S\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Navy Blue/Red - S",
+        "description": "Loose Fit Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615189513-1dde7cf9-aa22-4cf3-a9d7-d93fc1a3e24f",
+      "name": "Linda's Fashion - Navy Blue/Red - S",
+      "syncedAt": "2026-11-25T13:59:59.107Z"
+    },
+    "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::XL": {
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - XL\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Navy Blue/Red - XL",
+        "description": "Loose Fit Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615219030-26797174-eb72-4291-ba68-3ed70132a2aa",
+      "name": "Linda's Fashion - Navy Blue/Red - XL",
+      "syncedAt": "2026-11-25T14:00:28.694Z"
+    },
+    "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::L": {
+      "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Black - L",
+        "description": "Loose Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615279367-b2f1ce13-c4ee-4afb-a553-6aa8eb4801a3",
+      "name": "Linda's Fashion - Black - L",
+      "syncedAt": "2026-11-25T14:01:28.895Z"
+    },
+    "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::M": {
+      "hash": "{\"name\":\"Linda's Fashion - Black - M\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Black - M",
+        "description": "Loose Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615307794-835c6c98-5c1a-487e-b112-c7d4198ae6f7",
+      "name": "Linda's Fashion - Black - M",
+      "syncedAt": "2026-11-25T14:01:56.444Z"
+    },
+    "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::S": {
+      "hash": "{\"name\":\"Linda's Fashion - Black - S\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Black - S",
+        "description": "Loose Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615336307-57a7adf5-654e-45e8-8ce4-29eae780cf22",
+      "name": "Linda's Fashion - Black - S",
+      "syncedAt": "2026-11-25T14:02:24.573Z"
+    },
+    "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::XL": {
+      "hash": "{\"name\":\"Linda's Fashion - Black - XL\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Black - XL",
+        "description": "Loose Ladies Swim Shorts",
+        "price": 100,
+        "barcode": "",
+        "category": "Swimwear",
+        "subcategory": "Ladies Swim Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615363922-0ad0187e-1309-477c-a6c6-ce0c8022d1d5",
+      "name": "Linda's Fashion - Black - XL",
+      "syncedAt": "2026-11-25T14:02:52.923Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
