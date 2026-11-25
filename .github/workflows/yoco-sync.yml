@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   sync:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.51 supports 24.04, not the newer ubuntu-latest
     timeout-minutes: 75 # the bot itself stops starting new products after 50 min
     steps:
       - uses: actions/checkout@v4
