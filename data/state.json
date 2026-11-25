@@ -4251,10 +4251,20 @@
       "baseline": true
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Black::9": {
-      "hash": "{\"name\":\"QING - Black - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/26ecf870-c7c8-4328-a70b-6de40178043f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Black - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/26ecf870-c7c8-4328-a70b-6de40178043f.jpg\"}",
+      "fields": {
+        "name": "QING - Black - 9",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/26ecf870-c7c8-4328-a70b-6de40178043f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795604585674-1d89b2fa-3653-4ceb-88c7-c76626c0b0f5",
       "name": "QING - Black - 9",
-      "baseline": true
+      "syncedAt": "2026-11-25T11:03:14.205Z"
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Black::10": {
       "hash": "{\"name\":\"QING - Black - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/26ecf870-c7c8-4328-a70b-6de40178043f.jpg\"}",
