@@ -9727,6 +9727,54 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795699648594-9da5af89-b90a-438a-85e9-985de734742b",
       "name": "Cotton Road - Black - One Size",
       "syncedAt": "2026-11-26T13:28:37.841Z"
+    },
+    "prod-56ad354e-548b-4b6a-b83e-3214d213d7d3::Red::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Red - One Size\",\"description\":\"Fashionable and durable Cotton Road Ladies Wallets\",\"price\":100,\"barcode\":\"p19152onesize261126100red\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ef3d2bb-cfd8-445b-9e7e-4a06fbbe606e.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Red - One Size",
+        "description": "Fashionable and durable Cotton Road Ladies Wallets",
+        "price": 100,
+        "barcode": "p19152onesize261126100red",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ef3d2bb-cfd8-445b-9e7e-4a06fbbe606e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795700358893-60286660-59b9-45b1-bb56-ddad32df1575",
+      "name": "Cotton Road - Red - One Size",
+      "syncedAt": "2026-11-26T13:40:41.595Z"
+    },
+    "prod-56ad354e-548b-4b6a-b83e-3214d213d7d3::Black::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Fashionable and durable Cotton Road Ladies Wallets\",\"price\":100,\"barcode\":\"p19152onesize261126100black\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/754bd95f-d547-4d06-8567-d8cead66f04e.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Black - One Size",
+        "description": "Fashionable and durable Cotton Road Ladies Wallets",
+        "price": 100,
+        "barcode": "p19152onesize261126100black",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/754bd95f-d547-4d06-8567-d8cead66f04e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795700387958-9398680c-79e4-4abf-972f-67ba6303fb75",
+      "name": "Cotton Road - Black - One Size",
+      "syncedAt": "2026-11-26T13:40:49.224Z"
+    },
+    "prod-56ad354e-548b-4b6a-b83e-3214d213d7d3::Navy Blue::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Navy Blue - One Size\",\"description\":\"Fashionable and durable Cotton Road Ladies Wallets\",\"price\":100,\"barcode\":\"p19152onesize261126100navyblue\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64112ed6-8481-4589-a46a-a0efa5a6aa1a.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Navy Blue - One Size",
+        "description": "Fashionable and durable Cotton Road Ladies Wallets",
+        "price": 100,
+        "barcode": "p19152onesize261126100navyblue",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64112ed6-8481-4589-a46a-a0efa5a6aa1a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795700418625-186d5b25-1e0b-4627-b11f-332ae64fb41b",
+      "name": "Cotton Road - Navy Blue - One Size",
+      "syncedAt": "2026-11-26T13:40:28.229Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
