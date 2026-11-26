@@ -9167,6 +9167,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685566770-8d589405-4a3b-47d7-8ddc-9897bdca2602",
       "name": "Play Bike - Lime Green - One Size",
       "syncedAt": "2026-11-26T09:32:56.082Z"
+    },
+    "prod-2beae480-7437-49a1-9610-0f23c54b66bd": {
+      "hash": "{\"name\":\"Worm Robot\",\"description\":\"Fun filled time to build this moving toy.\\nStep by step guide included.\",\"price\":40,\"barcode\":\"WR\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e806ae97-008b-4834-b1ee-7834b5ae4671.jpg\"}",
+      "fields": {
+        "name": "Worm Robot",
+        "description": "Fun filled time to build this moving toy.\nStep by step guide included.",
+        "price": 40,
+        "barcode": "WR",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e806ae97-008b-4834-b1ee-7834b5ae4671.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685967325-5c02377b-5d71-48e1-b964-a849476ec32d",
+      "name": "Worm Robot",
+      "syncedAt": "2026-11-26T09:42:01.224Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
