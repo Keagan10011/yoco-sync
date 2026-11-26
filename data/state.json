@@ -9055,6 +9055,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795681646960-4f771c04-9333-4c64-9dd2-0ce4ddab4603",
       "name": "Bubbles - Normal 500ml",
       "syncedAt": "2026-11-26T08:30:53.129Z"
+    },
+    "prod-a0e15ee6-352a-4d01-94fe-57ba03f9a20c": {
+      "hash": "{\"name\":\"Magic Gummy Blocks\",\"description\":\"Have fun by building your house with these Magic Gummy Blocks.\\nSimply wash with gentle soap & water.\\nAges 3+\",\"price\":95,\"barcode\":\"G2628A\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/820729bb-3c86-4cba-86af-c58d9828e728.jpg\"}",
+      "fields": {
+        "name": "Magic Gummy Blocks",
+        "description": "Have fun by building your house with these Magic Gummy Blocks.\nSimply wash with gentle soap & water.\nAges 3+",
+        "price": 95,
+        "barcode": "G2628A",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/820729bb-3c86-4cba-86af-c58d9828e728.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795683101757-48934136-7454-4aea-abd7-b6eb424f4a5e",
+      "name": "Magic Gummy Blocks",
+      "syncedAt": "2026-11-26T08:51:50.151Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
