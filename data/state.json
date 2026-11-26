@@ -9695,6 +9695,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795698369695-5e52b80c-a20d-4124-ab06-7aa20a0a952c",
       "name": "C.Dyriya - Dark Brown - One Size",
       "syncedAt": "2026-11-26T13:06:19.435Z"
+    },
+    "prod-58266290-a59c-40ac-a492-3bdaec0d83f5::Grey::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Grey - One Size\",\"description\":\"Cotton Road Ladies Wallets.\\nBe stylish and by me.\",\"price\":80,\"barcode\":\"p191648onesize26112680grey\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5f168f5b-021f-48e8-8a67-19456026ee55.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Grey - One Size",
+        "description": "Cotton Road Ladies Wallets.\nBe stylish and by me.",
+        "price": 80,
+        "barcode": "p191648onesize26112680grey",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5f168f5b-021f-48e8-8a67-19456026ee55.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795699608017-f64273b7-efac-400d-bbb6-6559ba7be35c",
+      "name": "Cotton Road - Grey - One Size",
+      "syncedAt": "2026-11-26T13:28:29.555Z"
+    },
+    "prod-58266290-a59c-40ac-a492-3bdaec0d83f5::Black::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Cotton Road Ladies Wallets.\\nBe stylish and by me.\",\"price\":80,\"barcode\":\"p191648onesize26112680black\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/48674f78-3ec1-4376-b632-a962c4811c7f.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Black - One Size",
+        "description": "Cotton Road Ladies Wallets.\nBe stylish and by me.",
+        "price": 80,
+        "barcode": "p191648onesize26112680black",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/48674f78-3ec1-4376-b632-a962c4811c7f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795699648594-9da5af89-b90a-438a-85e9-985de734742b",
+      "name": "Cotton Road - Black - One Size",
+      "syncedAt": "2026-11-26T13:28:37.841Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
