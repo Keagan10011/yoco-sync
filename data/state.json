@@ -9455,6 +9455,118 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694975799-f80547b8-67c2-4ee9-bbde-d6595f5bb244",
       "name": "Sunrise - Pattern 3 - One Size",
       "syncedAt": "2026-11-26T12:09:44.738Z"
+    },
+    "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 1::One Size": {
+      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8a92e966-1326-40cd-a905-bbac250cfd07.jpg\"}",
+      "fields": {
+        "name": "Sunrise - Pattern 1 - One Size",
+        "description": "Have a relaxing time with these 5 different Diamond Dots",
+        "price": 50,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8a92e966-1326-40cd-a905-bbac250cfd07.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695824529-0dcf53b3-b891-40b8-92ad-c150a65f32d1",
+      "name": "Sunrise - Pattern 1 - One Size",
+      "syncedAt": "2026-11-26T12:23:52.440Z"
+    },
+    "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 2::One Size": {
+      "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3dc0e30-3bbe-4a31-b027-e283ccdc90de.jpg\"}",
+      "fields": {
+        "name": "Sunrise - Pattern 2 - One Size",
+        "description": "Have a relaxing time with these 5 different Diamond Dots",
+        "price": 50,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3dc0e30-3bbe-4a31-b027-e283ccdc90de.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695852716-440af8ae-8664-4305-9745-bcc7183f067f",
+      "name": "Sunrise - Pattern 2 - One Size",
+      "syncedAt": "2026-11-26T12:24:20.885Z"
+    },
+    "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 3::One Size": {
+      "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9030a03-c52e-4ff3-ba19-c6c4dcb07d9c.jpg\"}",
+      "fields": {
+        "name": "Sunrise - Pattern 3 - One Size",
+        "description": "Have a relaxing time with these 5 different Diamond Dots",
+        "price": 50,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9030a03-c52e-4ff3-ba19-c6c4dcb07d9c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695880076-655d049c-507a-4717-9292-aaf68076fcdb",
+      "name": "Sunrise - Pattern 3 - One Size",
+      "syncedAt": "2026-11-26T12:24:48.238Z"
+    },
+    "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 4::One Size": {
+      "hash": "{\"name\":\"Sunrise - Pattern 4 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/51c047e5-c971-4d16-b2c4-a4442310997e.jpg\"}",
+      "fields": {
+        "name": "Sunrise - Pattern 4 - One Size",
+        "description": "Have a relaxing time with these 5 different Diamond Dots",
+        "price": 50,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/51c047e5-c971-4d16-b2c4-a4442310997e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695908443-904bdafe-ae2f-41ff-8550-ca33d090e606",
+      "name": "Sunrise - Pattern 4 - One Size",
+      "syncedAt": "2026-11-26T12:25:16.331Z"
+    },
+    "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 5::One Size": {
+      "hash": "{\"name\":\"Sunrise - Pattern 5 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3e3ead3-c1c3-4875-bf4c-157a6292e3b1.jpg\"}",
+      "fields": {
+        "name": "Sunrise - Pattern 5 - One Size",
+        "description": "Have a relaxing time with these 5 different Diamond Dots",
+        "price": 50,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3e3ead3-c1c3-4875-bf4c-157a6292e3b1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695936116-a9bd546a-0ccc-4534-9a65-1dd9dd80daac",
+      "name": "Sunrise - Pattern 5 - One Size",
+      "syncedAt": "2026-11-26T12:25:44.013Z"
+    },
+    "prod-e5cc13af-5d13-4ebf-92ca-d2ec53685fd6::Red::One Size": {
+      "hash": "{\"name\":\"Fabricolor - Red - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/42a30a88-fb77-4778-b4a0-5b84b03c7393.jpg\"}",
+      "fields": {
+        "name": "Fabricolor - Red - One Size",
+        "description": "Fun fabric color for the family holiday.\nFabric scented marker set.",
+        "price": 45,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "Christmas",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/42a30a88-fb77-4778-b4a0-5b84b03c7393.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795696251590-8e30aee0-5c1d-4a0b-89d2-970e408d5362",
+      "name": "Fabricolor - Red - One Size",
+      "syncedAt": "2026-11-26T12:30:59.207Z"
+    },
+    "prod-e5cc13af-5d13-4ebf-92ca-d2ec53685fd6::Green::One Size": {
+      "hash": "{\"name\":\"Fabricolor - Green - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a4a53ea-0197-4025-982d-c4dc890970a8.jpg\"}",
+      "fields": {
+        "name": "Fabricolor - Green - One Size",
+        "description": "Fun fabric color for the family holiday.\nFabric scented marker set.",
+        "price": 45,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "Christmas",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a4a53ea-0197-4025-982d-c4dc890970a8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795696279184-60f2bc92-d916-4242-9b37-7a64574c626d",
+      "name": "Fabricolor - Green - One Size",
+      "syncedAt": "2026-11-26T12:31:27.575Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
