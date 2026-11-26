@@ -8895,6 +8895,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795677692664-849ec7bd-7d55-429f-969e-eb434901adb0",
       "name": "K-Pop Demon Hunter Bracelets - Zoey",
       "syncedAt": "2026-11-26T07:21:41.295Z"
+    },
+    "prod-74694b6f-84be-42af-88bd-a50e05c93813": {
+      "hash": "{\"name\":\"Butter Squishy\",\"description\":\"Looks like butter feels like a squishy.\",\"price\":20,\"barcode\":\"Buttersquishy\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8c348f0b-4511-4f1b-a610-03266de6a485.jpg\"}",
+      "fields": {
+        "name": "Butter Squishy",
+        "description": "Looks like butter feels like a squishy.",
+        "price": 20,
+        "barcode": "Buttersquishy",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8c348f0b-4511-4f1b-a610-03266de6a485.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795678389411-5d80f594-aea0-4ab6-b4ff-c6a88a71ac17",
+      "name": "Butter Squishy",
+      "syncedAt": "2026-11-26T07:33:17.753Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
