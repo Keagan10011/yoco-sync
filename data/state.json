@@ -9359,6 +9359,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690488455-655cb39a-d5ec-447e-9d7d-4a07985695b2",
       "name": "Troocolor",
       "syncedAt": "2026-11-26T11:29:59.569Z"
+    },
+    "prod-aa5aeb47-0b55-43de-8055-92b5de2286f6": {
+      "hash": "{\"name\":\"Fun Foam Blocks\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 5cm\",\"price\":330,\"barcode\":\"8052CS\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/351a462e-2818-4873-ba61-eda34d5d3e88.jpg\"}",
+      "fields": {
+        "name": "Fun Foam Blocks",
+        "description": "Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\nFoam floats for bath time fun!\nAge 3+\nWidth of the blocks 5cm",
+        "price": 330,
+        "barcode": "8052CS",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/351a462e-2818-4873-ba61-eda34d5d3e88.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795693085645-00d2cf63-5556-4e2f-9653-1a09152507e4",
+      "name": "Fun Foam Blocks",
+      "syncedAt": "2026-11-26T11:38:14.685Z"
+    },
+    "prod-bc078474-a173-4579-b203-6e1c1b22bab2": {
+      "hash": "{\"name\":\"Fun Foam Blocks\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052SW\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/54a0b5b7-388f-48ce-9523-c72d5df03bed.jpg\"}",
+      "fields": {
+        "name": "Fun Foam Blocks",
+        "description": "Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\nFoam floats for bath time fun!\nAge 3+\nWidth of the blocks 3.5cm",
+        "price": 250,
+        "barcode": "8052SW",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/54a0b5b7-388f-48ce-9523-c72d5df03bed.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795693420584-93567f18-3bb8-4897-a352-3935372e8b31",
+      "name": "Fun Foam Blocks",
+      "syncedAt": "2026-11-26T11:43:49.001Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
