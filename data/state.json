@@ -8785,116 +8785,116 @@
       "syncedAt": "2026-11-26T06:16:35.935Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::": {
-      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
       "fields": {
         "name": "Nail Kit - Blue",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "",
+        "subcategory": "Grooming",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643014014-0196857a-1635-4f27-b087-11ef1177a4c5",
       "name": "Nail Kit - Blue",
-      "syncedAt": "2026-11-25T21:43:43.038Z"
+      "syncedAt": "2026-11-26T08:15:06.863Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::": {
-      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
       "fields": {
         "name": "Nail Kit - Mint",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "",
+        "subcategory": "Grooming",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643047048-41510db6-330f-4c55-b682-7f3f40eb69a7",
       "name": "Nail Kit - Mint",
-      "syncedAt": "2026-11-25T21:44:15.380Z"
+      "syncedAt": "2026-11-26T08:15:14.334Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::": {
-      "hash": "{\"name\":\"Nail Kit - Peach\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Peach\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
       "fields": {
         "name": "Nail Kit - Peach",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "",
+        "subcategory": "Grooming",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643079845-0b6f1d2e-239a-46cb-b8e7-4545f70822c4",
       "name": "Nail Kit - Peach",
-      "syncedAt": "2026-11-25T21:44:48.939Z"
+      "syncedAt": "2026-11-26T08:15:21.055Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::": {
-      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
       "fields": {
         "name": "Nail Kit - Purple",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "",
+        "subcategory": "Grooming",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643112227-7dad6883-2047-447c-9f1a-a17fd59dcca0",
       "name": "Nail Kit - Purple",
-      "syncedAt": "2026-11-25T21:45:21.271Z"
+      "syncedAt": "2026-11-26T08:15:28.095Z"
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Mira::": {
-      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Mira\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aaaa1513-9d4a-4d44-bd6e-0da10812f47a.jpg\"}",
+      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Mira\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aaaa1513-9d4a-4d44-bd6e-0da10812f47a.jpg\"}",
       "fields": {
         "name": "K-Pop Demon Hunter Bracelets - Mira",
         "description": "Inside diameter 17cm but stretches to 19cm.",
         "price": 40,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Bracelets",
         "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aaaa1513-9d4a-4d44-bd6e-0da10812f47a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795677635110-7c5fdcff-cfed-4778-b9fe-bdb7ba498a0e",
       "name": "K-Pop Demon Hunter Bracelets - Mira",
-      "syncedAt": "2026-11-26T07:20:43.911Z"
+      "syncedAt": "2026-11-26T08:14:45.389Z"
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Rumi::": {
-      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Rumi\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eae3a6bc-0317-4373-989a-63abe0bfe05d.jpg\"}",
+      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Rumi\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eae3a6bc-0317-4373-989a-63abe0bfe05d.jpg\"}",
       "fields": {
         "name": "K-Pop Demon Hunter Bracelets - Rumi",
         "description": "Inside diameter 17cm but stretches to 19cm.",
         "price": 40,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Bracelets",
         "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eae3a6bc-0317-4373-989a-63abe0bfe05d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795677664418-9876104c-ed12-42c0-8b15-6106f8461ace",
       "name": "K-Pop Demon Hunter Bracelets - Rumi",
-      "syncedAt": "2026-11-26T07:21:12.851Z"
+      "syncedAt": "2026-11-26T08:14:52.029Z"
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Zoey::": {
-      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Zoey\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1ffdc807-53da-4040-97fc-3f4b0b07b1d2.jpg\"}",
+      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Zoey\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1ffdc807-53da-4040-97fc-3f4b0b07b1d2.jpg\"}",
       "fields": {
         "name": "K-Pop Demon Hunter Bracelets - Zoey",
         "description": "Inside diameter 17cm but stretches to 19cm.",
         "price": 40,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Bracelets",
         "stock": 6,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1ffdc807-53da-4040-97fc-3f4b0b07b1d2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795677692664-849ec7bd-7d55-429f-969e-eb434901adb0",
       "name": "K-Pop Demon Hunter Bracelets - Zoey",
-      "syncedAt": "2026-11-26T07:21:41.295Z"
+      "syncedAt": "2026-11-26T08:14:58.996Z"
     },
     "prod-74694b6f-84be-42af-88bd-a50e05c93813": {
       "hash": "{\"name\":\"Butter Squishy\",\"description\":\"Looks like butter feels like a squishy.\",\"price\":20,\"barcode\":\"Buttersquishy\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8c348f0b-4511-4f1b-a610-03266de6a485.jpg\"}",
@@ -8913,100 +8913,148 @@
       "syncedAt": "2026-11-26T07:33:17.753Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Pink",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Wallets & Card Organizers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795679941294-4fb1ce58-53ed-4a70-a8cc-cc8e48539724",
       "name": "Kid's Card Caddies - Pink",
-      "syncedAt": "2026-11-26T07:59:10.440Z"
+      "syncedAt": "2026-11-26T08:17:01.787Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Black::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Black\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Black\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Black",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Wallets & Card Organizers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795679972683-d2148e33-4b3e-42e3-a2e4-b935b46d99b1",
       "name": "Kid's Card Caddies - Black",
-      "syncedAt": "2026-11-26T07:59:42.024Z"
+      "syncedAt": "2026-11-26T08:17:08.489Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::White::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - White\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - White\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - White",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Wallets & Card Organizers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680002239-e1c7f28a-3988-46d4-9de1-80648028e6cc",
       "name": "Kid's Card Caddies - White",
-      "syncedAt": "2026-11-26T08:00:11.309Z"
+      "syncedAt": "2026-11-26T08:17:15.109Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Dark Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Dark Pink",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Wallets & Card Organizers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680032203-526b7491-ab25-4a0d-b36a-8c322e4f9c2f",
       "name": "Kid's Card Caddies - Dark Pink",
-      "syncedAt": "2026-11-26T08:00:41.779Z"
+      "syncedAt": "2026-11-26T08:17:21.881Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Blue::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Light Blue",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Wallets & Card Organizers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680064115-7a56a279-08b6-4486-872c-dffee8fcad7f",
       "name": "Kid's Card Caddies - Light Blue",
-      "syncedAt": "2026-11-26T08:01:13.747Z"
+      "syncedAt": "2026-11-26T08:17:28.766Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Light Pink",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Wallets & Card Organizers",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680095603-eed1e727-2c6b-447b-bfad-3477b6972977",
       "name": "Kid's Card Caddies - Light Pink",
-      "syncedAt": "2026-11-26T08:01:44.974Z"
+      "syncedAt": "2026-11-26T08:17:35.397Z"
+    },
+    "prod-ed2d1345-e5ab-4ccf-9ee1-1ef3eb4205cb": {
+      "hash": "{\"name\":\"Bubble gun\",\"description\":\"Fun filled time for the kids with this bubble gun\",\"price\":60,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1a093300-c3f1-4534-923e-306f90e95482.jpg\"}",
+      "fields": {
+        "name": "Bubble gun",
+        "description": "Fun filled time for the kids with this bubble gun",
+        "price": 60,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1a093300-c3f1-4534-923e-306f90e95482.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680869955-0fdd35f0-a5d9-45ce-bd6f-76877b5ac1df",
+      "name": "Bubble gun",
+      "syncedAt": "2026-11-26T08:14:37.739Z"
+    },
+    "prod-b408dc79-632f-4cb7-a17b-2637427f3e1e::Pink 500ml::": {
+      "hash": "{\"name\":\"Bubbles - Pink 500ml\",\"description\":\"Colourful Bubbles\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df527aa7-f479-480d-ad9c-8f4635cc5fc1.jpg\"}",
+      "fields": {
+        "name": "Bubbles - Pink 500ml",
+        "description": "Colourful Bubbles",
+        "price": 25,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df527aa7-f479-480d-ad9c-8f4635cc5fc1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795681364050-ddc5393d-5ee3-4243-9929-d50907165085",
+      "name": "Bubbles - Pink 500ml",
+      "syncedAt": "2026-11-26T08:27:47.262Z"
+    },
+    "prod-b408dc79-632f-4cb7-a17b-2637427f3e1e::Normal 500ml::": {
+      "hash": "{\"name\":\"Bubbles - Normal 500ml\",\"description\":\"Colourful Bubbles\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4c40fe66-2a96-4c07-8e22-215f9cc80bc8.jpg\"}",
+      "fields": {
+        "name": "Bubbles - Normal 500ml",
+        "description": "Colourful Bubbles",
+        "price": 25,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4c40fe66-2a96-4c07-8e22-215f9cc80bc8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795681646960-4f771c04-9333-4c64-9dd2-0ce4ddab4603",
+      "name": "Bubbles - Normal 500ml",
+      "syncedAt": "2026-11-26T08:30:53.129Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
