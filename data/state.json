@@ -9663,6 +9663,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697405592-694e99ce-fddd-490e-815d-1fa487c8278f",
       "name": "Amazcolor - Elephant - One Size",
       "syncedAt": "2026-11-26T12:50:13.999Z"
+    },
+    "prod-d509fbb6-466f-4fc9-a3fd-48a4e3dba0ed::Black::One Size": {
+      "hash": "{\"name\":\"C.Dyriya - Black - One Size\",\"description\":\"Durable Men's Wallet\",\"price\":140,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0b7ab139-a9ab-4d9b-9d25-44d92239f30d.jpg\"}",
+      "fields": {
+        "name": "C.Dyriya - Black - One Size",
+        "description": "Durable Men's Wallet",
+        "price": 140,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0b7ab139-a9ab-4d9b-9d25-44d92239f30d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795698335705-51384e3f-231d-43d8-8983-2ac0cc67d3c7",
+      "name": "C.Dyriya - Black - One Size",
+      "syncedAt": "2026-11-26T13:05:44.956Z"
+    },
+    "prod-d509fbb6-466f-4fc9-a3fd-48a4e3dba0ed::Dark Brown::One Size": {
+      "hash": "{\"name\":\"C.Dyriya - Dark Brown - One Size\",\"description\":\"Durable Men's Wallet\",\"price\":140,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f6ec1cde-a3c3-44fe-a6d9-030f9f563332.jpg\"}",
+      "fields": {
+        "name": "C.Dyriya - Dark Brown - One Size",
+        "description": "Durable Men's Wallet",
+        "price": 140,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f6ec1cde-a3c3-44fe-a6d9-030f9f563332.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795698369695-5e52b80c-a20d-4124-ab06-7aa20a0a952c",
+      "name": "C.Dyriya - Dark Brown - One Size",
+      "syncedAt": "2026-11-26T13:06:19.435Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
