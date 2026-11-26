@@ -8721,12 +8721,12 @@
       "syncedAt": "2026-11-25T14:00:28.694Z"
     },
     "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202l261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Black - L",
         "description": "Loose Ladies Swim Shorts",
         "price": 100,
-        "barcode": "",
+        "barcode": "t202l261126100black",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
         "stock": 1,
@@ -8734,15 +8734,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615279367-b2f1ce13-c4ee-4afb-a553-6aa8eb4801a3",
       "name": "Linda's Fashion - Black - L",
-      "syncedAt": "2026-11-25T14:01:28.895Z"
+      "syncedAt": "2026-11-26T06:16:13.636Z"
     },
     "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - M\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Black - M\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202m261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Black - M",
         "description": "Loose Ladies Swim Shorts",
         "price": 100,
-        "barcode": "",
+        "barcode": "t202m261126100black",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
         "stock": 1,
@@ -8750,15 +8750,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615307794-835c6c98-5c1a-487e-b112-c7d4198ae6f7",
       "name": "Linda's Fashion - Black - M",
-      "syncedAt": "2026-11-25T14:01:56.444Z"
+      "syncedAt": "2026-11-26T06:16:20.351Z"
     },
     "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - S\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Black - S\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202s261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Black - S",
         "description": "Loose Ladies Swim Shorts",
         "price": 100,
-        "barcode": "",
+        "barcode": "t202s261126100black",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
         "stock": 1,
@@ -8766,15 +8766,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615336307-57a7adf5-654e-45e8-8ce4-29eae780cf22",
       "name": "Linda's Fashion - Black - S",
-      "syncedAt": "2026-11-25T14:02:24.573Z"
+      "syncedAt": "2026-11-26T06:16:27.805Z"
     },
     "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - XL\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Black - XL\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202xl261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Black - XL",
         "description": "Loose Ladies Swim Shorts",
         "price": 100,
-        "barcode": "",
+        "barcode": "t202xl261126100black",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
         "stock": 1,
@@ -8782,7 +8782,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615363922-0ad0187e-1309-477c-a6c6-ce0c8022d1d5",
       "name": "Linda's Fashion - Black - XL",
-      "syncedAt": "2026-11-25T14:02:52.923Z"
+      "syncedAt": "2026-11-26T06:16:35.935Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::": {
       "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
