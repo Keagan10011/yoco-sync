@@ -9201,36 +9201,52 @@
       "syncedAt": "2026-11-26T09:55:40.009Z"
     },
     "prod-32017f51-5bf8-4a42-a68d-4a5801a8044a::Pink::One Size": {
-      "hash": "{\"name\":\"Troocolor - Pink - One Size\",\"description\":\"Soft Fluffy Bunny Teddies.\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6d0d51a6-005b-4ab2-8460-85a8c490f181.jpg\"}",
+      "hash": "{\"name\":\"Troocolor - Pink - One Size\",\"description\":\"Soft Fluffy Bunny Teddies.\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6d0d51a6-005b-4ab2-8460-85a8c490f181.jpg\"}",
       "fields": {
         "name": "Troocolor - Pink - One Size",
         "description": "Soft Fluffy Bunny Teddies.\nShell: 100% Polyester\nFiller: 100% PPF\nAge 3+",
         "price": 100,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Teddies",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6d0d51a6-005b-4ab2-8460-85a8c490f181.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795688859366-ebb5c0a4-7826-4d7b-ac93-d0a66a373178",
       "name": "Troocolor - Pink - One Size",
-      "syncedAt": "2026-11-26T10:27:48.196Z"
+      "syncedAt": "2026-11-26T10:43:35.789Z"
     },
     "prod-32017f51-5bf8-4a42-a68d-4a5801a8044a::Orange::One Size": {
-      "hash": "{\"name\":\"Troocolor - Orange - One Size\",\"description\":\"Soft Fluffy Bunny Teddies.\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d174155f-b187-48b0-bf7c-47dd5f39ec2b.jpg\"}",
+      "hash": "{\"name\":\"Troocolor - Orange - One Size\",\"description\":\"Soft Fluffy Bunny Teddies.\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d174155f-b187-48b0-bf7c-47dd5f39ec2b.jpg\"}",
       "fields": {
         "name": "Troocolor - Orange - One Size",
         "description": "Soft Fluffy Bunny Teddies.\nShell: 100% Polyester\nFiller: 100% PPF\nAge 3+",
         "price": 100,
         "barcode": "",
         "category": "Kids",
-        "subcategory": "",
+        "subcategory": "Teddies",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d174155f-b187-48b0-bf7c-47dd5f39ec2b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795688888508-4d2f3eaa-ab79-4011-89f3-80b86eb2ed5d",
       "name": "Troocolor - Orange - One Size",
-      "syncedAt": "2026-11-26T10:28:17.307Z"
+      "syncedAt": "2026-11-26T10:43:43.126Z"
+    },
+    "prod-b06c7a1c-5a4f-483b-a53f-e109e8d5960f": {
+      "hash": "{\"name\":\"Goose Teddy\",\"description\":\"Soft and fluffy Goose Teddy.\\nShell: 100% Polyester \\nFiller: 100% PPF\",\"price\":120,\"barcode\":\"TW51\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ed62a1b5-f762-430c-a75a-bf838bad630e.jpg\"}",
+      "fields": {
+        "name": "Goose Teddy",
+        "description": "Soft and fluffy Goose Teddy.\nShell: 100% Polyester \nFiller: 100% PPF",
+        "price": 120,
+        "barcode": "TW51",
+        "category": "Kids",
+        "subcategory": "Teddies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ed62a1b5-f762-430c-a75a-bf838bad630e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795689800786-f29f24de-378d-4d77-8c16-2215cb30a5a2",
+      "name": "Goose Teddy",
+      "syncedAt": "2026-11-26T10:43:55.885Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
