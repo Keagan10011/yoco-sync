@@ -9071,6 +9071,102 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795683101757-48934136-7454-4aea-abd7-b6eb424f4a5e",
       "name": "Magic Gummy Blocks",
       "syncedAt": "2026-11-26T08:51:50.151Z"
+    },
+    "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Red::One Size": {
+      "hash": "{\"name\":\"Play Bike - Red - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24516a9f-65c0-4198-9343-a520806faf00.jpg\"}",
+      "fields": {
+        "name": "Play Bike - Red - One Size",
+        "description": "Transforming Bikes in various colours.",
+        "price": 25,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24516a9f-65c0-4198-9343-a520806faf00.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685421042-63312834-0d4a-44d3-8f8c-07d5635543a2",
+      "name": "Play Bike - Red - One Size",
+      "syncedAt": "2026-11-26T09:30:30.031Z"
+    },
+    "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Cyan::One Size": {
+      "hash": "{\"name\":\"Play Bike - Cyan - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg\"}",
+      "fields": {
+        "name": "Play Bike - Cyan - One Size",
+        "description": "Transforming Bikes in various colours.",
+        "price": 25,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685450374-f7ad0809-00b8-4ef4-b972-d1862ed1de8e",
+      "name": "Play Bike - Cyan - One Size",
+      "syncedAt": "2026-11-26T09:30:59.130Z"
+    },
+    "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Teal::One Size": {
+      "hash": "{\"name\":\"Play Bike - Teal - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/057335c6-7a91-491a-9e53-34519c8020a9.jpg\"}",
+      "fields": {
+        "name": "Play Bike - Teal - One Size",
+        "description": "Transforming Bikes in various colours.",
+        "price": 25,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/057335c6-7a91-491a-9e53-34519c8020a9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685479544-76d3f22b-7d09-4878-9011-b62ab1d47f09",
+      "name": "Play Bike - Teal - One Size",
+      "syncedAt": "2026-11-26T09:31:28.331Z"
+    },
+    "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Purple::One Size": {
+      "hash": "{\"name\":\"Play Bike - Purple - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ebae47e4-390c-44d1-b8e4-f8f47c32045f.jpg\"}",
+      "fields": {
+        "name": "Play Bike - Purple - One Size",
+        "description": "Transforming Bikes in various colours.",
+        "price": 25,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ebae47e4-390c-44d1-b8e4-f8f47c32045f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685509200-86ac0ad9-883c-4d56-bd71-cb3ce4f1817c",
+      "name": "Play Bike - Purple - One Size",
+      "syncedAt": "2026-11-26T09:31:58.364Z"
+    },
+    "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Yellow::One Size": {
+      "hash": "{\"name\":\"Play Bike - Yellow - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/82415676-8741-4820-a003-0554374c5a43.jpg\"}",
+      "fields": {
+        "name": "Play Bike - Yellow - One Size",
+        "description": "Transforming Bikes in various colours.",
+        "price": 25,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/82415676-8741-4820-a003-0554374c5a43.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685538728-9206f362-2392-4955-b105-6c1b6cb8414b",
+      "name": "Play Bike - Yellow - One Size",
+      "syncedAt": "2026-11-26T09:32:27.219Z"
+    },
+    "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Lime Green::One Size": {
+      "hash": "{\"name\":\"Play Bike - Lime Green - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf3375ee-fd46-4062-b75b-ed47a9f2aff5.jpg\"}",
+      "fields": {
+        "name": "Play Bike - Lime Green - One Size",
+        "description": "Transforming Bikes in various colours.",
+        "price": 25,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf3375ee-fd46-4062-b75b-ed47a9f2aff5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685566770-8d589405-4a3b-47d7-8ddc-9897bdca2602",
+      "name": "Play Bike - Lime Green - One Size",
+      "syncedAt": "2026-11-26T09:32:56.082Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
