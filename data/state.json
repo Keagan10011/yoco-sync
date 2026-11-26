@@ -8177,7 +8177,7 @@
       "syncedAt": "2026-11-26T07:16:39.793Z"
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Blue::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Blue - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Blue - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Blue - L",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -8186,14 +8186,14 @@
         "category": "Tops",
         "subcategory": "",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613033587-1d789a61-ad40-4d2e-879a-df8499653eed",
       "name": "Linda's Fashion - Light Blue - L",
-      "syncedAt": "2026-11-26T07:16:46.973Z"
+      "syncedAt": "2026-11-26T10:56:15.468Z"
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Blue::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Blue - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Blue - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Blue - M",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -8202,14 +8202,14 @@
         "category": "Tops",
         "subcategory": "",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613063804-44a87252-b727-401a-b9fd-8586b2a84905",
       "name": "Linda's Fashion - Light Blue - M",
-      "syncedAt": "2026-11-26T07:16:54.583Z"
+      "syncedAt": "2026-11-26T10:56:25.852Z"
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Blue::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Blue - S\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191s261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Blue - S\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191s261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Blue - S",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -8218,14 +8218,14 @@
         "category": "Tops",
         "subcategory": "",
         "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613094027-1044e773-6f52-4e4b-b6d0-16cbe7b1fea2",
       "name": "Linda's Fashion - Light Blue - S",
-      "syncedAt": "2026-11-26T07:17:02.714Z"
+      "syncedAt": "2026-11-26T10:56:37.359Z"
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Blue::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Blue - XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191xl261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Blue - XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191xl261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Blue - XL",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -8234,14 +8234,14 @@
         "category": "Tops",
         "subcategory": "",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613124784-cbfc4fe2-adcf-4501-91a9-3c0576beee20",
       "name": "Linda's Fashion - Light Blue - XL",
-      "syncedAt": "2026-11-26T07:17:10.214Z"
+      "syncedAt": "2026-11-26T10:56:47.300Z"
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Blue::2XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Blue - 2XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1912xl261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Blue - 2XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1912xl261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Blue - 2XL",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -8250,14 +8250,14 @@
         "category": "Tops",
         "subcategory": "",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613155605-5cca008f-1c14-4f69-ae62-a35c479d6ffe",
       "name": "Linda's Fashion - Light Blue - 2XL",
-      "syncedAt": "2026-11-26T07:17:18.338Z"
+      "syncedAt": "2026-11-26T10:56:57.594Z"
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Blue::3XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Blue - 3XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1913xl261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Blue - 3XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1913xl261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Blue - 3XL",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -8266,11 +8266,11 @@
         "category": "Tops",
         "subcategory": "",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e8030de-a7e4-4e9f-9f6d-fc2f13d0066d.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613185579-ac26c4b4-dd6c-4ee3-b772-0e74910e6aae",
       "name": "Linda's Fashion - Light Blue - 3XL",
-      "syncedAt": "2026-11-26T07:17:25.568Z"
+      "syncedAt": "2026-11-26T10:57:07.791Z"
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Pink::L": {
       "hash": "{\"name\":\"Linda's Fashion - Light Pink - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg\"}",
@@ -9233,10 +9233,10 @@
       "syncedAt": "2026-11-26T10:43:43.126Z"
     },
     "prod-b06c7a1c-5a4f-483b-a53f-e109e8d5960f": {
-      "hash": "{\"name\":\"Goose Teddy\",\"description\":\"Soft and fluffy Goose Teddy.\\nShell: 100% Polyester \\nFiller: 100% PPF\",\"price\":120,\"barcode\":\"TW51\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ed62a1b5-f762-430c-a75a-bf838bad630e.jpg\"}",
+      "hash": "{\"name\":\"Troocolor\",\"description\":\"Soft and fluffy Goose Teddy.\\nShell: 100% Polyester \\nFiller: 100% PPF\\nAge 3+\",\"price\":120,\"barcode\":\"TW51\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ed62a1b5-f762-430c-a75a-bf838bad630e.jpg\"}",
       "fields": {
-        "name": "Goose Teddy",
-        "description": "Soft and fluffy Goose Teddy.\nShell: 100% Polyester \nFiller: 100% PPF",
+        "name": "Troocolor",
+        "description": "Soft and fluffy Goose Teddy.\nShell: 100% Polyester \nFiller: 100% PPF\nAge 3+",
         "price": 120,
         "barcode": "TW51",
         "category": "Kids",
@@ -9245,8 +9245,104 @@
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ed62a1b5-f762-430c-a75a-bf838bad630e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795689800786-f29f24de-378d-4d77-8c16-2215cb30a5a2",
-      "name": "Goose Teddy",
-      "syncedAt": "2026-11-26T10:43:55.885Z"
+      "name": "Troocolor",
+      "syncedAt": "2026-11-26T10:57:15.775Z"
+    },
+    "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Powder Blue::L": {
+      "hash": "{\"name\":\"Linda's Fashion - Powder Blue - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130powderblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Powder Blue - L",
+        "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
+        "price": 130,
+        "barcode": "f191l261126130powderblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690393461-868a99bf-8a83-4938-9788-51539bfa6e9d",
+      "name": "Linda's Fashion - Powder Blue - L",
+      "syncedAt": "2026-11-26T10:57:29.043Z"
+    },
+    "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Powder Blue::M": {
+      "hash": "{\"name\":\"Linda's Fashion - Powder Blue - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130powderblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Powder Blue - M",
+        "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
+        "price": 130,
+        "barcode": "f191m261126130powderblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690425214-c98e41af-333e-4d0f-9b2b-d0fed00871ef",
+      "name": "Linda's Fashion - Powder Blue - M",
+      "syncedAt": "2026-11-26T10:57:36.652Z"
+    },
+    "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Powder Blue::XL": {
+      "hash": "{\"name\":\"Linda's Fashion - Powder Blue - XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191xl261126130powderblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Powder Blue - XL",
+        "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
+        "price": 130,
+        "barcode": "f191xl261126130powderblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690457063-930213d3-06f2-47a9-91d5-7cabe35f9710",
+      "name": "Linda's Fashion - Powder Blue - XL",
+      "syncedAt": "2026-11-26T10:57:45.331Z"
+    },
+    "prod-09910088-1970-4395-b3aa-9ce9c3ac299d": {
+      "hash": "{\"name\":\"Troocolor\",\"description\":\"Soft and fluffy Duck Teddy.\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"TW173\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1a7a79ce-521b-43d7-8ce0-aa755f13cb19.jpg\"}",
+      "fields": {
+        "name": "Troocolor",
+        "description": "Soft and fluffy Duck Teddy.\nShell: 100% Polyester\nFiller: 100% PPF\nAge 3+",
+        "price": 100,
+        "barcode": "TW173",
+        "category": "Kids",
+        "subcategory": "Teddies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1a7a79ce-521b-43d7-8ce0-aa755f13cb19.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690488455-655cb39a-d5ec-447e-9d7d-4a07985695b2",
+      "name": "Troocolor",
+      "syncedAt": "2026-11-26T10:57:53.382Z"
+    },
+    "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Powder Blue::2XL": {
+      "hash": "{\"name\":\"Linda's Fashion - Powder Blue - 2XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1912xl261126130powderblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Powder Blue - 2XL",
+        "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
+        "price": 130,
+        "barcode": "f1912xl261126130powderblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690521728-b6770c1e-9a00-4801-963c-bb3fef3f0bca",
+      "name": "Linda's Fashion - Powder Blue - 2XL",
+      "syncedAt": "2026-11-26T10:55:30.935Z"
+    },
+    "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Powder Blue::3XL": {
+      "hash": "{\"name\":\"Linda's Fashion - Powder Blue - 3XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1913xl261126130powderblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Powder Blue - 3XL",
+        "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
+        "price": 130,
+        "barcode": "f1913xl261126130powderblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690553702-7600ebd3-3117-4320-84aa-a1595686a6bb",
+      "name": "Linda's Fashion - Powder Blue - 3XL",
+      "syncedAt": "2026-11-26T10:56:02.944Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
