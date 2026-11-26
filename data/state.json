@@ -9009,20 +9009,20 @@
       "syncedAt": "2026-11-26T08:17:35.397Z"
     },
     "prod-ed2d1345-e5ab-4ccf-9ee1-1ef3eb4205cb": {
-      "hash": "{\"name\":\"Bubble gun\",\"description\":\"Fun filled time for the kids with this bubble gun\",\"price\":60,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1a093300-c3f1-4534-923e-306f90e95482.jpg\"}",
+      "hash": "{\"name\":\"Bubble gun\",\"description\":\"Fun filled time for the kids with this bubble gun. Collect all 7 to have the complete set. 7 unique stickers that you can stick on each bubble gun.\",\"price\":60,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1825c01c-e3d3-4c45-815a-7869c9b8a1c5.jpg\"}",
       "fields": {
         "name": "Bubble gun",
-        "description": "Fun filled time for the kids with this bubble gun",
+        "description": "Fun filled time for the kids with this bubble gun. Collect all 7 to have the complete set. 7 unique stickers that you can stick on each bubble gun.",
         "price": 60,
         "barcode": "",
         "category": "Kids",
         "subcategory": "Toys",
         "stock": 6,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1a093300-c3f1-4534-923e-306f90e95482.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1825c01c-e3d3-4c45-815a-7869c9b8a1c5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680869955-0fdd35f0-a5d9-45ce-bd6f-76877b5ac1df",
       "name": "Bubble gun",
-      "syncedAt": "2026-11-26T08:14:37.739Z"
+      "syncedAt": "2026-11-26T09:10:40.668Z"
     },
     "prod-b408dc79-632f-4cb7-a17b-2637427f3e1e::Pink 500ml::": {
       "hash": "{\"name\":\"Bubbles - Pink 500ml\",\"description\":\"Colourful Bubbles\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df527aa7-f479-480d-ad9c-8f4635cc5fc1.jpg\"}",
