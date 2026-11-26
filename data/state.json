@@ -9183,6 +9183,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685967325-5c02377b-5d71-48e1-b964-a849476ec32d",
       "name": "Worm Robot",
       "syncedAt": "2026-11-26T09:42:01.224Z"
+    },
+    "prod-abfa25de-1170-4ca3-8d02-6797cfac48e3": {
+      "hash": "{\"name\":\"Squishy Buns\",\"description\":\"Fun filled and rainbow coloured Squishy Buns.\",\"price\":30,\"barcode\":\"2196-1\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":10,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2ede082c-6472-4d78-bb72-be19249ddf17.jpg\"}",
+      "fields": {
+        "name": "Squishy Buns",
+        "description": "Fun filled and rainbow coloured Squishy Buns.",
+        "price": 30,
+        "barcode": "2196-1",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 10,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2ede082c-6472-4d78-bb72-be19249ddf17.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795686930770-207864d2-4f2b-461a-97e7-90cba9b28d29",
+      "name": "Squishy Buns",
+      "syncedAt": "2026-11-26T09:55:40.009Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
