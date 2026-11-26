@@ -9567,6 +9567,102 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795696279184-60f2bc92-d916-4242-9b37-7a64574c626d",
       "name": "Fabricolor - Green - One Size",
       "syncedAt": "2026-11-26T12:31:27.575Z"
+    },
+    "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Lion::One Size": {
+      "hash": "{\"name\":\"Amazcolor - Lion - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/848f799a-a658-4ef6-8c8c-1475610c3688.jpg\"}",
+      "fields": {
+        "name": "Amazcolor - Lion - One Size",
+        "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Art",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/848f799a-a658-4ef6-8c8c-1475610c3688.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697270607-2e51ff21-0870-48d5-94d5-b2088f8b0407",
+      "name": "Amazcolor - Lion - One Size",
+      "syncedAt": "2026-11-26T12:47:58.858Z"
+    },
+    "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Hyena::One Size": {
+      "hash": "{\"name\":\"Amazcolor - Hyena - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/499a7d6f-c9f0-425b-b931-f4b2b6ee61c7.jpg\"}",
+      "fields": {
+        "name": "Amazcolor - Hyena - One Size",
+        "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Art",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/499a7d6f-c9f0-425b-b931-f4b2b6ee61c7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697297229-eb30ca56-c2b0-4b5b-84a9-c672dc63c648",
+      "name": "Amazcolor - Hyena - One Size",
+      "syncedAt": "2026-11-26T12:48:25.398Z"
+    },
+    "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Rhino::One Size": {
+      "hash": "{\"name\":\"Amazcolor - Rhino - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78650d29-ca80-4e18-9684-d47abd7dadba.jpg\"}",
+      "fields": {
+        "name": "Amazcolor - Rhino - One Size",
+        "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Art",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78650d29-ca80-4e18-9684-d47abd7dadba.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697323610-62c849cf-db0d-4521-ba58-06ff25c3b706",
+      "name": "Amazcolor - Rhino - One Size",
+      "syncedAt": "2026-11-26T12:48:51.488Z"
+    },
+    "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Buffalo::One Size": {
+      "hash": "{\"name\":\"Amazcolor - Buffalo - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1c75da2-d127-47ea-b42a-9b7d91600b77.jpg\"}",
+      "fields": {
+        "name": "Amazcolor - Buffalo - One Size",
+        "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Art",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1c75da2-d127-47ea-b42a-9b7d91600b77.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697350690-ed65aea3-3447-4f61-9d3f-287d7068d35e",
+      "name": "Amazcolor - Buffalo - One Size",
+      "syncedAt": "2026-11-26T12:49:18.529Z"
+    },
+    "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Leopard::One Size": {
+      "hash": "{\"name\":\"Amazcolor - Leopard - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7893727a-1eb2-4c5d-9f91-01f91db1a069.jpg\"}",
+      "fields": {
+        "name": "Amazcolor - Leopard - One Size",
+        "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Art",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7893727a-1eb2-4c5d-9f91-01f91db1a069.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697377259-543832f2-c64e-4d4c-92f4-8e2c80a020f4",
+      "name": "Amazcolor - Leopard - One Size",
+      "syncedAt": "2026-11-26T12:49:45.835Z"
+    },
+    "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Elephant::One Size": {
+      "hash": "{\"name\":\"Amazcolor - Elephant - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1345286-b347-4ae9-bb3b-d34cb6f6fcd7.jpg\"}",
+      "fields": {
+        "name": "Amazcolor - Elephant - One Size",
+        "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Art",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1345286-b347-4ae9-bb3b-d34cb6f6fcd7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697405592-694e99ce-fddd-490e-815d-1fa487c8278f",
+      "name": "Amazcolor - Elephant - One Size",
+      "syncedAt": "2026-11-26T12:50:13.999Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
