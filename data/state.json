@@ -8911,6 +8911,102 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795678389411-5d80f594-aea0-4ab6-b4ff-c6a88a71ac17",
       "name": "Butter Squishy",
       "syncedAt": "2026-11-26T07:33:17.753Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Pink::": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Pink",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795679941294-4fb1ce58-53ed-4a70-a8cc-cc8e48539724",
+      "name": "Kid's Card Caddies - Pink",
+      "syncedAt": "2026-11-26T07:59:10.440Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Black::": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Black\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Black",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795679972683-d2148e33-4b3e-42e3-a2e4-b935b46d99b1",
+      "name": "Kid's Card Caddies - Black",
+      "syncedAt": "2026-11-26T07:59:42.024Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::White::": {
+      "hash": "{\"name\":\"Kid's Card Caddies - White\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - White",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680002239-e1c7f28a-3988-46d4-9de1-80648028e6cc",
+      "name": "Kid's Card Caddies - White",
+      "syncedAt": "2026-11-26T08:00:11.309Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Dark Pink::": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Dark Pink",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680032203-526b7491-ab25-4a0d-b36a-8c322e4f9c2f",
+      "name": "Kid's Card Caddies - Dark Pink",
+      "syncedAt": "2026-11-26T08:00:41.779Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Blue::": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Light Blue",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680064115-7a56a279-08b6-4486-872c-dffee8fcad7f",
+      "name": "Kid's Card Caddies - Light Blue",
+      "syncedAt": "2026-11-26T08:01:13.747Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Pink::": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Light Pink",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680095603-eed1e727-2c6b-447b-bfad-3477b6972977",
+      "name": "Kid's Card Caddies - Light Pink",
+      "syncedAt": "2026-11-26T08:01:44.974Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
