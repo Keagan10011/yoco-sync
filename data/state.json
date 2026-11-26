@@ -9391,6 +9391,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795693420584-93567f18-3bb8-4897-a352-3935372e8b31",
       "name": "Fun Foam Blocks",
       "syncedAt": "2026-11-26T11:43:49.001Z"
+    },
+    "prod-14243682-2f7d-47a5-8eea-f3be1f2ec17b": {
+      "hash": "{\"name\":\"Y&P Beauty\",\"description\":\"Kid's Hair Accessories for Christmas.\",\"price\":25,\"barcode\":\"WY-6908\",\"category\":\"Kids\",\"subcategory\":\"Hair Accessories\",\"stock\":12,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c343f106-7a90-4f20-9a2c-9bfd10617703.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty",
+        "description": "Kid's Hair Accessories for Christmas.",
+        "price": 25,
+        "barcode": "WY-6908",
+        "category": "Kids",
+        "subcategory": "Hair Accessories",
+        "stock": 12,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c343f106-7a90-4f20-9a2c-9bfd10617703.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795693910577-dcba6203-5aa4-401c-9ea1-a18f7d4e9fea",
+      "name": "Y&P Beauty",
+      "syncedAt": "2026-11-26T11:51:59.385Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
