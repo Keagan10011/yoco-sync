@@ -9409,7 +9409,7 @@
       "syncedAt": "2026-11-26T11:51:59.385Z"
     },
     "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 1::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8c40e2c-917c-4c42-b7dc-b702d45fde79.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8c40e2c-917c-4c42-b7dc-b702d45fde79.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 1 - One Size",
         "description": "Have a relaxing time by painting in by numbers.",
@@ -9417,12 +9417,12 @@
         "barcode": "",
         "category": "Other",
         "subcategory": "",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8c40e2c-917c-4c42-b7dc-b702d45fde79.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694532609-8d7c93dd-1ac8-4d54-a00a-df5aafe5363c",
       "name": "Sunrise - Pattern 1 - One Size",
-      "syncedAt": "2026-11-26T12:02:21.448Z"
+      "syncedAt": "2026-11-26T12:09:54.883Z"
     },
     "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 2::One Size": {
       "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cec81002-75fc-4bbb-a6db-e613ff6f1fa9.jpg\"}",
@@ -9439,6 +9439,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694561887-b63e42a3-b064-4d87-908a-07da862e65d2",
       "name": "Sunrise - Pattern 2 - One Size",
       "syncedAt": "2026-11-26T12:02:50.818Z"
+    },
+    "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 3::One Size": {
+      "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126bdc29-ab57-4857-99a6-74b56df48f22.jpg\"}",
+      "fields": {
+        "name": "Sunrise - Pattern 3 - One Size",
+        "description": "Have a relaxing time by painting in by numbers.",
+        "price": 30,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126bdc29-ab57-4857-99a6-74b56df48f22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694975799-f80547b8-67c2-4ee9-bbde-d6595f5bb244",
+      "name": "Sunrise - Pattern 3 - One Size",
+      "syncedAt": "2026-11-26T12:09:44.738Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
