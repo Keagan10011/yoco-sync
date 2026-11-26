@@ -9951,6 +9951,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795701260114-17459680-650b-48d1-884e-2e81f9e968ac",
       "name": "Cotton Road",
       "syncedAt": "2026-11-26T14:20:15.458Z"
+    },
+    "prod-a04719a2-543e-4b16-b7ee-5d2aa30b047c": {
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"A Beautiful Suede Cotton Road Ladies Wallet.\",\"price\":140,\"barcode\":\"P5045-H-13\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f7daed14-b603-4013-a4b0-76f14fcfcb3f.jpg\"}",
+      "fields": {
+        "name": "Cotton Road",
+        "description": "A Beautiful Suede Cotton Road Ladies Wallet.",
+        "price": 140,
+        "barcode": "P5045-H-13",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f7daed14-b603-4013-a4b0-76f14fcfcb3f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795703293779-c6cc9a10-41c9-4cf6-bf31-f199288a8d4c",
+      "name": "Cotton Road",
+      "syncedAt": "2026-11-26T14:28:23.279Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
