@@ -9199,6 +9199,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795686930770-207864d2-4f2b-461a-97e7-90cba9b28d29",
       "name": "Squishy Buns",
       "syncedAt": "2026-11-26T09:55:40.009Z"
+    },
+    "prod-32017f51-5bf8-4a42-a68d-4a5801a8044a::Pink::One Size": {
+      "hash": "{\"name\":\"Troocolor - Pink - One Size\",\"description\":\"Soft Fluffy Bunny Teddies.\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6d0d51a6-005b-4ab2-8460-85a8c490f181.jpg\"}",
+      "fields": {
+        "name": "Troocolor - Pink - One Size",
+        "description": "Soft Fluffy Bunny Teddies.\nShell: 100% Polyester\nFiller: 100% PPF\nAge 3+",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6d0d51a6-005b-4ab2-8460-85a8c490f181.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795688859366-ebb5c0a4-7826-4d7b-ac93-d0a66a373178",
+      "name": "Troocolor - Pink - One Size",
+      "syncedAt": "2026-11-26T10:27:48.196Z"
+    },
+    "prod-32017f51-5bf8-4a42-a68d-4a5801a8044a::Orange::One Size": {
+      "hash": "{\"name\":\"Troocolor - Orange - One Size\",\"description\":\"Soft Fluffy Bunny Teddies.\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d174155f-b187-48b0-bf7c-47dd5f39ec2b.jpg\"}",
+      "fields": {
+        "name": "Troocolor - Orange - One Size",
+        "description": "Soft Fluffy Bunny Teddies.\nShell: 100% Polyester\nFiller: 100% PPF\nAge 3+",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d174155f-b187-48b0-bf7c-47dd5f39ec2b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795688888508-4d2f3eaa-ab79-4011-89f3-80b86eb2ed5d",
+      "name": "Troocolor - Orange - One Size",
+      "syncedAt": "2026-11-26T10:28:17.307Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
