@@ -9343,6 +9343,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690553702-7600ebd3-3117-4320-84aa-a1595686a6bb",
       "name": "Linda's Fashion - Powder Blue - 3XL",
       "syncedAt": "2026-11-26T10:56:02.944Z"
+    },
+    "prod-97858705-03be-4a2d-beee-88b35582e738": {
+      "hash": "{\"name\":\"Troocolor\",\"description\":\"Soft and fluffy Bee Teddy\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c1656453-d199-4624-9257-2b4f2ec55f67.jpg\"}",
+      "fields": {
+        "name": "Troocolor",
+        "description": "Soft and fluffy Bee Teddy\nShell: 100% Polyester\nFiller: 100% PPF\nAge 3+",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Teddies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c1656453-d199-4624-9257-2b4f2ec55f67.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795690488455-655cb39a-d5ec-447e-9d7d-4a07985695b2",
+      "name": "Troocolor",
+      "syncedAt": "2026-11-26T11:19:18.838Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
