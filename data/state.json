@@ -12287,6 +12287,102 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795788445256-99408d57-331c-4c82-b531-40a02ea2f4bd",
       "name": "Shining Girl - Light Brown - One Size",
       "syncedAt": "2026-11-27T14:07:34.773Z"
+    },
+    "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Blue::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Blue - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa3edadd-208e-4736-927a-85eef0f00b2b.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Blue - One Size",
+        "description": "5.5cm long shell earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa3edadd-208e-4736-927a-85eef0f00b2b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789053364-7995853d-9567-4888-a7b3-16f995ee3f33",
+      "name": "Shining Girl - Blue - One Size",
+      "syncedAt": "2026-11-27T14:17:42.853Z"
+    },
+    "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Grey::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Grey - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6866e750-4f73-42d5-bbe4-67f814be2107.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Grey - One Size",
+        "description": "5.5cm long shell earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6866e750-4f73-42d5-bbe4-67f814be2107.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789087162-98c9bbd2-41fe-4d8e-9807-32ce09a526c2",
+      "name": "Shining Girl - Grey - One Size",
+      "syncedAt": "2026-11-27T14:18:16.899Z"
+    },
+    "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Pink::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d27053ae-5f7d-4da0-8116-64d874c8c3c6.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pink - One Size",
+        "description": "5.5cm long shell earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d27053ae-5f7d-4da0-8116-64d874c8c3c6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
+      "name": "Shining Girl - Pink - One Size",
+      "syncedAt": "2026-11-27T14:18:51.208Z"
+    },
+    "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::White::One Size": {
+      "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5cd732f9-9f78-427a-90b9-313409408f25.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - White - One Size",
+        "description": "5.5cm long shell earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5cd732f9-9f78-427a-90b9-313409408f25.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
+      "name": "Shining Girl - White - One Size",
+      "syncedAt": "2026-11-27T14:19:25.458Z"
+    },
+    "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Maroon::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa07057e-49d6-4145-8d41-21dd8255ee6d.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Maroon - One Size",
+        "description": "5.5cm long shell earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa07057e-49d6-4145-8d41-21dd8255ee6d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
+      "name": "Shining Girl - Maroon - One Size",
+      "syncedAt": "2026-11-27T14:20:00.110Z"
+    },
+    "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Orange::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73b0fc42-939b-4c95-8caf-08d9d459caed.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Orange - One Size",
+        "description": "5.5cm long shell earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73b0fc42-939b-4c95-8caf-08d9d459caed.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
+      "name": "Shining Girl - Orange - One Size",
+      "syncedAt": "2026-11-27T14:20:33.501Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
