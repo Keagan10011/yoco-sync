@@ -6101,12 +6101,12 @@
       "syncedAt": "2026-11-25T07:20:13.313Z"
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::3": {
-      "hash": "{\"name\":\"Square Life - Black/Gold - 3\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
+      "hash": "{\"name\":\"Square Life - Black/Gold - 3\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"hb063271126220blackgold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
       "fields": {
         "name": "Square Life - Black/Gold - 3",
         "description": "Beautiful Comfortable Stylish Ladies Sneakers",
         "price": 220,
-        "barcode": "",
+        "barcode": "hb063271126220blackgold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -6114,7 +6114,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591234280-772c2680-e2ae-4ee1-9b4a-66b247d18893",
       "name": "Square Life - Black/Gold - 3",
-      "syncedAt": "2026-11-25T10:32:11.706Z"
+      "syncedAt": "2026-11-27T08:45:53.569Z"
     },
     "prod-9fe8df60-7c0c-4034-9376-57443b4ac4af::Black::3": {
       "hash": "{\"name\":\"Blakes - Black - 3\",\"description\":\"High Sole Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg\"}",
@@ -6149,12 +6149,12 @@
       "syncedAt": "2026-11-25T07:21:40.085Z"
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::7": {
-      "hash": "{\"name\":\"Square Life - Black/Gold - 7\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
+      "hash": "{\"name\":\"Square Life - Black/Gold - 7\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"hb067271126220blackgold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
       "fields": {
         "name": "Square Life - Black/Gold - 7",
         "description": "Beautiful Comfortable Stylish Ladies Sneakers",
         "price": 220,
-        "barcode": "",
+        "barcode": "hb067271126220blackgold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -6162,15 +6162,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591319988-5c4d903b-39d5-49fb-bca8-930e52b8c74a",
       "name": "Square Life - Black/Gold - 7",
-      "syncedAt": "2026-11-25T10:32:26.557Z"
+      "syncedAt": "2026-11-27T08:46:00.638Z"
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::8": {
-      "hash": "{\"name\":\"Square Life - Black/Gold - 8\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
+      "hash": "{\"name\":\"Square Life - Black/Gold - 8\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"hb068271126220blackgold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
       "fields": {
         "name": "Square Life - Black/Gold - 8",
         "description": "Beautiful Comfortable Stylish Ladies Sneakers",
         "price": 220,
-        "barcode": "",
+        "barcode": "hb068271126220blackgold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -6178,15 +6178,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591347575-b65c0ee8-70cc-4d98-9774-74cf70362536",
       "name": "Square Life - Black/Gold - 8",
-      "syncedAt": "2026-11-25T10:32:37.152Z"
+      "syncedAt": "2026-11-27T08:46:08.502Z"
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::White/Silver::4": {
-      "hash": "{\"name\":\"Square Life - White/Silver - 4\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/45b0ce33-880e-49ed-ba7a-6b87f727e968.jpg\"}",
+      "hash": "{\"name\":\"Square Life - White/Silver - 4\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"hb064271126220whitesilver\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/45b0ce33-880e-49ed-ba7a-6b87f727e968.jpg\"}",
       "fields": {
         "name": "Square Life - White/Silver - 4",
         "description": "Beautiful Comfortable Stylish Ladies Sneakers",
         "price": 220,
-        "barcode": "",
+        "barcode": "hb064271126220whitesilver",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -6194,7 +6194,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591376571-d73db2dc-4343-4558-b50c-7d3c276d5709",
       "name": "Square Life - White/Silver - 4",
-      "syncedAt": "2026-11-25T10:32:49.986Z"
+      "syncedAt": "2026-11-27T08:46:16.510Z"
     },
     "prod-8df97a59-98c7-44eb-8937-65f6bcd80efd::White/Black::4": {
       "hash": "{\"name\":\"Honeymoon - White/Black - 4\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4acecb04-fbe0-465d-abeb-c30d92b113fe.jpg\"}",
@@ -6417,12 +6417,12 @@
       "baseline": true
     },
     "prod-02fea804-812d-4b7a-915c-735b16948c21::Leopard::4": {
-      "hash": "{\"name\":\"Totto - Leopard - 4\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg\"}",
+      "hash": "{\"name\":\"Totto - Leopard - 4\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"w2210344271126170leopard\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg\"}",
       "fields": {
         "name": "Totto - Leopard - 4",
         "description": "Leopard Print Ladies Sneakers",
         "price": 170,
-        "barcode": "",
+        "barcode": "w2210344271126170leopard",
         "category": "Sale",
         "subcategory": "",
         "stock": 2,
@@ -6430,15 +6430,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599115369-2552aa86-ec1e-493f-aae6-4dd3d200f90b",
       "name": "Totto - Leopard - 4",
-      "syncedAt": "2026-11-25T09:32:04.200Z"
+      "syncedAt": "2026-11-27T08:33:42.550Z"
     },
     "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::7": {
-      "hash": "{\"name\":\"Totto - Grey - 7\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "hash": "{\"name\":\"Totto - Grey - 7\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c7271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
       "fields": {
         "name": "Totto - Grey - 7",
         "description": "Comfortable Tekkies for Men",
         "price": 300,
-        "barcode": "",
+        "barcode": "m25231c7271126300grey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6446,15 +6446,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599176747-f5feb53b-2be6-47b3-8d40-7ca60702d037",
       "name": "Totto - Grey - 7",
-      "syncedAt": "2026-11-25T09:33:05.742Z"
+      "syncedAt": "2026-11-27T08:31:32.472Z"
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::7": {
-      "hash": "{\"name\":\"Fliegen - Dark Grey - 7\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 7\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"60017271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
       "fields": {
         "name": "Fliegen - Dark Grey - 7",
         "description": "Comfortable Men's Tekkies",
         "price": 300,
-        "barcode": "",
+        "barcode": "60017271126300darkgrey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6462,7 +6462,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599243945-0690e40e-4ef8-42b6-9eb9-3bfea43831c7",
       "name": "Fliegen - Dark Grey - 7",
-      "syncedAt": "2026-11-25T09:35:08.145Z"
+      "syncedAt": "2026-11-27T08:28:43.933Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::9": {
       "hash": "{\"name\":\"Fliegen - Navy Blue - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
@@ -6497,12 +6497,12 @@
       "syncedAt": "2026-11-25T09:38:55.941Z"
     },
     "prod-7cdbcf45-7aee-4c63-8cab-abfc3d9c9592::Camel::3": {
-      "hash": "{\"name\":\"Safari - Camel - 3\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
+      "hash": "{\"name\":\"Safari - Camel - 3\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"60163271126350camel\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
       "fields": {
         "name": "Safari - Camel - 3",
         "description": "Last 3 pairs 9f this comfortable Ladies Vellies",
         "price": 350,
-        "barcode": "",
+        "barcode": "60163271126350camel",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -6510,15 +6510,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599560439-9f4a4dc6-3e5f-4dad-91b5-cb412150c133",
       "name": "Safari - Camel - 3",
-      "syncedAt": "2026-11-25T09:39:29.038Z"
+      "syncedAt": "2026-11-27T08:20:36.573Z"
     },
     "prod-e7c1922c-87b4-4bf6-918f-4d0818ea10ae::Pink::4": {
-      "hash": "{\"name\":\"JieHang - Pink - 4\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Pink - 4\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"29894271126120pink\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
       "fields": {
         "name": "JieHang - Pink - 4",
         "description": "Last 2 bright and confy sandals",
         "price": 120,
-        "barcode": "",
+        "barcode": "29894271126120pink",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -6526,7 +6526,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599777362-c394a403-3052-495e-8d73-5f34b6167c08",
       "name": "JieHang - Pink - 4",
-      "syncedAt": "2026-11-25T09:43:06.877Z"
+      "syncedAt": "2026-11-27T08:19:18.766Z"
     },
     "prod-33550ea4-00ce-4871-aa0d-87398287a75f::Nude::4": {
       "hash": "{\"name\":\"Filo - Nude - 4\",\"description\":\"Last 2 Comfortable Ladies Sandals\",\"price\":160,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/667eafab-f6a9-4b86-b68c-2eede44cd218.jpg\"}",
@@ -6545,12 +6545,12 @@
       "syncedAt": "2026-11-25T09:44:33.243Z"
     },
     "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Leopard::5": {
-      "hash": "{\"name\":\"JieHang - Leopard - 5\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31fcfad3-c42e-446e-9e5c-7e0d6a39b843.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Leopard - 5\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41527112640leopard\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31fcfad3-c42e-446e-9e5c-7e0d6a39b843.jpg\"}",
       "fields": {
         "name": "JieHang - Leopard - 5",
         "description": "Leopard print comfy sandals",
         "price": 40,
-        "barcode": "",
+        "barcode": "41527112640leopard",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -6558,15 +6558,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599893427-6cf4620d-ad4b-4766-ae9e-c302ee6801bf",
       "name": "JieHang - Leopard - 5",
-      "syncedAt": "2026-11-25T09:45:02.035Z"
+      "syncedAt": "2026-11-27T08:43:12.142Z"
     },
     "prod-02fea804-812d-4b7a-915c-735b16948c21::Leopard Black::3": {
-      "hash": "{\"name\":\"Totto - Leopard Black - 3\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg\"}",
+      "hash": "{\"name\":\"Totto - Leopard Black - 3\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"w2210343271126170leopardblack\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg\"}",
       "fields": {
         "name": "Totto - Leopard Black - 3",
         "description": "Leopard Print Ladies Sneakers",
         "price": 170,
-        "barcode": "",
+        "barcode": "w2210343271126170leopardblack",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -6574,15 +6574,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600266642-e7b36e43-46ed-448e-a1ad-297140e5369d",
       "name": "Totto - Leopard Black - 3",
-      "syncedAt": "2026-11-25T09:51:15.470Z"
+      "syncedAt": "2026-11-27T08:33:52.121Z"
     },
     "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::8": {
-      "hash": "{\"name\":\"Totto - Grey - 8\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "hash": "{\"name\":\"Totto - Grey - 8\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c8271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
       "fields": {
         "name": "Totto - Grey - 8",
         "description": "Comfortable Tekkies for Men",
         "price": 300,
-        "barcode": "",
+        "barcode": "m25231c8271126300grey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6590,15 +6590,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600323196-30d33f66-6f6d-4395-94c3-463e55faf0b6",
       "name": "Totto - Grey - 8",
-      "syncedAt": "2026-11-25T09:52:11.643Z"
+      "syncedAt": "2026-11-27T08:31:42.002Z"
     },
     "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::9": {
-      "hash": "{\"name\":\"Totto - Grey - 9\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "hash": "{\"name\":\"Totto - Grey - 9\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c9271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
       "fields": {
         "name": "Totto - Grey - 9",
         "description": "Comfortable Tekkies for Men",
         "price": 300,
-        "barcode": "",
+        "barcode": "m25231c9271126300grey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6606,15 +6606,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600350578-36023c2a-400d-4746-a121-f1a3df4fb61d",
       "name": "Totto - Grey - 9",
-      "syncedAt": "2026-11-25T09:52:39.050Z"
+      "syncedAt": "2026-11-27T08:31:49.769Z"
     },
     "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::10": {
-      "hash": "{\"name\":\"Totto - Grey - 10\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "hash": "{\"name\":\"Totto - Grey - 10\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c10271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
       "fields": {
         "name": "Totto - Grey - 10",
         "description": "Comfortable Tekkies for Men",
         "price": 300,
-        "barcode": "",
+        "barcode": "m25231c10271126300grey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6622,15 +6622,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600378787-9073809d-446e-4f21-8af9-a203efc96ff7",
       "name": "Totto - Grey - 10",
-      "syncedAt": "2026-11-25T09:53:07.757Z"
+      "syncedAt": "2026-11-27T08:31:58.107Z"
     },
     "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::11": {
-      "hash": "{\"name\":\"Totto - Grey - 11\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
+      "hash": "{\"name\":\"Totto - Grey - 11\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c11271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
       "fields": {
         "name": "Totto - Grey - 11",
         "description": "Comfortable Tekkies for Men",
         "price": 300,
-        "barcode": "",
+        "barcode": "m25231c11271126300grey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6638,15 +6638,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600407279-9af53b56-9c9e-44a3-87d3-4eae706215bf",
       "name": "Totto - Grey - 11",
-      "syncedAt": "2026-11-25T09:53:35.916Z"
+      "syncedAt": "2026-11-27T08:32:05.992Z"
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::8": {
-      "hash": "{\"name\":\"Fliegen - Dark Grey - 8\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 8\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"60018271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
       "fields": {
         "name": "Fliegen - Dark Grey - 8",
         "description": "Comfortable Men's Tekkies",
         "price": 300,
-        "barcode": "",
+        "barcode": "60018271126300darkgrey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6654,15 +6654,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600435429-415ae7fc-688b-4fa5-af60-7a9836d38901",
       "name": "Fliegen - Dark Grey - 8",
-      "syncedAt": "2026-11-25T09:54:03.832Z"
+      "syncedAt": "2026-11-27T08:28:51.763Z"
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::9": {
-      "hash": "{\"name\":\"Fliegen - Dark Grey - 9\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 9\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"60019271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
       "fields": {
         "name": "Fliegen - Dark Grey - 9",
         "description": "Comfortable Men's Tekkies",
         "price": 300,
-        "barcode": "",
+        "barcode": "60019271126300darkgrey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6670,15 +6670,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600462806-cb87f359-d73c-4d9a-9378-01df51ffc3a8",
       "name": "Fliegen - Dark Grey - 9",
-      "syncedAt": "2026-11-25T09:54:31.202Z"
+      "syncedAt": "2026-11-27T08:28:59.827Z"
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::10": {
-      "hash": "{\"name\":\"Fliegen - Dark Grey - 10\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 10\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"600110271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
       "fields": {
         "name": "Fliegen - Dark Grey - 10",
         "description": "Comfortable Men's Tekkies",
         "price": 300,
-        "barcode": "",
+        "barcode": "600110271126300darkgrey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6686,15 +6686,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600490580-308d3744-84dc-4c49-8005-c2a997413e7b",
       "name": "Fliegen - Dark Grey - 10",
-      "syncedAt": "2026-11-25T09:54:59.991Z"
+      "syncedAt": "2026-11-27T08:29:07.786Z"
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::11": {
-      "hash": "{\"name\":\"Fliegen - Dark Grey - 11\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 11\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"600111271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
       "fields": {
         "name": "Fliegen - Dark Grey - 11",
         "description": "Comfortable Men's Tekkies",
         "price": 300,
-        "barcode": "",
+        "barcode": "600111271126300darkgrey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6702,15 +6702,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600519428-98199fa7-7060-4c3a-9f9b-84c215d1a6e8",
       "name": "Fliegen - Dark Grey - 11",
-      "syncedAt": "2026-11-25T09:55:28.576Z"
+      "syncedAt": "2026-11-27T08:29:15.556Z"
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::12": {
-      "hash": "{\"name\":\"Fliegen - Dark Grey - 12\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 12\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"600112271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
       "fields": {
         "name": "Fliegen - Dark Grey - 12",
         "description": "Comfortable Men's Tekkies",
         "price": 300,
-        "barcode": "",
+        "barcode": "600112271126300darkgrey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
         "stock": 1,
@@ -6718,15 +6718,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600547952-f31588d6-0de3-4eb0-b2d5-f0dab38f5cfc",
       "name": "Fliegen - Dark Grey - 12",
-      "syncedAt": "2026-11-25T09:55:56.542Z"
+      "syncedAt": "2026-11-27T08:29:23.709Z"
     },
     "prod-7cdbcf45-7aee-4c63-8cab-abfc3d9c9592::Camel::7": {
-      "hash": "{\"name\":\"Safari - Camel - 7\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
+      "hash": "{\"name\":\"Safari - Camel - 7\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"60167271126350camel\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
       "fields": {
         "name": "Safari - Camel - 7",
         "description": "Last 3 pairs 9f this comfortable Ladies Vellies",
         "price": 350,
-        "barcode": "",
+        "barcode": "60167271126350camel",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -6734,15 +6734,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600981106-57db426a-a183-47e0-a238-1258761469a0",
       "name": "Safari - Camel - 7",
-      "syncedAt": "2026-11-25T10:03:10.183Z"
+      "syncedAt": "2026-11-27T08:20:46.275Z"
     },
     "prod-7cdbcf45-7aee-4c63-8cab-abfc3d9c9592::Camel::8": {
-      "hash": "{\"name\":\"Safari - Camel - 8\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
+      "hash": "{\"name\":\"Safari - Camel - 8\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"60168271126350camel\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
       "fields": {
         "name": "Safari - Camel - 8",
         "description": "Last 3 pairs 9f this comfortable Ladies Vellies",
         "price": 350,
-        "barcode": "",
+        "barcode": "60168271126350camel",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -6750,15 +6750,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601021314-2f35e7cc-c63d-4f43-87f3-9119f1bff7b7",
       "name": "Safari - Camel - 8",
-      "syncedAt": "2026-11-25T10:04:00.540Z"
+      "syncedAt": "2026-11-27T08:20:54.522Z"
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Teal::6": {
-      "hash": "{\"name\":\"QING - Teal - 6\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
+      "hash": "{\"name\":\"QING - Teal - 6\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125526271126100teal\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
       "fields": {
         "name": "QING - Teal - 6",
         "description": "Very comfortable Ladies Sandle",
         "price": 100,
-        "barcode": "",
+        "barcode": "ff125526271126100teal",
         "category": "Sandals",
         "subcategory": "",
         "stock": 2,
@@ -6766,15 +6766,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601162117-d35b3e83-ce1c-413a-bd46-1a0831e23873",
       "name": "QING - Teal - 6",
-      "syncedAt": "2026-11-25T10:06:10.703Z"
+      "syncedAt": "2026-11-27T08:36:18.548Z"
     },
     "prod-e7c1922c-87b4-4bf6-918f-4d0818ea10ae::Pink::5": {
-      "hash": "{\"name\":\"JieHang - Pink - 5\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Pink - 5\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"29895271126120pink\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
       "fields": {
         "name": "JieHang - Pink - 5",
         "description": "Last 2 bright and confy sandals",
         "price": 120,
-        "barcode": "",
+        "barcode": "29895271126120pink",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -6782,15 +6782,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601841604-4cebf9f9-502b-41f8-b850-0e01bd869c73",
       "name": "JieHang - Pink - 5",
-      "syncedAt": "2026-11-25T10:17:30.206Z"
+      "syncedAt": "2026-11-27T08:19:27.209Z"
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Teal::9": {
-      "hash": "{\"name\":\"QING - Teal - 9\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
+      "hash": "{\"name\":\"QING - Teal - 9\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125529271126100teal\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
       "fields": {
         "name": "QING - Teal - 9",
         "description": "Very comfortable Ladies Sandle",
         "price": 100,
-        "barcode": "",
+        "barcode": "ff125529271126100teal",
         "category": "Sandals",
         "subcategory": "",
         "stock": 2,
@@ -6798,15 +6798,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602206838-0ec2de08-18a0-4919-9ef4-1c4064cddf19",
       "name": "QING - Teal - 9",
-      "syncedAt": "2026-11-25T10:23:36.210Z"
+      "syncedAt": "2026-11-27T08:36:26.419Z"
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::4": {
-      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
+      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125524271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
       "fields": {
         "name": "QING - Black - 4",
         "description": "Very comfortable Ladies Sandle",
         "price": 100,
-        "barcode": "",
+        "barcode": "ff125524271126100black",
         "category": "Sandals",
         "subcategory": "",
         "stock": 1,
@@ -6814,15 +6814,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
       "name": "QING - Black - 4",
-      "syncedAt": "2026-11-25T10:24:05.634Z"
+      "syncedAt": "2026-11-27T08:36:09.482Z"
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::5": {
-      "hash": "{\"name\":\"QING - Black - 5\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
+      "hash": "{\"name\":\"QING - Black - 5\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125525271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
       "fields": {
         "name": "QING - Black - 5",
         "description": "Very comfortable Ladies Sandle",
         "price": 100,
-        "barcode": "",
+        "barcode": "ff125525271126100black",
         "category": "Sandals",
         "subcategory": "",
         "stock": 2,
@@ -6830,15 +6830,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602265187-8cca0131-132c-4324-b340-c7e19a51bd90",
       "name": "QING - Black - 5",
-      "syncedAt": "2026-11-25T10:24:34.441Z"
+      "syncedAt": "2026-11-27T08:36:34.793Z"
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Dusty Pink::5": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 5\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3291c886-be88-4d74-90e0-b8a8670ac93d.jpg\"}",
+      "hash": "{\"name\":\"QING - Dusty Pink - 5\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125525271126100dustypink\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3291c886-be88-4d74-90e0-b8a8670ac93d.jpg\"}",
       "fields": {
         "name": "QING - Dusty Pink - 5",
         "description": "Very comfortable Ladies Sandle",
         "price": 100,
-        "barcode": "",
+        "barcode": "ff125525271126100dustypink",
         "category": "Sandals",
         "subcategory": "",
         "stock": 1,
@@ -6846,7 +6846,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602295415-31a65b28-b33b-4446-8fc9-bfc35986b523",
       "name": "QING - Dusty Pink - 5",
-      "syncedAt": "2026-11-25T10:25:04.250Z"
+      "syncedAt": "2026-11-27T08:36:42.229Z"
     },
     "prod-33550ea4-00ce-4871-aa0d-87398287a75f::White::4": {
       "hash": "{\"name\":\"Filo - White - 4\",\"description\":\"Last 2 Comfortable Ladies Sandals\",\"price\":160,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c2ea6d7-4c1d-4fb0-9605-2412b757684e.jpg\"}",
@@ -6865,12 +6865,12 @@
       "syncedAt": "2026-11-25T10:25:32.654Z"
     },
     "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Navy Blue::6": {
-      "hash": "{\"name\":\"JieHang - Navy Blue - 6\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Navy Blue - 6\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41627112640navyblue\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
       "fields": {
         "name": "JieHang - Navy Blue - 6",
         "description": "Leopard print comfy sandals",
         "price": 40,
-        "barcode": "",
+        "barcode": "41627112640navyblue",
         "category": "Sale",
         "subcategory": "",
         "stock": 3,
@@ -6878,15 +6878,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602353572-7bab4629-c326-4255-9993-0bc5dd071a04",
       "name": "JieHang - Navy Blue - 6",
-      "syncedAt": "2026-11-25T10:26:02.347Z"
+      "syncedAt": "2026-11-27T08:43:20.160Z"
     },
     "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Navy Blue::7": {
-      "hash": "{\"name\":\"JieHang - Navy Blue - 7\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Navy Blue - 7\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41727112640navyblue\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
       "fields": {
         "name": "JieHang - Navy Blue - 7",
         "description": "Leopard print comfy sandals",
         "price": 40,
-        "barcode": "",
+        "barcode": "41727112640navyblue",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -6894,15 +6894,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602381806-4927a881-70c8-44f7-9453-01b246954d9a",
       "name": "JieHang - Navy Blue - 7",
-      "syncedAt": "2026-11-25T10:26:31.087Z"
+      "syncedAt": "2026-11-27T08:43:27.681Z"
     },
     "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Navy Blue::8": {
-      "hash": "{\"name\":\"JieHang - Navy Blue - 8\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Navy Blue - 8\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41827112640navyblue\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
       "fields": {
         "name": "JieHang - Navy Blue - 8",
         "description": "Leopard print comfy sandals",
         "price": 40,
-        "barcode": "",
+        "barcode": "41827112640navyblue",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -6910,15 +6910,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602410043-355f675e-3e01-4c5b-bb19-9e6a17e63d9d",
       "name": "JieHang - Navy Blue - 8",
-      "syncedAt": "2026-11-25T10:26:59.026Z"
+      "syncedAt": "2026-11-27T08:43:35.140Z"
     },
     "prod-c760273f-edb8-4180-95a5-66f406bb1c7e::Black::3": {
-      "hash": "{\"name\":\"Fashion - Black - 3\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
+      "hash": "{\"name\":\"Fashion - Black - 3\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"ld01327112635black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
       "fields": {
         "name": "Fashion - Black - 3",
         "description": "Cheap and Comfy Sandals",
         "price": 35,
-        "barcode": "",
+        "barcode": "ld01327112635black",
         "category": "Sandals",
         "subcategory": "",
         "stock": 4,
@@ -6926,15 +6926,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795605387103-e3dee9df-531a-4a6a-a0ab-a7953787d0a7",
       "name": "Fashion - Black - 3",
-      "syncedAt": "2026-11-25T11:16:35.415Z"
+      "syncedAt": "2026-11-27T08:14:36.507Z"
     },
     "prod-c760273f-edb8-4180-95a5-66f406bb1c7e::Black::4": {
-      "hash": "{\"name\":\"Fashion - Black - 4\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
+      "hash": "{\"name\":\"Fashion - Black - 4\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"ld01427112635black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
       "fields": {
         "name": "Fashion - Black - 4",
         "description": "Cheap and Comfy Sandals",
         "price": 35,
-        "barcode": "",
+        "barcode": "ld01427112635black",
         "category": "Sandals",
         "subcategory": "",
         "stock": 4,
@@ -6942,15 +6942,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795605414311-1ea31778-505b-4815-b5e9-d99530a26c47",
       "name": "Fashion - Black - 4",
-      "syncedAt": "2026-11-25T11:17:02.614Z"
+      "syncedAt": "2026-11-27T08:14:44.655Z"
     },
     "prod-c760273f-edb8-4180-95a5-66f406bb1c7e::Black::5": {
-      "hash": "{\"name\":\"Fashion - Black - 5\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
+      "hash": "{\"name\":\"Fashion - Black - 5\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"ld01527112635black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/36b05a37-37b5-4e95-aa7c-67de61efb458.jpg\"}",
       "fields": {
         "name": "Fashion - Black - 5",
         "description": "Cheap and Comfy Sandals",
         "price": 35,
-        "barcode": "",
+        "barcode": "ld01527112635black",
         "category": "Sandals",
         "subcategory": "",
         "stock": 3,
@@ -6958,7 +6958,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795605442018-5ccae2b5-b877-4205-9237-8b66423b0868",
       "name": "Fashion - Black - 5",
-      "syncedAt": "2026-11-25T11:17:30.893Z"
+      "syncedAt": "2026-11-27T08:14:52.004Z"
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Black::L": {
       "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120black\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aad9d363-513d-49de-9113-5445de5fd8cc.jpg\"}",
@@ -8785,12 +8785,12 @@
       "syncedAt": "2026-11-26T06:16:35.935Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::": {
-      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
       "fields": {
         "name": "Nail Kit - Blue",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
-        "barcode": "",
+        "barcode": "nailkidonesize27112650blue",
         "category": "Accessories",
         "subcategory": "Grooming",
         "stock": 1,
@@ -8798,15 +8798,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643014014-0196857a-1635-4f27-b087-11ef1177a4c5",
       "name": "Nail Kit - Blue",
-      "syncedAt": "2026-11-26T08:15:06.863Z"
+      "syncedAt": "2026-11-27T08:10:56.040Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::": {
-      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
       "fields": {
         "name": "Nail Kit - Mint",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
-        "barcode": "",
+        "barcode": "nailkidonesize27112650mint",
         "category": "Accessories",
         "subcategory": "Grooming",
         "stock": 1,
@@ -8814,15 +8814,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643047048-41510db6-330f-4c55-b682-7f3f40eb69a7",
       "name": "Nail Kit - Mint",
-      "syncedAt": "2026-11-26T08:15:14.334Z"
+      "syncedAt": "2026-11-27T08:11:03.845Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::": {
-      "hash": "{\"name\":\"Nail Kit - Peach\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Peach\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
       "fields": {
         "name": "Nail Kit - Peach",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
-        "barcode": "",
+        "barcode": "nailkidonesize27112650peach",
         "category": "Accessories",
         "subcategory": "Grooming",
         "stock": 1,
@@ -8830,15 +8830,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643079845-0b6f1d2e-239a-46cb-b8e7-4545f70822c4",
       "name": "Nail Kit - Peach",
-      "syncedAt": "2026-11-26T08:15:21.055Z"
+      "syncedAt": "2026-11-27T08:11:12.003Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::": {
-      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
       "fields": {
         "name": "Nail Kit - Purple",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
-        "barcode": "",
+        "barcode": "nailkidonesize27112650purple",
         "category": "Accessories",
         "subcategory": "Grooming",
         "stock": 1,
@@ -8846,7 +8846,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643112227-7dad6883-2047-447c-9f1a-a17fd59dcca0",
       "name": "Nail Kit - Purple",
-      "syncedAt": "2026-11-26T08:15:28.095Z"
+      "syncedAt": "2026-11-27T08:11:19.884Z"
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Mira::": {
       "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Mira\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aaaa1513-9d4a-4d44-bd6e-0da10812f47a.jpg\"}",
@@ -8913,12 +8913,12 @@
       "syncedAt": "2026-11-26T07:33:17.753Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620pink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Pink",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
-        "barcode": "",
+        "barcode": "gl6donesize27112620pink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
         "stock": 2,
@@ -8926,15 +8926,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795679941294-4fb1ce58-53ed-4a70-a8cc-cc8e48539724",
       "name": "Kid's Card Caddies - Pink",
-      "syncedAt": "2026-11-26T08:17:01.787Z"
+      "syncedAt": "2026-11-27T08:15:00.026Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Black::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Black\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Black\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620black\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Black",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
-        "barcode": "",
+        "barcode": "gl6donesize27112620black",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
         "stock": 2,
@@ -8942,15 +8942,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795679972683-d2148e33-4b3e-42e3-a2e4-b935b46d99b1",
       "name": "Kid's Card Caddies - Black",
-      "syncedAt": "2026-11-26T08:17:08.489Z"
+      "syncedAt": "2026-11-27T08:15:08.175Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::White::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - White\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - White\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620white\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - White",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
-        "barcode": "",
+        "barcode": "gl6donesize27112620white",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
         "stock": 2,
@@ -8958,15 +8958,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680002239-e1c7f28a-3988-46d4-9de1-80648028e6cc",
       "name": "Kid's Card Caddies - White",
-      "syncedAt": "2026-11-26T08:17:15.109Z"
+      "syncedAt": "2026-11-27T08:15:15.678Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Dark Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620darkpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Dark Pink",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
-        "barcode": "",
+        "barcode": "gl6donesize27112620darkpink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
         "stock": 2,
@@ -8974,15 +8974,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680032203-526b7491-ab25-4a0d-b36a-8c322e4f9c2f",
       "name": "Kid's Card Caddies - Dark Pink",
-      "syncedAt": "2026-11-26T08:17:21.881Z"
+      "syncedAt": "2026-11-27T08:15:23.757Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Blue::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightblue\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Light Blue",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
-        "barcode": "",
+        "barcode": "gl6donesize27112620lightblue",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
         "stock": 2,
@@ -8990,15 +8990,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680064115-7a56a279-08b6-4486-872c-dffee8fcad7f",
       "name": "Kid's Card Caddies - Light Blue",
-      "syncedAt": "2026-11-26T08:17:28.766Z"
+      "syncedAt": "2026-11-27T08:15:31.899Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Light Pink",
         "description": "Unicorn Kids Card Caddies.",
         "price": 20,
-        "barcode": "",
+        "barcode": "gl6donesize27112620lightpink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
         "stock": 2,
@@ -9006,7 +9006,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680095603-eed1e727-2c6b-447b-bfad-3477b6972977",
       "name": "Kid's Card Caddies - Light Pink",
-      "syncedAt": "2026-11-26T08:17:35.397Z"
+      "syncedAt": "2026-11-27T08:15:39.319Z"
     },
     "prod-ed2d1345-e5ab-4ccf-9ee1-1ef3eb4205cb": {
       "hash": "{\"name\":\"Bubble gun\",\"description\":\"Fun filled time for the kids with this bubble gun. Collect all 7 to have the complete set. 7 unique stickers that you can stick on each bubble gun.\",\"price\":60,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1825c01c-e3d3-4c45-815a-7869c9b8a1c5.jpg\"}",
@@ -9375,22 +9375,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795693085645-00d2cf63-5556-4e2f-9653-1a09152507e4",
       "name": "Fun Foam Blocks",
       "syncedAt": "2026-11-26T11:38:14.685Z"
-    },
-    "prod-bc078474-a173-4579-b203-6e1c1b22bab2": {
-      "hash": "{\"name\":\"Fun Foam Blocks\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052SW\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/54a0b5b7-388f-48ce-9523-c72d5df03bed.jpg\"}",
-      "fields": {
-        "name": "Fun Foam Blocks",
-        "description": "Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\nFoam floats for bath time fun!\nAge 3+\nWidth of the blocks 3.5cm",
-        "price": 250,
-        "barcode": "8052SW",
-        "category": "Kids",
-        "subcategory": "Toys",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/54a0b5b7-388f-48ce-9523-c72d5df03bed.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795693420584-93567f18-3bb8-4897-a352-3935372e8b31",
-      "name": "Fun Foam Blocks",
-      "syncedAt": "2026-11-27T07:56:09.863Z"
     },
     "prod-14243682-2f7d-47a5-8eea-f3be1f2ec17b": {
       "hash": "{\"name\":\"Y&P Beauty\",\"description\":\"Kid's Hair Accessories for Christmas.\",\"price\":25,\"barcode\":\"WY-6908\",\"category\":\"Kids\",\"subcategory\":\"Hair Accessories\",\"stock\":12,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c343f106-7a90-4f20-9a2c-9bfd10617703.jpg\"}",
@@ -10384,21 +10368,613 @@
       "name": "Honeymoon - Coffee Brown - 5",
       "syncedAt": "2026-11-27T07:51:08.783Z"
     },
-    "prod-f6f14d5b-04a5-4134-884f-3aa327435a34": {
-      "hash": "{\"name\":\"Direct\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"W40\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65a91559-4fad-448a-832a-513c11000aff.jpg\"}",
+    "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::One Size": {
+      "hash": "{\"name\":\"Nail Kit - Purple - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
       "fields": {
-        "name": "Direct",
+        "name": "Nail Kit - Purple - One Size",
+        "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
+        "price": 50,
+        "barcode": "nailkidonesize27112650purple",
+        "category": "Accessories",
+        "subcategory": "Grooming",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795766943310-96b23d4e-a946-49d1-a808-be61df1bc6e5",
+      "name": "Nail Kit - Purple - One Size",
+      "syncedAt": "2026-11-27T08:09:11.824Z"
+    },
+    "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::One Size": {
+      "hash": "{\"name\":\"Nail Kit - Mint - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
+      "fields": {
+        "name": "Nail Kit - Mint - One Size",
+        "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
+        "price": 50,
+        "barcode": "nailkidonesize27112650mint",
+        "category": "Accessories",
+        "subcategory": "Grooming",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795766976210-7e738cbd-c558-4e06-9e92-79c593107f9a",
+      "name": "Nail Kit - Mint - One Size",
+      "syncedAt": "2026-11-27T08:09:44.343Z"
+    },
+    "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::One Size": {
+      "hash": "{\"name\":\"Nail Kit - Blue - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "fields": {
+        "name": "Nail Kit - Blue - One Size",
+        "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
+        "price": 50,
+        "barcode": "nailkidonesize27112650blue",
+        "category": "Accessories",
+        "subcategory": "Grooming",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767007011-d60f282a-c9e7-4016-bcc1-d22e32abb71c",
+      "name": "Nail Kit - Blue - One Size",
+      "syncedAt": "2026-11-27T08:10:14.864Z"
+    },
+    "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::One Size": {
+      "hash": "{\"name\":\"Nail Kit - Peach - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
+      "fields": {
+        "name": "Nail Kit - Peach - One Size",
+        "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
+        "price": 50,
+        "barcode": "nailkidonesize27112650peach",
+        "category": "Accessories",
+        "subcategory": "Grooming",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767039031-a5444709-45ec-4ab1-98e1-ea9aa394948f",
+      "name": "Nail Kit - Peach - One Size",
+      "syncedAt": "2026-11-27T08:10:47.563Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Black::One Size": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Black - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620black\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Black - One Size",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "gl6donesize27112620black",
+        "category": "Kids",
+        "subcategory": "Wallets & Card Organizers",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767113861-7f58c729-b1ed-48fa-85c3-b08c797a0014",
+      "name": "Kid's Card Caddies - Black - One Size",
+      "syncedAt": "2026-11-27T08:12:02.160Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Blue::One Size": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightblue\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Light Blue - One Size",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "gl6donesize27112620lightblue",
+        "category": "Kids",
+        "subcategory": "Wallets & Card Organizers",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767143338-db562090-b4b1-47b5-abf8-754b1ebc46f1",
+      "name": "Kid's Card Caddies - Light Blue - One Size",
+      "syncedAt": "2026-11-27T08:12:32.286Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::White::One Size": {
+      "hash": "{\"name\":\"Kid's Card Caddies - White - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620white\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - White - One Size",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "gl6donesize27112620white",
+        "category": "Kids",
+        "subcategory": "Wallets & Card Organizers",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767172352-8a33ad8a-89f2-49a2-8119-fb634d795ccf",
+      "name": "Kid's Card Caddies - White - One Size",
+      "syncedAt": "2026-11-27T08:13:01.288Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Dark Pink::One Size": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620darkpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Dark Pink - One Size",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "gl6donesize27112620darkpink",
+        "category": "Kids",
+        "subcategory": "Wallets & Card Organizers",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767200871-fadb0d5d-14e2-4cce-ab1b-efda1bb03ea6",
+      "name": "Kid's Card Caddies - Dark Pink - One Size",
+      "syncedAt": "2026-11-27T08:13:29.763Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Pink::One Size": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620pink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Pink - One Size",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "gl6donesize27112620pink",
+        "category": "Kids",
+        "subcategory": "Wallets & Card Organizers",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767229091-c87edc96-9e2c-4f1f-a8a8-e6899fa00e7c",
+      "name": "Kid's Card Caddies - Pink - One Size",
+      "syncedAt": "2026-11-27T08:13:57.857Z"
+    },
+    "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Pink::One Size": {
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
+      "fields": {
+        "name": "Kid's Card Caddies - Light Pink - One Size",
+        "description": "Unicorn Kids Card Caddies.",
+        "price": 20,
+        "barcode": "gl6donesize27112620lightpink",
+        "category": "Kids",
+        "subcategory": "Wallets & Card Organizers",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767258493-d443937a-0ba7-4df7-9b21-951e7956d5dd",
+      "name": "Kid's Card Caddies - Light Pink - One Size",
+      "syncedAt": "2026-11-27T08:14:27.079Z"
+    },
+    "prod-f6f14d5b-04a5-4134-884f-3aa327435a34::Black::7": {
+      "hash": "{\"name\":\"Direct - Black - 7\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6238c9b8-0730-4c94-bf70-2b7720e3d08d.jpg\"}",
+      "fields": {
+        "name": "Direct - Black - 7",
         "description": "Comfortable crocodile pattern Slip-On Sneakers",
         "price": 140,
-        "barcode": "W40",
+        "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65a91559-4fad-448a-832a-513c11000aff.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6238c9b8-0730-4c94-bf70-2b7720e3d08d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795766460271-e0a18e09-ee0a-4aba-a145-ca57ddafca31",
-      "name": "Direct",
-      "syncedAt": "2026-11-27T08:01:09.816Z"
+      "name": "Direct - Black - 7",
+      "syncedAt": "2026-11-27T08:18:58.659Z"
+    },
+    "prod-f6f14d5b-04a5-4134-884f-3aa327435a34::Black::8": {
+      "hash": "{\"name\":\"Direct - Black - 8\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6238c9b8-0730-4c94-bf70-2b7720e3d08d.jpg\"}",
+      "fields": {
+        "name": "Direct - Black - 8",
+        "description": "Comfortable crocodile pattern Slip-On Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6238c9b8-0730-4c94-bf70-2b7720e3d08d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767490895-ab95438a-75f7-41a8-b035-f8beb8de1710",
+      "name": "Direct - Black - 8",
+      "syncedAt": "2026-11-27T08:18:20.461Z"
+    },
+    "prod-f6f14d5b-04a5-4134-884f-3aa327435a34::White::9": {
+      "hash": "{\"name\":\"Direct - White - 9\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5b98f8ec-c642-4263-b2e6-9a5856883d80.jpg\"}",
+      "fields": {
+        "name": "Direct - White - 9",
+        "description": "Comfortable crocodile pattern Slip-On Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5b98f8ec-c642-4263-b2e6-9a5856883d80.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767520327-6c946df3-4378-40a3-b571-0d1266702cbc",
+      "name": "Direct - White - 9",
+      "syncedAt": "2026-11-27T08:18:48.309Z"
+    },
+    "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::6": {
+      "hash": "{\"name\":\"Eleven - Beige/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
+      "fields": {
+        "name": "Eleven - Beige/White - 6",
+        "description": "Comfortable as stylish high sole Platform Loafers.",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Loafers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767879351-36783988-f3b1-4e1e-863a-46a68e49356d",
+      "name": "Eleven - Beige/White - 6",
+      "syncedAt": "2026-11-27T08:24:47.510Z"
+    },
+    "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::7": {
+      "hash": "{\"name\":\"Eleven - Beige/White - 7\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
+      "fields": {
+        "name": "Eleven - Beige/White - 7",
+        "description": "Comfortable as stylish high sole Platform Loafers.",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Loafers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767913116-3b6d5ee0-2ef1-4812-97f5-dc10a0bb74dd",
+      "name": "Eleven - Beige/White - 7",
+      "syncedAt": "2026-11-27T08:25:21.652Z"
+    },
+    "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::9": {
+      "hash": "{\"name\":\"Eleven - Beige/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
+      "fields": {
+        "name": "Eleven - Beige/White - 9",
+        "description": "Comfortable as stylish high sole Platform Loafers.",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Loafers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767940411-6403fc06-bf49-44b7-8bb1-0504177ece58",
+      "name": "Eleven - Beige/White - 9",
+      "syncedAt": "2026-11-27T08:25:48.195Z"
+    },
+    "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::5": {
+      "hash": "{\"name\":\"Eleven - Black/White - 5\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "fields": {
+        "name": "Eleven - Black/White - 5",
+        "description": "Comfortable as stylish high sole Platform Loafers.",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Loafers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767969014-c2ec59c8-36a9-499a-b30c-265c1522ddb6",
+      "name": "Eleven - Black/White - 5",
+      "syncedAt": "2026-11-27T08:26:16.777Z"
+    },
+    "prod-bc078474-a173-4579-b203-6e1c1b22bab2::1::": {
+      "hash": "{\"name\":\"Fun Foam Blocks - 1\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052swonesize2711262501\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46de2ab-5e55-4a23-aeb7-5eaee028a39d.jpg\"}",
+      "fields": {
+        "name": "Fun Foam Blocks - 1",
+        "description": "Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\nFoam floats for bath time fun!\nAge 3+\nWidth of the blocks 3.5cm",
+        "price": 250,
+        "barcode": "8052swonesize2711262501",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46de2ab-5e55-4a23-aeb7-5eaee028a39d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795693420584-93567f18-3bb8-4897-a352-3935372e8b31",
+      "name": "Fun Foam Blocks - 1",
+      "syncedAt": "2026-11-27T08:29:34.979Z"
+    },
+    "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::6": {
+      "hash": "{\"name\":\"Eleven - Black/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "fields": {
+        "name": "Eleven - Black/White - 6",
+        "description": "Comfortable as stylish high sole Platform Loafers.",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Loafers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767997277-0e36c119-863c-489f-9338-6d5702796c12",
+      "name": "Eleven - Black/White - 6",
+      "syncedAt": "2026-11-27T08:26:45.405Z"
+    },
+    "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::7": {
+      "hash": "{\"name\":\"Eleven - Black/White - 7\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "fields": {
+        "name": "Eleven - Black/White - 7",
+        "description": "Comfortable as stylish high sole Platform Loafers.",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Loafers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768024037-f71a60b6-a155-4349-89ad-b4cc454131d2",
+      "name": "Eleven - Black/White - 7",
+      "syncedAt": "2026-11-27T08:27:12.675Z"
+    },
+    "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::8": {
+      "hash": "{\"name\":\"Eleven - Black/White - 8\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "fields": {
+        "name": "Eleven - Black/White - 8",
+        "description": "Comfortable as stylish high sole Platform Loafers.",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Loafers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768052357-dabad778-73fb-4381-98b1-3a6821bad79d",
+      "name": "Eleven - Black/White - 8",
+      "syncedAt": "2026-11-27T08:27:40.656Z"
+    },
+    "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::9": {
+      "hash": "{\"name\":\"Eleven - Black/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "fields": {
+        "name": "Eleven - Black/White - 9",
+        "description": "Comfortable as stylish high sole Platform Loafers.",
+        "price": 220,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Loafers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768079837-a24f4c6c-1e82-4c4f-922e-d7651e4c8e44",
+      "name": "Eleven - Black/White - 9",
+      "syncedAt": "2026-11-27T08:28:07.992Z"
+    },
+    "prod-bc078474-a173-4579-b203-6e1c1b22bab2::1::One Size": {
+      "hash": "{\"name\":\"Fun Foam Blocks - 1 - One Size\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052swonesize2711262501\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46de2ab-5e55-4a23-aeb7-5eaee028a39d.jpg\"}",
+      "fields": {
+        "name": "Fun Foam Blocks - 1 - One Size",
+        "description": "Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\nFoam floats for bath time fun!\nAge 3+\nWidth of the blocks 3.5cm",
+        "price": 250,
+        "barcode": "8052swonesize2711262501",
+        "category": "Kids",
+        "subcategory": "Toys",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46de2ab-5e55-4a23-aeb7-5eaee028a39d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768106826-bf6d8155-bf3d-42bb-9977-d5baf19691db",
+      "name": "Fun Foam Blocks - 1 - One Size",
+      "syncedAt": "2026-11-27T08:28:35.917Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Brown::3": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Brown - 3\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Brown - 3",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768743321-82699d56-0db1-4f24-9834-5d9c54c1d952",
+      "name": "Slip-On Sneakers - Brown - 3",
+      "syncedAt": "2026-11-27T08:39:12.627Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Brown::4": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Brown - 4\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Brown - 4",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768774361-3493db56-3a62-4137-b5aa-eb8edc89f99f",
+      "name": "Slip-On Sneakers - Brown - 4",
+      "syncedAt": "2026-11-27T08:39:43.494Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Brown::5": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Brown - 5\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Brown - 5",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768802523-8f2decf5-0b88-4474-a69c-9fa795fff579",
+      "name": "Slip-On Sneakers - Brown - 5",
+      "syncedAt": "2026-11-27T08:40:11.296Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Brown::6": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Brown - 6\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Brown - 6",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768831094-20395838-0ab5-41a4-8f42-47a69ed1db90",
+      "name": "Slip-On Sneakers - Brown - 6",
+      "syncedAt": "2026-11-27T08:40:39.999Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Brown::7": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Brown - 7\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Brown - 7",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768859714-563dfb84-7441-4132-9962-eb40a803e6ee",
+      "name": "Slip-On Sneakers - Brown - 7",
+      "syncedAt": "2026-11-27T08:41:08.502Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Brown::8": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Brown - 8\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Brown - 8",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64fd5094-9301-4d61-b6c4-e52c16d99acd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768888132-1cfd969c-8c9d-4440-92e1-9cda43d33426",
+      "name": "Slip-On Sneakers - Brown - 8",
+      "syncedAt": "2026-11-27T08:41:36.355Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Army Green::3": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Army Green - 3\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Army Green - 3",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768919291-877c73e1-c3e8-4479-ac94-a35ba7a9ead2",
+      "name": "Slip-On Sneakers - Army Green - 3",
+      "syncedAt": "2026-11-27T08:42:08.326Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Army Green::4": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Army Green - 4\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Army Green - 4",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768947050-ebc511c5-9791-4f1b-a8f1-bf3271ad4ed0",
+      "name": "Slip-On Sneakers - Army Green - 4",
+      "syncedAt": "2026-11-27T08:42:35.616Z"
+    },
+    "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Army Green::5": {
+      "hash": "{\"name\":\"Slip-On Sneakers - Army Green - 5\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg\"}",
+      "fields": {
+        "name": "Slip-On Sneakers - Army Green - 5",
+        "description": "Comfortable Slip-On Ladies Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768975257-d73f390d-d967-4c62-b106-ead5cf09e87c",
+      "name": "Slip-On Sneakers - Army Green - 5",
+      "syncedAt": "2026-11-27T08:43:04.498Z"
+    },
+    "prod-69fcb8d3-89e8-4b60-a5de-f9028d570b7c::Black::6": {
+      "hash": "{\"name\":\"TTP - Black - 6\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg\"}",
+      "fields": {
+        "name": "TTP - Black - 6",
+        "description": "Comfortable Ladies Sandals",
+        "price": 210,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769308741-73fa817a-41cb-45a3-b53d-7fe0b36b716a",
+      "name": "TTP - Black - 6",
+      "syncedAt": "2026-11-27T08:48:36.905Z"
+    },
+    "prod-69fcb8d3-89e8-4b60-a5de-f9028d570b7c::Black::7": {
+      "hash": "{\"name\":\"TTP - Black - 7\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg\"}",
+      "fields": {
+        "name": "TTP - Black - 7",
+        "description": "Comfortable Ladies Sandals",
+        "price": 210,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769336466-07038f47-4352-4546-8e64-ad1a00977af2",
+      "name": "TTP - Black - 7",
+      "syncedAt": "2026-11-27T08:49:05.254Z"
+    },
+    "prod-69fcb8d3-89e8-4b60-a5de-f9028d570b7c::Black::8": {
+      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg\"}",
+      "fields": {
+        "name": "TTP - Black - 8",
+        "description": "Comfortable Ladies Sandals",
+        "price": 210,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769365156-6f19775c-50a0-4233-8ccc-b0883801e2f2",
+      "name": "TTP - Black - 8",
+      "syncedAt": "2026-11-27T08:49:33.878Z"
+    },
+    "prod-69fcb8d3-89e8-4b60-a5de-f9028d570b7c::White::4": {
+      "hash": "{\"name\":\"TTP - White - 4\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83f893bb-866b-49e4-a0e7-9bebce312254.jpg\"}",
+      "fields": {
+        "name": "TTP - White - 4",
+        "description": "Comfortable Ladies Sandals",
+        "price": 210,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83f893bb-866b-49e4-a0e7-9bebce312254.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769393060-313a8904-4c84-43cc-a703-592b052e4d8a",
+      "name": "TTP - White - 4",
+      "syncedAt": "2026-11-27T08:50:01.331Z"
+    },
+    "prod-69fcb8d3-89e8-4b60-a5de-f9028d570b7c::White::7": {
+      "hash": "{\"name\":\"TTP - White - 7\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83f893bb-866b-49e4-a0e7-9bebce312254.jpg\"}",
+      "fields": {
+        "name": "TTP - White - 7",
+        "description": "Comfortable Ladies Sandals",
+        "price": 210,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83f893bb-866b-49e4-a0e7-9bebce312254.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769419821-a607bca6-4661-4fe2-b6d7-83b41530cd50",
+      "name": "TTP - White - 7",
+      "syncedAt": "2026-11-27T08:50:28.999Z"
+    },
+    "prod-69fcb8d3-89e8-4b60-a5de-f9028d570b7c::White::8": {
+      "hash": "{\"name\":\"TTP - White - 8\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83f893bb-866b-49e4-a0e7-9bebce312254.jpg\"}",
+      "fields": {
+        "name": "TTP - White - 8",
+        "description": "Comfortable Ladies Sandals",
+        "price": 210,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83f893bb-866b-49e4-a0e7-9bebce312254.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769446908-68ccdfb2-d7c1-430f-818f-decaa40b725a",
+      "name": "TTP - White - 8",
+      "syncedAt": "2026-11-27T08:50:55.179Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
