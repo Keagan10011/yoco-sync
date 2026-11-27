@@ -9409,12 +9409,12 @@
       "syncedAt": "2026-11-26T11:51:59.385Z"
     },
     "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 1::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8c40e2c-917c-4c42-b7dc-b702d45fde79.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"mbyh01onesize27112630pattern1\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8c40e2c-917c-4c42-b7dc-b702d45fde79.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 1 - One Size",
         "description": "Have a relaxing time by painting in by numbers.",
         "price": 30,
-        "barcode": "",
+        "barcode": "mbyh01onesize27112630pattern1",
         "category": "Other",
         "subcategory": "",
         "stock": 4,
@@ -9422,15 +9422,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694532609-8d7c93dd-1ac8-4d54-a00a-df5aafe5363c",
       "name": "Sunrise - Pattern 1 - One Size",
-      "syncedAt": "2026-11-26T12:09:54.883Z"
+      "syncedAt": "2026-11-27T07:30:30.703Z"
     },
     "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 2::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cec81002-75fc-4bbb-a6db-e613ff6f1fa9.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"mbyh01onesize27112630pattern2\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cec81002-75fc-4bbb-a6db-e613ff6f1fa9.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 2 - One Size",
         "description": "Have a relaxing time by painting in by numbers.",
         "price": 30,
-        "barcode": "",
+        "barcode": "mbyh01onesize27112630pattern2",
         "category": "Other",
         "subcategory": "",
         "stock": 1,
@@ -9438,15 +9438,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694561887-b63e42a3-b064-4d87-908a-07da862e65d2",
       "name": "Sunrise - Pattern 2 - One Size",
-      "syncedAt": "2026-11-26T12:02:50.818Z"
+      "syncedAt": "2026-11-27T07:30:38.895Z"
     },
     "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 3::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126bdc29-ab57-4857-99a6-74b56df48f22.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"mbyh01onesize27112630pattern3\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126bdc29-ab57-4857-99a6-74b56df48f22.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 3 - One Size",
         "description": "Have a relaxing time by painting in by numbers.",
         "price": 30,
-        "barcode": "",
+        "barcode": "mbyh01onesize27112630pattern3",
         "category": "Other",
         "subcategory": "",
         "stock": 1,
@@ -9454,15 +9454,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694975799-f80547b8-67c2-4ee9-bbde-d6595f5bb244",
       "name": "Sunrise - Pattern 3 - One Size",
-      "syncedAt": "2026-11-26T12:09:44.738Z"
+      "syncedAt": "2026-11-27T07:30:46.491Z"
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 1::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8a92e966-1326-40cd-a905-bbac250cfd07.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern1\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8a92e966-1326-40cd-a905-bbac250cfd07.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 1 - One Size",
         "description": "Have a relaxing time with these 5 different Diamond Dots",
         "price": 50,
-        "barcode": "",
+        "barcode": "146448onesize27112650pattern1",
         "category": "Other",
         "subcategory": "",
         "stock": 1,
@@ -9470,15 +9470,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695824529-0dcf53b3-b891-40b8-92ad-c150a65f32d1",
       "name": "Sunrise - Pattern 1 - One Size",
-      "syncedAt": "2026-11-26T12:23:52.440Z"
+      "syncedAt": "2026-11-27T07:28:25.007Z"
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 2::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3dc0e30-3bbe-4a31-b027-e283ccdc90de.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern2\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3dc0e30-3bbe-4a31-b027-e283ccdc90de.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 2 - One Size",
         "description": "Have a relaxing time with these 5 different Diamond Dots",
         "price": 50,
-        "barcode": "",
+        "barcode": "146448onesize27112650pattern2",
         "category": "Other",
         "subcategory": "",
         "stock": 1,
@@ -9486,15 +9486,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695852716-440af8ae-8664-4305-9745-bcc7183f067f",
       "name": "Sunrise - Pattern 2 - One Size",
-      "syncedAt": "2026-11-26T12:24:20.885Z"
+      "syncedAt": "2026-11-27T07:28:33.953Z"
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 3::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9030a03-c52e-4ff3-ba19-c6c4dcb07d9c.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern3\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9030a03-c52e-4ff3-ba19-c6c4dcb07d9c.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 3 - One Size",
         "description": "Have a relaxing time with these 5 different Diamond Dots",
         "price": 50,
-        "barcode": "",
+        "barcode": "146448onesize27112650pattern3",
         "category": "Other",
         "subcategory": "",
         "stock": 1,
@@ -9502,15 +9502,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695880076-655d049c-507a-4717-9292-aaf68076fcdb",
       "name": "Sunrise - Pattern 3 - One Size",
-      "syncedAt": "2026-11-26T12:24:48.238Z"
+      "syncedAt": "2026-11-27T07:28:42.372Z"
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 4::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 4 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/51c047e5-c971-4d16-b2c4-a4442310997e.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 4 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern4\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/51c047e5-c971-4d16-b2c4-a4442310997e.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 4 - One Size",
         "description": "Have a relaxing time with these 5 different Diamond Dots",
         "price": 50,
-        "barcode": "",
+        "barcode": "146448onesize27112650pattern4",
         "category": "Other",
         "subcategory": "",
         "stock": 1,
@@ -9518,15 +9518,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695908443-904bdafe-ae2f-41ff-8550-ca33d090e606",
       "name": "Sunrise - Pattern 4 - One Size",
-      "syncedAt": "2026-11-26T12:25:16.331Z"
+      "syncedAt": "2026-11-27T07:28:50.352Z"
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 5::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 5 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3e3ead3-c1c3-4875-bf4c-157a6292e3b1.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 5 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern5\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3e3ead3-c1c3-4875-bf4c-157a6292e3b1.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 5 - One Size",
         "description": "Have a relaxing time with these 5 different Diamond Dots",
         "price": 50,
-        "barcode": "",
+        "barcode": "146448onesize27112650pattern5",
         "category": "Other",
         "subcategory": "",
         "stock": 2,
@@ -9534,7 +9534,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695936116-a9bd546a-0ccc-4534-9a65-1dd9dd80daac",
       "name": "Sunrise - Pattern 5 - One Size",
-      "syncedAt": "2026-11-26T12:25:44.013Z"
+      "syncedAt": "2026-11-27T07:28:58.199Z"
     },
     "prod-e5cc13af-5d13-4ebf-92ca-d2ec53685fd6::Red::One Size": {
       "hash": "{\"name\":\"Fabricolor - Red - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"n298221onesize27112645red\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/42a30a88-fb77-4778-b4a0-5b84b03c7393.jpg\"}",
@@ -10095,6 +10095,198 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795763447802-52f812cf-0ef2-434e-b5c5-a5184eb3b5cf",
       "name": "Willy Fashion - Navy Blue - One Size",
       "syncedAt": "2026-11-27T07:11:41.485Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::3": {
+      "hash": "{\"name\":\"Totto - Black - 3\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "fields": {
+        "name": "Totto - Black - 3",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764050395-106ea4e2-a8f2-4a44-8771-ec8e26972e55",
+      "name": "Totto - Black - 3",
+      "syncedAt": "2026-11-27T07:20:58.826Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::5": {
+      "hash": "{\"name\":\"Totto - Black - 5\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "fields": {
+        "name": "Totto - Black - 5",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764077148-e244a642-e526-4e3f-a1c6-17a7a488be2b",
+      "name": "Totto - Black - 5",
+      "syncedAt": "2026-11-27T07:21:25.539Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::6": {
+      "hash": "{\"name\":\"Totto - Black - 6\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "fields": {
+        "name": "Totto - Black - 6",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764104908-f4453ccf-950e-4095-b6d8-2fde70751388",
+      "name": "Totto - Black - 6",
+      "syncedAt": "2026-11-27T07:21:53.195Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::7": {
+      "hash": "{\"name\":\"Totto - Black - 7\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "fields": {
+        "name": "Totto - Black - 7",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764132840-d58b5db1-7a16-4274-ae53-079b632110c5",
+      "name": "Totto - Black - 7",
+      "syncedAt": "2026-11-27T07:22:21.547Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::8": {
+      "hash": "{\"name\":\"Totto - Black - 8\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "fields": {
+        "name": "Totto - Black - 8",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764160934-bedb7367-bdcb-4c50-8642-12e7b3fdb6d2",
+      "name": "Totto - Black - 8",
+      "syncedAt": "2026-11-27T07:22:49.490Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::10": {
+      "hash": "{\"name\":\"Totto - Black - 10\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "fields": {
+        "name": "Totto - Black - 10",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764188902-e1ab5249-5eef-4cdd-a2d2-920e09e0f25e",
+      "name": "Totto - Black - 10",
+      "syncedAt": "2026-11-27T07:23:17.262Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::White::5": {
+      "hash": "{\"name\":\"Totto - White - 5\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
+      "fields": {
+        "name": "Totto - White - 5",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764217604-0f2cf821-177a-4c6b-96b5-8e2be7ee0d12",
+      "name": "Totto - White - 5",
+      "syncedAt": "2026-11-27T07:23:46.446Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::White::6": {
+      "hash": "{\"name\":\"Totto - White - 6\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
+      "fields": {
+        "name": "Totto - White - 6",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764245905-b614efa8-1937-4a0f-8aac-9323077965b9",
+      "name": "Totto - White - 6",
+      "syncedAt": "2026-11-27T07:24:15.326Z"
+    },
+    "prod-50315783-6414-4f87-9553-005f1ddffff0": {
+      "hash": "{\"name\":\"Blakes\",\"description\":\"Comfortable high back sole Blakes Sneakers.\",\"price\":230,\"barcode\":\"5112\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/6fcf8eb3-6065-4fb1-8219-b13c796727e7.jpg\"}",
+      "fields": {
+        "name": "Blakes",
+        "description": "Comfortable high back sole Blakes Sneakers.",
+        "price": 230,
+        "barcode": "5112",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/6fcf8eb3-6065-4fb1-8219-b13c796727e7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764277104-a10fe98c-36c2-4562-ba41-fc3a83f37b7e",
+      "name": "Blakes",
+      "syncedAt": "2026-11-27T07:24:45.827Z"
+    },
+    "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::White::10": {
+      "hash": "{\"name\":\"Totto - White - 10\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
+      "fields": {
+        "name": "Totto - White - 10",
+        "description": "Comfortable Slip-on Sneakers",
+        "price": 200,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764305082-67b06c1a-0693-48e1-ae86-3a95d0988f0b",
+      "name": "Totto - White - 10",
+      "syncedAt": "2026-11-27T07:25:13.393Z"
+    },
+    "prod-cd134cf9-0cc1-461a-9f7a-f0717e79da11::Black/Beige::3": {
+      "hash": "{\"name\":\"Blakes - Black/Beige - 3\",\"description\":\"Comfortable thin sole Blakes Ladies Sneakers.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0211622-c921-4bc7-91b5-bfbab93244d0.jpg\"}",
+      "fields": {
+        "name": "Blakes - Black/Beige - 3",
+        "description": "Comfortable thin sole Blakes Ladies Sneakers.",
+        "price": 210,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0211622-c921-4bc7-91b5-bfbab93244d0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764585852-6009a293-27ed-4094-b0c6-3ca93acc55cd",
+      "name": "Blakes - Black/Beige - 3",
+      "syncedAt": "2026-11-27T07:29:54.527Z"
+    },
+    "prod-cd134cf9-0cc1-461a-9f7a-f0717e79da11::Black/Beige::4": {
+      "hash": "{\"name\":\"Blakes - Black/Beige - 4\",\"description\":\"Comfortable thin sole Blakes Ladies Sneakers.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0211622-c921-4bc7-91b5-bfbab93244d0.jpg\"}",
+      "fields": {
+        "name": "Blakes - Black/Beige - 4",
+        "description": "Comfortable thin sole Blakes Ladies Sneakers.",
+        "price": 210,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0211622-c921-4bc7-91b5-bfbab93244d0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764614440-cbc32088-9b4a-4dfe-a889-b4e23459d908",
+      "name": "Blakes - Black/Beige - 4",
+      "syncedAt": "2026-11-27T07:30:23.508Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
