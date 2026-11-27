@@ -12015,6 +12015,54 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795781557355-9844cd8b-7600-4858-8795-11bf543ac8e4",
       "name": "K-Pop Demon Hunter Bracelets - Zoey - One Size",
       "syncedAt": "2026-11-27T12:12:47.403Z"
+    },
+    "prod-fd9186f9-9305-4b5c-bd78-ecedfb2fcd5d::Black::3": {
+      "hash": "{\"name\":\"Wangshi - Black - 3\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/658f9292-783d-4280-afc9-4d4986a9605d.jpg\"}",
+      "fields": {
+        "name": "Wangshi - Black - 3",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/658f9292-783d-4280-afc9-4d4986a9605d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795782994317-17aba5a9-5a1f-46d9-884e-08e88a569c96",
+      "name": "Wangshi - Black - 3",
+      "syncedAt": "2026-11-27T12:36:42.566Z"
+    },
+    "prod-fd9186f9-9305-4b5c-bd78-ecedfb2fcd5d::Black::4": {
+      "hash": "{\"name\":\"Wangshi - Black - 4\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/658f9292-783d-4280-afc9-4d4986a9605d.jpg\"}",
+      "fields": {
+        "name": "Wangshi - Black - 4",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/658f9292-783d-4280-afc9-4d4986a9605d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795783024546-aa9e0b23-bebe-49df-a490-65faa5c2c6ab",
+      "name": "Wangshi - Black - 4",
+      "syncedAt": "2026-11-27T12:37:12.883Z"
+    },
+    "prod-fd9186f9-9305-4b5c-bd78-ecedfb2fcd5d::Navy Blue::3": {
+      "hash": "{\"name\":\"Wangshi - Navy Blue - 3\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4b8141d-8a2e-4f44-9ad8-8eca9a70a587.jpg\"}",
+      "fields": {
+        "name": "Wangshi - Navy Blue - 3",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4b8141d-8a2e-4f44-9ad8-8eca9a70a587.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795783054969-a002e65f-7890-42ed-94d6-651b74fb88cd",
+      "name": "Wangshi - Navy Blue - 3",
+      "syncedAt": "2026-11-27T12:37:43.669Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
