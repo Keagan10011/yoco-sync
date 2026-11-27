@@ -11071,6 +11071,86 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770528902-566325f3-81c5-494f-b9a0-94b8f127543a",
       "name": "Sotto - White/Gold - 8",
       "syncedAt": "2026-11-27T09:08:57.383Z"
+    },
+    "prod-290e4251-940d-433a-96d4-ecd976937350::Green/Burgandy::3": {
+      "hash": "{\"name\":\"Sotto - Green/Burgandy - 3\",\"description\":\"Comfortable high sole Ladies Sneakers.\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg\"}",
+      "fields": {
+        "name": "Sotto - Green/Burgandy - 3",
+        "description": "Comfortable high sole Ladies Sneakers.",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770918306-f1532cb6-fc78-4806-9c3d-4f27ae4b8fea",
+      "name": "Sotto - Green/Burgandy - 3",
+      "syncedAt": "2026-11-27T09:15:27.438Z"
+    },
+    "prod-290e4251-940d-433a-96d4-ecd976937350::Green/Burgandy::4": {
+      "hash": "{\"name\":\"Sotto - Green/Burgandy - 4\",\"description\":\"Comfortable high sole Ladies Sneakers.\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg\"}",
+      "fields": {
+        "name": "Sotto - Green/Burgandy - 4",
+        "description": "Comfortable high sole Ladies Sneakers.",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770946391-795a694a-828c-464e-8768-4025da747b3e",
+      "name": "Sotto - Green/Burgandy - 4",
+      "syncedAt": "2026-11-27T09:15:55.096Z"
+    },
+    "prod-290e4251-940d-433a-96d4-ecd976937350::Green/Burgandy::5": {
+      "hash": "{\"name\":\"Sotto - Green/Burgandy - 5\",\"description\":\"Comfortable high sole Ladies Sneakers.\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg\"}",
+      "fields": {
+        "name": "Sotto - Green/Burgandy - 5",
+        "description": "Comfortable high sole Ladies Sneakers.",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770974266-47f248bd-fc2d-4653-b1da-f7d5342c3438",
+      "name": "Sotto - Green/Burgandy - 5",
+      "syncedAt": "2026-11-27T09:16:23.239Z"
+    },
+    "prod-290e4251-940d-433a-96d4-ecd976937350::Green/Burgandy::6": {
+      "hash": "{\"name\":\"Sotto - Green/Burgandy - 6\",\"description\":\"Comfortable high sole Ladies Sneakers.\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg\"}",
+      "fields": {
+        "name": "Sotto - Green/Burgandy - 6",
+        "description": "Comfortable high sole Ladies Sneakers.",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795771002358-861aee20-3d56-44f5-a1ba-d3d357af8394",
+      "name": "Sotto - Green/Burgandy - 6",
+      "syncedAt": "2026-11-27T09:16:50.771Z"
+    },
+    "prod-290e4251-940d-433a-96d4-ecd976937350::Green/Burgandy::7": {
+      "hash": "{\"name\":\"Sotto - Green/Burgandy - 7\",\"description\":\"Comfortable high sole Ladies Sneakers.\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg\"}",
+      "fields": {
+        "name": "Sotto - Green/Burgandy - 7",
+        "description": "Comfortable high sole Ladies Sneakers.",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795771029780-6d0e27c8-f042-4296-884b-d12fa115a828",
+      "name": "Sotto - Green/Burgandy - 7",
+      "syncedAt": "2026-11-27T09:17:18.501Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
