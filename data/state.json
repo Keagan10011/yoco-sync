@@ -6260,54 +6260,6 @@
       "name": "Chun Sen - Silver - 5",
       "syncedAt": "2026-11-27T10:24:37.026Z"
     },
-    "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Silver::6": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 6\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g931116271126230silver\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg\"}",
-      "fields": {
-        "name": "Chun Sen - Silver - 6",
-        "description": "Beautiful Comfortable Wedges",
-        "price": 230,
-        "barcode": "g931116271126230silver",
-        "category": "Sandals",
-        "subcategory": "Wedges",
-        "stock": 3,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592530117-28981af6-82a7-4447-985f-43beb41fe487",
-      "name": "Chun Sen - Silver - 6",
-      "syncedAt": "2026-11-27T10:24:44.695Z"
-    },
-    "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Silver::7": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 7\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g931117271126230silver\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg\"}",
-      "fields": {
-        "name": "Chun Sen - Silver - 7",
-        "description": "Beautiful Comfortable Wedges",
-        "price": 230,
-        "barcode": "g931117271126230silver",
-        "category": "Sandals",
-        "subcategory": "Wedges",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592557400-5953598d-3171-4d52-87b1-dae459ebb00a",
-      "name": "Chun Sen - Silver - 7",
-      "syncedAt": "2026-11-27T10:24:51.989Z"
-    },
-    "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Silver::8": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 8\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g931118271126230silver\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg\"}",
-      "fields": {
-        "name": "Chun Sen - Silver - 8",
-        "description": "Beautiful Comfortable Wedges",
-        "price": 230,
-        "barcode": "g931118271126230silver",
-        "category": "Sandals",
-        "subcategory": "Wedges",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/749878ed-556b-4d30-a1f8-c97ff243af43.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592586009-9784b299-2d12-4c0b-a3fd-4fd14da64c6e",
-      "name": "Chun Sen - Silver - 8",
-      "syncedAt": "2026-11-27T10:24:59.306Z"
-    },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::3": {
       "hash": "{\"name\":\"Chun Sen - Champaign - 3\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g931113271126230champaign\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
@@ -6355,54 +6307,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592671135-2c0a77e3-c82a-4fce-8b66-4e9fde0f6209",
       "name": "Chun Sen - Champaign - 5",
       "syncedAt": "2026-11-27T10:25:14.001Z"
-    },
-    "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::6": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 6\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g931116271126230champaign\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
-      "fields": {
-        "name": "Chun Sen - Champaign - 6",
-        "description": "Beautiful Comfortable Wedges",
-        "price": 230,
-        "barcode": "g931116271126230champaign",
-        "category": "Sandals",
-        "subcategory": "Wedges",
-        "stock": 3,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592700195-4d0d7af8-425c-4c7e-b159-7fc3e2f433d2",
-      "name": "Chun Sen - Champaign - 6",
-      "syncedAt": "2026-11-27T10:25:21.784Z"
-    },
-    "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::7": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 7\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g931117271126230champaign\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
-      "fields": {
-        "name": "Chun Sen - Champaign - 7",
-        "description": "Beautiful Comfortable Wedges",
-        "price": 230,
-        "barcode": "g931117271126230champaign",
-        "category": "Sandals",
-        "subcategory": "Wedges",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592728316-075d5991-f6de-4a49-92e8-56c24e37b88e",
-      "name": "Chun Sen - Champaign - 7",
-      "syncedAt": "2026-11-27T10:25:29.577Z"
-    },
-    "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::8": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 8\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g931118271126230champaign\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
-      "fields": {
-        "name": "Chun Sen - Champaign - 8",
-        "description": "Beautiful Comfortable Wedges",
-        "price": 230,
-        "barcode": "g931118271126230champaign",
-        "category": "Sandals",
-        "subcategory": "Wedges",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592756128-a3993629-2e81-42b0-9153-c5880371063d",
-      "name": "Chun Sen - Champaign - 8",
-      "syncedAt": "2026-11-27T10:25:36.974Z"
     },
     "prod-aff3ecff-6077-4155-9791-ea744f199438::Leopard::3": {
       "hash": "{\"name\":\"Safari - Leopard - 3\",\"description\":\"Comfortable and durable safari Ladies Vellies\\nStock Code: 6023\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/671409fe-18ff-4219-a997-9324cbc639eb.jpg\"}",
@@ -11183,6 +11087,102 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795772156557-1051da2a-d2dd-4e35-a7fb-6656093cb567",
       "name": "Sunshine - White/Gold - 7",
       "syncedAt": "2026-11-27T09:36:05.572Z"
+    },
+    "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Silver::6": {
+      "hash": "{\"name\":\"Chun Sen - Silver - 6\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg\"}",
+      "fields": {
+        "name": "Chun Sen - Silver - 6",
+        "description": "Beautiful Comfortable High Wedges",
+        "price": 280,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795776291328-3c224537-a2bc-4d41-8948-216507f5fd54",
+      "name": "Chun Sen - Silver - 6",
+      "syncedAt": "2026-11-27T10:45:00.547Z"
+    },
+    "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Silver::7": {
+      "hash": "{\"name\":\"Chun Sen - Silver - 7\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg\"}",
+      "fields": {
+        "name": "Chun Sen - Silver - 7",
+        "description": "Beautiful Comfortable High Wedges",
+        "price": 280,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795776319698-7c2c9de4-e069-4170-9898-b32eade0ea5d",
+      "name": "Chun Sen - Silver - 7",
+      "syncedAt": "2026-11-27T10:45:29.027Z"
+    },
+    "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Silver::8": {
+      "hash": "{\"name\":\"Chun Sen - Silver - 8\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg\"}",
+      "fields": {
+        "name": "Chun Sen - Silver - 8",
+        "description": "Beautiful Comfortable High Wedges",
+        "price": 280,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795776349016-6abcd0eb-69b1-4b58-bf98-b6c61d7eee6d",
+      "name": "Chun Sen - Silver - 8",
+      "syncedAt": "2026-11-27T10:45:57.553Z"
+    },
+    "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Champagne::6": {
+      "hash": "{\"name\":\"Chun Sen - Champagne - 6\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/88d2a786-41f5-4f36-9ed0-2dfadb010b08.jpg\"}",
+      "fields": {
+        "name": "Chun Sen - Champagne - 6",
+        "description": "Beautiful Comfortable High Wedges",
+        "price": 280,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/88d2a786-41f5-4f36-9ed0-2dfadb010b08.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795776379269-d9bb95d0-042a-43ff-8948-3b25bff57a08",
+      "name": "Chun Sen - Champagne - 6",
+      "syncedAt": "2026-11-27T10:46:29.067Z"
+    },
+    "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Champagne::7": {
+      "hash": "{\"name\":\"Chun Sen - Champagne - 7\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/88d2a786-41f5-4f36-9ed0-2dfadb010b08.jpg\"}",
+      "fields": {
+        "name": "Chun Sen - Champagne - 7",
+        "description": "Beautiful Comfortable High Wedges",
+        "price": 280,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/88d2a786-41f5-4f36-9ed0-2dfadb010b08.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795776408431-542db34c-429d-4e61-8987-062287b118dc",
+      "name": "Chun Sen - Champagne - 7",
+      "syncedAt": "2026-11-27T10:46:57.588Z"
+    },
+    "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Champagne::8": {
+      "hash": "{\"name\":\"Chun Sen - Champagne - 8\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/88d2a786-41f5-4f36-9ed0-2dfadb010b08.jpg\"}",
+      "fields": {
+        "name": "Chun Sen - Champagne - 8",
+        "description": "Beautiful Comfortable High Wedges",
+        "price": 280,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/88d2a786-41f5-4f36-9ed0-2dfadb010b08.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795776437350-ef73ed94-3d4f-44a0-819f-7d03b2358c1e",
+      "name": "Chun Sen - Champagne - 8",
+      "syncedAt": "2026-11-27T10:47:26.442Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
