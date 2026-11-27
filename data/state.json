@@ -9233,7 +9233,7 @@
       "syncedAt": "2026-11-26T10:43:43.126Z"
     },
     "prod-b06c7a1c-5a4f-483b-a53f-e109e8d5960f": {
-      "hash": "{\"name\":\"Troocolor\",\"description\":\"Soft and fluffy Goose Teddy.\\nShell: 100% Polyester \\nFiller: 100% PPF\\nAge 3+\",\"price\":120,\"barcode\":\"TW51\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ed62a1b5-f762-430c-a75a-bf838bad630e.jpg\"}",
+      "hash": "{\"name\":\"Troocolor\",\"description\":\"Soft and fluffy Goose Teddy.\\nShell: 100% Polyester \\nFiller: 100% PPF\\nAge 3+\",\"price\":120,\"barcode\":\"TW51\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ed62a1b5-f762-430c-a75a-bf838bad630e.jpg\"}",
       "fields": {
         "name": "Troocolor",
         "description": "Soft and fluffy Goose Teddy.\nShell: 100% Polyester \nFiller: 100% PPF\nAge 3+",
@@ -9241,12 +9241,12 @@
         "barcode": "TW51",
         "category": "Kids",
         "subcategory": "Teddies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ed62a1b5-f762-430c-a75a-bf838bad630e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795689800786-f29f24de-378d-4d77-8c16-2215cb30a5a2",
       "name": "Troocolor",
-      "syncedAt": "2026-11-26T10:57:15.775Z"
+      "syncedAt": "2026-11-27T06:56:26.984Z"
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Powder Blue::L": {
       "hash": "{\"name\":\"Linda's Fashion - Powder Blue - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130powderblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg\"}",
@@ -9969,12 +9969,12 @@
       "syncedAt": "2026-11-26T14:28:23.279Z"
     },
     "prod-87f7e5e0-5b26-4721-bae8-ce06d374ecad::Brown::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98891d91-0979-421d-a67c-359fddeeef59.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"p19109onesize27112680brown\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98891d91-0979-421d-a67c-359fddeeef59.jpg\"}",
       "fields": {
         "name": "Cotton Road - Brown - One Size",
         "description": "Beautiful Ladies Wallets",
         "price": 80,
-        "barcode": "",
+        "barcode": "p19109onesize27112680brown",
         "category": "Cotton Road",
         "subcategory": "Ladies Wallets",
         "stock": 1,
@@ -9982,15 +9982,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795761663813-cc1e0389-bfe1-4081-a8ec-c2540068a616",
       "name": "Cotton Road - Brown - One Size",
-      "syncedAt": "2026-11-27T06:41:12.884Z"
+      "syncedAt": "2026-11-27T06:52:04.439Z"
     },
     "prod-87f7e5e0-5b26-4721-bae8-ce06d374ecad::Maroon::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Maroon - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/baed02d3-a82c-4725-bc62-fadd40e06d74.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Maroon - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"p19109onesize27112680maroon\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/baed02d3-a82c-4725-bc62-fadd40e06d74.jpg\"}",
       "fields": {
         "name": "Cotton Road - Maroon - One Size",
         "description": "Beautiful Ladies Wallets",
         "price": 80,
-        "barcode": "",
+        "barcode": "p19109onesize27112680maroon",
         "category": "Cotton Road",
         "subcategory": "Ladies Wallets",
         "stock": 1,
@@ -9998,15 +9998,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795761693913-48dbf815-e54e-4930-9248-1f2551777c79",
       "name": "Cotton Road - Maroon - One Size",
-      "syncedAt": "2026-11-27T06:41:42.228Z"
+      "syncedAt": "2026-11-27T06:52:12.023Z"
     },
     "prod-87f7e5e0-5b26-4721-bae8-ce06d374ecad::Light Pink::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Light Pink - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c2b5158-eea1-48d7-8a29-779c4715fb00.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Light Pink - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"p19109onesize27112680lightpink\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c2b5158-eea1-48d7-8a29-779c4715fb00.jpg\"}",
       "fields": {
         "name": "Cotton Road - Light Pink - One Size",
         "description": "Beautiful Ladies Wallets",
         "price": 80,
-        "barcode": "",
+        "barcode": "p19109onesize27112680lightpink",
         "category": "Cotton Road",
         "subcategory": "Ladies Wallets",
         "stock": 1,
@@ -10014,7 +10014,87 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795761723602-aabc45ac-f3f5-4db6-a547-b1dad855d21a",
       "name": "Cotton Road - Light Pink - One Size",
-      "syncedAt": "2026-11-27T06:42:12.557Z"
+      "syncedAt": "2026-11-27T06:52:18.893Z"
+    },
+    "prod-c6790088-5c4d-4b1c-9f4b-652bc46b538e": {
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Beautiful Cotton Road Ladies Wallets\",\"price\":100,\"barcode\":\"PL1973\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bb2f6afe-b15f-4dc8-a427-283cefdc5608.jpg\"}",
+      "fields": {
+        "name": "Cotton Road",
+        "description": "Beautiful Cotton Road Ladies Wallets",
+        "price": 100,
+        "barcode": "PL1973",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bb2f6afe-b15f-4dc8-a427-283cefdc5608.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795701260114-17459680-650b-48d1-884e-2e81f9e968ac",
+      "name": "Cotton Road",
+      "syncedAt": "2026-11-27T06:57:47.301Z"
+    },
+    "prod-5a4fc126-db08-45df-acd6-0f6025e35862::Black/Grey::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Black/Grey - One Size\",\"description\":\"Beautiful Cotton Road Ladies Wallet\",\"price\":180,\"barcode\":\"pl1945onesize271126180blackgrey\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd127e2f-2518-4a50-9ddb-8cde110b2a66.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Black/Grey - One Size",
+        "description": "Beautiful Cotton Road Ladies Wallet",
+        "price": 180,
+        "barcode": "pl1945onesize271126180blackgrey",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd127e2f-2518-4a50-9ddb-8cde110b2a66.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795701467578-5c92d69c-b84a-40e0-96cc-5ce2344c3bc0",
+      "name": "Cotton Road - Black/Grey - One Size",
+      "syncedAt": "2026-11-27T07:06:33.724Z"
+    },
+    "prod-5a4fc126-db08-45df-acd6-0f6025e35862::Light Pink::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Light Pink - One Size\",\"description\":\"Beautiful Cotton Road Ladies Wallet\",\"price\":180,\"barcode\":\"pl1945onesize271126180lightpink\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae55ade6-a447-4ef6-830c-67f64a94ea3b.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Light Pink - One Size",
+        "description": "Beautiful Cotton Road Ladies Wallet",
+        "price": 180,
+        "barcode": "pl1945onesize271126180lightpink",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae55ade6-a447-4ef6-830c-67f64a94ea3b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795761723602-aabc45ac-f3f5-4db6-a547-b1dad855d21a",
+      "name": "Cotton Road - Light Pink - One Size",
+      "syncedAt": "2026-11-27T07:06:39.953Z"
+    },
+    "prod-50cde624-d850-4eec-b7cd-5da2f2ba125b::Peach::One Size": {
+      "hash": "{\"name\":\"Willy Fashion - Peach - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"y1046onesize27112680peach\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a804694-8656-4c91-9ca1-18405d6a9700.jpg\"}",
+      "fields": {
+        "name": "Willy Fashion - Peach - One Size",
+        "description": "Beautiful Ladies Wallets",
+        "price": 80,
+        "barcode": "y1046onesize27112680peach",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a804694-8656-4c91-9ca1-18405d6a9700.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795763419009-e2befcf7-a4aa-41c0-a60b-18d89144eeef",
+      "name": "Willy Fashion - Peach - One Size",
+      "syncedAt": "2026-11-27T07:11:35.385Z"
+    },
+    "prod-50cde624-d850-4eec-b7cd-5da2f2ba125b::Navy Blue::One Size": {
+      "hash": "{\"name\":\"Willy Fashion - Navy Blue - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"y1046onesize27112680navyblue\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e75247e2-8adf-4d76-bd84-6456859baee7.jpg\"}",
+      "fields": {
+        "name": "Willy Fashion - Navy Blue - One Size",
+        "description": "Beautiful Ladies Wallets",
+        "price": 80,
+        "barcode": "y1046onesize27112680navyblue",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e75247e2-8adf-4d76-bd84-6456859baee7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795763447802-52f812cf-0ef2-434e-b5c5-a5184eb3b5cf",
+      "name": "Willy Fashion - Navy Blue - One Size",
+      "syncedAt": "2026-11-27T07:11:41.485Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
