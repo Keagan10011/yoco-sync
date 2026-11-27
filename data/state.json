@@ -9537,12 +9537,12 @@
       "syncedAt": "2026-11-26T12:25:44.013Z"
     },
     "prod-e5cc13af-5d13-4ebf-92ca-d2ec53685fd6::Red::One Size": {
-      "hash": "{\"name\":\"Fabricolor - Red - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/42a30a88-fb77-4778-b4a0-5b84b03c7393.jpg\"}",
+      "hash": "{\"name\":\"Fabricolor - Red - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"n298221onesize27112645red\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/42a30a88-fb77-4778-b4a0-5b84b03c7393.jpg\"}",
       "fields": {
         "name": "Fabricolor - Red - One Size",
         "description": "Fun fabric color for the family holiday.\nFabric scented marker set.",
         "price": 45,
-        "barcode": "",
+        "barcode": "n298221onesize27112645red",
         "category": "Other",
         "subcategory": "Christmas",
         "stock": 2,
@@ -9550,15 +9550,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795696251590-8e30aee0-5c1d-4a0b-89d2-970e408d5362",
       "name": "Fabricolor - Red - One Size",
-      "syncedAt": "2026-11-26T12:30:59.207Z"
+      "syncedAt": "2026-11-27T06:30:27.372Z"
     },
     "prod-e5cc13af-5d13-4ebf-92ca-d2ec53685fd6::Green::One Size": {
-      "hash": "{\"name\":\"Fabricolor - Green - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a4a53ea-0197-4025-982d-c4dc890970a8.jpg\"}",
+      "hash": "{\"name\":\"Fabricolor - Green - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"n298221onesize27112645green\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a4a53ea-0197-4025-982d-c4dc890970a8.jpg\"}",
       "fields": {
         "name": "Fabricolor - Green - One Size",
         "description": "Fun fabric color for the family holiday.\nFabric scented marker set.",
         "price": 45,
-        "barcode": "",
+        "barcode": "n298221onesize27112645green",
         "category": "Other",
         "subcategory": "Christmas",
         "stock": 2,
@@ -9566,15 +9566,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795696279184-60f2bc92-d916-4242-9b37-7a64574c626d",
       "name": "Fabricolor - Green - One Size",
-      "syncedAt": "2026-11-26T12:31:27.575Z"
+      "syncedAt": "2026-11-27T06:30:34.657Z"
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Lion::One Size": {
-      "hash": "{\"name\":\"Amazcolor - Lion - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/848f799a-a658-4ef6-8c8c-1475610c3688.jpg\"}",
+      "hash": "{\"name\":\"Amazcolor - Lion - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650lion\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/848f799a-a658-4ef6-8c8c-1475610c3688.jpg\"}",
       "fields": {
         "name": "Amazcolor - Lion - One Size",
         "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
         "price": 50,
-        "barcode": "",
+        "barcode": "n298216onesize27112650lion",
         "category": "Kids",
         "subcategory": "Art",
         "stock": 1,
@@ -9582,15 +9582,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697270607-2e51ff21-0870-48d5-94d5-b2088f8b0407",
       "name": "Amazcolor - Lion - One Size",
-      "syncedAt": "2026-11-26T12:47:58.858Z"
+      "syncedAt": "2026-11-27T06:26:34.086Z"
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Hyena::One Size": {
-      "hash": "{\"name\":\"Amazcolor - Hyena - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/499a7d6f-c9f0-425b-b931-f4b2b6ee61c7.jpg\"}",
+      "hash": "{\"name\":\"Amazcolor - Hyena - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650hyena\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/499a7d6f-c9f0-425b-b931-f4b2b6ee61c7.jpg\"}",
       "fields": {
         "name": "Amazcolor - Hyena - One Size",
         "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
         "price": 50,
-        "barcode": "",
+        "barcode": "n298216onesize27112650hyena",
         "category": "Kids",
         "subcategory": "Art",
         "stock": 1,
@@ -9598,15 +9598,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697297229-eb30ca56-c2b0-4b5b-84a9-c672dc63c648",
       "name": "Amazcolor - Hyena - One Size",
-      "syncedAt": "2026-11-26T12:48:25.398Z"
+      "syncedAt": "2026-11-27T06:26:42.045Z"
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Rhino::One Size": {
-      "hash": "{\"name\":\"Amazcolor - Rhino - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78650d29-ca80-4e18-9684-d47abd7dadba.jpg\"}",
+      "hash": "{\"name\":\"Amazcolor - Rhino - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650rhino\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78650d29-ca80-4e18-9684-d47abd7dadba.jpg\"}",
       "fields": {
         "name": "Amazcolor - Rhino - One Size",
         "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
         "price": 50,
-        "barcode": "",
+        "barcode": "n298216onesize27112650rhino",
         "category": "Kids",
         "subcategory": "Art",
         "stock": 1,
@@ -9614,15 +9614,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697323610-62c849cf-db0d-4521-ba58-06ff25c3b706",
       "name": "Amazcolor - Rhino - One Size",
-      "syncedAt": "2026-11-26T12:48:51.488Z"
+      "syncedAt": "2026-11-27T06:26:48.831Z"
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Buffalo::One Size": {
-      "hash": "{\"name\":\"Amazcolor - Buffalo - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1c75da2-d127-47ea-b42a-9b7d91600b77.jpg\"}",
+      "hash": "{\"name\":\"Amazcolor - Buffalo - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650buffalo\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1c75da2-d127-47ea-b42a-9b7d91600b77.jpg\"}",
       "fields": {
         "name": "Amazcolor - Buffalo - One Size",
         "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
         "price": 50,
-        "barcode": "",
+        "barcode": "n298216onesize27112650buffalo",
         "category": "Kids",
         "subcategory": "Art",
         "stock": 1,
@@ -9630,15 +9630,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697350690-ed65aea3-3447-4f61-9d3f-287d7068d35e",
       "name": "Amazcolor - Buffalo - One Size",
-      "syncedAt": "2026-11-26T12:49:18.529Z"
+      "syncedAt": "2026-11-27T06:26:55.429Z"
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Leopard::One Size": {
-      "hash": "{\"name\":\"Amazcolor - Leopard - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7893727a-1eb2-4c5d-9f91-01f91db1a069.jpg\"}",
+      "hash": "{\"name\":\"Amazcolor - Leopard - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650leopard\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7893727a-1eb2-4c5d-9f91-01f91db1a069.jpg\"}",
       "fields": {
         "name": "Amazcolor - Leopard - One Size",
         "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
         "price": 50,
-        "barcode": "",
+        "barcode": "n298216onesize27112650leopard",
         "category": "Kids",
         "subcategory": "Art",
         "stock": 1,
@@ -9646,15 +9646,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697377259-543832f2-c64e-4d4c-92f4-8e2c80a020f4",
       "name": "Amazcolor - Leopard - One Size",
-      "syncedAt": "2026-11-26T12:49:45.835Z"
+      "syncedAt": "2026-11-27T06:27:02.146Z"
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Elephant::One Size": {
-      "hash": "{\"name\":\"Amazcolor - Elephant - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1345286-b347-4ae9-bb3b-d34cb6f6fcd7.jpg\"}",
+      "hash": "{\"name\":\"Amazcolor - Elephant - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650elephant\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1345286-b347-4ae9-bb3b-d34cb6f6fcd7.jpg\"}",
       "fields": {
         "name": "Amazcolor - Elephant - One Size",
         "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
         "price": 50,
-        "barcode": "",
+        "barcode": "n298216onesize27112650elephant",
         "category": "Kids",
         "subcategory": "Art",
         "stock": 1,
@@ -9662,15 +9662,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697405592-694e99ce-fddd-490e-815d-1fa487c8278f",
       "name": "Amazcolor - Elephant - One Size",
-      "syncedAt": "2026-11-26T12:50:13.999Z"
+      "syncedAt": "2026-11-27T06:27:08.674Z"
     },
     "prod-d509fbb6-466f-4fc9-a3fd-48a4e3dba0ed::Black::One Size": {
-      "hash": "{\"name\":\"C.Dyriya - Black - One Size\",\"description\":\"Durable Men's Wallet\",\"price\":140,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0b7ab139-a9ab-4d9b-9d25-44d92239f30d.jpg\"}",
+      "hash": "{\"name\":\"C.Dyriya - Black - One Size\",\"description\":\"Durable Men's Wallet\",\"price\":140,\"barcode\":\"menswalletonesize271126140black\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0b7ab139-a9ab-4d9b-9d25-44d92239f30d.jpg\"}",
       "fields": {
         "name": "C.Dyriya - Black - One Size",
         "description": "Durable Men's Wallet",
         "price": 140,
-        "barcode": "",
+        "barcode": "menswalletonesize271126140black",
         "category": "Accessories",
         "subcategory": "",
         "stock": 2,
@@ -9678,15 +9678,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795698335705-51384e3f-231d-43d8-8983-2ac0cc67d3c7",
       "name": "C.Dyriya - Black - One Size",
-      "syncedAt": "2026-11-26T13:05:44.956Z"
+      "syncedAt": "2026-11-27T06:23:27.859Z"
     },
     "prod-d509fbb6-466f-4fc9-a3fd-48a4e3dba0ed::Dark Brown::One Size": {
-      "hash": "{\"name\":\"C.Dyriya - Dark Brown - One Size\",\"description\":\"Durable Men's Wallet\",\"price\":140,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f6ec1cde-a3c3-44fe-a6d9-030f9f563332.jpg\"}",
+      "hash": "{\"name\":\"C.Dyriya - Dark Brown - One Size\",\"description\":\"Durable Men's Wallet\",\"price\":140,\"barcode\":\"menswalletonesize271126140darkbrown\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f6ec1cde-a3c3-44fe-a6d9-030f9f563332.jpg\"}",
       "fields": {
         "name": "C.Dyriya - Dark Brown - One Size",
         "description": "Durable Men's Wallet",
         "price": 140,
-        "barcode": "",
+        "barcode": "menswalletonesize271126140darkbrown",
         "category": "Accessories",
         "subcategory": "",
         "stock": 4,
@@ -9694,7 +9694,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795698369695-5e52b80c-a20d-4124-ab06-7aa20a0a952c",
       "name": "C.Dyriya - Dark Brown - One Size",
-      "syncedAt": "2026-11-26T13:06:19.435Z"
+      "syncedAt": "2026-11-27T06:23:34.620Z"
     },
     "prod-58266290-a59c-40ac-a492-3bdaec0d83f5::Grey::One Size": {
       "hash": "{\"name\":\"Cotton Road - Grey - One Size\",\"description\":\"Cotton Road Ladies Wallets.\\nBe stylish and by me.\",\"price\":80,\"barcode\":\"p191648onesize26112680grey\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5f168f5b-021f-48e8-8a67-19456026ee55.jpg\"}",
