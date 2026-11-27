@@ -11151,6 +11151,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795771029780-6d0e27c8-f042-4296-884b-d12fa115a828",
       "name": "Sotto - Green/Burgandy - 7",
       "syncedAt": "2026-11-27T09:17:18.501Z"
+    },
+    "prod-2a237c2a-765f-40cf-a09f-4b5f4017f2b2::White/Gold::4": {
+      "hash": "{\"name\":\"Sunshine - White/Gold - 4\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":180,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/33ddb5ad-b112-4a3d-84e5-df3e376e6c82.jpg\"}",
+      "fields": {
+        "name": "Sunshine - White/Gold - 4",
+        "description": "Comfortable Ladies Sneakers",
+        "price": 180,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/33ddb5ad-b112-4a3d-84e5-df3e376e6c82.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795772128335-bf3957a5-e316-40a2-a828-c259772f97b3",
+      "name": "Sunshine - White/Gold - 4",
+      "syncedAt": "2026-11-27T09:35:37.268Z"
+    },
+    "prod-2a237c2a-765f-40cf-a09f-4b5f4017f2b2::White/Gold::7": {
+      "hash": "{\"name\":\"Sunshine - White/Gold - 7\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":180,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/33ddb5ad-b112-4a3d-84e5-df3e376e6c82.jpg\"}",
+      "fields": {
+        "name": "Sunshine - White/Gold - 7",
+        "description": "Comfortable Ladies Sneakers",
+        "price": 180,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/33ddb5ad-b112-4a3d-84e5-df3e376e6c82.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795772156557-1051da2a-d2dd-4e35-a7fb-6656093cb567",
+      "name": "Sunshine - White/Gold - 7",
+      "syncedAt": "2026-11-27T09:36:05.572Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
