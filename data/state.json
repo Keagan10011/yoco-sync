@@ -9073,12 +9073,12 @@
       "syncedAt": "2026-11-26T08:51:50.151Z"
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Red::One Size": {
-      "hash": "{\"name\":\"Play Bike - Red - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24516a9f-65c0-4198-9343-a520806faf00.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Red - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625red\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24516a9f-65c0-4198-9343-a520806faf00.jpg\"}",
       "fields": {
         "name": "Play Bike - Red - One Size",
         "description": "Transforming Bikes in various colours.",
         "price": 25,
-        "barcode": "",
+        "barcode": "pbonesize27112625red",
         "category": "Kids",
         "subcategory": "Toys",
         "stock": 1,
@@ -9086,15 +9086,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685421042-63312834-0d4a-44d3-8f8c-07d5635543a2",
       "name": "Play Bike - Red - One Size",
-      "syncedAt": "2026-11-26T09:30:30.031Z"
+      "syncedAt": "2026-11-27T08:01:17.704Z"
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Cyan::One Size": {
-      "hash": "{\"name\":\"Play Bike - Cyan - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Cyan - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625cyan\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg\"}",
       "fields": {
         "name": "Play Bike - Cyan - One Size",
         "description": "Transforming Bikes in various colours.",
         "price": 25,
-        "barcode": "",
+        "barcode": "pbonesize27112625cyan",
         "category": "Kids",
         "subcategory": "Toys",
         "stock": 2,
@@ -9102,15 +9102,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685450374-f7ad0809-00b8-4ef4-b972-d1862ed1de8e",
       "name": "Play Bike - Cyan - One Size",
-      "syncedAt": "2026-11-26T09:30:59.130Z"
+      "syncedAt": "2026-11-27T08:00:36.914Z"
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Teal::One Size": {
-      "hash": "{\"name\":\"Play Bike - Teal - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/057335c6-7a91-491a-9e53-34519c8020a9.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Teal - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625teal\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/057335c6-7a91-491a-9e53-34519c8020a9.jpg\"}",
       "fields": {
         "name": "Play Bike - Teal - One Size",
         "description": "Transforming Bikes in various colours.",
         "price": 25,
-        "barcode": "",
+        "barcode": "pbonesize27112625teal",
         "category": "Kids",
         "subcategory": "Toys",
         "stock": 1,
@@ -9118,15 +9118,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685479544-76d3f22b-7d09-4878-9011-b62ab1d47f09",
       "name": "Play Bike - Teal - One Size",
-      "syncedAt": "2026-11-26T09:31:28.331Z"
+      "syncedAt": "2026-11-27T08:01:26.038Z"
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Purple::One Size": {
-      "hash": "{\"name\":\"Play Bike - Purple - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ebae47e4-390c-44d1-b8e4-f8f47c32045f.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Purple - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625purple\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ebae47e4-390c-44d1-b8e4-f8f47c32045f.jpg\"}",
       "fields": {
         "name": "Play Bike - Purple - One Size",
         "description": "Transforming Bikes in various colours.",
         "price": 25,
-        "barcode": "",
+        "barcode": "pbonesize27112625purple",
         "category": "Kids",
         "subcategory": "Toys",
         "stock": 2,
@@ -9134,15 +9134,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685509200-86ac0ad9-883c-4d56-bd71-cb3ce4f1817c",
       "name": "Play Bike - Purple - One Size",
-      "syncedAt": "2026-11-26T09:31:58.364Z"
+      "syncedAt": "2026-11-27T08:01:34.635Z"
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Yellow::One Size": {
-      "hash": "{\"name\":\"Play Bike - Yellow - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/82415676-8741-4820-a003-0554374c5a43.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Yellow - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625yellow\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/82415676-8741-4820-a003-0554374c5a43.jpg\"}",
       "fields": {
         "name": "Play Bike - Yellow - One Size",
         "description": "Transforming Bikes in various colours.",
         "price": 25,
-        "barcode": "",
+        "barcode": "pbonesize27112625yellow",
         "category": "Kids",
         "subcategory": "Toys",
         "stock": 2,
@@ -9150,15 +9150,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685538728-9206f362-2392-4955-b105-6c1b6cb8414b",
       "name": "Play Bike - Yellow - One Size",
-      "syncedAt": "2026-11-26T09:32:27.219Z"
+      "syncedAt": "2026-11-27T08:01:41.891Z"
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Lime Green::One Size": {
-      "hash": "{\"name\":\"Play Bike - Lime Green - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf3375ee-fd46-4062-b75b-ed47a9f2aff5.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Lime Green - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625limegreen\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf3375ee-fd46-4062-b75b-ed47a9f2aff5.jpg\"}",
       "fields": {
         "name": "Play Bike - Lime Green - One Size",
         "description": "Transforming Bikes in various colours.",
         "price": 25,
-        "barcode": "",
+        "barcode": "pbonesize27112625limegreen",
         "category": "Kids",
         "subcategory": "Toys",
         "stock": 2,
@@ -9166,7 +9166,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685566770-8d589405-4a3b-47d7-8ddc-9897bdca2602",
       "name": "Play Bike - Lime Green - One Size",
-      "syncedAt": "2026-11-26T09:32:56.082Z"
+      "syncedAt": "2026-11-27T08:01:49.997Z"
     },
     "prod-2beae480-7437-49a1-9610-0f23c54b66bd": {
       "hash": "{\"name\":\"Worm Robot\",\"description\":\"Fun filled time to build this moving toy.\\nStep by step guide included.\",\"price\":40,\"barcode\":\"WR\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e806ae97-008b-4834-b1ee-7834b5ae4671.jpg\"}",
@@ -9377,7 +9377,7 @@
       "syncedAt": "2026-11-26T11:38:14.685Z"
     },
     "prod-bc078474-a173-4579-b203-6e1c1b22bab2": {
-      "hash": "{\"name\":\"Fun Foam Blocks\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052SW\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/54a0b5b7-388f-48ce-9523-c72d5df03bed.jpg\"}",
+      "hash": "{\"name\":\"Fun Foam Blocks\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052SW\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/54a0b5b7-388f-48ce-9523-c72d5df03bed.jpg\"}",
       "fields": {
         "name": "Fun Foam Blocks",
         "description": "Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\nFoam floats for bath time fun!\nAge 3+\nWidth of the blocks 3.5cm",
@@ -9385,12 +9385,12 @@
         "barcode": "8052SW",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/54a0b5b7-388f-48ce-9523-c72d5df03bed.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795693420584-93567f18-3bb8-4897-a352-3935372e8b31",
       "name": "Fun Foam Blocks",
-      "syncedAt": "2026-11-26T11:43:49.001Z"
+      "syncedAt": "2026-11-27T07:56:09.863Z"
     },
     "prod-14243682-2f7d-47a5-8eea-f3be1f2ec17b": {
       "hash": "{\"name\":\"Y&P Beauty\",\"description\":\"Kid's Hair Accessories for Christmas.\",\"price\":25,\"barcode\":\"WY-6908\",\"category\":\"Kids\",\"subcategory\":\"Hair Accessories\",\"stock\":12,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c343f106-7a90-4f20-9a2c-9bfd10617703.jpg\"}",
@@ -10287,6 +10287,118 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764614440-cbc32088-9b4a-4dfe-a889-b4e23459d908",
       "name": "Blakes - Black/Beige - 4",
       "syncedAt": "2026-11-27T07:30:23.508Z"
+    },
+    "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Black::3": {
+      "hash": "{\"name\":\"Honeymoon - Black - 3\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
+      "fields": {
+        "name": "Honeymoon - Black - 3",
+        "description": "Comfortable and durable ankle boots. Furr inline.",
+        "price": 300,
+        "barcode": "",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765717395-a0835ec9-9629-4bed-837a-d8bda33f2c01",
+      "name": "Honeymoon - Black - 3",
+      "syncedAt": "2026-11-27T07:48:46.906Z"
+    },
+    "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Black::4": {
+      "hash": "{\"name\":\"Honeymoon - Black - 4\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
+      "fields": {
+        "name": "Honeymoon - Black - 4",
+        "description": "Comfortable and durable ankle boots. Furr inline.",
+        "price": 300,
+        "barcode": "",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765745874-83f69dcb-d5d9-43af-8312-51fb1721eb8f",
+      "name": "Honeymoon - Black - 4",
+      "syncedAt": "2026-11-27T07:49:14.911Z"
+    },
+    "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Black::5": {
+      "hash": "{\"name\":\"Honeymoon - Black - 5\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
+      "fields": {
+        "name": "Honeymoon - Black - 5",
+        "description": "Comfortable and durable ankle boots. Furr inline.",
+        "price": 300,
+        "barcode": "",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765774415-8b52e063-c737-4cc7-800e-fcfa69538f4e",
+      "name": "Honeymoon - Black - 5",
+      "syncedAt": "2026-11-27T07:49:43.218Z"
+    },
+    "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Coffee Brown::3": {
+      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 3\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
+      "fields": {
+        "name": "Honeymoon - Coffee Brown - 3",
+        "description": "Comfortable and durable ankle boots. Furr inline.",
+        "price": 300,
+        "barcode": "",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765803748-13dc1711-37f2-4199-8a73-f3634b4ed0f0",
+      "name": "Honeymoon - Coffee Brown - 3",
+      "syncedAt": "2026-11-27T07:50:12.932Z"
+    },
+    "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Coffee Brown::4": {
+      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 4\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
+      "fields": {
+        "name": "Honeymoon - Coffee Brown - 4",
+        "description": "Comfortable and durable ankle boots. Furr inline.",
+        "price": 300,
+        "barcode": "",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765831301-1255a58b-d271-43eb-89eb-f67836308af4",
+      "name": "Honeymoon - Coffee Brown - 4",
+      "syncedAt": "2026-11-27T07:50:39.858Z"
+    },
+    "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Coffee Brown::5": {
+      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 5\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
+      "fields": {
+        "name": "Honeymoon - Coffee Brown - 5",
+        "description": "Comfortable and durable ankle boots. Furr inline.",
+        "price": 300,
+        "barcode": "",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765859495-350ed898-a273-481d-9c2e-eb89855abccf",
+      "name": "Honeymoon - Coffee Brown - 5",
+      "syncedAt": "2026-11-27T07:51:08.783Z"
+    },
+    "prod-f6f14d5b-04a5-4134-884f-3aa327435a34": {
+      "hash": "{\"name\":\"Direct\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"W40\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65a91559-4fad-448a-832a-513c11000aff.jpg\"}",
+      "fields": {
+        "name": "Direct",
+        "description": "Comfortable crocodile pattern Slip-On Sneakers",
+        "price": 140,
+        "barcode": "W40",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65a91559-4fad-448a-832a-513c11000aff.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795766460271-e0a18e09-ee0a-4aba-a145-ca57ddafca31",
+      "name": "Direct",
+      "syncedAt": "2026-11-27T08:01:09.816Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
