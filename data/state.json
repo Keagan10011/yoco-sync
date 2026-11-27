@@ -8785,7 +8785,7 @@
       "syncedAt": "2026-11-26T07:33:17.753Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620pink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620pink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Pink",
         "description": "Unicorn Kids Card Caddies.",
@@ -8793,15 +8793,15 @@
         "barcode": "gl6donesize27112620pink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795679941294-4fb1ce58-53ed-4a70-a8cc-cc8e48539724",
       "name": "Kid's Card Caddies - Pink",
-      "syncedAt": "2026-11-27T08:15:00.026Z"
+      "syncedAt": "2026-11-27T12:20:02.282Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Black::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Black\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620black\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Black\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620black\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Black",
         "description": "Unicorn Kids Card Caddies.",
@@ -8809,15 +8809,15 @@
         "barcode": "gl6donesize27112620black",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795679972683-d2148e33-4b3e-42e3-a2e4-b935b46d99b1",
       "name": "Kid's Card Caddies - Black",
-      "syncedAt": "2026-11-27T08:15:08.175Z"
+      "syncedAt": "2026-11-27T12:20:11.651Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::White::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - White\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620white\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - White\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620white\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - White",
         "description": "Unicorn Kids Card Caddies.",
@@ -8825,15 +8825,15 @@
         "barcode": "gl6donesize27112620white",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680002239-e1c7f28a-3988-46d4-9de1-80648028e6cc",
       "name": "Kid's Card Caddies - White",
-      "syncedAt": "2026-11-27T08:15:15.678Z"
+      "syncedAt": "2026-11-27T12:20:21.391Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Dark Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620darkpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620darkpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Dark Pink",
         "description": "Unicorn Kids Card Caddies.",
@@ -8841,15 +8841,15 @@
         "barcode": "gl6donesize27112620darkpink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680032203-526b7491-ab25-4a0d-b36a-8c322e4f9c2f",
       "name": "Kid's Card Caddies - Dark Pink",
-      "syncedAt": "2026-11-27T08:15:23.757Z"
+      "syncedAt": "2026-11-27T12:20:31.526Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Blue::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightblue\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightblue\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Light Blue",
         "description": "Unicorn Kids Card Caddies.",
@@ -8857,15 +8857,15 @@
         "barcode": "gl6donesize27112620lightblue",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680064115-7a56a279-08b6-4486-872c-dffee8fcad7f",
       "name": "Kid's Card Caddies - Light Blue",
-      "syncedAt": "2026-11-27T08:15:31.899Z"
+      "syncedAt": "2026-11-27T12:20:41.057Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Pink::": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Light Pink",
         "description": "Unicorn Kids Card Caddies.",
@@ -8873,12 +8873,12 @@
         "barcode": "gl6donesize27112620lightpink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680095603-eed1e727-2c6b-447b-bfad-3477b6972977",
       "name": "Kid's Card Caddies - Light Pink",
-      "syncedAt": "2026-11-27T08:15:39.319Z"
+      "syncedAt": "2026-11-27T12:20:50.366Z"
     },
     "prod-ed2d1345-e5ab-4ccf-9ee1-1ef3eb4205cb": {
       "hash": "{\"name\":\"Bubble gun\",\"description\":\"Fun filled time for the kids with this bubble gun. Collect all 7 to have the complete set. 7 unique stickers that you can stick on each bubble gun.\",\"price\":60,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1825c01c-e3d3-4c45-815a-7869c9b8a1c5.jpg\"}",
@@ -10305,7 +10305,7 @@
       "syncedAt": "2026-11-27T08:10:47.563Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Black::One Size": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Black - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620black\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Black - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620black\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Black - One Size",
         "description": "Unicorn Kids Card Caddies.",
@@ -10313,15 +10313,15 @@
         "barcode": "gl6donesize27112620black",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767113861-7f58c729-b1ed-48fa-85c3-b08c797a0014",
       "name": "Kid's Card Caddies - Black - One Size",
-      "syncedAt": "2026-11-27T08:12:02.160Z"
+      "syncedAt": "2026-11-27T12:19:20.011Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Blue::One Size": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightblue\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Blue - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightblue\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Light Blue - One Size",
         "description": "Unicorn Kids Card Caddies.",
@@ -10329,15 +10329,15 @@
         "barcode": "gl6donesize27112620lightblue",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/694a2c3e-eda4-49ac-9a39-370a73a50142.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767143338-db562090-b4b1-47b5-abf8-754b1ebc46f1",
       "name": "Kid's Card Caddies - Light Blue - One Size",
-      "syncedAt": "2026-11-27T08:12:32.286Z"
+      "syncedAt": "2026-11-27T12:19:44.588Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::White::One Size": {
-      "hash": "{\"name\":\"Kid's Card Caddies - White - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620white\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - White - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620white\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - White - One Size",
         "description": "Unicorn Kids Card Caddies.",
@@ -10345,15 +10345,15 @@
         "barcode": "gl6donesize27112620white",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/97dbe6ca-a2a6-431a-b579-8a94d9329531.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767172352-8a33ad8a-89f2-49a2-8119-fb634d795ccf",
       "name": "Kid's Card Caddies - White - One Size",
-      "syncedAt": "2026-11-27T08:13:01.288Z"
+      "syncedAt": "2026-11-27T12:19:28.687Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Dark Pink::One Size": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620darkpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Dark Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620darkpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Dark Pink - One Size",
         "description": "Unicorn Kids Card Caddies.",
@@ -10361,15 +10361,15 @@
         "barcode": "gl6donesize27112620darkpink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c2b982-9f74-49a8-8b46-f95fae82fb00.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767200871-fadb0d5d-14e2-4cce-ab1b-efda1bb03ea6",
       "name": "Kid's Card Caddies - Dark Pink - One Size",
-      "syncedAt": "2026-11-27T08:13:29.763Z"
+      "syncedAt": "2026-11-27T12:19:36.418Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Pink::One Size": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620pink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620pink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Pink - One Size",
         "description": "Unicorn Kids Card Caddies.",
@@ -10377,15 +10377,15 @@
         "barcode": "gl6donesize27112620pink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767229091-c87edc96-9e2c-4f1f-a8a8-e6899fa00e7c",
       "name": "Kid's Card Caddies - Pink - One Size",
-      "syncedAt": "2026-11-27T08:13:57.857Z"
+      "syncedAt": "2026-11-27T12:19:10.977Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Light Pink::One Size": {
-      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
+      "hash": "{\"name\":\"Kid's Card Caddies - Light Pink - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620lightpink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg\"}",
       "fields": {
         "name": "Kid's Card Caddies - Light Pink - One Size",
         "description": "Unicorn Kids Card Caddies.",
@@ -10393,12 +10393,12 @@
         "barcode": "gl6donesize27112620lightpink",
         "category": "Kids",
         "subcategory": "Wallets & Card Organizers",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31d574f7-d0d6-4e71-b224-e9fcca2eb954.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767258493-d443937a-0ba7-4df7-9b21-951e7956d5dd",
       "name": "Kid's Card Caddies - Light Pink - One Size",
-      "syncedAt": "2026-11-27T08:14:27.079Z"
+      "syncedAt": "2026-11-27T12:19:52.244Z"
     },
     "prod-f6f14d5b-04a5-4134-884f-3aa327435a34::Black::7": {
       "hash": "{\"name\":\"Direct - Black - 7\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6238c9b8-0730-4c94-bf70-2b7720e3d08d.jpg\"}",
