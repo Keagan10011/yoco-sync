@@ -6753,11 +6753,11 @@
       "syncedAt": "2026-11-27T08:20:54.522Z"
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Teal::6": {
-      "hash": "{\"name\":\"QING - Teal - 6\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125526271126100teal\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
+      "hash": "{\"name\":\"QING - Teal - 6\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125526271126100teal\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
       "fields": {
         "name": "QING - Teal - 6",
-        "description": "Very comfortable Ladies Sandle",
-        "price": 100,
+        "description": "Very comfortable Ladies Sandal",
+        "price": 70,
         "barcode": "ff125526271126100teal",
         "category": "Sandals",
         "subcategory": "",
@@ -6766,7 +6766,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601162117-d35b3e83-ce1c-413a-bd46-1a0831e23873",
       "name": "QING - Teal - 6",
-      "syncedAt": "2026-11-27T08:36:18.548Z"
+      "syncedAt": "2026-11-27T08:59:23.341Z"
     },
     "prod-e7c1922c-87b4-4bf6-918f-4d0818ea10ae::Pink::5": {
       "hash": "{\"name\":\"JieHang - Pink - 5\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"29895271126120pink\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
@@ -6784,28 +6784,12 @@
       "name": "JieHang - Pink - 5",
       "syncedAt": "2026-11-27T08:19:27.209Z"
     },
-    "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Teal::9": {
-      "hash": "{\"name\":\"QING - Teal - 9\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125529271126100teal\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg\"}",
-      "fields": {
-        "name": "QING - Teal - 9",
-        "description": "Very comfortable Ladies Sandle",
-        "price": 100,
-        "barcode": "ff125529271126100teal",
-        "category": "Sandals",
-        "subcategory": "",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd42f78f-6e17-4dd7-936a-36e2a721a7e4.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602206838-0ec2de08-18a0-4919-9ef4-1c4064cddf19",
-      "name": "QING - Teal - 9",
-      "syncedAt": "2026-11-27T08:36:26.419Z"
-    },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::4": {
-      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125524271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
+      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125524271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
       "fields": {
         "name": "QING - Black - 4",
-        "description": "Very comfortable Ladies Sandle",
-        "price": 100,
+        "description": "Very comfortable Ladies Sandal",
+        "price": 70,
         "barcode": "ff125524271126100black",
         "category": "Sandals",
         "subcategory": "",
@@ -6814,14 +6798,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
       "name": "QING - Black - 4",
-      "syncedAt": "2026-11-27T08:36:09.482Z"
+      "syncedAt": "2026-11-27T08:59:31.982Z"
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::5": {
-      "hash": "{\"name\":\"QING - Black - 5\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125525271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
+      "hash": "{\"name\":\"QING - Black - 5\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125525271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
       "fields": {
         "name": "QING - Black - 5",
-        "description": "Very comfortable Ladies Sandle",
-        "price": 100,
+        "description": "Very comfortable Ladies Sandal",
+        "price": 70,
         "barcode": "ff125525271126100black",
         "category": "Sandals",
         "subcategory": "",
@@ -6830,14 +6814,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602265187-8cca0131-132c-4324-b340-c7e19a51bd90",
       "name": "QING - Black - 5",
-      "syncedAt": "2026-11-27T08:36:34.793Z"
+      "syncedAt": "2026-11-27T08:59:39.760Z"
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Dusty Pink::5": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 5\",\"description\":\"Very comfortable Ladies Sandle\",\"price\":100,\"barcode\":\"ff125525271126100dustypink\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3291c886-be88-4d74-90e0-b8a8670ac93d.jpg\"}",
+      "hash": "{\"name\":\"QING - Dusty Pink - 5\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125525271126100dustypink\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3291c886-be88-4d74-90e0-b8a8670ac93d.jpg\"}",
       "fields": {
         "name": "QING - Dusty Pink - 5",
-        "description": "Very comfortable Ladies Sandle",
-        "price": 100,
+        "description": "Very comfortable Ladies Sandal",
+        "price": 70,
         "barcode": "ff125525271126100dustypink",
         "category": "Sandals",
         "subcategory": "",
@@ -6846,7 +6830,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602295415-31a65b28-b33b-4446-8fc9-bfc35986b523",
       "name": "QING - Dusty Pink - 5",
-      "syncedAt": "2026-11-27T08:36:42.229Z"
+      "syncedAt": "2026-11-27T08:59:47.936Z"
     },
     "prod-33550ea4-00ce-4871-aa0d-87398287a75f::White::4": {
       "hash": "{\"name\":\"Filo - White - 4\",\"description\":\"Last 2 Comfortable Ladies Sandals\",\"price\":160,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c2ea6d7-4c1d-4fb0-9605-2412b757684e.jpg\"}",
@@ -10975,6 +10959,118 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769446908-68ccdfb2-d7c1-430f-818f-decaa40b725a",
       "name": "TTP - White - 8",
       "syncedAt": "2026-11-27T08:50:55.179Z"
+    },
+    "prod-1c9f0c2d-975c-43fd-a030-04fea64296ab": {
+      "hash": "{\"name\":\"Qing\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":100,\"barcode\":\"FF12552-9\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f6131f5d-954f-4f84-8b75-af815523ec49.jpg\"}",
+      "fields": {
+        "name": "Qing",
+        "description": "Very comfortable Ladies Sandal",
+        "price": 100,
+        "barcode": "FF12552-9",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f6131f5d-954f-4f84-8b75-af815523ec49.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769945598-7d0409bc-033c-4782-9162-318819247dee",
+      "name": "Qing",
+      "syncedAt": "2026-11-27T09:01:12.513Z"
+    },
+    "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::3": {
+      "hash": "{\"name\":\"Sotto - White/Gold - 3\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "fields": {
+        "name": "Sotto - White/Gold - 3",
+        "description": "Comfortable high sole Ladies Sneakers",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770387879-dd06b2d3-4a97-419f-81cb-b6de85b179a7",
+      "name": "Sotto - White/Gold - 3",
+      "syncedAt": "2026-11-27T09:06:37.056Z"
+    },
+    "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::4": {
+      "hash": "{\"name\":\"Sotto - White/Gold - 4\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "fields": {
+        "name": "Sotto - White/Gold - 4",
+        "description": "Comfortable high sole Ladies Sneakers",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770416865-fa14c3b8-2fc1-4c31-b856-872a7d9c4b13",
+      "name": "Sotto - White/Gold - 4",
+      "syncedAt": "2026-11-27T09:07:05.979Z"
+    },
+    "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::5": {
+      "hash": "{\"name\":\"Sotto - White/Gold - 5\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "fields": {
+        "name": "Sotto - White/Gold - 5",
+        "description": "Comfortable high sole Ladies Sneakers",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770445454-80ae6f0e-a33d-4f33-9a92-19c1ade2f9d2",
+      "name": "Sotto - White/Gold - 5",
+      "syncedAt": "2026-11-27T09:07:34.445Z"
+    },
+    "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::6": {
+      "hash": "{\"name\":\"Sotto - White/Gold - 6\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "fields": {
+        "name": "Sotto - White/Gold - 6",
+        "description": "Comfortable high sole Ladies Sneakers",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770474154-39136511-97a1-49ae-b854-6ea724d3480e",
+      "name": "Sotto - White/Gold - 6",
+      "syncedAt": "2026-11-27T09:08:03.424Z"
+    },
+    "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::7": {
+      "hash": "{\"name\":\"Sotto - White/Gold - 7\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "fields": {
+        "name": "Sotto - White/Gold - 7",
+        "description": "Comfortable high sole Ladies Sneakers",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770502214-26a391d1-89be-4df6-baa0-af308065a32d",
+      "name": "Sotto - White/Gold - 7",
+      "syncedAt": "2026-11-27T09:08:30.829Z"
+    },
+    "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::8": {
+      "hash": "{\"name\":\"Sotto - White/Gold - 8\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "fields": {
+        "name": "Sotto - White/Gold - 8",
+        "description": "Comfortable high sole Ladies Sneakers",
+        "price": 260,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770528902-566325f3-81c5-494f-b9a0-94b8f127543a",
+      "name": "Sotto - White/Gold - 8",
+      "syncedAt": "2026-11-27T09:08:57.383Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
