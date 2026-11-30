@@ -14151,6 +14151,342 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796040615012-695e62eb-f677-4d16-b5d9-a7861558c5ee",
       "name": "Sunglasses - Purple - One Size",
       "syncedAt": "2026-11-30T12:10:24.846Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E1::One Size": {
+      "hash": "{\"name\":\"Earrings - E1 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c01ec5ef-3ae0-4929-a181-ba6f21b3d10b.jpg\"}",
+      "fields": {
+        "name": "Earrings - E1 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c01ec5ef-3ae0-4929-a181-ba6f21b3d10b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796046793201-80431c34-45c0-4748-a361-95dd6d5cd128",
+      "name": "Earrings - E1 - One Size",
+      "syncedAt": "2026-11-30T13:53:20.938Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E2::One Size": {
+      "hash": "{\"name\":\"Earrings - E2 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/182db8f0-24f5-402e-8e56-f3dafcf94f90.jpg\"}",
+      "fields": {
+        "name": "Earrings - E2 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/182db8f0-24f5-402e-8e56-f3dafcf94f90.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796046823155-573a21fb-fb46-42aa-b171-1ab19e741f3b",
+      "name": "Earrings - E2 - One Size",
+      "syncedAt": "2026-11-30T13:53:50.392Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E3::One Size": {
+      "hash": "{\"name\":\"Earrings - E3 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ade492c-db83-4659-b97a-db68472e5e61.jpg\"}",
+      "fields": {
+        "name": "Earrings - E3 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ade492c-db83-4659-b97a-db68472e5e61.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796046852202-fcb8e0ed-a1ce-4db9-bfdb-6759199fc165",
+      "name": "Earrings - E3 - One Size",
+      "syncedAt": "2026-11-30T13:54:19.366Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E4::One Size": {
+      "hash": "{\"name\":\"Earrings - E4 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2742a479-4cde-479b-b846-6494c20c79a5.jpg\"}",
+      "fields": {
+        "name": "Earrings - E4 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2742a479-4cde-479b-b846-6494c20c79a5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796046881124-3ff13f17-fbe8-4bd9-b478-028cea838eac",
+      "name": "Earrings - E4 - One Size",
+      "syncedAt": "2026-11-30T13:54:48.373Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E5::One Size": {
+      "hash": "{\"name\":\"Earrings - E5 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a123cf28-b92c-40e8-81bb-26166189217a.jpg\"}",
+      "fields": {
+        "name": "Earrings - E5 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a123cf28-b92c-40e8-81bb-26166189217a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796046910234-a79eabfa-66cf-40ac-adea-29a1f5876166",
+      "name": "Earrings - E5 - One Size",
+      "syncedAt": "2026-11-30T13:55:17.824Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E6::One Size": {
+      "hash": "{\"name\":\"Earrings - E6 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c824d6c-9985-4ae6-8f15-3e0ac68c0974.jpg\"}",
+      "fields": {
+        "name": "Earrings - E6 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c824d6c-9985-4ae6-8f15-3e0ac68c0974.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796046939898-8521e3a0-2c5d-46b7-bb1e-e76502b290d6",
+      "name": "Earrings - E6 - One Size",
+      "syncedAt": "2026-11-30T13:55:47.145Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E7::One Size": {
+      "hash": "{\"name\":\"Earrings - E7 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/680d3298-e89e-4a63-9e1d-e0081000716b.jpg\"}",
+      "fields": {
+        "name": "Earrings - E7 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/680d3298-e89e-4a63-9e1d-e0081000716b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796046969629-7501f3e8-b91b-4fb5-a419-e09764e8d472",
+      "name": "Earrings - E7 - One Size",
+      "syncedAt": "2026-11-30T13:56:16.869Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E8::One Size": {
+      "hash": "{\"name\":\"Earrings - E8 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e83e80e5-42ca-46f7-bd96-c1d60902917c.jpg\"}",
+      "fields": {
+        "name": "Earrings - E8 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e83e80e5-42ca-46f7-bd96-c1d60902917c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796046999283-3c6b495f-6f54-4995-9713-59c8b287792c",
+      "name": "Earrings - E8 - One Size",
+      "syncedAt": "2026-11-30T13:56:46.572Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E9::One Size": {
+      "hash": "{\"name\":\"Earrings - E9 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a1759c7-7280-4943-8da0-6b694104622b.jpg\"}",
+      "fields": {
+        "name": "Earrings - E9 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a1759c7-7280-4943-8da0-6b694104622b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047028376-a4e59bfd-1001-4b4f-82fc-4fd2c0e901dd",
+      "name": "Earrings - E9 - One Size",
+      "syncedAt": "2026-11-30T13:57:15.916Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E10::One Size": {
+      "hash": "{\"name\":\"Earrings - E10 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35a78f88-2210-46bd-9564-ea3fc68f5b28.jpg\"}",
+      "fields": {
+        "name": "Earrings - E10 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35a78f88-2210-46bd-9564-ea3fc68f5b28.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047057575-80966600-6268-4c12-87fb-4549a6fbab91",
+      "name": "Earrings - E10 - One Size",
+      "syncedAt": "2026-11-30T13:57:44.957Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E11::One Size": {
+      "hash": "{\"name\":\"Earrings - E11 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1e504eff-339c-48b2-9dd4-3a69b6e07075.jpg\"}",
+      "fields": {
+        "name": "Earrings - E11 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1e504eff-339c-48b2-9dd4-3a69b6e07075.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047087878-db159b09-7a15-4955-9c6a-863a590f95c8",
+      "name": "Earrings - E11 - One Size",
+      "syncedAt": "2026-11-30T13:58:15.437Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E12::One Size": {
+      "hash": "{\"name\":\"Earrings - E12 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/215aecfc-9087-4caa-9848-f54a74aa2801.jpg\"}",
+      "fields": {
+        "name": "Earrings - E12 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/215aecfc-9087-4caa-9848-f54a74aa2801.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047117334-ffb6e401-9b0f-4dfd-af78-efbdcce954a4",
+      "name": "Earrings - E12 - One Size",
+      "syncedAt": "2026-11-30T13:58:44.964Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E13::One Size": {
+      "hash": "{\"name\":\"Earrings - E13 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1d341204-7606-43b1-9d8e-38e9946a64ed.jpg\"}",
+      "fields": {
+        "name": "Earrings - E13 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1d341204-7606-43b1-9d8e-38e9946a64ed.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047146145-d9dc9c18-b043-406d-8af7-9c576b636b1a",
+      "name": "Earrings - E13 - One Size",
+      "syncedAt": "2026-11-30T13:59:13.512Z"
+    },
+    "prod-ed062f4f-868e-492f-ad68-8b514dba4fa9::E14::One Size": {
+      "hash": "{\"name\":\"Earrings - E14 - One Size\",\"description\":\"Home made beautiful earrings.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c0d17c7f-67ad-43e4-bb39-c4665b31c81a.jpg\"}",
+      "fields": {
+        "name": "Earrings - E14 - One Size",
+        "description": "Home made beautiful earrings.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c0d17c7f-67ad-43e4-bb39-c4665b31c81a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047176423-437dc467-0096-4083-b4f9-3c30c94695a7",
+      "name": "Earrings - E14 - One Size",
+      "syncedAt": "2026-11-30T13:59:43.828Z"
+    },
+    "prod-08d20f3f-66a6-4cf2-bacc-77aec9a3e9ad::E1::One Size": {
+      "hash": "{\"name\":\"Earrings - E1 - One Size\",\"description\":\"Home made earrings\",\"price\":15,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0c361b0-9b96-40e8-ba24-6b810cf7c1d5.jpg\"}",
+      "fields": {
+        "name": "Earrings - E1 - One Size",
+        "description": "Home made earrings",
+        "price": 15,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0c361b0-9b96-40e8-ba24-6b810cf7c1d5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047384100-f5fef326-2f66-472a-99d1-579c975e5a9d",
+      "name": "Earrings - E1 - One Size",
+      "syncedAt": "2026-11-30T14:06:23.448Z"
+    },
+    "prod-08d20f3f-66a6-4cf2-bacc-77aec9a3e9ad::E2::One Size": {
+      "hash": "{\"name\":\"Earrings - E2 - One Size\",\"description\":\"Home made earrings\",\"price\":15,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/80e178de-3f19-43c4-99b8-2f5c2d78f041.jpg\"}",
+      "fields": {
+        "name": "Earrings - E2 - One Size",
+        "description": "Home made earrings",
+        "price": 15,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/80e178de-3f19-43c4-99b8-2f5c2d78f041.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047412623-7177acdc-1b29-475a-9a5d-bf01c2dfe476",
+      "name": "Earrings - E2 - One Size",
+      "syncedAt": "2026-11-30T14:06:30.110Z"
+    },
+    "prod-08d20f3f-66a6-4cf2-bacc-77aec9a3e9ad::E3::One Size": {
+      "hash": "{\"name\":\"Earrings - E3 - One Size\",\"description\":\"Home made earrings\",\"price\":15,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/09a7ec89-ecfb-4228-a4ab-07e4aa0b77a3.jpg\"}",
+      "fields": {
+        "name": "Earrings - E3 - One Size",
+        "description": "Home made earrings",
+        "price": 15,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/09a7ec89-ecfb-4228-a4ab-07e4aa0b77a3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047442636-3df09f76-a197-4065-977d-52a1e6643c26",
+      "name": "Earrings - E3 - One Size",
+      "syncedAt": "2026-11-30T14:04:10.448Z"
+    },
+    "prod-08d20f3f-66a6-4cf2-bacc-77aec9a3e9ad::E4::One Size": {
+      "hash": "{\"name\":\"Earrings - E4 - One Size\",\"description\":\"Home made earrings\",\"price\":15,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae23d326-9573-432a-9999-3e9fb9d08edd.jpg\"}",
+      "fields": {
+        "name": "Earrings - E4 - One Size",
+        "description": "Home made earrings",
+        "price": 15,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae23d326-9573-432a-9999-3e9fb9d08edd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047472538-3007f892-219b-4ba5-98b0-6268f5359c69",
+      "name": "Earrings - E4 - One Size",
+      "syncedAt": "2026-11-30T14:04:40.382Z"
+    },
+    "prod-1cc00633-f7ad-42c6-af8e-cbc6ef3fb331": {
+      "hash": "{\"name\":\"Earrings\",\"description\":\"Hame made earrings\",\"price\":20,\"barcode\":\"SH20\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/910bb4f3-a90d-419a-b4e9-60b604fc65c0.jpg\"}",
+      "fields": {
+        "name": "Earrings",
+        "description": "Hame made earrings",
+        "price": 20,
+        "barcode": "SH20",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/910bb4f3-a90d-419a-b4e9-60b604fc65c0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047503888-f9160578-51fa-4041-85b8-697ee40ffd01",
+      "name": "Earrings",
+      "syncedAt": "2026-11-30T14:05:10.784Z"
+    },
+    "prod-08d20f3f-66a6-4cf2-bacc-77aec9a3e9ad::E5::One Size": {
+      "hash": "{\"name\":\"Earrings - E5 - One Size\",\"description\":\"Home made earrings\",\"price\":15,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9673c568-f451-47c3-af32-2f10e0a05125.jpg\"}",
+      "fields": {
+        "name": "Earrings - E5 - One Size",
+        "description": "Home made earrings",
+        "price": 15,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9673c568-f451-47c3-af32-2f10e0a05125.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047531720-36311d8b-f171-40eb-9a89-5dbcea591227",
+      "name": "Earrings - E5 - One Size",
+      "syncedAt": "2026-11-30T14:05:39.596Z"
+    },
+    "prod-08d20f3f-66a6-4cf2-bacc-77aec9a3e9ad::E6::One Size": {
+      "hash": "{\"name\":\"Earrings - E6 - One Size\",\"description\":\"Home made earrings\",\"price\":15,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2dc02667-a685-44f5-b46a-76fadfc2a57a.jpg\"}",
+      "fields": {
+        "name": "Earrings - E6 - One Size",
+        "description": "Home made earrings",
+        "price": 15,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2dc02667-a685-44f5-b46a-76fadfc2a57a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047562279-1bfaa1ff-a7a0-4717-9742-fe06ec4efd51",
+      "name": "Earrings - E6 - One Size",
+      "syncedAt": "2026-11-30T14:06:10.346Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
