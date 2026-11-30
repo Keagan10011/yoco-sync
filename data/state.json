@@ -12999,6 +12999,134 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
       "name": "Shining Girl - Orange - One Size",
       "syncedAt": "2026-11-30T07:04:03.201Z"
+    },
+    "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Grey::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Grey - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a7c5e55-2ffd-43a9-aa8d-808ff88d723b.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Grey - One Size",
+        "description": "Stylish horse shoe earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a7c5e55-2ffd-43a9-aa8d-808ff88d723b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789087162-98c9bbd2-41fe-4d8e-9807-32ce09a526c2",
+      "name": "Shining Girl - Grey - One Size",
+      "syncedAt": "2026-11-30T07:20:20.521Z"
+    },
+    "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Pink::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/22516fff-a258-4e7a-844a-f594642583d2.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pink - One Size",
+        "description": "Stylish horse shoe earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/22516fff-a258-4e7a-844a-f594642583d2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
+      "name": "Shining Girl - Pink - One Size",
+      "syncedAt": "2026-11-30T07:20:26.847Z"
+    },
+    "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::White::One Size": {
+      "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0672018-9a1a-4595-996a-f73a8ae0f74b.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - White - One Size",
+        "description": "Stylish horse shoe earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0672018-9a1a-4595-996a-f73a8ae0f74b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
+      "name": "Shining Girl - White - One Size",
+      "syncedAt": "2026-11-30T07:20:33.804Z"
+    },
+    "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Maroon::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d507a79a-07a7-4551-99ec-ba75c91d3f21.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Maroon - One Size",
+        "description": "Stylish horse shoe earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d507a79a-07a7-4551-99ec-ba75c91d3f21.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
+      "name": "Shining Girl - Maroon - One Size",
+      "syncedAt": "2026-11-30T07:20:43.199Z"
+    },
+    "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Orange::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfead75e-8033-460f-bf2c-495560cf61ce.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Orange - One Size",
+        "description": "Stylish horse shoe earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfead75e-8033-460f-bf2c-495560cf61ce.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
+      "name": "Shining Girl - Orange - One Size",
+      "syncedAt": "2026-11-30T07:20:49.895Z"
+    },
+    "prod-505d4168-411e-4933-827c-3ba47044e0a6::Blue::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Blue - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/569a8bde-249f-4a87-9b09-1be7a41de7bf.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Blue - One Size",
+        "description": "Stylish diamond flower earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/569a8bde-249f-4a87-9b09-1be7a41de7bf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789053364-7995853d-9567-4888-a7b3-16f995ee3f33",
+      "name": "Shining Girl - Blue - One Size",
+      "syncedAt": "2026-11-30T07:26:02.521Z"
+    },
+    "prod-505d4168-411e-4933-827c-3ba47044e0a6::Maroon::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a4c67ab-8061-4179-8435-218927a0bd7e.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Maroon - One Size",
+        "description": "Stylish diamond flower earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a4c67ab-8061-4179-8435-218927a0bd7e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
+      "name": "Shining Girl - Maroon - One Size",
+      "syncedAt": "2026-11-30T07:26:08.389Z"
+    },
+    "prod-505d4168-411e-4933-827c-3ba47044e0a6::Orange::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a54f125e-092d-4dcc-92f3-0a9cfca09fbe.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Orange - One Size",
+        "description": "Stylish diamond flower earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a54f125e-092d-4dcc-92f3-0a9cfca09fbe.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
+      "name": "Shining Girl - Orange - One Size",
+      "syncedAt": "2026-11-30T07:26:14.856Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
