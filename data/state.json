@@ -12383,6 +12383,102 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
       "name": "Shining Girl - Orange - One Size",
       "syncedAt": "2026-11-27T14:20:33.501Z"
+    },
+    "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Blue::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Blue - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/690e2f39-6241-4945-98d1-7954366337f6.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Blue - One Size",
+        "description": "Stylish Earings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/690e2f39-6241-4945-98d1-7954366337f6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789053364-7995853d-9567-4888-a7b3-16f995ee3f33",
+      "name": "Shining Girl - Blue - One Size",
+      "syncedAt": "2026-11-30T06:18:35.350Z"
+    },
+    "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Grey::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Grey - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a31448d0-34a9-45a1-aa46-7521be09456e.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Grey - One Size",
+        "description": "Stylish Earings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a31448d0-34a9-45a1-aa46-7521be09456e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789087162-98c9bbd2-41fe-4d8e-9807-32ce09a526c2",
+      "name": "Shining Girl - Grey - One Size",
+      "syncedAt": "2026-11-30T06:18:40.942Z"
+    },
+    "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Pink::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08dae0c3-d7fa-40ae-b4e2-665e973882b4.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pink - One Size",
+        "description": "Stylish Earings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08dae0c3-d7fa-40ae-b4e2-665e973882b4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
+      "name": "Shining Girl - Pink - One Size",
+      "syncedAt": "2026-11-30T06:18:50.979Z"
+    },
+    "prod-43b22887-b069-4353-b49f-80e8a2dedd55::White::One Size": {
+      "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d39839d1-8817-4a2d-8444-dd9c8be5ec1e.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - White - One Size",
+        "description": "Stylish Earings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d39839d1-8817-4a2d-8444-dd9c8be5ec1e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
+      "name": "Shining Girl - White - One Size",
+      "syncedAt": "2026-11-30T06:18:56.452Z"
+    },
+    "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Maroon::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ed3f56d-8cf9-428a-8688-e38b2f0e5769.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Maroon - One Size",
+        "description": "Stylish Earings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ed3f56d-8cf9-428a-8688-e38b2f0e5769.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
+      "name": "Shining Girl - Maroon - One Size",
+      "syncedAt": "2026-11-30T06:19:13.757Z"
+    },
+    "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Orange::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earnings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e5213163-ebab-4d7a-9f05-98b86e1b595d.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Orange - One Size",
+        "description": "Stylish Earings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earnings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e5213163-ebab-4d7a-9f05-98b86e1b595d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
+      "name": "Shining Girl - Orange - One Size",
+      "syncedAt": "2026-11-30T06:19:19.224Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
