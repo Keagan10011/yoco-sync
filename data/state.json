@@ -13943,6 +13943,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
       "name": "Shining Girl",
       "syncedAt": "2026-11-30T10:50:51.948Z"
+    },
+    "prod-a0b79721-c456-4a0a-9981-1513f41ec6b0::Gold::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Gold - One Size\",\"description\":\"Gold and Silver coated earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f3f959fd-c7a0-4ab0-9b6b-6c44f5c6efb7.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Gold - One Size",
+        "description": "Gold and Silver coated earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f3f959fd-c7a0-4ab0-9b6b-6c44f5c6efb7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036383789-195cd807-da33-4426-a2a9-8cec8c58b147",
+      "name": "Shining Girl - Gold - One Size",
+      "syncedAt": "2026-11-30T11:00:43.246Z"
+    },
+    "prod-a0b79721-c456-4a0a-9981-1513f41ec6b0::Silver::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Gold and Silver coated earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc112a55-7ce8-4514-984c-7527f75fbe90.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Silver - One Size",
+        "description": "Gold and Silver coated earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc112a55-7ce8-4514-984c-7527f75fbe90.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036418702-2a2ee1fb-65fe-4008-bba9-b7e1804d7afc",
+      "name": "Shining Girl - Silver - One Size",
+      "syncedAt": "2026-11-30T11:00:27.626Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
