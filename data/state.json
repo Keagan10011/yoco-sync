@@ -13799,6 +13799,70 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796030920840-62dd259b-a25a-4f11-b227-d07ea15369cb",
       "name": "Y&P Beauty",
       "syncedAt": "2026-11-30T09:30:10.369Z"
+    },
+    "prod-c3f8eb7d-ee57-4bfb-bac7-26a84db7c9cf::Gold::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Gold - One Size\",\"description\":\"Hair bands with a clip\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Bands\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0a42956-792a-4491-8f48-7d9860e7f708.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Gold - One Size",
+        "description": "Hair bands with a clip",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Hair Bands",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0a42956-792a-4491-8f48-7d9860e7f708.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796032421672-59e7febc-60b8-4903-8dc8-2a412c12eff6",
+      "name": "Y&P Beauty - Gold - One Size",
+      "syncedAt": "2026-11-30T09:53:49.936Z"
+    },
+    "prod-c3f8eb7d-ee57-4bfb-bac7-26a84db7c9cf::Black::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"Hair bands with a clip\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Bands\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1535713-761f-4f58-87ca-e5d8c8ccb034.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Black - One Size",
+        "description": "Hair bands with a clip",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Hair Bands",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1535713-761f-4f58-87ca-e5d8c8ccb034.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796032452591-ed914495-ac58-4393-b0bf-7b55aea3c811",
+      "name": "Y&P Beauty - Black - One Size",
+      "syncedAt": "2026-11-30T09:54:20.614Z"
+    },
+    "prod-c3f8eb7d-ee57-4bfb-bac7-26a84db7c9cf::Bronze::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Bronze - One Size\",\"description\":\"Hair bands with a clip\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Bands\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8279f2bd-a914-405b-abf7-10c13a4da5ee.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Bronze - One Size",
+        "description": "Hair bands with a clip",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Hair Bands",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8279f2bd-a914-405b-abf7-10c13a4da5ee.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796032482701-7d1fc990-4bd3-4a22-99fe-ca76e7749310",
+      "name": "Y&P Beauty - Bronze - One Size",
+      "syncedAt": "2026-11-30T09:54:51.085Z"
+    },
+    "prod-c3f8eb7d-ee57-4bfb-bac7-26a84db7c9cf::Silver::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Silver - One Size\",\"description\":\"Hair bands with a clip\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Bands\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c9b6546-c284-4ce1-b55c-f2fa7a3854da.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Silver - One Size",
+        "description": "Hair bands with a clip",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Hair Bands",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c9b6546-c284-4ce1-b55c-f2fa7a3854da.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796032513348-2749834c-8737-4a33-a212-7982fab4ceb7",
+      "name": "Y&P Beauty - Silver - One Size",
+      "syncedAt": "2026-11-30T09:55:21.393Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
