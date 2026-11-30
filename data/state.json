@@ -14119,6 +14119,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796039717252-8153d475-9d81-4a3f-b615-eb17ccc84f1c",
       "name": "Shining Girl - Purple/Blue - One Size",
       "syncedAt": "2026-11-30T11:55:26.934Z"
+    },
+    "prod-5e8f5964-eef3-42c4-9c7b-3f3fffbc5f43::Pink::One Size": {
+      "hash": "{\"name\":\"Sunglasses - Pink - One Size\",\"description\":\"2 Fashionable sunglasses\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Sunglasses\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/caaca76b-7c0d-4815-b403-dd08e901ba40.jpg\"}",
+      "fields": {
+        "name": "Sunglasses - Pink - One Size",
+        "description": "2 Fashionable sunglasses",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Sunglasses",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/caaca76b-7c0d-4815-b403-dd08e901ba40.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796040580639-b5536457-9a62-4ce1-951f-2c81bfdc421c",
+      "name": "Sunglasses - Pink - One Size",
+      "syncedAt": "2026-11-30T12:09:50.980Z"
+    },
+    "prod-5e8f5964-eef3-42c4-9c7b-3f3fffbc5f43::Purple::One Size": {
+      "hash": "{\"name\":\"Sunglasses - Purple - One Size\",\"description\":\"2 Fashionable sunglasses\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Sunglasses\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e7ed1682-f67e-4cf6-a145-9be7a3b84267.jpg\"}",
+      "fields": {
+        "name": "Sunglasses - Purple - One Size",
+        "description": "2 Fashionable sunglasses",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Sunglasses",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e7ed1682-f67e-4cf6-a145-9be7a3b84267.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796040615012-695e62eb-f677-4d16-b5d9-a7861558c5ee",
+      "name": "Sunglasses - Purple - One Size",
+      "syncedAt": "2026-11-30T12:10:24.846Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
