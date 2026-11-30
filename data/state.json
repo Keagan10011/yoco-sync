@@ -13479,6 +13479,134 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796027476284-348636a0-9588-4311-b0b5-3eb954a156b6",
       "name": "Fashion Jewelry - Turquoise/Yellow - One Size",
       "syncedAt": "2026-11-30T08:31:25.366Z"
+    },
+    "prod-c0722915-d064-4562-b37f-c2767fdac0f0::Grey::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - Grey - One Size\",\"description\":\"Stylish expanding bracelets.\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a89bbeef-bfbc-4fd9-8ee8-04eb6a1639ac.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - Grey - One Size",
+        "description": "Stylish expanding bracelets.",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a89bbeef-bfbc-4fd9-8ee8-04eb6a1639ac.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028396794-475a72c9-fc2e-4c5e-9fd5-60cdba0ad633",
+      "name": "Fashion Jewelry - Grey - One Size",
+      "syncedAt": "2026-11-30T08:46:45.555Z"
+    },
+    "prod-c0722915-d064-4562-b37f-c2767fdac0f0::Pink::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - Pink - One Size\",\"description\":\"Stylish expanding bracelets.\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd3f11a1-92a3-4542-ac86-a16f00ca1ae6.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - Pink - One Size",
+        "description": "Stylish expanding bracelets.",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd3f11a1-92a3-4542-ac86-a16f00ca1ae6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028429076-06d301b8-eb24-49d6-8a72-c1a363ac780c",
+      "name": "Fashion Jewelry - Pink - One Size",
+      "syncedAt": "2026-11-30T08:47:17.545Z"
+    },
+    "prod-c0722915-d064-4562-b37f-c2767fdac0f0::Black::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - Black - One Size\",\"description\":\"Stylish expanding bracelets.\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e53173f3-7c0b-4a36-b4fa-7346a3e62670.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - Black - One Size",
+        "description": "Stylish expanding bracelets.",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e53173f3-7c0b-4a36-b4fa-7346a3e62670.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028461226-1aecc381-0eb6-41a3-bfec-0541e4b2520f",
+      "name": "Fashion Jewelry - Black - One Size",
+      "syncedAt": "2026-11-30T08:47:50.175Z"
+    },
+    "prod-c0722915-d064-4562-b37f-c2767fdac0f0::Brown::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - Brown - One Size\",\"description\":\"Stylish expanding bracelets.\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c48538cf-71ce-47d6-8b19-0dc487a6d069.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - Brown - One Size",
+        "description": "Stylish expanding bracelets.",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c48538cf-71ce-47d6-8b19-0dc487a6d069.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028493195-ce68b805-1e50-4d35-9d24-88a1b390565e",
+      "name": "Fashion Jewelry - Brown - One Size",
+      "syncedAt": "2026-11-30T08:48:21.963Z"
+    },
+    "prod-c0722915-d064-4562-b37f-c2767fdac0f0::White::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - White - One Size\",\"description\":\"Stylish expanding bracelets.\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f892ccbd-0f9a-4208-8721-40eb2ea493e8.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - White - One Size",
+        "description": "Stylish expanding bracelets.",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f892ccbd-0f9a-4208-8721-40eb2ea493e8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028525247-dc5cff7f-75d2-4826-b945-182f1ba7dfdf",
+      "name": "Fashion Jewelry - White - One Size",
+      "syncedAt": "2026-11-30T08:48:54.300Z"
+    },
+    "prod-c0722915-d064-4562-b37f-c2767fdac0f0::Purple::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - Purple - One Size\",\"description\":\"Stylish expanding bracelets.\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/82fbf0ac-4e9d-4174-bf52-9af3eda57926.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - Purple - One Size",
+        "description": "Stylish expanding bracelets.",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/82fbf0ac-4e9d-4174-bf52-9af3eda57926.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028557520-d2d2b11a-9c15-4fb5-a7e1-b4aded1f20b0",
+      "name": "Fashion Jewelry - Purple - One Size",
+      "syncedAt": "2026-11-30T08:49:26.006Z"
+    },
+    "prod-c0722915-d064-4562-b37f-c2767fdac0f0::Rainbow::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - Rainbow - One Size\",\"description\":\"Stylish expanding bracelets.\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a47efd1-d190-4336-9d3d-d7eb6543e395.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - Rainbow - One Size",
+        "description": "Stylish expanding bracelets.",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a47efd1-d190-4336-9d3d-d7eb6543e395.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028588827-642ab98d-bd70-40a6-aebf-121bfa8c4a00",
+      "name": "Fashion Jewelry - Rainbow - One Size",
+      "syncedAt": "2026-11-30T08:49:57.659Z"
+    },
+    "prod-c0722915-d064-4562-b37f-c2767fdac0f0::Brown/Light Brown::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - Brown/Light Brown - One Size\",\"description\":\"Stylish expanding bracelets.\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a31b3b4-1c6e-447d-95f2-cb37d0c8bb4c.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - Brown/Light Brown - One Size",
+        "description": "Stylish expanding bracelets.",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a31b3b4-1c6e-447d-95f2-cb37d0c8bb4c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028620996-0ba8ed17-69c4-43fd-a403-ed00785f0b6b",
+      "name": "Fashion Jewelry - Brown/Light Brown - One Size",
+      "syncedAt": "2026-11-30T08:50:30.155Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
