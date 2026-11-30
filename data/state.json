@@ -14023,6 +14023,54 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796037592177-4a0c6e51-c2c9-4147-a19f-231ccc5bf993",
       "name": "Shining Girl - Rainbow - One Size",
       "syncedAt": "2026-11-30T11:20:01.465Z"
+    },
+    "prod-c3fcfbcf-ab63-4738-9335-0bcb91e08fa1::Pink::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Beautiful round earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47a2f581-e497-4f11-903f-97e620dd4d2b.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pink - One Size",
+        "description": "Beautiful round earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47a2f581-e497-4f11-903f-97e620dd4d2b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
+      "name": "Shining Girl - Pink - One Size",
+      "syncedAt": "2026-11-30T11:37:48.465Z"
+    },
+    "prod-c3fcfbcf-ab63-4738-9335-0bcb91e08fa1::Green::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Green - One Size\",\"description\":\"Beautiful round earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75a5993e-b989-4826-9737-e0c42f4be338.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Green - One Size",
+        "description": "Beautiful round earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75a5993e-b989-4826-9737-e0c42f4be338.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796038694906-302edd55-c7ed-40ca-bdcd-becc61460074",
+      "name": "Shining Girl - Green - One Size",
+      "syncedAt": "2026-11-30T11:38:25.051Z"
+    },
+    "prod-c3fcfbcf-ab63-4738-9335-0bcb91e08fa1::Orange::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Beautiful round earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2c087377-68c3-4bca-ae41-55f5d0944fe5.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Orange - One Size",
+        "description": "Beautiful round earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2c087377-68c3-4bca-ae41-55f5d0944fe5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
+      "name": "Shining Girl - Orange - One Size",
+      "syncedAt": "2026-11-30T11:38:32.071Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
