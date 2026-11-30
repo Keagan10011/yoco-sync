@@ -14487,6 +14487,70 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796047562279-1bfaa1ff-a7a0-4717-9742-fe06ec4efd51",
       "name": "Earrings - E6 - One Size",
       "syncedAt": "2026-11-30T14:06:10.346Z"
+    },
+    "prod-5db91be7-3e6f-4815-81da-0c18dbefed79::Gold::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Gold - One Size\",\"description\":\"Stainless Steel Heart Shaped Necklaces\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92994628-8d10-4ca8-ad56-86c55b38b719.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Gold - One Size",
+        "description": "Stainless Steel Heart Shaped Necklaces",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92994628-8d10-4ca8-ad56-86c55b38b719.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796048360115-f24caca7-4871-4f5a-a9ac-5947020d7f92",
+      "name": "Shining Girl - Gold - One Size",
+      "syncedAt": "2026-11-30T14:19:28.886Z"
+    },
+    "prod-5db91be7-3e6f-4815-81da-0c18dbefed79::Silver::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Stainless Steel Heart Shaped Necklaces\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eeed6a4a-2460-4295-a565-94df135be088.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Silver - One Size",
+        "description": "Stainless Steel Heart Shaped Necklaces",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eeed6a4a-2460-4295-a565-94df135be088.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796048391848-1d6cadc4-7e7e-497f-81dc-fbc2505916e3",
+      "name": "Shining Girl - Silver - One Size",
+      "syncedAt": "2026-11-30T14:20:00.108Z"
+    },
+    "prod-6b782fe1-1dff-450c-a4d1-9c76a92eaade": {
+      "hash": "{\"name\":\"Stainless Steel\",\"description\":\"Stainless Steel bow shaped necklace\",\"price\":30,\"barcode\":\"436300-16\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f99faea3-02eb-4a4d-aefe-53a27aa863e4.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel",
+        "description": "Stainless Steel bow shaped necklace",
+        "price": 30,
+        "barcode": "436300-16",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f99faea3-02eb-4a4d-aefe-53a27aa863e4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796048627521-88bde3c0-6c6b-4455-9bc4-91ceb811bd76",
+      "name": "Stainless Steel",
+      "syncedAt": "2026-11-30T14:23:57.056Z"
+    },
+    "prod-b74f34e6-c7e9-4781-b698-d88711fb9b06": {
+      "hash": "{\"name\":\"Stainless Steel\",\"description\":\"Stainless Steel Bow shaped gold necklace\",\"price\":30,\"barcode\":\"436300-5\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3e63ac43-2fd6-44ad-b623-87b654ebf1e4.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel",
+        "description": "Stainless Steel Bow shaped gold necklace",
+        "price": 30,
+        "barcode": "436300-5",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3e63ac43-2fd6-44ad-b623-87b654ebf1e4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796048627521-88bde3c0-6c6b-4455-9bc4-91ceb811bd76",
+      "name": "Stainless Steel",
+      "syncedAt": "2026-11-30T14:26:35.380Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
