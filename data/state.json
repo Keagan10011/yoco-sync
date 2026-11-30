@@ -13927,6 +13927,22 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035434346-1ad5edb8-3aa5-4202-b62b-2298f769bb2f",
       "name": "Y&P Beauty - Small Leopard - One Size",
       "syncedAt": "2026-11-30T10:44:03.212Z"
+    },
+    "prod-fbb9bcd2-0fe5-45c3-99a7-aaece3d9b993": {
+      "hash": "{\"name\":\"Shining Girl\",\"description\":\"Shining gold and silver counted earrings\",\"price\":20,\"barcode\":\"4562-14\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ff3b9c39-4b84-4ac0-8e68-0f558a09dc47.webp\"}",
+      "fields": {
+        "name": "Shining Girl",
+        "description": "Shining gold and silver counted earrings",
+        "price": 20,
+        "barcode": "4562-14",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ff3b9c39-4b84-4ac0-8e68-0f558a09dc47.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
+      "name": "Shining Girl",
+      "syncedAt": "2026-11-30T10:50:51.948Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
