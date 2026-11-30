@@ -13607,6 +13607,102 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796028620996-0ba8ed17-69c4-43fd-a403-ed00785f0b6b",
       "name": "Fashion Jewelry - Brown/Light Brown - One Size",
       "syncedAt": "2026-11-30T08:50:30.155Z"
+    },
+    "prod-54ecc9ca-97f6-4127-8c9e-1c69101fd3ba::Pack 1::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pack 1 - One Size\",\"description\":\"Small colorful hair clips\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/90cb9332-2340-4cad-b75e-3d4302189bda.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pack 1 - One Size",
+        "description": "Small colorful hair clips",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/90cb9332-2340-4cad-b75e-3d4302189bda.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796029757856-31454f3a-a64e-40de-8da4-5866e4b120db",
+      "name": "Shining Girl - Pack 1 - One Size",
+      "syncedAt": "2026-11-30T09:09:25.951Z"
+    },
+    "prod-54ecc9ca-97f6-4127-8c9e-1c69101fd3ba::Pack 2::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pack 2 - One Size\",\"description\":\"Small colorful hair clips\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/91f54cf8-df7b-4772-aa14-515c7f2ddaea.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pack 2 - One Size",
+        "description": "Small colorful hair clips",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/91f54cf8-df7b-4772-aa14-515c7f2ddaea.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796029787953-57aaceb6-27c8-4532-9ede-dac61076d92c",
+      "name": "Shining Girl - Pack 2 - One Size",
+      "syncedAt": "2026-11-30T09:09:55.531Z"
+    },
+    "prod-54ecc9ca-97f6-4127-8c9e-1c69101fd3ba::Pack 3::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pack 3 - One Size\",\"description\":\"Small colorful hair clips\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e09bd7f2-a79d-4566-9919-dadaa6e2e72d.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pack 3 - One Size",
+        "description": "Small colorful hair clips",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e09bd7f2-a79d-4566-9919-dadaa6e2e72d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796029817539-f4fa56b4-1e2f-4d8f-91e8-3bd66fef62e5",
+      "name": "Shining Girl - Pack 3 - One Size",
+      "syncedAt": "2026-11-30T09:10:25.378Z"
+    },
+    "prod-54ecc9ca-97f6-4127-8c9e-1c69101fd3ba::Pack 4::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pack 4 - One Size\",\"description\":\"Small colorful hair clips\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cc98bdcd-be14-4dae-9356-2cc666891570.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pack 4 - One Size",
+        "description": "Small colorful hair clips",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cc98bdcd-be14-4dae-9356-2cc666891570.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796029847342-b03be852-c836-4232-973a-3ea1cea8eed0",
+      "name": "Shining Girl - Pack 4 - One Size",
+      "syncedAt": "2026-11-30T09:10:55.449Z"
+    },
+    "prod-54ecc9ca-97f6-4127-8c9e-1c69101fd3ba::Pack 5::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pack 5 - One Size\",\"description\":\"Small colorful hair clips\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7781ecaf-3ccb-46b9-86ad-73732271cd5b.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pack 5 - One Size",
+        "description": "Small colorful hair clips",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7781ecaf-3ccb-46b9-86ad-73732271cd5b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796029876808-73022c5a-247b-45f7-9303-58df091b99e0",
+      "name": "Shining Girl - Pack 5 - One Size",
+      "syncedAt": "2026-11-30T09:11:24.953Z"
+    },
+    "prod-54ecc9ca-97f6-4127-8c9e-1c69101fd3ba::Pack 6::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pack 6 - One Size\",\"description\":\"Small colorful hair clips\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f97afedf-9ba3-4804-9f94-74d868f5ba1a.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pack 6 - One Size",
+        "description": "Small colorful hair clips",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f97afedf-9ba3-4804-9f94-74d868f5ba1a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796029906846-10dd94b7-832a-4f77-9bae-de6ef83266ad",
+      "name": "Shining Girl - Pack 6 - One Size",
+      "syncedAt": "2026-11-30T09:11:54.441Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
