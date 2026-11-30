@@ -13975,6 +13975,54 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036418702-2a2ee1fb-65fe-4008-bba9-b7e1804d7afc",
       "name": "Shining Girl - Silver - One Size",
       "syncedAt": "2026-11-30T11:00:27.626Z"
+    },
+    "prod-d82cc48a-fc4b-4a35-ad90-fd71c5b1f058::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Colorful butterfly earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59110dbe-4aaa-4c8d-bb16-502819cf25de.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "Colorful butterfly earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59110dbe-4aaa-4c8d-bb16-502819cf25de.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-11-30T11:19:19.335Z"
+    },
+    "prod-d82cc48a-fc4b-4a35-ad90-fd71c5b1f058::Blue::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Blue - One Size\",\"description\":\"Colorful butterfly earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b00d2c76-9d1d-4f44-b286-dff0d80aa424.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Blue - One Size",
+        "description": "Colorful butterfly earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b00d2c76-9d1d-4f44-b286-dff0d80aa424.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789053364-7995853d-9567-4888-a7b3-16f995ee3f33",
+      "name": "Shining Girl - Blue - One Size",
+      "syncedAt": "2026-11-30T11:19:26.209Z"
+    },
+    "prod-d82cc48a-fc4b-4a35-ad90-fd71c5b1f058::Rainbow::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Rainbow - One Size\",\"description\":\"Colorful butterfly earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dee5eb8b-165b-4610-a20f-0b99e1d762f9.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Rainbow - One Size",
+        "description": "Colorful butterfly earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dee5eb8b-165b-4610-a20f-0b99e1d762f9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796037592177-4a0c6e51-c2c9-4147-a19f-231ccc5bf993",
+      "name": "Shining Girl - Rainbow - One Size",
+      "syncedAt": "2026-11-30T11:20:01.465Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
