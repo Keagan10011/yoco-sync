@@ -14551,6 +14551,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796048627521-88bde3c0-6c6b-4455-9bc4-91ceb811bd76",
       "name": "Stainless Steel",
       "syncedAt": "2026-11-30T14:26:35.380Z"
+    },
+    "prod-dea49d4b-2daa-49e8-82de-57ffdb250f8b::Gold::One Size": {
+      "hash": "{\"name\":\"Stainless Steel - Gold - One Size\",\"description\":\"Stainless Steel water drop necklace.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/02237fc1-a3f8-42cf-bd1f-8c674548de99.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel - Gold - One Size",
+        "description": "Stainless Steel water drop necklace.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/02237fc1-a3f8-42cf-bd1f-8c674548de99.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796104652700-36dfd3b6-2fe9-42f1-9f62-12d776bc4f7a",
+      "name": "Stainless Steel - Gold - One Size",
+      "syncedAt": "2026-12-01T05:57:42.001Z"
+    },
+    "prod-dea49d4b-2daa-49e8-82de-57ffdb250f8b::Silver::One Size": {
+      "hash": "{\"name\":\"Stainless Steel - Silver - One Size\",\"description\":\"Stainless Steel water drop necklace.\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a225ef5-f52f-416c-9326-8ec4c8a41d6a.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel - Silver - One Size",
+        "description": "Stainless Steel water drop necklace.",
+        "price": 30,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a225ef5-f52f-416c-9326-8ec4c8a41d6a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796104685440-f7f0861f-a2b8-4fd4-96f5-902056752bfe",
+      "name": "Stainless Steel - Silver - One Size",
+      "syncedAt": "2026-12-01T05:58:15.048Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
