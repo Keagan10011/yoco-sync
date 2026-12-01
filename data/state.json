@@ -16990,6 +16990,54 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
       "name": "Shining Girl - White - One Size",
       "syncedAt": "2026-12-01T14:01:39.326Z"
+    },
+    "prod-91416feb-f2f1-4bf0-b279-75ed10eb9fd2": {
+      "hash": "{\"name\":\"Stainless Steel\",\"description\":\"Stainless Steel Bracelet that has a message for ones daughter.\",\"price\":55,\"barcode\":\"SS7\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fc22bd01-6bb9-473c-8dc1-5b2f27d19da0.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel",
+        "description": "Stainless Steel Bracelet that has a message for ones daughter.",
+        "price": 55,
+        "barcode": "SS7",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fc22bd01-6bb9-473c-8dc1-5b2f27d19da0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796134132596-d6860398-fc01-41d7-983a-77abf679fab8",
+      "name": "Stainless Steel",
+      "syncedAt": "2026-12-01T14:09:01.103Z"
+    },
+    "prod-977c36e9-5edc-48d0-82b7-4274a576308d": {
+      "hash": "{\"name\":\"Acero & S.Steel\",\"description\":\"Stainless Steel Tree of Life Necklace\",\"price\":55,\"barcode\":\"SSB570\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/045deaf0-9b7c-4378-8419-3d97ca9c5492.jpg\"}",
+      "fields": {
+        "name": "Acero & S.Steel",
+        "description": "Stainless Steel Tree of Life Necklace",
+        "price": 55,
+        "barcode": "SSB570",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/045deaf0-9b7c-4378-8419-3d97ca9c5492.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796134512599-460da345-f1fd-4289-b790-39e2e385358d",
+      "name": "Acero & S.Steel",
+      "syncedAt": "2026-12-01T14:15:20.913Z"
+    },
+    "prod-668440f7-8799-47f2-9672-7398f6981bef": {
+      "hash": "{\"name\":\"Stainless Steel\",\"description\":\"Tree of life necklace and earrings combo\",\"price\":100,\"barcode\":\"SS6\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/00088132-11e5-414b-aa4b-e6d309c2625b.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel",
+        "description": "Tree of life necklace and earrings combo",
+        "price": 100,
+        "barcode": "SS6",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/00088132-11e5-414b-aa4b-e6d309c2625b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796135061300-dad90d70-5989-49ed-bcbd-fbce68000edc",
+      "name": "Stainless Steel",
+      "syncedAt": "2026-12-01T14:24:29.618Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
