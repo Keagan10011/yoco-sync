@@ -17,36 +17,36 @@
       "baseline": true
     },
     "prod-6ad7f9d4-9ef2-469b-b0ac-0abc18494754": {
-      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9b915836-6312-4cf0-835c-e93f99dcf8ec.png\"}",
+      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"drm01122695cream\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9b915836-6312-4cf0-835c-e93f99dcf8ec.png\"}",
       "fields": {
         "name": "R&S",
         "description": "R&S DRESSES",
         "price": 95,
-        "barcode": "",
+        "barcode": "drm01122695cream",
         "category": "Dresses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9b915836-6312-4cf0-835c-e93f99dcf8ec.png"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131842760-5fcf4dea-82e8-494d-88b6-1cfb7c0e560b",
       "name": "R&S",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:30:50.828Z"
     },
     "prod-2335d739-ef1d-4a61-b9ed-edc5509cdc2a": {
-      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c9a68b9c-6714-4271-a478-66df2f83ded5.png\"}",
+      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"drm01122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c9a68b9c-6714-4271-a478-66df2f83ded5.png\"}",
       "fields": {
         "name": "R&S",
         "description": "R&S DRESSES",
         "price": 95,
-        "barcode": "",
+        "barcode": "drm01122695black",
         "category": "Dresses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c9a68b9c-6714-4271-a478-66df2f83ded5.png"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131842760-5fcf4dea-82e8-494d-88b6-1cfb7c0e560b",
       "name": "R&S",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:30:57.434Z"
     },
     "prod-b9fd4794-19a0-436f-bba2-ac7ef77c6262": {
       "hash": "{\"name\":\"Miaozixin\",\"description\":\"Wide-Leg Pallazo Pants\",\"price\":150,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5249aa80-56e5-4028-9dca-38420ac29d8c.png\"}",
@@ -595,12 +595,12 @@
       "baseline": true
     },
     "prod-76a98651-2407-46b7-9be5-48135d0e335d::Burgandy::4": {
-      "hash": "{\"name\":\"Safari - Burgandy - 4\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
+      "hash": "{\"name\":\"Safari - Burgandy - 4\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"60161109262440007b4011226240burgandy\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
       "fields": {
         "name": "Safari - Burgandy - 4",
         "description": "Safari Ladies Valvet Vellies",
         "price": 240,
-        "barcode": "",
+        "barcode": "60161109262440007b4011226240burgandy",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -608,15 +608,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599435801-807e387d-5975-47ed-98b1-9e85ec71ec61",
       "name": "Safari - Burgandy - 4",
-      "syncedAt": "2026-11-25T09:37:24.491Z"
+      "syncedAt": "2026-12-01T13:26:31.256Z"
     },
     "prod-76a98651-2407-46b7-9be5-48135d0e335d::Burgandy::5": {
-      "hash": "{\"name\":\"Safari - Burgandy - 5\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
+      "hash": "{\"name\":\"Safari - Burgandy - 5\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"60161109262440007b5011226240burgandy\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
       "fields": {
         "name": "Safari - Burgandy - 5",
         "description": "Safari Ladies Valvet Vellies",
         "price": 240,
-        "barcode": "",
+        "barcode": "60161109262440007b5011226240burgandy",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -624,15 +624,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600610086-65cac527-1602-4f3b-8a44-d0b6aa992110",
       "name": "Safari - Burgandy - 5",
-      "syncedAt": "2026-11-25T09:56:58.771Z"
+      "syncedAt": "2026-12-01T13:26:39.003Z"
     },
     "prod-76a98651-2407-46b7-9be5-48135d0e335d::Burgandy::6": {
-      "hash": "{\"name\":\"Safari - Burgandy - 6\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
+      "hash": "{\"name\":\"Safari - Burgandy - 6\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"60161109262440007b6011226240burgandy\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
       "fields": {
         "name": "Safari - Burgandy - 6",
         "description": "Safari Ladies Valvet Vellies",
         "price": 240,
-        "barcode": "",
+        "barcode": "60161109262440007b6011226240burgandy",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -640,15 +640,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600641073-9ec08d82-591a-4647-b215-6028c3763f1e",
       "name": "Safari - Burgandy - 6",
-      "syncedAt": "2026-11-25T09:57:37.087Z"
+      "syncedAt": "2026-12-01T13:26:47.033Z"
     },
     "prod-76a98651-2407-46b7-9be5-48135d0e335d::Burgandy::7": {
-      "hash": "{\"name\":\"Safari - Burgandy - 7\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
+      "hash": "{\"name\":\"Safari - Burgandy - 7\",\"description\":\"Safari Ladies Valvet Vellies\",\"price\":240,\"barcode\":\"60161109262440007b7011226240burgandy\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5189f7-7120-45c8-a4c3-ff8880551560.jpg\"}",
       "fields": {
         "name": "Safari - Burgandy - 7",
         "description": "Safari Ladies Valvet Vellies",
         "price": 240,
-        "barcode": "",
+        "barcode": "60161109262440007b7011226240burgandy",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -656,7 +656,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600680363-7835f755-7d74-4022-8118-141b5a258b91",
       "name": "Safari - Burgandy - 7",
-      "syncedAt": "2026-11-25T09:58:19.055Z"
+      "syncedAt": "2026-12-01T13:26:55.360Z"
     },
     "prod-4af19c25-af2d-4f52-9723-2e080822a7c4::Fawn::7": {
       "hash": "{\"name\":\"Anna - Fawn - 7\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"2012s110926400007fa7011226400fawn\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
@@ -1154,28 +1154,68 @@
       "baseline": true
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::32": {
-      "hash": "{\"name\":\"Glow - Black - 32\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Glow - Black - 32\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"l024263201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "fields": {
+        "name": "Glow - Black - 32",
+        "description": "Glow brand dresses",
+        "price": 110,
+        "barcode": "l024263201122695black",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132051160-406a278b-bad0-4970-9c26-ca987cc75fdd",
       "name": "Glow - Black - 32",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:34:19.525Z"
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::36": {
-      "hash": "{\"name\":\"Glow - Black - 36\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Glow - Black - 36\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"l024263601122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "fields": {
+        "name": "Glow - Black - 36",
+        "description": "Glow brand dresses",
+        "price": 110,
+        "barcode": "l024263601122695black",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132552731-05d7a295-99ab-4c9e-ade4-2d87708e3be5",
       "name": "Glow - Black - 36",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:42:41.695Z"
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::38": {
-      "hash": "{\"name\":\"Glow - Black - 38\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Glow - Black - 38\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"l024263801122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "fields": {
+        "name": "Glow - Black - 38",
+        "description": "Glow brand dresses",
+        "price": 110,
+        "barcode": "l024263801122695black",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132581535-d2831dee-232d-4b28-aaaa-bcb23bd9c2e0",
       "name": "Glow - Black - 38",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:43:11.268Z"
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::42": {
-      "hash": "{\"name\":\"Glow - Black - 42\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Glow - Black - 42\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"l024264201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "fields": {
+        "name": "Glow - Black - 42",
+        "description": "Glow brand dresses",
+        "price": 110,
+        "barcode": "l024264201122695black",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132611273-0df4ebea-9b2f-4667-b907-528e818b5aa2",
       "name": "Glow - Black - 42",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:43:39.968Z"
     },
     "prod-2fddb330-de2e-462e-8990-a7f1cfc4901d::Sand::L": {
       "hash": "{\"name\":\"New Fashion - Sand - L\",\"description\":\"Thin Breathable Material Blouse\\n100% Polyester\",\"price\":200,\"barcode\":\"cx502l011226200sand\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg\"}",
@@ -2786,22 +2826,52 @@
       "baseline": true
     },
     "prod-63a43227-5dc7-45b6-936a-5fc0193ee70e::Black::32": {
-      "hash": "{\"name\":\"R&S - Black - 32\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"R&S - Black - 32\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"dr3201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
+      "fields": {
+        "name": "R&S - Black - 32",
+        "description": "R&S DRESSES",
+        "price": 110,
+        "barcode": "dr3201122695black",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132252695-37ec5ab9-eb47-46a1-9ebc-e5b9d62a6aa3",
       "name": "R&S - Black - 32",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:37:40.826Z"
     },
     "prod-63a43227-5dc7-45b6-936a-5fc0193ee70e::Black::34": {
-      "hash": "{\"name\":\"R&S - Black - 34\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"R&S - Black - 34\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"dr3401122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
+      "fields": {
+        "name": "R&S - Black - 34",
+        "description": "R&S DRESSES",
+        "price": 110,
+        "barcode": "dr3401122695black",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132639732-b16d59be-83a6-41bb-a40a-a8b2e02cd3b2",
       "name": "R&S - Black - 34",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:44:08.576Z"
     },
     "prod-63a43227-5dc7-45b6-936a-5fc0193ee70e::Black::36": {
-      "hash": "{\"name\":\"R&S - Black - 36\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"R&S - Black - 36\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"dr3601122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
+      "fields": {
+        "name": "R&S - Black - 36",
+        "description": "R&S DRESSES",
+        "price": 110,
+        "barcode": "dr3601122695black",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132669113-80cb58d4-82ae-4412-b1ca-ec8780783000",
       "name": "R&S - Black - 36",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:44:37.261Z"
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::6": {
       "hash": "{\"name\":\"Safari - Brown - 6\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c6011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
@@ -4506,7 +4576,7 @@
       "syncedAt": "2026-12-01T10:21:30.697Z"
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Brown::10": {
-      "hash": "{\"name\":\"Safari vellies - Brown - 10\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c10011226370brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
+      "hash": "{\"name\":\"Safari vellies - Brown - 10\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c10011226370brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
       "fields": {
         "name": "Safari vellies - Brown - 10",
         "description": "Comfortable Safari Vellies for Men.",
@@ -4514,12 +4584,12 @@
         "barcode": "701610092635009c10011226370brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601589918-1864f16c-0a9b-4b31-bf8b-1d945681ad1b",
       "name": "Safari vellies - Brown - 10",
-      "syncedAt": "2026-12-01T10:21:38.539Z"
+      "syncedAt": "2026-12-01T13:27:31.879Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::3": {
       "hash": "{\"name\":\"Direct - Black - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w143011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
@@ -5658,28 +5728,68 @@
       "baseline": true
     },
     "prod-3d6a5c85-5ad7-421d-bbe6-ece91e9c75d6::Blue::S": {
-      "hash": "{\"name\":\"Bozz - Blue - S\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5807c1d9-af29-4667-ab45-3737ad8d2026.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Blue - S\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"bz5206s011226190blue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5807c1d9-af29-4667-ab45-3737ad8d2026.jpg\"}",
+      "fields": {
+        "name": "Bozz - Blue - S",
+        "description": "Box Tops",
+        "price": 190,
+        "barcode": "bz5206s011226190blue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5807c1d9-af29-4667-ab45-3737ad8d2026.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132525032-74b71db5-ea9b-489a-8227-4e16dc6c6e76",
       "name": "Bozz - Blue - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:42:13.378Z"
     },
     "prod-3d6a5c85-5ad7-421d-bbe6-ece91e9c75d6::Grey::L": {
-      "hash": "{\"name\":\"Bozz - Grey - L\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/faacd6f4-3ccb-4b69-a9e8-a1fb4482c67d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Grey - L\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"bz5206l011226190grey\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/faacd6f4-3ccb-4b69-a9e8-a1fb4482c67d.jpg\"}",
+      "fields": {
+        "name": "Bozz - Grey - L",
+        "description": "Box Tops",
+        "price": 190,
+        "barcode": "bz5206l011226190grey",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/faacd6f4-3ccb-4b69-a9e8-a1fb4482c67d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132701199-48db4d8f-b748-408b-bbb8-91f96ea760c1",
       "name": "Bozz - Grey - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:45:09.959Z"
     },
     "prod-3d6a5c85-5ad7-421d-bbe6-ece91e9c75d6::Green::S": {
-      "hash": "{\"name\":\"Bozz - Green - S\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bfbc6b14-ad5f-42db-b2d4-17c84949f4f5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Green - S\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"bz5206s011226190green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bfbc6b14-ad5f-42db-b2d4-17c84949f4f5.jpg\"}",
+      "fields": {
+        "name": "Bozz - Green - S",
+        "description": "Box Tops",
+        "price": 190,
+        "barcode": "bz5206s011226190green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bfbc6b14-ad5f-42db-b2d4-17c84949f4f5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132733672-db82dd18-99bb-44f8-be99-5fc46307d841",
       "name": "Bozz - Green - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:45:42.246Z"
     },
     "prod-3d6a5c85-5ad7-421d-bbe6-ece91e9c75d6::Green::4XL": {
-      "hash": "{\"name\":\"Bozz - Green - 4XL\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bfbc6b14-ad5f-42db-b2d4-17c84949f4f5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Green - 4XL\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"bz52064xl011226190green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bfbc6b14-ad5f-42db-b2d4-17c84949f4f5.jpg\"}",
+      "fields": {
+        "name": "Bozz - Green - 4XL",
+        "description": "Box Tops",
+        "price": 190,
+        "barcode": "bz52064xl011226190green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bfbc6b14-ad5f-42db-b2d4-17c84949f4f5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132766686-2a21c2a6-3a1b-4f87-afe5-91220589427c",
       "name": "Bozz - Green - 4XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T13:46:15.568Z"
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Red::L": {
       "hash": "{\"name\":\"New Fashion - Red - L\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t16938l011226200red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
@@ -11516,12 +11626,12 @@
       "syncedAt": "2026-11-27T07:11:41.485Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::3": {
-      "hash": "{\"name\":\"Totto - Black - 3\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "hash": "{\"name\":\"Totto - Black - 3\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m240493011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
       "fields": {
         "name": "Totto - Black - 3",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m240493011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -11529,15 +11639,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764050395-106ea4e2-a8f2-4a44-8771-ec8e26972e55",
       "name": "Totto - Black - 3",
-      "syncedAt": "2026-11-27T07:20:58.826Z"
+      "syncedAt": "2026-12-01T13:46:56.709Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::5": {
-      "hash": "{\"name\":\"Totto - Black - 5\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "hash": "{\"name\":\"Totto - Black - 5\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m240495011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
       "fields": {
         "name": "Totto - Black - 5",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m240495011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 5,
@@ -11545,15 +11655,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764077148-e244a642-e526-4e3f-a1c6-17a7a488be2b",
       "name": "Totto - Black - 5",
-      "syncedAt": "2026-11-27T07:21:25.539Z"
+      "syncedAt": "2026-12-01T13:47:04.468Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::6": {
-      "hash": "{\"name\":\"Totto - Black - 6\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "hash": "{\"name\":\"Totto - Black - 6\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m240496011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
       "fields": {
         "name": "Totto - Black - 6",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m240496011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 2,
@@ -11561,15 +11671,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764104908-f4453ccf-950e-4095-b6d8-2fde70751388",
       "name": "Totto - Black - 6",
-      "syncedAt": "2026-11-27T07:21:53.195Z"
+      "syncedAt": "2026-12-01T13:47:12.834Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::7": {
-      "hash": "{\"name\":\"Totto - Black - 7\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "hash": "{\"name\":\"Totto - Black - 7\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m240497011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
       "fields": {
         "name": "Totto - Black - 7",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m240497011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 4,
@@ -11577,15 +11687,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764132840-d58b5db1-7a16-4274-ae53-079b632110c5",
       "name": "Totto - Black - 7",
-      "syncedAt": "2026-11-27T07:22:21.547Z"
+      "syncedAt": "2026-12-01T13:47:20.673Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::8": {
-      "hash": "{\"name\":\"Totto - Black - 8\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "hash": "{\"name\":\"Totto - Black - 8\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m240498011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
       "fields": {
         "name": "Totto - Black - 8",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m240498011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 3,
@@ -11593,15 +11703,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764160934-bedb7367-bdcb-4c50-8642-12e7b3fdb6d2",
       "name": "Totto - Black - 8",
-      "syncedAt": "2026-11-27T07:22:49.490Z"
+      "syncedAt": "2026-12-01T13:47:28.637Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::Black::10": {
-      "hash": "{\"name\":\"Totto - Black - 10\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
+      "hash": "{\"name\":\"Totto - Black - 10\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m2404910011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4d32b9a-b15a-45c7-9344-900ec32755f4.jpg\"}",
       "fields": {
         "name": "Totto - Black - 10",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m2404910011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 2,
@@ -11609,15 +11719,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764188902-e1ab5249-5eef-4cdd-a2d2-920e09e0f25e",
       "name": "Totto - Black - 10",
-      "syncedAt": "2026-11-27T07:23:17.262Z"
+      "syncedAt": "2026-12-01T13:47:36.770Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::White::5": {
-      "hash": "{\"name\":\"Totto - White - 5\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
+      "hash": "{\"name\":\"Totto - White - 5\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m240495011226200white\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
       "fields": {
         "name": "Totto - White - 5",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m240495011226200white",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -11625,15 +11735,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764217604-0f2cf821-177a-4c6b-96b5-8e2be7ee0d12",
       "name": "Totto - White - 5",
-      "syncedAt": "2026-11-27T07:23:46.446Z"
+      "syncedAt": "2026-12-01T13:47:44.176Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::White::6": {
-      "hash": "{\"name\":\"Totto - White - 6\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
+      "hash": "{\"name\":\"Totto - White - 6\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m240496011226200white\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
       "fields": {
         "name": "Totto - White - 6",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m240496011226200white",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -11641,7 +11751,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764245905-b614efa8-1937-4a0f-8aac-9323077965b9",
       "name": "Totto - White - 6",
-      "syncedAt": "2026-11-27T07:24:15.326Z"
+      "syncedAt": "2026-12-01T13:47:51.218Z"
     },
     "prod-50315783-6414-4f87-9553-005f1ddffff0": {
       "hash": "{\"name\":\"Blakes\",\"description\":\"Comfortable high back sole Blakes Sneakers.\",\"price\":230,\"barcode\":\"5112\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/6fcf8eb3-6065-4fb1-8219-b13c796727e7.jpg\"}",
@@ -11660,12 +11770,12 @@
       "syncedAt": "2026-11-27T07:24:45.827Z"
     },
     "prod-a2573bd2-9d0f-4c83-ab05-54bec9855ab9::White::10": {
-      "hash": "{\"name\":\"Totto - White - 10\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
+      "hash": "{\"name\":\"Totto - White - 10\",\"description\":\"Comfortable Slip-on Sneakers\",\"price\":200,\"barcode\":\"m2404910011226200white\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/701b8cdd-0e83-44f2-838b-c1e57a665f47.jpg\"}",
       "fields": {
         "name": "Totto - White - 10",
         "description": "Comfortable Slip-on Sneakers",
         "price": 200,
-        "barcode": "",
+        "barcode": "m2404910011226200white",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 3,
@@ -11673,7 +11783,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795764305082-67b06c1a-0693-48e1-ae86-3a95d0988f0b",
       "name": "Totto - White - 10",
-      "syncedAt": "2026-11-27T07:25:13.393Z"
+      "syncedAt": "2026-12-01T13:47:59.148Z"
     },
     "prod-cd134cf9-0cc1-461a-9f7a-f0717e79da11::Black/Beige::3": {
       "hash": "{\"name\":\"Blakes - Black/Beige - 3\",\"description\":\"Comfortable thin sole Blakes Ladies Sneakers.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0211622-c921-4bc7-91b5-bfbab93244d0.jpg\"}",
@@ -12012,12 +12122,12 @@
       "syncedAt": "2026-11-27T08:18:48.309Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::6": {
-      "hash": "{\"name\":\"Eleven - Beige/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Beige/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29986011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
       "fields": {
         "name": "Eleven - Beige/White - 6",
         "description": "Comfortable as stylish high sole Platform Loafers.",
         "price": 220,
-        "barcode": "",
+        "barcode": "29986011226220beigewhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
         "stock": 2,
@@ -12025,15 +12135,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767879351-36783988-f3b1-4e1e-863a-46a68e49356d",
       "name": "Eleven - Beige/White - 6",
-      "syncedAt": "2026-11-27T08:24:47.510Z"
+      "syncedAt": "2026-12-01T14:01:16.197Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::7": {
-      "hash": "{\"name\":\"Eleven - Beige/White - 7\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Beige/White - 7\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29987011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
       "fields": {
         "name": "Eleven - Beige/White - 7",
         "description": "Comfortable as stylish high sole Platform Loafers.",
         "price": 220,
-        "barcode": "",
+        "barcode": "29987011226220beigewhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
         "stock": 3,
@@ -12041,15 +12151,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767913116-3b6d5ee0-2ef1-4812-97f5-dc10a0bb74dd",
       "name": "Eleven - Beige/White - 7",
-      "syncedAt": "2026-11-27T08:25:21.652Z"
+      "syncedAt": "2026-12-01T14:01:23.637Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::9": {
-      "hash": "{\"name\":\"Eleven - Beige/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Beige/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29989011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
       "fields": {
         "name": "Eleven - Beige/White - 9",
         "description": "Comfortable as stylish high sole Platform Loafers.",
         "price": 220,
-        "barcode": "",
+        "barcode": "29989011226220beigewhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
         "stock": 2,
@@ -12057,15 +12167,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767940411-6403fc06-bf49-44b7-8bb1-0504177ece58",
       "name": "Eleven - Beige/White - 9",
-      "syncedAt": "2026-11-27T08:25:48.195Z"
+      "syncedAt": "2026-12-01T14:01:32.162Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::5": {
-      "hash": "{\"name\":\"Eleven - Black/White - 5\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Black/White - 5\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29985011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
       "fields": {
         "name": "Eleven - Black/White - 5",
         "description": "Comfortable as stylish high sole Platform Loafers.",
         "price": 220,
-        "barcode": "",
+        "barcode": "29985011226220blackwhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
         "stock": 1,
@@ -12073,7 +12183,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767969014-c2ec59c8-36a9-499a-b30c-265c1522ddb6",
       "name": "Eleven - Black/White - 5",
-      "syncedAt": "2026-11-27T08:26:16.777Z"
+      "syncedAt": "2026-12-01T14:01:47.209Z"
     },
     "prod-bc078474-a173-4579-b203-6e1c1b22bab2::1::": {
       "hash": "{\"name\":\"Fun Foam Blocks - 1\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052swonesize2711262501\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46de2ab-5e55-4a23-aeb7-5eaee028a39d.jpg\"}",
@@ -12092,12 +12202,12 @@
       "syncedAt": "2026-11-27T08:29:34.979Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::6": {
-      "hash": "{\"name\":\"Eleven - Black/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Black/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29986011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
       "fields": {
         "name": "Eleven - Black/White - 6",
         "description": "Comfortable as stylish high sole Platform Loafers.",
         "price": 220,
-        "barcode": "",
+        "barcode": "29986011226220blackwhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
         "stock": 3,
@@ -12105,15 +12215,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767997277-0e36c119-863c-489f-9338-6d5702796c12",
       "name": "Eleven - Black/White - 6",
-      "syncedAt": "2026-11-27T08:26:45.405Z"
+      "syncedAt": "2026-12-01T14:01:54.901Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::7": {
-      "hash": "{\"name\":\"Eleven - Black/White - 7\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Black/White - 7\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29987011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
       "fields": {
         "name": "Eleven - Black/White - 7",
         "description": "Comfortable as stylish high sole Platform Loafers.",
         "price": 220,
-        "barcode": "",
+        "barcode": "29987011226220blackwhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
         "stock": 3,
@@ -12121,15 +12231,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768024037-f71a60b6-a155-4349-89ad-b4cc454131d2",
       "name": "Eleven - Black/White - 7",
-      "syncedAt": "2026-11-27T08:27:12.675Z"
+      "syncedAt": "2026-12-01T14:02:02.566Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::8": {
-      "hash": "{\"name\":\"Eleven - Black/White - 8\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Black/White - 8\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29988011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
       "fields": {
         "name": "Eleven - Black/White - 8",
         "description": "Comfortable as stylish high sole Platform Loafers.",
         "price": 220,
-        "barcode": "",
+        "barcode": "29988011226220blackwhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
         "stock": 2,
@@ -12137,15 +12247,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768052357-dabad778-73fb-4381-98b1-3a6821bad79d",
       "name": "Eleven - Black/White - 8",
-      "syncedAt": "2026-11-27T08:27:40.656Z"
+      "syncedAt": "2026-12-01T14:02:10.582Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::9": {
-      "hash": "{\"name\":\"Eleven - Black/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Black/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29989011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
       "fields": {
         "name": "Eleven - Black/White - 9",
         "description": "Comfortable as stylish high sole Platform Loafers.",
         "price": 220,
-        "barcode": "",
+        "barcode": "29989011226220blackwhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
         "stock": 1,
@@ -12153,7 +12263,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768079837-a24f4c6c-1e82-4c4f-922e-d7651e4c8e44",
       "name": "Eleven - Black/White - 9",
-      "syncedAt": "2026-11-27T08:28:07.992Z"
+      "syncedAt": "2026-12-01T14:02:18.171Z"
     },
     "prod-bc078474-a173-4579-b203-6e1c1b22bab2::1::One Size": {
       "hash": "{\"name\":\"Fun Foam Blocks - 1 - One Size\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052swonesize2711262501\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46de2ab-5e55-4a23-aeb7-5eaee028a39d.jpg\"}",
@@ -12604,12 +12714,12 @@
       "syncedAt": "2026-11-27T09:17:18.501Z"
     },
     "prod-2a237c2a-765f-40cf-a09f-4b5f4017f2b2::White/Gold::4": {
-      "hash": "{\"name\":\"Sunshine - White/Gold - 4\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":180,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/33ddb5ad-b112-4a3d-84e5-df3e376e6c82.jpg\"}",
+      "hash": "{\"name\":\"Sunshine - White/Gold - 4\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":180,\"barcode\":\"h71954011226180whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/33ddb5ad-b112-4a3d-84e5-df3e376e6c82.jpg\"}",
       "fields": {
         "name": "Sunshine - White/Gold - 4",
         "description": "Comfortable Ladies Sneakers",
         "price": 180,
-        "barcode": "",
+        "barcode": "h71954011226180whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -12617,15 +12727,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795772128335-bf3957a5-e316-40a2-a828-c259772f97b3",
       "name": "Sunshine - White/Gold - 4",
-      "syncedAt": "2026-11-27T09:35:37.268Z"
+      "syncedAt": "2026-12-01T13:27:03.834Z"
     },
     "prod-2a237c2a-765f-40cf-a09f-4b5f4017f2b2::White/Gold::7": {
-      "hash": "{\"name\":\"Sunshine - White/Gold - 7\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":180,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/33ddb5ad-b112-4a3d-84e5-df3e376e6c82.jpg\"}",
+      "hash": "{\"name\":\"Sunshine - White/Gold - 7\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":180,\"barcode\":\"h71957011226180whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/33ddb5ad-b112-4a3d-84e5-df3e376e6c82.jpg\"}",
       "fields": {
         "name": "Sunshine - White/Gold - 7",
         "description": "Comfortable Ladies Sneakers",
         "price": 180,
-        "barcode": "",
+        "barcode": "h71957011226180whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -12633,7 +12743,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795772156557-1051da2a-d2dd-4e35-a7fb-6656093cb567",
       "name": "Sunshine - White/Gold - 7",
-      "syncedAt": "2026-11-27T09:36:05.572Z"
+      "syncedAt": "2026-12-01T13:27:11.203Z"
     },
     "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Silver::6": {
       "hash": "{\"name\":\"Chun Sen - Silver - 6\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"g93111686271126280silver\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg\"}",
@@ -16690,20 +16800,196 @@
       "syncedAt": "2026-12-01T13:01:25.844Z"
     },
     "prod-9fb44691-2663-407c-94b0-4d0a9de1c6ae::Blue::One Size": {
-      "hash": null,
+      "hash": "{\"name\":\"Shining Girl - Blue - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d95706e0-64e4-4446-966e-c4961fc25178.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Blue - One Size",
+        "description": "Shining Girl Earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d95706e0-64e4-4446-966e-c4961fc25178.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
+      "name": "Shining Girl - Blue - One Size",
+      "syncedAt": "2026-12-01T13:27:22.728Z"
+    },
+    "prod-429e5b65-e7a4-4145-9b61-b27c9c1d1666": {
+      "hash": "{\"name\":\"Shining Girl\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"4720-A-6\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65e7288c-6755-438c-a659-4100966be81a.jpg\"}",
       "fields": {
         "name": "Shining Girl",
         "description": "Shining Girl Earrings",
         "price": 20,
-        "barcode": "4301",
+        "barcode": "4720-A-6",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d1a18843-6a0d-4765-bfe1-bcbf6c13d642.jpg"
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65e7288c-6755-438c-a659-4100966be81a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
       "name": "Shining Girl",
-      "syncedAt": "2026-12-01T13:04:19.764Z"
+      "syncedAt": "2026-12-01T13:19:20.490Z"
+    },
+    "prod-92be4596-0fe8-4923-9ba7-d8a065ef9ef7::Purple::One Size": {
+      "hash": "{\"name\":\"Earrings - Purple - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e657cecb-d239-4dbd-b90f-5948df7143fa.jpg\"}",
+      "fields": {
+        "name": "Earrings - Purple - One Size",
+        "description": "Heart Earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e657cecb-d239-4dbd-b90f-5948df7143fa.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131534666-4b8ecc49-c0c5-4b96-a506-ed8669dd295e",
+      "name": "Earrings - Purple - One Size",
+      "syncedAt": "2026-12-01T13:25:44.050Z"
+    },
+    "prod-9fb44691-2663-407c-94b0-4d0a9de1c6ae::Pink::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11a816ba-32ba-4895-a355-87cfff894309.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Pink - One Size",
+        "description": "Shining Girl Earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11a816ba-32ba-4895-a355-87cfff894309.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
+      "name": "Shining Girl - Pink - One Size",
+      "syncedAt": "2026-12-01T13:25:50.239Z"
+    },
+    "prod-92be4596-0fe8-4923-9ba7-d8a065ef9ef7::Yellow::One Size": {
+      "hash": "{\"name\":\"Earrings - Yellow - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c021102-8e39-4415-8b2a-be2167d29265.jpg\"}",
+      "fields": {
+        "name": "Earrings - Yellow - One Size",
+        "description": "Heart Earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c021102-8e39-4415-8b2a-be2167d29265.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131573493-ee5ddf7a-c75a-4175-84ba-571c5f898327",
+      "name": "Earrings - Yellow - One Size",
+      "syncedAt": "2026-12-01T13:26:23.192Z"
+    },
+    "prod-51adef65-3bee-43eb-aa63-c39dbcab191c::Blue::One Size": {
+      "hash": "{\"name\":\"Stainless Steel - Blue - One Size\",\"description\":\"Stainless Steel Flower Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f7293f05-fba7-4dd5-9e73-448c2d75e7f6.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel - Blue - One Size",
+        "description": "Stainless Steel Flower Necklace",
+        "price": 80,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f7293f05-fba7-4dd5-9e73-448c2d75e7f6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132283780-0b37098a-a2a2-4ec9-bf22-9b98e7a35fd3",
+      "name": "Stainless Steel - Blue - One Size",
+      "syncedAt": "2026-12-01T13:38:12.777Z"
+    },
+    "prod-f94e3e25-2701-4b65-ac68-7f18c24931ea": {
+      "hash": "{\"name\":\"Stainless Steel\",\"description\":\"Stainless Steel Gold Flower Necklace\",\"price\":80,\"barcode\":\"2407182136516\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3fca7a69-1bfd-442a-85ff-41a54442cc45.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel",
+        "description": "Stainless Steel Gold Flower Necklace",
+        "price": 80,
+        "barcode": "2407182136516",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3fca7a69-1bfd-442a-85ff-41a54442cc45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132317299-50559b9b-a7e5-4618-a40a-dce9187364bb",
+      "name": "Stainless Steel",
+      "syncedAt": "2026-12-01T13:38:45.704Z"
+    },
+    "prod-51adef65-3bee-43eb-aa63-c39dbcab191c::Pink::One Size": {
+      "hash": "{\"name\":\"Stainless Steel - Pink - One Size\",\"description\":\"Stainless Steel Flower Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b33710a4-01ca-45b7-981d-a666e3f8246b.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel - Pink - One Size",
+        "description": "Stainless Steel Flower Necklace",
+        "price": 80,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b33710a4-01ca-45b7-981d-a666e3f8246b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132799485-31e5df6e-e8e8-4d7f-9c4f-a5a663eb705b",
+      "name": "Stainless Steel - Pink - One Size",
+      "syncedAt": "2026-12-01T13:46:49.006Z"
+    },
+    "prod-ca7b8611-0660-4a3c-b3dd-b4e3731238c1::Dark Blue::One Size": {
+      "hash": "{\"name\":\"Necklace - Dark Blue - One Size\",\"description\":\"Eye Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6238da0-47d4-48d5-b679-e591987c75a0.jpg\"}",
+      "fields": {
+        "name": "Necklace - Dark Blue - One Size",
+        "description": "Eye Necklace",
+        "price": 80,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6238da0-47d4-48d5-b679-e591987c75a0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796133073678-1e7960fa-e785-44da-9c50-bdb0e8fc51d7",
+      "name": "Necklace - Dark Blue - One Size",
+      "syncedAt": "2026-12-01T13:51:22.431Z"
+    },
+    "prod-9174bdf3-56cd-4e85-a0da-92a40f3003fc": {
+      "hash": "{\"name\":\"Bracelet\",\"description\":\"Heart Bracelets\",\"price\":50,\"barcode\":\"SS1\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f4edac96-200f-4c7f-a4ae-250c4a97dcc5.jpg\"}",
+      "fields": {
+        "name": "Bracelet",
+        "description": "Heart Bracelets",
+        "price": 50,
+        "barcode": "SS1",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f4edac96-200f-4c7f-a4ae-250c4a97dcc5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796133453441-7a7672b2-fa3c-43a6-b519-7177f78adfe4",
+      "name": "Bracelet",
+      "syncedAt": "2026-12-01T13:57:42.288Z"
+    },
+    "prod-ca7b8611-0660-4a3c-b3dd-b4e3731238c1::Light Blue::One Size": {
+      "hash": "{\"name\":\"Necklace - Light Blue - One Size\",\"description\":\"Eye Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6196baa8-4305-4f9e-9395-8c7c0797d3c1.jpg\"}",
+      "fields": {
+        "name": "Necklace - Light Blue - One Size",
+        "description": "Eye Necklace",
+        "price": 80,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6196baa8-4305-4f9e-9395-8c7c0797d3c1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796133658697-426f4ace-231c-496a-8ba7-c35a11a67b29",
+      "name": "Necklace - Light Blue - One Size",
+      "syncedAt": "2026-12-01T14:01:08.259Z"
+    },
+    "prod-9fb44691-2663-407c-94b0-4d0a9de1c6ae::White::One Size": {
+      "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52c4e49b-ff8c-4935-8db3-9d442a09c53c.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - White - One Size",
+        "description": "Shining Girl Earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52c4e49b-ff8c-4935-8db3-9d442a09c53c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
+      "name": "Shining Girl - White - One Size",
+      "syncedAt": "2026-12-01T14:01:39.326Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
