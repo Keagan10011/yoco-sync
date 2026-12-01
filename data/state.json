@@ -869,58 +869,121 @@
       "baseline": true
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::White::L": {
-      "hash": "{\"name\":\"Bozz - White - L\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - White - L\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200whitel011226200white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
+      "fields": {
+        "name": "Bozz - White - L",
+        "description": "Beautiful plain blouse with a loose fit.\n70% Polyester\n30% Cotton",
+        "price": 200,
+        "barcode": "bz51072xl080926200whitel011226200white",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116397006-061a8baf-132a-4a43-9d19-c71b150d50e5",
       "name": "Bozz - White - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:13:26.547Z"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::White::2XL": {
-      "hash": "{\"name\":\"Bozz - White - 2XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - White - 2XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200white2xl011226200white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
+      "fields": {
+        "name": "Bozz - White - 2XL",
+        "description": "Beautiful plain blouse with a loose fit.\n70% Polyester\n30% Cotton",
+        "price": 200,
+        "barcode": "bz51072xl080926200white2xl011226200white",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116430258-c5d02aed-0cb4-4d80-b9f7-aa0d965811a1",
       "name": "Bozz - White - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:13:59.539Z"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::White::3XL": {
-      "hash": "{\"name\":\"Bozz - White - 3XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - White - 3XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200white3xl011226200white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
+      "fields": {
+        "name": "Bozz - White - 3XL",
+        "description": "Beautiful plain blouse with a loose fit.\n70% Polyester\n30% Cotton",
+        "price": 200,
+        "barcode": "bz51072xl080926200white3xl011226200white",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116463393-61f5d62a-f59a-4b78-8045-c2c8b0582af9",
       "name": "Bozz - White - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:14:32.942Z"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::L": {
       "hash": "{\"name\":\"Bozz - Dusty Pink - L\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
       "yocoUrl": null,
       "name": "Bozz - Dusty Pink - L",
-      "baseline": true
+      "baseline": true,
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::XL": {
-      "hash": "{\"name\":\"Bozz - Dusty Pink - XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Dusty Pink - XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200whitexl011226200dustypink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
+      "fields": {
+        "name": "Bozz - Dusty Pink - XL",
+        "description": "Beautiful plain blouse with a loose fit.\n70% Polyester\n30% Cotton",
+        "price": 200,
+        "barcode": "bz51072xl080926200whitexl011226200dustypink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116672694-9032c4c8-42ad-45a1-8c84-40afb78a9676",
       "name": "Bozz - Dusty Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:18:01.932Z"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::2XL": {
       "hash": "{\"name\":\"Bozz - Dusty Pink - 2XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
       "yocoUrl": null,
       "name": "Bozz - Dusty Pink - 2XL",
-      "baseline": true
+      "baseline": true,
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::3XL": {
       "hash": "{\"name\":\"Bozz - Dusty Pink - 3XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
       "yocoUrl": null,
       "name": "Bozz - Dusty Pink - 3XL",
-      "baseline": true
+      "baseline": true,
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::4XL": {
-      "hash": "{\"name\":\"Bozz - Dusty Pink - 4XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Dusty Pink - 4XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200white4xl011226200dustypink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
+      "fields": {
+        "name": "Bozz - Dusty Pink - 4XL",
+        "description": "Beautiful plain blouse with a loose fit.\n70% Polyester\n30% Cotton",
+        "price": 200,
+        "barcode": "bz51072xl080926200white4xl011226200dustypink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117126439-d1ab24bc-5413-4132-9b14-f177e9614286",
       "name": "Bozz - Dusty Pink - 4XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:25:36.325Z"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::5XL": {
-      "hash": "{\"name\":\"Bozz - Dusty Pink - 5XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Dusty Pink - 5XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200white5xl011226200dustypink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
+      "fields": {
+        "name": "Bozz - Dusty Pink - 5XL",
+        "description": "Beautiful plain blouse with a loose fit.\n70% Polyester\n30% Cotton",
+        "price": 200,
+        "barcode": "bz51072xl080926200white5xl011226200dustypink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117159997-985cb7f3-0f2f-42f2-8d4c-8d9e01479a39",
       "name": "Bozz - Dusty Pink - 5XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:26:09.932Z"
     },
     "prod-05866185-d700-4f7c-a4e2-1b2d1fa7a01e::Mint Green::": {
       "hash": "{\"name\":\"New Fashion Collection - Mint Green\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8173xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d14fe7b2-d796-4321-a8db-cc08d8d9e983.jpg\"}",
@@ -1375,40 +1438,100 @@
       "baseline": true
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Grey::L": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Grey - L\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Grey - L\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603l011226150grey\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Grey - L",
+        "description": "Jenny's Tops Loose Fit",
+        "price": 150,
+        "barcode": "2603l011226150grey",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116920493-d75550fc-18e8-4614-9ab4-fdd33a814b61",
       "name": "Jenny's Women's Wear - Grey - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:22:10.697Z"
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Grey::M": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Grey - M\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Grey - M\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603m011226150grey\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Grey - M",
+        "description": "Jenny's Tops Loose Fit",
+        "price": 150,
+        "barcode": "2603m011226150grey",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117193556-fb402146-95ec-4953-9cf5-f2426bb99c65",
       "name": "Jenny's Women's Wear - Grey - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:26:43.397Z"
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Grey::3XL": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Grey - 3XL\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Grey - 3XL\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"26033xl011226150grey\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Grey - 3XL",
+        "description": "Jenny's Tops Loose Fit",
+        "price": 150,
+        "barcode": "26033xl011226150grey",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117226579-41e4e8f3-f72e-4063-a359-2697d87fe16d",
       "name": "Jenny's Women's Wear - Grey - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:27:16.385Z"
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Slate Blue::L": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - L\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - L\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603l011226150slateblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Slate Blue - L",
+        "description": "Jenny's Tops Loose Fit",
+        "price": 150,
+        "barcode": "2603l011226150slateblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117261380-06c71ef9-93b9-421d-a3e3-d18b612ed017",
       "name": "Jenny's Women's Wear - Slate Blue - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:27:51.066Z"
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Slate Blue::M": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - M\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - M\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603m011226150slateblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Slate Blue - M",
+        "description": "Jenny's Tops Loose Fit",
+        "price": 150,
+        "barcode": "2603m011226150slateblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117294282-5ebebad0-e9a1-47c1-8fdd-6c078a9da9a7",
       "name": "Jenny's Women's Wear - Slate Blue - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:28:24.196Z"
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Slate Blue::XL": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - XL\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - XL\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603xl011226150slateblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Slate Blue - XL",
+        "description": "Jenny's Tops Loose Fit",
+        "price": 150,
+        "barcode": "2603xl011226150slateblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117328102-e814aae2-6ab2-43b5-8130-080884047ade",
       "name": "Jenny's Women's Wear - Slate Blue - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:28:58.299Z"
     },
     "prod-98bae92c-d596-4d24-9120-78f964c94ffd::Blue::32": {
       "hash": "{\"name\":\"Blue Sky - Blue - 32\",\"description\":\"Denim Short with pattern on the back.\\nPlease note that this style runs one size larger than standard sizing.\\nWe recommend ordering ONE SIZE SMALLER than your usual size to ensure the best fit.\",\"price\":200,\"barcode\":\"951232201126200blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a287ce6c-9e01-4580-98b1-11fa11807657.jpg\"}",
@@ -1429,40 +1552,100 @@
       "baseline": true
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Green::XL": {
-      "hash": "{\"name\":\"New Fashion - Green - XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Green - XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm128xl011226200green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Green - XL",
+        "description": "New Fashion loose fit, flowy blouses.\n75% Cotton\n20% Linen\n5% Elastane",
+        "price": 200,
+        "barcode": "hm128xl011226200green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116708441-df589629-d47e-433b-9855-828ce9f1029b",
       "name": "New Fashion - Green - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:18:37.804Z"
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Green::2XL": {
-      "hash": "{\"name\":\"New Fashion - Green - 2XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Green - 2XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm1282xl011226200green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Green - 2XL",
+        "description": "New Fashion loose fit, flowy blouses.\n75% Cotton\n20% Linen\n5% Elastane",
+        "price": 200,
+        "barcode": "hm1282xl011226200green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117362835-8111bf7c-6429-4bb5-8f80-07d42e98be3b",
       "name": "New Fashion - Green - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:29:32.107Z"
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Orange::L": {
-      "hash": "{\"name\":\"New Fashion - Orange - L\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Orange - L\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm128l011226200orange\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Orange - L",
+        "description": "New Fashion loose fit, flowy blouses.\n75% Cotton\n20% Linen\n5% Elastane",
+        "price": 200,
+        "barcode": "hm128l011226200orange",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117396842-ccb18134-5eff-4891-bc7e-f31c498e4274",
       "name": "New Fashion - Orange - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:30:07.327Z"
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Orange::S": {
-      "hash": "{\"name\":\"New Fashion - Orange - S\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Orange - S\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm128s011226200orange\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Orange - S",
+        "description": "New Fashion loose fit, flowy blouses.\n75% Cotton\n20% Linen\n5% Elastane",
+        "price": 200,
+        "barcode": "hm128s011226200orange",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117430030-b220c05c-562c-455c-ad1b-268cb5769d5e",
       "name": "New Fashion - Orange - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:30:39.511Z"
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Orange::XL": {
-      "hash": "{\"name\":\"New Fashion - Orange - XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Orange - XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm128xl011226200orange\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Orange - XL",
+        "description": "New Fashion loose fit, flowy blouses.\n75% Cotton\n20% Linen\n5% Elastane",
+        "price": 200,
+        "barcode": "hm128xl011226200orange",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117462891-14f5eb5c-7dec-43f8-9a3c-1bd7a40139d0",
       "name": "New Fashion - Orange - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:31:12.434Z"
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Orange::2XL": {
-      "hash": "{\"name\":\"New Fashion - Orange - 2XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Orange - 2XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm1282xl011226200orange\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Orange - 2XL",
+        "description": "New Fashion loose fit, flowy blouses.\n75% Cotton\n20% Linen\n5% Elastane",
+        "price": 200,
+        "barcode": "hm1282xl011226200orange",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117496298-2e24c7f7-f74d-431b-a978-b45c6c702a2a",
       "name": "New Fashion - Orange - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:31:45.900Z"
     },
     "prod-14c59207-8a0e-4376-ab99-11d74048af63::Wax Tan::3": {
       "hash": "{\"name\":\"Anna - Wax Tan - 3\",\"description\":\"Comfortable & Durable Ladies Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"a20013011226380waxtan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
@@ -1557,28 +1740,68 @@
       "baseline": true
     },
     "prod-4e1288e6-75ea-4578-a209-846838f50692::Red::XL": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Red - XL\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/880b474b-4ac3-49f1-bba3-89f10c117da3.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Red - XL\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"229xl011226170red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/880b474b-4ac3-49f1-bba3-89f10c117da3.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Red - XL",
+        "description": "Very solid colour for this beautiful loose blouse.\n65% Cotton \n35% Polyester",
+        "price": 170,
+        "barcode": "229xl011226170red",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/880b474b-4ac3-49f1-bba3-89f10c117da3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116243637-a2b8b47a-fb26-4635-a81e-2a000adf6019",
       "name": "Jenny's Women's Wear - Red - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:10:53.526Z"
     },
     "prod-4e1288e6-75ea-4578-a209-846838f50692::Red::2XL": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Red - 2XL\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/880b474b-4ac3-49f1-bba3-89f10c117da3.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Red - 2XL\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"2292xl011226170red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/880b474b-4ac3-49f1-bba3-89f10c117da3.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Red - 2XL",
+        "description": "Very solid colour for this beautiful loose blouse.\n65% Cotton \n35% Polyester",
+        "price": 170,
+        "barcode": "2292xl011226170red",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/880b474b-4ac3-49f1-bba3-89f10c117da3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116278644-2af48194-6eee-495e-a486-4e3836a7190a",
       "name": "Jenny's Women's Wear - Red - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:11:28.859Z"
     },
     "prod-4e1288e6-75ea-4578-a209-846838f50692::Black::M": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Black - M\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Black - M\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"229m011226170black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Black - M",
+        "description": "Very solid colour for this beautiful loose blouse.\n65% Cotton \n35% Polyester",
+        "price": 170,
+        "barcode": "229m011226170black",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116312460-e7088dec-909a-4b78-a3ba-4be6f31f2c5b",
       "name": "Jenny's Women's Wear - Black - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:12:01.852Z"
     },
     "prod-4e1288e6-75ea-4578-a209-846838f50692::Black::3XL": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Black - 3XL\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Jenny's Women's Wear - Black - 3XL\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"2293xl011226170black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg\"}",
+      "fields": {
+        "name": "Jenny's Women's Wear - Black - 3XL",
+        "description": "Very solid colour for this beautiful loose blouse.\n65% Cotton \n35% Polyester",
+        "price": 170,
+        "barcode": "2293xl011226170black",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116349127-42fc2b2c-0829-49ca-b60e-6016350af0c8",
       "name": "Jenny's Women's Wear - Black - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T09:12:38.784Z"
     },
     "prod-26adc5f4-556c-4d12-a4dd-ca62f7126ada::Black::XL": {
       "hash": "{\"name\":\"Teeni Fashion - Black - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"2618xl181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/42f6fb0a-a188-47ab-8955-d063d35c354d.png\"}",
@@ -15504,21 +15727,21 @@
       "name": "Y&P Beauty - Black - One Size",
       "syncedAt": "2026-12-01T08:47:29.377Z"
     },
-    "prod-e7c4a82b-f8ea-4389-baf4-ab0e3661685e::Sheer::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Sheer - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for R90.\\n45% Cotton, 40% Nylon, 15% Spandex.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a291bf6d-e427-4611-9df6-d5369da5265a.jpg\"}",
+    "prod-e7c4a82b-f8ea-4389-baf4-ab0e3661685e::Nude Sheer::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Nude Sheer - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for R90.\\n45% Cotton, 40% Nylon, 15% Spandex.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cff4d5f5-3dfe-411c-958e-2e7743977032.jpg\"}",
       "fields": {
-        "name": "Y&P Beauty - Sheer - One Size",
+        "name": "Y&P Beauty - Nude Sheer - One Size",
         "description": "Ladies secret socks.\nBuy 5 for R90.\n45% Cotton, 40% Nylon, 15% Spandex.",
         "price": 20,
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Socks",
         "stock": 4,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a291bf6d-e427-4611-9df6-d5369da5265a.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cff4d5f5-3dfe-411c-958e-2e7743977032.jpg"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796114872757-ba48736a-a9fa-4dce-8d30-d218ce46d0bc",
-      "name": "Y&P Beauty - Sheer - One Size",
-      "syncedAt": "2026-12-01T08:48:01.233Z"
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796118059526-2ff89f3f-3035-4849-90ac-0197b14bf8c3",
+      "name": "Y&P Beauty - Nude Sheer - One Size",
+      "syncedAt": "2026-12-01T09:41:09.643Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
