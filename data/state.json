@@ -1550,7 +1550,7 @@
       "syncedAt": "2026-12-01T09:26:43.397Z"
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Grey::3XL": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Grey - 3XL\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"26033xl011226150grey\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
+      "hash": "{\"name\":\"Jenny's Women's Wear - Grey - 3XL\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"26033xl011226150grey\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
       "fields": {
         "name": "Jenny's Women's Wear - Grey - 3XL",
         "description": "Jenny's Tops Loose Fit",
@@ -1558,12 +1558,12 @@
         "barcode": "26033xl011226150grey",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117226579-41e4e8f3-f72e-4063-a359-2697d87fe16d",
       "name": "Jenny's Women's Wear - Grey - 3XL",
-      "syncedAt": "2026-12-01T09:27:16.385Z"
+      "syncedAt": "2026-12-01T12:13:57.068Z"
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Slate Blue::L": {
       "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - L\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603l011226150slateblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
@@ -1598,7 +1598,7 @@
       "syncedAt": "2026-12-01T09:28:24.196Z"
     },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Slate Blue::XL": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - XL\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603xl011226150slateblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
+      "hash": "{\"name\":\"Jenny's Women's Wear - Slate Blue - XL\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603xl011226150slateblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg\"}",
       "fields": {
         "name": "Jenny's Women's Wear - Slate Blue - XL",
         "description": "Jenny's Tops Loose Fit",
@@ -1606,12 +1606,12 @@
         "barcode": "2603xl011226150slateblue",
         "category": "Tops",
         "subcategory": "",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ab24547-b629-4198-8655-4d55257fca81.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117328102-e814aae2-6ab2-43b5-8130-080884047ade",
       "name": "Jenny's Women's Wear - Slate Blue - XL",
-      "syncedAt": "2026-12-01T09:28:58.299Z"
+      "syncedAt": "2026-12-01T12:13:47.575Z"
     },
     "prod-98bae92c-d596-4d24-9120-78f964c94ffd::Blue::32": {
       "hash": "{\"name\":\"Blue Sky - Blue - 32\",\"description\":\"Denim Short with pattern on the back.\\nPlease note that this style runs one size larger than standard sizing.\\nWe recommend ordering ONE SIZE SMALLER than your usual size to ensure the best fit.\",\"price\":200,\"barcode\":\"951232201126200blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a287ce6c-9e01-4580-98b1-11fa11807657.jpg\"}",
@@ -1868,7 +1868,7 @@
       "syncedAt": "2026-12-01T09:12:01.852Z"
     },
     "prod-4e1288e6-75ea-4578-a209-846838f50692::Black::3XL": {
-      "hash": "{\"name\":\"Jenny's Women's Wear - Black - 3XL\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"2293xl011226170black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg\"}",
+      "hash": "{\"name\":\"Jenny's Women's Wear - Black - 3XL\",\"description\":\"Very solid colour for this beautiful loose blouse.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"2293xl011226170black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg\"}",
       "fields": {
         "name": "Jenny's Women's Wear - Black - 3XL",
         "description": "Very solid colour for this beautiful loose blouse.\n65% Cotton \n35% Polyester",
@@ -1876,12 +1876,12 @@
         "barcode": "2293xl011226170black",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/de0724fd-7092-455a-8c10-64fe07235b41.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116349127-42fc2b2c-0829-49ca-b60e-6016350af0c8",
       "name": "Jenny's Women's Wear - Black - 3XL",
-      "syncedAt": "2026-12-01T09:12:38.784Z"
+      "syncedAt": "2026-12-01T11:45:10.615Z"
     },
     "prod-26adc5f4-556c-4d12-a4dd-ca62f7126ada::Black::XL": {
       "hash": "{\"name\":\"Teeni Fashion - Black - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"2618xl181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/42f6fb0a-a188-47ab-8955-d063d35c354d.png\"}",
@@ -5682,40 +5682,100 @@
       "baseline": true
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Red::L": {
-      "hash": "{\"name\":\"New Fashion - Red - L\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Red - L\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t16938l011226200red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Red - L",
+        "description": "Solid Coloured Thin Material Loose Fit\n35% Cotton \n65% Polyester",
+        "price": 200,
+        "barcode": "t16938l011226200red",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796125710834-53295686-ae21-40f2-af78-e5e4068226f5",
       "name": "New Fashion - Red - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:48:42.004Z"
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Red::XL": {
-      "hash": "{\"name\":\"New Fashion - Red - XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Red - XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t16938xl011226200red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Red - XL",
+        "description": "Solid Coloured Thin Material Loose Fit\n35% Cotton \n65% Polyester",
+        "price": 200,
+        "barcode": "t16938xl011226200red",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796126297819-b764c7e3-7bbb-4533-95ec-fb9fd155e341",
       "name": "New Fashion - Red - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:58:27.083Z"
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Red::2XL": {
-      "hash": "{\"name\":\"New Fashion - Red - 2XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Red - 2XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t169382xl011226200red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Red - 2XL",
+        "description": "Solid Coloured Thin Material Loose Fit\n35% Cotton \n65% Polyester",
+        "price": 200,
+        "barcode": "t169382xl011226200red",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796126330493-1914e7ef-a00b-47ae-983a-b40f4d392043",
       "name": "New Fashion - Red - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:58:59.099Z"
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Red::3XL": {
-      "hash": "{\"name\":\"New Fashion - Red - 3XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Red - 3XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t169383xl011226200red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Red - 3XL",
+        "description": "Solid Coloured Thin Material Loose Fit\n35% Cotton \n65% Polyester",
+        "price": 200,
+        "barcode": "t169383xl011226200red",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796126361950-e28991a9-a040-4dd0-9739-541465fa9cd4",
       "name": "New Fashion - Red - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:59:30.912Z"
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Pink::XL": {
-      "hash": "{\"name\":\"New Fashion - Pink - XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/960f266d-13bb-4edd-9aae-fd1eda397970.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Pink - XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t16938xl011226200pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/960f266d-13bb-4edd-9aae-fd1eda397970.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Pink - XL",
+        "description": "Solid Coloured Thin Material Loose Fit\n35% Cotton \n65% Polyester",
+        "price": 200,
+        "barcode": "t16938xl011226200pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/960f266d-13bb-4edd-9aae-fd1eda397970.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796126395058-938a5c12-a73f-42b5-848a-12010882c78e",
       "name": "New Fashion - Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T12:00:04.853Z"
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Pink::2XL": {
-      "hash": "{\"name\":\"New Fashion - Pink - 2XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/960f266d-13bb-4edd-9aae-fd1eda397970.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Pink - 2XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t169382xl011226200pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/960f266d-13bb-4edd-9aae-fd1eda397970.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Pink - 2XL",
+        "description": "Solid Coloured Thin Material Loose Fit\n35% Cotton \n65% Polyester",
+        "price": 200,
+        "barcode": "t169382xl011226200pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/960f266d-13bb-4edd-9aae-fd1eda397970.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796126428020-37854e9c-0a30-4ba6-af36-172ac02bdeda",
       "name": "New Fashion - Pink - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T12:00:36.964Z"
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::3": {
       "hash": "{\"name\":\"Fashion Love Rose - Grey - 3\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1233271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
@@ -16372,6 +16432,118 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796124540673-7600fdde-7be8-42d6-a2dd-47bef417b020",
       "name": "Cotton Road - Black/Brown - One Size",
       "syncedAt": "2026-12-01T11:29:09.479Z"
+    },
+    "prod-54f2ef61-87e8-4715-9b12-81c7397241b2": {
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Ladies shoulder strap handbag.\",\"price\":300,\"barcode\":\"B85163\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3ca9211e-48e5-4675-a606-20da669feab1.jpg\"}",
+      "fields": {
+        "name": "Cotton Road",
+        "description": "Ladies shoulder strap handbag.",
+        "price": 300,
+        "barcode": "B85163",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3ca9211e-48e5-4675-a606-20da669feab1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796125285589-17e5c227-9763-473a-b885-6f99d213be79",
+      "name": "Cotton Road",
+      "syncedAt": "2026-12-01T11:41:35.824Z"
+    },
+    "prod-6f1c9c92-b1d5-482c-b930-8dd9cdc8c669::Brown/Black::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Brown/Black - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":260,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/06f11e42-d0be-477d-b103-4a6cc080c3c5.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Brown/Black - One Size",
+        "description": "Ladies shoulder strap handbag",
+        "price": 260,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/06f11e42-d0be-477d-b103-4a6cc080c3c5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796125491587-24924dc7-d76c-4999-b63f-b43acc6f199b",
+      "name": "Cotton Road - Brown/Black - One Size",
+      "syncedAt": "2026-12-01T11:45:01.026Z"
+    },
+    "prod-97465e29-74af-44b3-a85f-836dc8b18345": {
+      "hash": "{\"name\":\"Sotto\",\"description\":\"Ladies Shoulder Strap Handbag.\",\"price\":190,\"barcode\":\"24133\",\"category\":\"Bags\",\"subcategory\":\"Ladies Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d26899bc-d95d-4e7a-b5fd-ffaada3db53e.jpg\"}",
+      "fields": {
+        "name": "Sotto",
+        "description": "Ladies Shoulder Strap Handbag.",
+        "price": 190,
+        "barcode": "24133",
+        "category": "Bags",
+        "subcategory": "Ladies Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d26899bc-d95d-4e7a-b5fd-ffaada3db53e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796125747240-bdd0ac8f-4f41-4adb-bc4e-46a3c3d6a01f",
+      "name": "Sotto",
+      "syncedAt": "2026-12-01T11:49:16.113Z"
+    },
+    "prod-31cc90c9-eb43-43b0-b6f4-fdbc7706cdf2::Brown::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fcaba706-f01d-4b37-adaf-9b4e67b3dc34.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Brown - One Size",
+        "description": "Ladies shoulder strap handbag",
+        "price": 270,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fcaba706-f01d-4b37-adaf-9b4e67b3dc34.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796126800718-5a44adbe-ded4-404d-a930-1084a1e06c54",
+      "name": "Cotton Road - Brown - One Size",
+      "syncedAt": "2026-12-01T12:06:50.781Z"
+    },
+    "prod-31cc90c9-eb43-43b0-b6f4-fdbc7706cdf2::Black::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2c65946-0836-421c-831f-c9e65b7bcd16.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Black - One Size",
+        "description": "Ladies shoulder strap handbag",
+        "price": 270,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2c65946-0836-421c-831f-c9e65b7bcd16.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796127180089-d525e9db-63c1-4a3f-b164-e1151a1b58ed",
+      "name": "Cotton Road - Black - One Size",
+      "syncedAt": "2026-12-01T12:13:08.635Z"
+    },
+    "prod-31cc90c9-eb43-43b0-b6f4-fdbc7706cdf2::Yellow::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Yellow - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d88fdb92-0afb-4776-9495-37757a2821fb.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Yellow - One Size",
+        "description": "Ladies shoulder strap handbag",
+        "price": 270,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d88fdb92-0afb-4776-9495-37757a2821fb.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796127209010-6d66f30c-009d-4371-8348-6391945f72e2",
+      "name": "Cotton Road - Yellow - One Size",
+      "syncedAt": "2026-12-01T12:13:37.947Z"
+    },
+    "prod-280218cd-49d1-4d4f-8c70-f89eb7d8f6a2": {
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Ladies Cotton Road Wallet\",\"price\":140,\"barcode\":\"P5063\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c3146027-fb15-474e-af24-8bdd59a3a717.jpg\"}",
+      "fields": {
+        "name": "Cotton Road",
+        "description": "Ladies Cotton Road Wallet",
+        "price": 140,
+        "barcode": "P5063",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c3146027-fb15-474e-af24-8bdd59a3a717.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795703293779-c6cc9a10-41c9-4cf6-bf31-f199288a8d4c",
+      "name": "Cotton Road",
+      "syncedAt": "2026-12-01T12:19:45.752Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
