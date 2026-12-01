@@ -1465,12 +1465,12 @@
       "baseline": true
     },
     "prod-14c59207-8a0e-4376-ab99-11d74048af63::Wax Tan::3": {
-      "hash": "{\"name\":\"Anna - Wax Tan - 3\",\"description\":\"Comfortable & Durable Ladies Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
+      "hash": "{\"name\":\"Anna - Wax Tan - 3\",\"description\":\"Comfortable & Durable Ladies Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"a20013011226380waxtan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
       "fields": {
         "name": "Anna - Wax Tan - 3",
         "description": "Comfortable & Durable Ladies Vellies.\nStock Code: A2001C",
         "price": 380,
-        "barcode": "",
+        "barcode": "a20013011226380waxtan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -1478,15 +1478,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599338751-424cd351-48ac-4b88-9fa7-e0ec8d6e5e92",
       "name": "Anna - Wax Tan - 3",
-      "syncedAt": "2026-11-25T09:35:50.091Z"
+      "syncedAt": "2026-12-01T06:51:34.138Z"
     },
     "prod-14c59207-8a0e-4376-ab99-11d74048af63::Wax Tan::4": {
-      "hash": "{\"name\":\"Anna - Wax Tan - 4\",\"description\":\"Comfortable & Durable Ladies Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
+      "hash": "{\"name\":\"Anna - Wax Tan - 4\",\"description\":\"Comfortable & Durable Ladies Vellies.\\nStock Code: A2001C\",\"price\":380,\"barcode\":\"a20014011226380waxtan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a529a2f5-e854-43dc-b69a-f91a57d61b4f.jpg\"}",
       "fields": {
         "name": "Anna - Wax Tan - 4",
         "description": "Comfortable & Durable Ladies Vellies.\nStock Code: A2001C",
         "price": 380,
-        "barcode": "",
+        "barcode": "a20014011226380waxtan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -1494,7 +1494,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600578310-60d634a5-fa92-4515-99bc-ce8277f30a1b",
       "name": "Anna - Wax Tan - 4",
-      "syncedAt": "2026-11-25T09:56:26.960Z"
+      "syncedAt": "2026-12-01T06:51:41.051Z"
     },
     "prod-a367c815-4a4b-43c4-be01-b04f62f1d34c::Blue::XL": {
       "hash": "{\"name\":\"Lunah - Blue - XL\",\"description\":\"Fashioned and comfortable top\",\"price\":170,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea4d0753-25de-405a-8a0d-e3b11b300a48.jpg\"}",
@@ -2995,28 +2995,68 @@
       "baseline": true
     },
     "prod-d70ce978-6894-40d0-83c4-f5a211ce9963::Bright Abstract::L": {
-      "hash": "{\"name\":\"New Fashion - Bright Abstract - L\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Bright Abstract - L\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134l011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Bright Abstract - L",
+        "description": "Bright Abstract see through Blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm134l011226250brightabstract",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108156395-5f8d17cd-5ed2-4e89-b8f4-1f494b1964e0",
       "name": "New Fashion - Bright Abstract - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T06:56:04.902Z"
     },
     "prod-d70ce978-6894-40d0-83c4-f5a211ce9963::Bright Abstract::M": {
-      "hash": "{\"name\":\"New Fashion - Bright Abstract - M\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Bright Abstract - M\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134m011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Bright Abstract - M",
+        "description": "Bright Abstract see through Blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm134m011226250brightabstract",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108188245-32f787c2-5854-4fa2-b960-6fd6faff61a9",
       "name": "New Fashion - Bright Abstract - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T06:56:37.014Z"
     },
     "prod-d70ce978-6894-40d0-83c4-f5a211ce9963::Bright Abstract::XL": {
-      "hash": "{\"name\":\"New Fashion - Bright Abstract - XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Bright Abstract - XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134xl011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Bright Abstract - XL",
+        "description": "Bright Abstract see through Blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm134xl011226250brightabstract",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108218890-6400fe7f-b9ba-417e-9337-e093605c2b30",
       "name": "New Fashion - Bright Abstract - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T06:57:07.667Z"
     },
     "prod-d70ce978-6894-40d0-83c4-f5a211ce9963::Bright Abstract::2XL": {
-      "hash": "{\"name\":\"New Fashion - Bright Abstract - 2XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Bright Abstract - 2XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm1342xl011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Bright Abstract - 2XL",
+        "description": "Bright Abstract see through Blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm1342xl011226250brightabstract",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108249858-46e50c88-3082-4a85-a86a-200371a55467",
       "name": "New Fashion - Bright Abstract - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T06:57:39.000Z"
     },
     "prod-4597e988-2b72-4353-b410-fb97e6a183cc::Khaki::2XL": {
       "hash": "{\"name\":\"NFC Knee Length Capri Pants - Khaki - 2XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"51182xl191126200khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24f6de04-a947-40d1-9225-53a773724ac9.jpg\"}",
@@ -4797,28 +4837,68 @@
       "baseline": true
     },
     "prod-a3907427-4ab7-4aa3-8dd8-0e587e35caa5::Dark Floral::M": {
-      "hash": "{\"name\":\"New Fashion - Dark Floral - M\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1f464bf-949b-440f-a896-22fedf0bb37f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Dark Floral - M\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm150m011226250darkfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1f464bf-949b-440f-a896-22fedf0bb37f.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Dark Floral - M",
+        "description": "Light and dark Floral blouses.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm150m011226250darkfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1f464bf-949b-440f-a896-22fedf0bb37f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108503368-8a42e8bc-f891-43df-b7be-43d506254fc6",
       "name": "New Fashion - Dark Floral - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:01:52.215Z"
     },
     "prod-a3907427-4ab7-4aa3-8dd8-0e587e35caa5::Dark Floral::S": {
-      "hash": "{\"name\":\"New Fashion - Dark Floral - S\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1f464bf-949b-440f-a896-22fedf0bb37f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Dark Floral - S\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm150s011226250darkfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1f464bf-949b-440f-a896-22fedf0bb37f.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Dark Floral - S",
+        "description": "Light and dark Floral blouses.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm150s011226250darkfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1f464bf-949b-440f-a896-22fedf0bb37f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108535178-53b95591-9d5c-4196-a676-8f0d2397171f",
       "name": "New Fashion - Dark Floral - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:02:23.927Z"
     },
     "prod-a3907427-4ab7-4aa3-8dd8-0e587e35caa5::Light Floral::M": {
-      "hash": "{\"name\":\"New Fashion - Light Floral - M\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/552a4f89-4eac-4601-9bf6-61495755bb97.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Floral - M\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm150m011226250lightfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/552a4f89-4eac-4601-9bf6-61495755bb97.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Floral - M",
+        "description": "Light and dark Floral blouses.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm150m011226250lightfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/552a4f89-4eac-4601-9bf6-61495755bb97.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108568691-d6d70b37-f01b-45ff-92ff-80499a8cd227",
       "name": "New Fashion - Light Floral - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:02:57.330Z"
     },
     "prod-a3907427-4ab7-4aa3-8dd8-0e587e35caa5::Light Floral::XL": {
-      "hash": "{\"name\":\"New Fashion - Light Floral - XL\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/552a4f89-4eac-4601-9bf6-61495755bb97.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Floral - XL\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm150xl011226250lightfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/552a4f89-4eac-4601-9bf6-61495755bb97.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Floral - XL",
+        "description": "Light and dark Floral blouses.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm150xl011226250lightfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/552a4f89-4eac-4601-9bf6-61495755bb97.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108598652-2ebf6f05-8f07-4cea-a76f-dcad48d0e5f3",
       "name": "New Fashion - Light Floral - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:03:27.751Z"
     },
     "prod-c1788be1-53c3-4bed-955c-4cf165e7fb25::Dark Floral::L": {
       "hash": "{\"name\":\"New Fashion - Dark Floral - L\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf26dfe7-53fa-4607-b26b-2b969474467d.jpg\"}",
