@@ -2361,12 +2361,12 @@
       "baseline": true
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::6": {
-      "hash": "{\"name\":\"Safari - Brown - 6\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "hash": "{\"name\":\"Safari - Brown - 6\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c6011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
       "fields": {
         "name": "Safari - Brown - 6",
         "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
         "price": 520,
-        "barcode": "",
+        "barcode": "8014c6011226520brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
         "stock": 1,
@@ -2374,15 +2374,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599592175-8ad35442-dc60-416c-97e5-71b9edf3470e",
       "name": "Safari - Brown - 6",
-      "syncedAt": "2026-11-25T09:40:01.162Z"
+      "syncedAt": "2026-12-01T06:45:04.487Z"
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::7": {
-      "hash": "{\"name\":\"Safari - Brown - 7\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "hash": "{\"name\":\"Safari - Brown - 7\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c7011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
       "fields": {
         "name": "Safari - Brown - 7",
         "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
         "price": 520,
-        "barcode": "",
+        "barcode": "8014c7011226520brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
         "stock": 2,
@@ -2390,15 +2390,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601073124-cba1a67d-5abd-4468-8920-c486dc74571a",
       "name": "Safari - Brown - 7",
-      "syncedAt": "2026-11-25T10:04:41.795Z"
+      "syncedAt": "2026-12-01T06:45:12.756Z"
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::8": {
-      "hash": "{\"name\":\"Safari - Brown - 8\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "hash": "{\"name\":\"Safari - Brown - 8\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c8011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
       "fields": {
         "name": "Safari - Brown - 8",
         "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
         "price": 520,
-        "barcode": "",
+        "barcode": "8014c8011226520brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
         "stock": 1,
@@ -2406,15 +2406,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601100440-d217a248-c575-4c4a-803b-c0583ddc468d",
       "name": "Safari - Brown - 8",
-      "syncedAt": "2026-11-25T10:05:40.617Z"
+      "syncedAt": "2026-12-01T06:45:20.390Z"
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::9": {
-      "hash": "{\"name\":\"Safari - Brown - 9\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "hash": "{\"name\":\"Safari - Brown - 9\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c9011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
       "fields": {
         "name": "Safari - Brown - 9",
         "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
         "price": 520,
-        "barcode": "",
+        "barcode": "8014c9011226520brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
         "stock": 3,
@@ -2422,7 +2422,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601190084-c56df424-28fb-46c0-8618-88dd3bb3d857",
       "name": "Safari - Brown - 9",
-      "syncedAt": "2026-11-25T10:06:39.725Z"
+      "syncedAt": "2026-12-01T06:45:27.707Z"
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Black::S/M": {
       "hash": "{\"name\":\"Buloss - Black - S/M\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53sm231126140black\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":12,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a8d871f-55c6-4c4e-83eb-175a31a3db3a.jpg\"}",
@@ -3325,12 +3325,12 @@
       "baseline": true
     },
     "prod-dab29bb5-1d8f-4c45-b5ef-43b5144dfa70::Brown::9": {
-      "hash": "{\"name\":\"Mears - Brown - 9\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
+      "hash": "{\"name\":\"Mears - Brown - 9\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"80149011226530brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
       "fields": {
         "name": "Mears - Brown - 9",
         "description": "Men's Slip-On Vellies\nStock Code: 8014",
         "price": 530,
-        "barcode": "",
+        "barcode": "80149011226530brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
         "stock": 2,
@@ -3338,15 +3338,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599655827-dc82f390-7310-4a5a-b002-b0546a5dbda5",
       "name": "Mears - Brown - 9",
-      "syncedAt": "2026-11-25T09:41:04.723Z"
+      "syncedAt": "2026-12-01T06:40:22.025Z"
     },
     "prod-dab29bb5-1d8f-4c45-b5ef-43b5144dfa70::Brown::10": {
-      "hash": "{\"name\":\"Mears - Brown - 10\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
+      "hash": "{\"name\":\"Mears - Brown - 10\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"801410011226530brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
       "fields": {
         "name": "Mears - Brown - 10",
         "description": "Men's Slip-On Vellies\nStock Code: 8014",
         "price": 530,
-        "barcode": "",
+        "barcode": "801410011226530brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
         "stock": 1,
@@ -3354,15 +3354,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601219688-2fd4086d-c800-48c8-9ab8-0379b9a96b3f",
       "name": "Mears - Brown - 10",
-      "syncedAt": "2026-11-25T10:07:08.288Z"
+      "syncedAt": "2026-12-01T06:40:31.810Z"
     },
     "prod-dab29bb5-1d8f-4c45-b5ef-43b5144dfa70::Brown::11": {
-      "hash": "{\"name\":\"Mears - Brown - 11\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
+      "hash": "{\"name\":\"Mears - Brown - 11\",\"description\":\"Men's Slip-On Vellies\\nStock Code: 8014\",\"price\":530,\"barcode\":\"801411011226530brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d0c6f7c-3e0c-4050-8cbd-871bbe359e4e.jpg\"}",
       "fields": {
         "name": "Mears - Brown - 11",
         "description": "Men's Slip-On Vellies\nStock Code: 8014",
         "price": 530,
-        "barcode": "",
+        "barcode": "801411011226530brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
         "stock": 2,
@@ -3370,7 +3370,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601248227-6469ffd3-c6a6-40db-8773-49bf34b92dd4",
       "name": "Mears - Brown - 11",
-      "syncedAt": "2026-11-25T10:07:36.928Z"
+      "syncedAt": "2026-12-01T06:40:40.484Z"
     },
     "prod-8d55166f-bcda-4a8f-9306-5a88b6116f0f::Light Blue::34": {
       "hash": "{\"name\":\"Blue Sky - Light Blue - 34\",\"description\":\"Straight Leg Light Lue Denim\\nPlease note that this style runs one size larger than standard sizing.\\nWe recommend ordering ONE SIZE SMALLER than your usual size to ensure the best fit.\",\"price\":260,\"barcode\":\"23086634201126260lightblue\",\"category\":\"Denims\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/39c62aa7-a286-4f09-8c0b-831c1bb70d38.jpg\"}",
