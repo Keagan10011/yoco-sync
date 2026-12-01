@@ -321,20 +321,20 @@
       "baseline": true
     },
     "prod-a735a8f8-742c-4297-9738-f6287a613c8b": {
-      "hash": "{\"name\":\"New Fashion\",\"description\":\"Light Material Loose Fit Blouse\\n35% Cotton\\n65% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fd1c5360-7973-41c6-9d2a-d345a8381cf4.jpg\"}",
+      "hash": "{\"name\":\"New Fashion\",\"description\":\"Light Material Loose Fit Blouse\\n35% Cotton\\n65% Polyester\",\"price\":200,\"barcode\":\"t68357l011226200lightblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fd1c5360-7973-41c6-9d2a-d345a8381cf4.jpg\"}",
       "fields": {
         "name": "New Fashion",
         "description": "Light Material Loose Fit Blouse\n35% Cotton\n65% Polyester",
         "price": 200,
-        "barcode": "",
+        "barcode": "t68357l011226200lightblue",
         "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fd1c5360-7973-41c6-9d2a-d345a8381cf4.jpg"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123207835-0041e0fb-462e-4c7b-a64e-34f58ec0f671",
       "name": "New Fashion",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:06:56.822Z"
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::4": {
       "hash": "{\"name\":\"Safari Vellies - Fig - 4\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
@@ -659,12 +659,12 @@
       "syncedAt": "2026-11-25T09:58:19.055Z"
     },
     "prod-4af19c25-af2d-4f52-9723-2e080822a7c4::Fawn::7": {
-      "hash": "{\"name\":\"Anna - Fawn - 7\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
+      "hash": "{\"name\":\"Anna - Fawn - 7\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"2012s110926400007fa7011226400fawn\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
       "fields": {
         "name": "Anna - Fawn - 7",
         "description": "Anna Ladies Slip-On Vellies\nStock Code: 2012S",
         "price": 400,
-        "barcode": "",
+        "barcode": "2012s110926400007fa7011226400fawn",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 3,
@@ -672,15 +672,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599085182-0819980d-1a31-4300-b3ec-f559cd03aae5",
       "name": "Anna - Fawn - 7",
-      "syncedAt": "2026-11-25T09:31:33.601Z"
+      "syncedAt": "2026-12-01T11:06:21.994Z"
     },
     "prod-4af19c25-af2d-4f52-9723-2e080822a7c4::Fawn::9": {
-      "hash": "{\"name\":\"Anna - Fawn - 9\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
+      "hash": "{\"name\":\"Anna - Fawn - 9\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 2012S\",\"price\":400,\"barcode\":\"2012s110926400007fa9011226400fawn\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/142bc75a-ee36-4fef-ade3-6f21b77433fc.jpg\"}",
       "fields": {
         "name": "Anna - Fawn - 9",
         "description": "Anna Ladies Slip-On Vellies\nStock Code: 2012S",
         "price": 400,
-        "barcode": "",
+        "barcode": "2012s110926400007fa9011226400fawn",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -688,7 +688,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599924345-29e3d9d2-9d8f-48b8-bfc1-bb113dfec129",
       "name": "Anna - Fawn - 9",
-      "syncedAt": "2026-11-25T09:45:32.554Z"
+      "syncedAt": "2026-12-01T11:07:04.541Z"
     },
     "prod-d5a16494-55eb-42c3-af7a-1f780d884aab::Brown::L": {
       "hash": "{\"name\":\"Lunah Palazzo Pants - Brown - L\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf9a1ce4-3cd0-4bc2-9d42-39dbf471ed6e.jpg\"}",
@@ -1178,16 +1178,36 @@
       "baseline": true
     },
     "prod-2fddb330-de2e-462e-8990-a7f1cfc4901d::Sand::L": {
-      "hash": "{\"name\":\"New Fashion - Sand - L\",\"description\":\"Thin Breathable Material Blouse\\n100% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Sand - L\",\"description\":\"Thin Breathable Material Blouse\\n100% Polyester\",\"price\":200,\"barcode\":\"cx502l011226200sand\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Sand - L",
+        "description": "Thin Breathable Material Blouse\n100% Polyester",
+        "price": 200,
+        "barcode": "cx502l011226200sand",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123132911-c553f451-2cde-418c-aa06-c3287f01feaf",
       "name": "New Fashion - Sand - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:05:41.938Z"
     },
     "prod-2fddb330-de2e-462e-8990-a7f1cfc4901d::Sand::XL": {
-      "hash": "{\"name\":\"New Fashion - Sand - XL\",\"description\":\"Thin Breathable Material Blouse\\n100% Polyester\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Sand - XL\",\"description\":\"Thin Breathable Material Blouse\\n100% Polyester\",\"price\":200,\"barcode\":\"cx502xl011226200sand\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Sand - XL",
+        "description": "Thin Breathable Material Blouse\n100% Polyester",
+        "price": 200,
+        "barcode": "cx502xl011226200sand",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123165093-0599b160-cf11-4eb4-a668-c0816e9412cf",
       "name": "New Fashion - Sand - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:06:14.200Z"
     },
     "prod-7ae13b0b-f17a-4c5e-ad05-28ee40d275a5::Black::M": {
       "hash": "{\"name\":\"Lunah - Black - M\",\"description\":\"Stylish Blouses with Floral on the Collar.\\n95% Cotton\\n5% Spandex\",\"price\":160,\"barcode\":\"622m201126160black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0ae148b1-37bb-4a99-be07-4fe16afeb5c5.jpg\"}",
@@ -1250,40 +1270,100 @@
       "baseline": true
     },
     "prod-1efba7b0-a69b-4816-b9bd-b3bee4f87ccd::Pink::L": {
-      "hash": "{\"name\":\"Bozz - Pink - L\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Pink - L\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz2846l011226110pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
+      "fields": {
+        "name": "Bozz - Pink - L",
+        "description": "Colour stretchy blouses.\n70% Polyester\n30% Cotton",
+        "price": 110,
+        "barcode": "bz2846l011226110pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796022267936-22e46891-5d6b-4982-a792-ba5c041a24ca",
       "name": "Bozz - Pink - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:22:40.168Z"
     },
     "prod-1efba7b0-a69b-4816-b9bd-b3bee4f87ccd::Pink::XL": {
-      "hash": "{\"name\":\"Bozz - Pink - XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Pink - XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz2846xl011226110pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
+      "fields": {
+        "name": "Bozz - Pink - XL",
+        "description": "Colour stretchy blouses.\n70% Polyester\n30% Cotton",
+        "price": 110,
+        "barcode": "bz2846xl011226110pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122450894-d524c9a5-cc5f-4938-8732-065f79370d67",
       "name": "Bozz - Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:22:49.461Z"
     },
     "prod-1efba7b0-a69b-4816-b9bd-b3bee4f87ccd::Pink::2XL": {
-      "hash": "{\"name\":\"Bozz - Pink - 2XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Pink - 2XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28462xl011226110pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
+      "fields": {
+        "name": "Bozz - Pink - 2XL",
+        "description": "Colour stretchy blouses.\n70% Polyester\n30% Cotton",
+        "price": 110,
+        "barcode": "bz28462xl011226110pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796022299038-2da3ec01-430e-4225-bf56-fe405f0cc05e",
       "name": "Bozz - Pink - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:54:26.332Z"
     },
     "prod-1efba7b0-a69b-4816-b9bd-b3bee4f87ccd::Pink::4XL": {
-      "hash": "{\"name\":\"Bozz - Pink - 4XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Pink - 4XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28464xl011226110pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
+      "fields": {
+        "name": "Bozz - Pink - 4XL",
+        "description": "Colour stretchy blouses.\n70% Polyester\n30% Cotton",
+        "price": 110,
+        "barcode": "bz28464xl011226110pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796022362633-5734175f-b326-4d10-ac7c-0b0ca7fdab83",
       "name": "Bozz - Pink - 4XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:22:59.038Z"
     },
     "prod-1efba7b0-a69b-4816-b9bd-b3bee4f87ccd::Mint Green::XL": {
-      "hash": "{\"name\":\"Bozz - Mint Green - XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ac5e0b52-6206-4e4f-b56f-7e570d888d22.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Mint Green - XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz2846xl011226110mintgreen\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ac5e0b52-6206-4e4f-b56f-7e570d888d22.jpg\"}",
+      "fields": {
+        "name": "Bozz - Mint Green - XL",
+        "description": "Colour stretchy blouses.\n70% Polyester\n30% Cotton",
+        "price": 110,
+        "barcode": "bz2846xl011226110mintgreen",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ac5e0b52-6206-4e4f-b56f-7e570d888d22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122495821-6d592cac-e916-4d62-88be-3833d095ff7d",
       "name": "Bozz - Mint Green - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:55:04.172Z"
     },
     "prod-1efba7b0-a69b-4816-b9bd-b3bee4f87ccd::Mint Green::2XL": {
-      "hash": "{\"name\":\"Bozz - Mint Green - 2XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ac5e0b52-6206-4e4f-b56f-7e570d888d22.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Mint Green - 2XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28462xl011226110mintgreen\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ac5e0b52-6206-4e4f-b56f-7e570d888d22.jpg\"}",
+      "fields": {
+        "name": "Bozz - Mint Green - 2XL",
+        "description": "Colour stretchy blouses.\n70% Polyester\n30% Cotton",
+        "price": 110,
+        "barcode": "bz28462xl011226110mintgreen",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ac5e0b52-6206-4e4f-b56f-7e570d888d22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122527781-4f95ba41-54bb-4594-9967-0820541016c5",
       "name": "Bozz - Mint Green - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:55:36.334Z"
     },
     "prod-4b7a2470-d892-4b6c-8a85-b4c9add9dca7::Beige::3": {
       "hash": "{\"name\":\"Havana - Beige - 3\",\"description\":\"Havana comfortable Flip-Flip\",\"price\":45,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3c3fc503-9218-4c2f-a441-71807ebef994.jpg\"}",
@@ -3442,52 +3522,132 @@
       "syncedAt": "2026-12-01T10:40:37.027Z"
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::5": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "fields": {
+        "name": "MOC MOC Wedges - White - 5",
+        "description": "Espadril Wedges",
+        "price": 200,
+        "barcode": "m1005011226200white",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122412250-ea564dd5-c04c-45ad-8afd-cfe742ea54b3",
       "name": "MOC MOC Wedges - White - 5",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:53:41.405Z"
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::6": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "fields": {
+        "name": "MOC MOC Wedges - White - 6",
+        "description": "Espadril Wedges",
+        "price": 200,
+        "barcode": "m1006011226200white",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 7,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122555334-304eb56d-18d7-4e26-b1d9-af55a2259e74",
       "name": "MOC MOC Wedges - White - 6",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:56:04.456Z"
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::8": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 8\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 8\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1008011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "fields": {
+        "name": "MOC MOC Wedges - White - 8",
+        "description": "Espadril Wedges",
+        "price": 200,
+        "barcode": "m1008011226200white",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122583547-1a60f96e-fff6-4b0c-ae16-a417fff6c658",
       "name": "MOC MOC Wedges - White - 8",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:56:32.416Z"
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::3": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "fields": {
+        "name": "MOC MOC Wedges - Dark Teal - 3",
+        "description": "Espadril Wedges",
+        "price": 200,
+        "barcode": "m1003011226200darkteal",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122612365-a5c390be-567c-499c-94b0-437cf3a37be5",
       "name": "MOC MOC Wedges - Dark Teal - 3",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:57:01.789Z"
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::4": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "fields": {
+        "name": "MOC MOC Wedges - Dark Teal - 4",
+        "description": "Espadril Wedges",
+        "price": 200,
+        "barcode": "m1004011226200darkteal",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122642759-da159970-a25a-472f-9eb3-53af072da5a4",
       "name": "MOC MOC Wedges - Dark Teal - 4",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:57:31.732Z"
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::5": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "fields": {
+        "name": "MOC MOC Wedges - Dark Teal - 5",
+        "description": "Espadril Wedges",
+        "price": 200,
+        "barcode": "m1005011226200darkteal",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122671249-d771df1a-01a6-49b8-987e-d50090052fb4",
       "name": "MOC MOC Wedges - Dark Teal - 5",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:57:59.916Z"
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::6": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "fields": {
+        "name": "MOC MOC Wedges - Dark Teal - 6",
+        "description": "Espadril Wedges",
+        "price": 200,
+        "barcode": "m1006011226200darkteal",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122700436-ce5d5570-8041-4084-8e56-2176c06690a4",
       "name": "MOC MOC Wedges - Dark Teal - 6",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:58:29.089Z"
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::7": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 7\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 7\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1007011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "fields": {
+        "name": "MOC MOC Wedges - Dark Teal - 7",
+        "description": "Espadril Wedges",
+        "price": 200,
+        "barcode": "m1007011226200darkteal",
+        "category": "Sandals",
+        "subcategory": "Wedges",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122729217-afd9327e-4189-4416-8fdc-606136ec02cd",
       "name": "MOC MOC Wedges - Dark Teal - 7",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:58:58.655Z"
     },
     "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 1::One Size": {
       "hash": "{\"name\":\"Fashion Original - Patch 1 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch1\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a200394e-abb5-4ca8-8572-93171c474175.jpg\"}",
@@ -4378,12 +4538,12 @@
       "syncedAt": "2026-12-01T06:29:00.549Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::4": {
-      "hash": "{\"name\":\"Anna - Tan - 4\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "hash": "{\"name\":\"Anna - Tan - 4\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20154011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
       "fields": {
         "name": "Anna - Tan - 4",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20154011226380tan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -4391,15 +4551,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599748294-ba39c641-69ce-423d-8665-d9003a6ea6d3",
       "name": "Anna - Tan - 4",
-      "syncedAt": "2026-11-25T09:42:36.971Z"
+      "syncedAt": "2026-12-01T11:07:12.142Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::5": {
-      "hash": "{\"name\":\"Anna - Tan - 5\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "hash": "{\"name\":\"Anna - Tan - 5\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20155011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
       "fields": {
         "name": "Anna - Tan - 5",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20155011226380tan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -4407,15 +4567,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601618296-23d6d89c-dfee-4b38-a538-1064cd49d917",
       "name": "Anna - Tan - 5",
-      "syncedAt": "2026-11-25T10:13:46.998Z"
+      "syncedAt": "2026-12-01T11:07:19.850Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::6": {
-      "hash": "{\"name\":\"Anna - Tan - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "hash": "{\"name\":\"Anna - Tan - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20156011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
       "fields": {
         "name": "Anna - Tan - 6",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20156011226380tan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 3,
@@ -4423,15 +4583,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601646106-391ddf02-1386-4e7d-ae66-3a13c66e75d7",
       "name": "Anna - Tan - 6",
-      "syncedAt": "2026-11-25T10:14:15.421Z"
+      "syncedAt": "2026-12-01T11:07:27.605Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::9": {
-      "hash": "{\"name\":\"Anna - Tan - 9\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "hash": "{\"name\":\"Anna - Tan - 9\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20159011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
       "fields": {
         "name": "Anna - Tan - 9",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20159011226380tan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -4439,15 +4599,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601673995-5c2ff060-1210-43a5-8036-32be7474ddf5",
       "name": "Anna - Tan - 9",
-      "syncedAt": "2026-11-25T10:14:42.189Z"
+      "syncedAt": "2026-12-01T11:07:36.081Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::4": {
-      "hash": "{\"name\":\"Anna - Khaki - 4\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "hash": "{\"name\":\"Anna - Khaki - 4\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20154011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
       "fields": {
         "name": "Anna - Khaki - 4",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20154011226380khaki",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -4455,15 +4615,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601702103-b2a0a9a6-d520-4787-a747-c0c4b8510be0",
       "name": "Anna - Khaki - 4",
-      "syncedAt": "2026-11-25T10:15:10.500Z"
+      "syncedAt": "2026-12-01T11:07:44.774Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::5": {
-      "hash": "{\"name\":\"Anna - Khaki - 5\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "hash": "{\"name\":\"Anna - Khaki - 5\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20155011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
       "fields": {
         "name": "Anna - Khaki - 5",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20155011226380khaki",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -4471,15 +4631,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601730437-8eef9e8e-d1fe-4a57-bea7-4656e8e0e5a4",
       "name": "Anna - Khaki - 5",
-      "syncedAt": "2026-11-25T10:15:38.734Z"
+      "syncedAt": "2026-12-01T11:07:52.136Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::6": {
-      "hash": "{\"name\":\"Anna - Khaki - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "hash": "{\"name\":\"Anna - Khaki - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20156011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
       "fields": {
         "name": "Anna - Khaki - 6",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20156011226380khaki",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 2,
@@ -4487,15 +4647,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601758530-b31acc76-3fd8-4d3d-94a7-8312a1154304",
       "name": "Anna - Khaki - 6",
-      "syncedAt": "2026-11-25T10:16:07.134Z"
+      "syncedAt": "2026-12-01T11:08:00.502Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::7": {
-      "hash": "{\"name\":\"Anna - Khaki - 7\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "hash": "{\"name\":\"Anna - Khaki - 7\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20157011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
       "fields": {
         "name": "Anna - Khaki - 7",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20157011226380khaki",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 1,
@@ -4503,15 +4663,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601786364-d4ce1fc1-9e86-4ad9-8da8-967f2ccdf7c3",
       "name": "Anna - Khaki - 7",
-      "syncedAt": "2026-11-25T10:16:35.216Z"
+      "syncedAt": "2026-12-01T11:08:11.406Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::8": {
-      "hash": "{\"name\":\"Anna - Khaki - 8\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "hash": "{\"name\":\"Anna - Khaki - 8\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20158011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
       "fields": {
         "name": "Anna - Khaki - 8",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
         "price": 380,
-        "barcode": "",
+        "barcode": "20158011226380khaki",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
         "stock": 2,
@@ -4519,7 +4679,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601813901-a655f357-5d05-4f47-8634-e8f1aeb843f8",
       "name": "Anna - Khaki - 8",
-      "syncedAt": "2026-11-25T10:17:02.532Z"
+      "syncedAt": "2026-12-01T11:08:19.646Z"
     },
     "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern::One Size": {
       "hash": "{\"name\":\"BonBon Dresses - Pattern - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3e130b6-4ee8-49a8-9fd1-bf4c11567f77.jpg\"}",
@@ -4928,40 +5088,100 @@
       "syncedAt": "2026-11-25T10:23:06.243Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Gold::4": {
-      "hash": "{\"name\":\"PAIER - Gold - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8f45e71-e9bb-4695-b5a0-6b93405dfd89.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Gold - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50401122670gold\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8f45e71-e9bb-4695-b5a0-6b93405dfd89.jpg\"}",
+      "fields": {
+        "name": "PAIER - Gold - 4",
+        "description": "PAIER Sandals",
+        "price": 70,
+        "barcode": "d50401122670gold",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8f45e71-e9bb-4695-b5a0-6b93405dfd89.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122209125-50377517-3907-42bf-b901-e5c9f59eea92",
       "name": "PAIER - Gold - 4",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:50:19.546Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Gold::5": {
-      "hash": "{\"name\":\"PAIER - Gold - 5\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8f45e71-e9bb-4695-b5a0-6b93405dfd89.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Gold - 5\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50501122670gold\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8f45e71-e9bb-4695-b5a0-6b93405dfd89.jpg\"}",
+      "fields": {
+        "name": "PAIER - Gold - 5",
+        "description": "PAIER Sandals",
+        "price": 70,
+        "barcode": "d50501122670gold",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8f45e71-e9bb-4695-b5a0-6b93405dfd89.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122758255-eefebc41-0986-4b8a-81e8-cd350216c8e4",
       "name": "PAIER - Gold - 5",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:59:27.111Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Black::4": {
-      "hash": "{\"name\":\"PAIER - Black - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Black - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50401122670black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
+      "fields": {
+        "name": "PAIER - Black - 4",
+        "description": "PAIER Sandals",
+        "price": 70,
+        "barcode": "d50401122670black",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122787940-d1f1b45a-9875-494a-90ad-39629e950278",
       "name": "PAIER - Black - 4",
-      "baseline": true
+      "syncedAt": "2026-12-01T10:59:56.341Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Black::5": {
-      "hash": "{\"name\":\"PAIER - Black - 5\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Black - 5\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50501122670black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
+      "fields": {
+        "name": "PAIER - Black - 5",
+        "description": "PAIER Sandals",
+        "price": 70,
+        "barcode": "d50501122670black",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122849482-1dbfce8c-b447-4c6a-8598-9b85dc217e56",
       "name": "PAIER - Black - 5",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:00:59.516Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Bronze::4": {
-      "hash": "{\"name\":\"PAIER - Bronze - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e7063a4-ce52-4ef4-bc47-351202ffd296.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Bronze - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50401122670bronze\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e7063a4-ce52-4ef4-bc47-351202ffd296.jpg\"}",
+      "fields": {
+        "name": "PAIER - Bronze - 4",
+        "description": "PAIER Sandals",
+        "price": 70,
+        "barcode": "d50401122670bronze",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e7063a4-ce52-4ef4-bc47-351202ffd296.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122880624-c422dad0-9fca-4260-9c1a-608caa235fd0",
       "name": "PAIER - Bronze - 4",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:01:29.824Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Silver::4": {
-      "hash": "{\"name\":\"PAIER - Silver - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e87abbeb-4fc6-4205-9175-5220fb2d355d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Silver - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50401122670silver\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e87abbeb-4fc6-4205-9175-5220fb2d355d.jpg\"}",
+      "fields": {
+        "name": "PAIER - Silver - 4",
+        "description": "PAIER Sandals",
+        "price": 70,
+        "barcode": "d50401122670silver",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e87abbeb-4fc6-4205-9175-5220fb2d355d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122910034-e21d0628-9887-4d3a-a472-a5184681dff8",
       "name": "PAIER - Silver - 4",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:01:59.240Z"
     },
     "prod-6269bcf0-17d3-49d0-9d8d-d5d7c931a3b0::Pink::M": {
       "hash": "{\"name\":\"Lunah - Pink - M\",\"description\":\"Summer Fun Dresses.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"6289m231126170pink\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b3ab60b-441b-4e7b-9c3f-4cdda81f72b2.jpg\"}",
@@ -5514,40 +5734,100 @@
       "syncedAt": "2026-11-27T11:37:28.915Z"
     },
     "prod-e521e702-d497-4025-8264-5245007764e2::Blue::L": {
-      "hash": "{\"name\":\"New Fashion - Blue - L\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b20168ed-6b9f-4699-9b42-8572a450b0cc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Blue - L\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"j30701l011226200blue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b20168ed-6b9f-4699-9b42-8572a450b0cc.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Blue - L",
+        "description": "Solid Coloured Loose Fit Blouses\n100%Viscose",
+        "price": 200,
+        "barcode": "j30701l011226200blue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b20168ed-6b9f-4699-9b42-8572a450b0cc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122821063-43aa3f3d-f51c-4412-bd09-7d28c084c8fd",
       "name": "New Fashion - Blue - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:00:29.539Z"
     },
     "prod-e521e702-d497-4025-8264-5245007764e2::Blue::XL": {
-      "hash": "{\"name\":\"New Fashion - Blue - XL\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b20168ed-6b9f-4699-9b42-8572a450b0cc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Blue - XL\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"j30701xl011226200blue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b20168ed-6b9f-4699-9b42-8572a450b0cc.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Blue - XL",
+        "description": "Solid Coloured Loose Fit Blouses\n100%Viscose",
+        "price": 200,
+        "barcode": "j30701xl011226200blue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b20168ed-6b9f-4699-9b42-8572a450b0cc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122941656-c76253bf-465a-413a-a81a-bd631024550d",
       "name": "New Fashion - Blue - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:02:30.687Z"
     },
     "prod-e521e702-d497-4025-8264-5245007764e2::Black::L": {
-      "hash": "{\"name\":\"New Fashion - Black - L\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7772aa4f-fdd6-4570-8cf5-0cea383e6077.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Black - L\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"j30701l011226200black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7772aa4f-fdd6-4570-8cf5-0cea383e6077.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Black - L",
+        "description": "Solid Coloured Loose Fit Blouses\n100%Viscose",
+        "price": 200,
+        "barcode": "j30701l011226200black",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7772aa4f-fdd6-4570-8cf5-0cea383e6077.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122975181-b604feec-89fe-4e44-abec-069596ba333e",
       "name": "New Fashion - Black - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:03:03.918Z"
     },
     "prod-e521e702-d497-4025-8264-5245007764e2::Navy Blue::L": {
-      "hash": "{\"name\":\"New Fashion - Navy Blue - L\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75263d9f-4224-4622-ac01-6de801b62d95.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Navy Blue - L\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"j30701l011226200navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75263d9f-4224-4622-ac01-6de801b62d95.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Navy Blue - L",
+        "description": "Solid Coloured Loose Fit Blouses\n100%Viscose",
+        "price": 200,
+        "barcode": "j30701l011226200navyblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75263d9f-4224-4622-ac01-6de801b62d95.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123007619-e4c26b20-25a4-4832-b35f-b38432f85aab",
       "name": "New Fashion - Navy Blue - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:03:36.353Z"
     },
     "prod-e521e702-d497-4025-8264-5245007764e2::Navy Blue::M": {
-      "hash": "{\"name\":\"New Fashion - Navy Blue - M\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75263d9f-4224-4622-ac01-6de801b62d95.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Navy Blue - M\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"j30701m011226200navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75263d9f-4224-4622-ac01-6de801b62d95.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Navy Blue - M",
+        "description": "Solid Coloured Loose Fit Blouses\n100%Viscose",
+        "price": 200,
+        "barcode": "j30701m011226200navyblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75263d9f-4224-4622-ac01-6de801b62d95.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123038785-86894085-9e83-4707-9deb-a12781592696",
       "name": "New Fashion - Navy Blue - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:04:07.638Z"
     },
     "prod-e521e702-d497-4025-8264-5245007764e2::Dirty Pink::L": {
-      "hash": "{\"name\":\"New Fashion - Dirty Pink - L\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35b95adf-71ce-42f8-abd6-f4eea6a35cdd.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Dirty Pink - L\",\"description\":\"Solid Coloured Loose Fit Blouses\\n100%Viscose\",\"price\":200,\"barcode\":\"j30701l011226200dirtypink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35b95adf-71ce-42f8-abd6-f4eea6a35cdd.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Dirty Pink - L",
+        "description": "Solid Coloured Loose Fit Blouses\n100%Viscose",
+        "price": 200,
+        "barcode": "j30701l011226200dirtypink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35b95adf-71ce-42f8-abd6-f4eea6a35cdd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123069911-f4f5dbf3-904d-42ff-a4da-ed92410c63cf",
       "name": "New Fashion - Dirty Pink - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T11:04:38.797Z"
     },
     "prod-a3907427-4ab7-4aa3-8dd8-0e587e35caa5::Dark Floral::M": {
       "hash": "{\"name\":\"New Fashion - Dark Floral - M\",\"description\":\"Light and dark Floral blouses.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm150m011226250darkfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1f464bf-949b-440f-a896-22fedf0bb37f.jpg\"}",
@@ -12088,12 +12368,12 @@
       "syncedAt": "2026-11-27T09:01:12.513Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::3": {
-      "hash": "{\"name\":\"Sotto - White/Gold - 3\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "hash": "{\"name\":\"Sotto - White/Gold - 3\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b3011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
       "fields": {
         "name": "Sotto - White/Gold - 3",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b3011226260whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 3,
@@ -12101,15 +12381,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770387879-dd06b2d3-4a97-419f-81cb-b6de85b179a7",
       "name": "Sotto - White/Gold - 3",
-      "syncedAt": "2026-11-27T09:06:37.056Z"
+      "syncedAt": "2026-12-01T11:08:50.851Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::4": {
-      "hash": "{\"name\":\"Sotto - White/Gold - 4\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "hash": "{\"name\":\"Sotto - White/Gold - 4\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b4011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
       "fields": {
         "name": "Sotto - White/Gold - 4",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b4011226260whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 2,
@@ -12117,15 +12397,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770416865-fa14c3b8-2fc1-4c31-b856-872a7d9c4b13",
       "name": "Sotto - White/Gold - 4",
-      "syncedAt": "2026-11-27T09:07:05.979Z"
+      "syncedAt": "2026-12-01T11:08:59.071Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::5": {
-      "hash": "{\"name\":\"Sotto - White/Gold - 5\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "hash": "{\"name\":\"Sotto - White/Gold - 5\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b5011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
       "fields": {
         "name": "Sotto - White/Gold - 5",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b5011226260whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 3,
@@ -12133,15 +12413,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770445454-80ae6f0e-a33d-4f33-9a92-19c1ade2f9d2",
       "name": "Sotto - White/Gold - 5",
-      "syncedAt": "2026-11-27T09:07:34.445Z"
+      "syncedAt": "2026-12-01T11:09:18.797Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::6": {
-      "hash": "{\"name\":\"Sotto - White/Gold - 6\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "hash": "{\"name\":\"Sotto - White/Gold - 6\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b6011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
       "fields": {
         "name": "Sotto - White/Gold - 6",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b6011226260whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -12149,15 +12429,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770474154-39136511-97a1-49ae-b854-6ea724d3480e",
       "name": "Sotto - White/Gold - 6",
-      "syncedAt": "2026-11-27T09:08:03.424Z"
+      "syncedAt": "2026-12-01T11:09:27.903Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::7": {
-      "hash": "{\"name\":\"Sotto - White/Gold - 7\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "hash": "{\"name\":\"Sotto - White/Gold - 7\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b7011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
       "fields": {
         "name": "Sotto - White/Gold - 7",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b7011226260whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 2,
@@ -12165,15 +12445,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770502214-26a391d1-89be-4df6-baa0-af308065a32d",
       "name": "Sotto - White/Gold - 7",
-      "syncedAt": "2026-11-27T09:08:30.829Z"
+      "syncedAt": "2026-12-01T11:09:35.905Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::8": {
-      "hash": "{\"name\":\"Sotto - White/Gold - 8\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "hash": "{\"name\":\"Sotto - White/Gold - 8\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b8011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
       "fields": {
         "name": "Sotto - White/Gold - 8",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b8011226260whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -12181,7 +12461,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770528902-566325f3-81c5-494f-b9a0-94b8f127543a",
       "name": "Sotto - White/Gold - 8",
-      "syncedAt": "2026-11-27T09:08:57.383Z"
+      "syncedAt": "2026-12-01T11:09:43.889Z"
     },
     "prod-290e4251-940d-433a-96d4-ecd976937350::Green/Burgandy::3": {
       "hash": "{\"name\":\"Sotto - Green/Burgandy - 3\",\"description\":\"Comfortable high sole Ladies Sneakers.\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/38bf89d3-6a35-44cf-b061-f7489d5ac929.jpg\"}",
@@ -12664,12 +12944,12 @@
       "syncedAt": "2026-11-27T11:12:59.972Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::Silver::3": {
-      "hash": "{\"name\":\"Sotto - Silver - 3\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg\"}",
+      "hash": "{\"name\":\"Sotto - Silver - 3\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b3011226260silver\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg\"}",
       "fields": {
         "name": "Sotto - Silver - 3",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b3011226260silver",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 1,
@@ -12677,15 +12957,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795778683805-23b6e496-bd84-4d95-913f-50aef745d9f6",
       "name": "Sotto - Silver - 3",
-      "syncedAt": "2026-11-27T11:24:51.416Z"
+      "syncedAt": "2026-12-01T11:08:28.137Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::Silver::4": {
-      "hash": "{\"name\":\"Sotto - Silver - 4\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg\"}",
+      "hash": "{\"name\":\"Sotto - Silver - 4\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b4011226260silver\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg\"}",
       "fields": {
         "name": "Sotto - Silver - 4",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b4011226260silver",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 2,
@@ -12693,15 +12973,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795778709728-13ce9fa3-ffee-4813-a506-d4d3db53856f",
       "name": "Sotto - Silver - 4",
-      "syncedAt": "2026-11-27T11:25:17.794Z"
+      "syncedAt": "2026-12-01T11:08:36.015Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::Silver::5": {
-      "hash": "{\"name\":\"Sotto - Silver - 5\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg\"}",
+      "hash": "{\"name\":\"Sotto - Silver - 5\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b5011226260silver\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg\"}",
       "fields": {
         "name": "Sotto - Silver - 5",
         "description": "Comfortable high sole Ladies Sneakers",
         "price": 260,
-        "barcode": "",
+        "barcode": "w25092b5011226260silver",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
         "stock": 3,
@@ -12709,7 +12989,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795778735648-eafdc575-d9e4-45b0-bccf-35074d327093",
       "name": "Sotto - Silver - 5",
-      "syncedAt": "2026-11-27T11:25:42.948Z"
+      "syncedAt": "2026-12-01T11:08:43.621Z"
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::4": {
       "hash": "{\"name\":\"TTP - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
@@ -15944,52 +16224,52 @@
       "syncedAt": "2026-12-01T10:08:36.796Z"
     },
     "prod-125da7fb-0dd4-47c1-b81f-5e6390d78d50::Army Green::5": {
-      "hash": "{\"name\":\"Family - Army Green - 5\",\"description\":\"Comfortable open hill unisex slippers.\",\"price\":100,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Skippers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/530ed4a5-2f52-410b-8379-79cf79e0cc6b.jpg\"}",
+      "hash": "{\"name\":\"Family - Army Green - 5\",\"description\":\"Comfortable open hill unisex slippers.\",\"price\":100,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slippers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/530ed4a5-2f52-410b-8379-79cf79e0cc6b.jpg\"}",
       "fields": {
         "name": "Family - Army Green - 5",
         "description": "Comfortable open hill unisex slippers.",
         "price": 100,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "Skippers",
+        "subcategory": "Slippers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/530ed4a5-2f52-410b-8379-79cf79e0cc6b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796120292884-c2ac8b11-4eb8-400b-ac79-d28552b19d92",
       "name": "Family - Army Green - 5",
-      "syncedAt": "2026-12-01T10:18:22.433Z"
+      "syncedAt": "2026-12-01T11:09:51.888Z"
     },
     "prod-125da7fb-0dd4-47c1-b81f-5e6390d78d50::Army Green::6": {
-      "hash": "{\"name\":\"Family - Army Green - 6\",\"description\":\"Comfortable open hill unisex slippers.\",\"price\":100,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Skippers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/530ed4a5-2f52-410b-8379-79cf79e0cc6b.jpg\"}",
+      "hash": "{\"name\":\"Family - Army Green - 6\",\"description\":\"Comfortable open hill unisex slippers.\",\"price\":100,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slippers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/530ed4a5-2f52-410b-8379-79cf79e0cc6b.jpg\"}",
       "fields": {
         "name": "Family - Army Green - 6",
         "description": "Comfortable open hill unisex slippers.",
         "price": 100,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "Skippers",
+        "subcategory": "Slippers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/530ed4a5-2f52-410b-8379-79cf79e0cc6b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796120321209-334fdce2-b32b-4b79-9cbd-4b9cf4c0aec4",
       "name": "Family - Army Green - 6",
-      "syncedAt": "2026-12-01T10:18:50.364Z"
+      "syncedAt": "2026-12-01T11:10:00.214Z"
     },
     "prod-2f64ff05-aed2-4950-8ae7-b62093251cc5::Pink/White::5": {
-      "hash": "{\"name\":\"Y&P Beauty - Pink/White - 5\",\"description\":\"Ladies comfy open hill slippers.\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Skippers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75aea2f6-0540-41e8-b4c9-733e64c58426.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Pink/White - 5\",\"description\":\"Ladies comfy open hill slippers.\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slippers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75aea2f6-0540-41e8-b4c9-733e64c58426.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Pink/White - 5",
         "description": "Ladies comfy open hill slippers.",
         "price": 140,
         "barcode": "",
         "category": "Shoes",
-        "subcategory": "Skippers",
+        "subcategory": "Slippers",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75aea2f6-0540-41e8-b4c9-733e64c58426.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796120699055-0965a183-51bb-481e-bc80-ae85b524bcae",
       "name": "Y&P Beauty - Pink/White - 5",
-      "syncedAt": "2026-12-01T10:25:09.075Z"
+      "syncedAt": "2026-12-01T11:10:08.063Z"
     },
     "prod-ef6bacec-2d19-489e-9a81-a6cac54253d9": {
       "hash": null,
@@ -16028,6 +16308,70 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121391179-bd66f2a9-78b9-4d48-943e-19403b4094cc",
       "name": "DreamPairs",
       "syncedAt": "2026-12-01T10:36:39.960Z"
+    },
+    "prod-2f64ff05-aed2-4950-8ae7-b62093251cc5::Brown/White::6": {
+      "hash": "{\"name\":\"Y&P Beauty - Brown/White - 6\",\"description\":\"Ladies comfy open hill slippers.\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slippers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83e5eb39-576a-40ec-a079-258d9ee63d4b.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Brown/White - 6",
+        "description": "Ladies comfy open hill slippers.",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slippers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83e5eb39-576a-40ec-a079-258d9ee63d4b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123098345-fd6d7abf-5bdd-48bb-a173-58d6b553632c",
+      "name": "Y&P Beauty - Brown/White - 6",
+      "syncedAt": "2026-12-01T11:05:07.821Z"
+    },
+    "prod-4b2d4a37-24db-4683-a9e4-b1394ca6c8ba::Black::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Ladies shoulder strap handbag.\",\"price\":260,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78e97f88-a459-492f-8f43-4a6d219f5504.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Black - One Size",
+        "description": "Ladies shoulder strap handbag.",
+        "price": 260,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78e97f88-a459-492f-8f43-4a6d219f5504.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123941038-56c668fd-6cf3-4c4d-afa1-6d778d51c06c",
+      "name": "Cotton Road - Black - One Size",
+      "syncedAt": "2026-12-01T11:19:10.194Z"
+    },
+    "prod-4b2d4a37-24db-4683-a9e4-b1394ca6c8ba::Brown::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Ladies shoulder strap handbag.\",\"price\":260,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/23c1faef-6bb5-4dbd-8c4f-e4b82f4db8a9.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Brown - One Size",
+        "description": "Ladies shoulder strap handbag.",
+        "price": 260,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/23c1faef-6bb5-4dbd-8c4f-e4b82f4db8a9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796124142576-90d1a132-37ed-441c-8b08-159b68aa042a",
+      "name": "Cotton Road - Brown - One Size",
+      "syncedAt": "2026-12-01T11:22:31.355Z"
+    },
+    "prod-6f1c9c92-b1d5-482c-b930-8dd9cdc8c669::Black/Brown::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Black/Brown - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":260,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0861147c-fdb0-4fc8-8552-900e825e5976.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Black/Brown - One Size",
+        "description": "Ladies shoulder strap handbag",
+        "price": 260,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0861147c-fdb0-4fc8-8552-900e825e5976.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796124540673-7600fdde-7be8-42d6-a2dd-47bef417b020",
+      "name": "Cotton Road - Black/Brown - One Size",
+      "syncedAt": "2026-12-01T11:29:09.479Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
