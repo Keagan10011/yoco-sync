@@ -15281,7 +15281,7 @@
       "syncedAt": "2026-12-01T07:30:35.664Z"
     },
     "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Grey::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8c9b0ee7-a52e-4e30-9115-3f0b7e7bc499.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f75ca2f-1f3c-4bc9-a96f-d440f955a41f.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Grey - One Size",
         "description": "Ladies secret socks.\nBuy 5 for only R90",
@@ -15290,11 +15290,11 @@
         "category": "Accessories",
         "subcategory": "Socks",
         "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8c9b0ee7-a52e-4e30-9115-3f0b7e7bc499.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f75ca2f-1f3c-4bc9-a96f-d440f955a41f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111335772-f565792a-5644-4f51-8f03-9e2285d4daec",
       "name": "Y&P Beauty - Grey - One Size",
-      "syncedAt": "2026-12-01T07:49:04.821Z"
+      "syncedAt": "2026-12-01T08:09:43.610Z"
     },
     "prod-505d4168-411e-4933-827c-3ba47044e0a6::Red::One Size": {
       "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/49cfdc9a-1a0e-4527-a327-0bed8786aa4e.jpg\"}",
@@ -15345,7 +15345,7 @@
       "syncedAt": "2026-12-01T07:56:39.721Z"
     },
     "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Black::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0aa0d98d-6cb6-4796-9af0-538a9fe826d0.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a4f9fcf-7d99-4e0a-82b1-b73d64880e1b.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Black - One Size",
         "description": "Ladies secret socks.\nBuy 5 for only R90",
@@ -15354,14 +15354,14 @@
         "category": "Accessories",
         "subcategory": "Socks",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0aa0d98d-6cb6-4796-9af0-538a9fe826d0.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a4f9fcf-7d99-4e0a-82b1-b73d64880e1b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796032452591-ed914495-ac58-4393-b0bf-7b55aea3c811",
       "name": "Y&P Beauty - Black - One Size",
-      "syncedAt": "2026-12-01T07:56:45.180Z"
+      "syncedAt": "2026-12-01T08:09:54.893Z"
     },
     "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Light Pink::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Light Pink - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9e76e0b0-68be-4037-926a-07debdb9f069.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Light Pink - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/119baf4d-7605-49cd-a303-1e6db3cb6ad7.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Light Pink - One Size",
         "description": "Ladies secret socks.\nBuy 5 for only R90",
@@ -15370,14 +15370,14 @@
         "category": "Accessories",
         "subcategory": "Socks",
         "stock": 4,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9e76e0b0-68be-4037-926a-07debdb9f069.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/119baf4d-7605-49cd-a303-1e6db3cb6ad7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111828447-f6d236d9-499b-4bdf-b83f-86cc2562d0d4",
       "name": "Y&P Beauty - Light Pink - One Size",
-      "syncedAt": "2026-12-01T07:57:17.458Z"
+      "syncedAt": "2026-12-01T08:10:07.789Z"
     },
     "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Peach Pink::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Peach Pink - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd1dd644-bff3-4e8a-a73f-a9b846aee99f.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Peach Pink - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1e6ce495-dcd3-4db7-bec9-9383cd81c619.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Peach Pink - One Size",
         "description": "Ladies secret socks.\nBuy 5 for only R90",
@@ -15386,14 +15386,14 @@
         "category": "Accessories",
         "subcategory": "Socks",
         "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd1dd644-bff3-4e8a-a73f-a9b846aee99f.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1e6ce495-dcd3-4db7-bec9-9383cd81c619.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111860714-7679a5ff-f874-42fa-b488-d30a17076cc2",
       "name": "Y&P Beauty - Peach Pink - One Size",
-      "syncedAt": "2026-12-01T07:57:49.988Z"
+      "syncedAt": "2026-12-01T08:10:19.770Z"
     },
     "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Light Green::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Light Green - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f06b4e34-c351-4d3b-aece-ff347e4f4116.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Light Green - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3978ed7c-4fab-471e-bd2c-33edc9a3a13e.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Light Green - One Size",
         "description": "Ladies secret socks.\nBuy 5 for only R90",
@@ -15402,11 +15402,59 @@
         "category": "Accessories",
         "subcategory": "Socks",
         "stock": 3,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f06b4e34-c351-4d3b-aece-ff347e4f4116.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3978ed7c-4fab-471e-bd2c-33edc9a3a13e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111893143-7f59327d-2501-4cd2-9ebb-f1470364f587",
       "name": "Y&P Beauty - Light Green - One Size",
-      "syncedAt": "2026-12-01T07:58:22.305Z"
+      "syncedAt": "2026-12-01T08:10:30.974Z"
+    },
+    "prod-a1ece70a-d692-4e80-b10b-0d5f4b8d4872::Grey::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c28ecabf-3e7d-44ab-98cd-716fd9ae32de.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Grey - One Size",
+        "description": "Ladies secret socks.\nBuy 5 for R90",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Socks",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c28ecabf-3e7d-44ab-98cd-716fd9ae32de.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111335772-f565792a-5644-4f51-8f03-9e2285d4daec",
+      "name": "Y&P Beauty - Grey - One Size",
+      "syncedAt": "2026-12-01T08:11:11.455Z"
+    },
+    "prod-a1ece70a-d692-4e80-b10b-0d5f4b8d4872::Black::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d98454d8-8c3f-4c78-9c53-168b61a01679.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Black - One Size",
+        "description": "Ladies secret socks.\nBuy 5 for R90",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Socks",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d98454d8-8c3f-4c78-9c53-168b61a01679.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796032452591-ed914495-ac58-4393-b0bf-7b55aea3c811",
+      "name": "Y&P Beauty - Black - One Size",
+      "syncedAt": "2026-12-01T08:11:24.109Z"
+    },
+    "prod-7665573c-6e1e-4cb4-a7db-097a575b20e1": {
+      "hash": "{\"name\":\"Y&P Beauty\",\"description\":\"Ladies secret socks\\nBuy 5 for R90\",\"price\":20,\"barcode\":\"WYP-206\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/11bb4304-c2f6-40bb-8af6-5af3340ff41a.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty",
+        "description": "Ladies secret socks\nBuy 5 for R90",
+        "price": 20,
+        "barcode": "WYP-206",
+        "category": "Accessories",
+        "subcategory": "Socks",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/11bb4304-c2f6-40bb-8af6-5af3340ff41a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796112437002-034b26fe-dde0-420c-8da8-0c870755a688",
+      "name": "Y&P Beauty",
+      "syncedAt": "2026-12-01T08:07:26.194Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
