@@ -4570,7 +4570,7 @@
       "syncedAt": "2026-12-01T11:07:19.850Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::6": {
-      "hash": "{\"name\":\"Anna - Tan - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20156011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "hash": "{\"name\":\"Anna - Tan - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20156011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
       "fields": {
         "name": "Anna - Tan - 6",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
@@ -4578,12 +4578,12 @@
         "barcode": "20156011226380tan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601646106-391ddf02-1386-4e7d-ae66-3a13c66e75d7",
       "name": "Anna - Tan - 6",
-      "syncedAt": "2026-12-01T11:07:27.605Z"
+      "syncedAt": "2026-12-01T12:48:51.862Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::9": {
       "hash": "{\"name\":\"Anna - Tan - 9\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20159011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
@@ -4634,7 +4634,7 @@
       "syncedAt": "2026-12-01T11:07:52.136Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::6": {
-      "hash": "{\"name\":\"Anna - Khaki - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20156011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "hash": "{\"name\":\"Anna - Khaki - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20156011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
       "fields": {
         "name": "Anna - Khaki - 6",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
@@ -4642,12 +4642,12 @@
         "barcode": "20156011226380khaki",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601758530-b31acc76-3fd8-4d3d-94a7-8312a1154304",
       "name": "Anna - Khaki - 6",
-      "syncedAt": "2026-12-01T11:08:00.502Z"
+      "syncedAt": "2026-12-01T12:49:01.200Z"
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::7": {
       "hash": "{\"name\":\"Anna - Khaki - 7\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20157011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
@@ -12428,7 +12428,7 @@
       "syncedAt": "2026-11-27T09:01:12.513Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::3": {
-      "hash": "{\"name\":\"Sotto - White/Gold - 3\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b3011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "hash": "{\"name\":\"Sotto - White/Gold - 3\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b3011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
       "fields": {
         "name": "Sotto - White/Gold - 3",
         "description": "Comfortable high sole Ladies Sneakers",
@@ -12436,15 +12436,15 @@
         "barcode": "w25092b3011226260whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 3,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770387879-dd06b2d3-4a97-419f-81cb-b6de85b179a7",
       "name": "Sotto - White/Gold - 3",
-      "syncedAt": "2026-12-01T11:08:50.851Z"
+      "syncedAt": "2026-12-01T12:49:17.915Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::4": {
-      "hash": "{\"name\":\"Sotto - White/Gold - 4\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b4011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
+      "hash": "{\"name\":\"Sotto - White/Gold - 4\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b4011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
       "fields": {
         "name": "Sotto - White/Gold - 4",
         "description": "Comfortable high sole Ladies Sneakers",
@@ -12452,12 +12452,12 @@
         "barcode": "w25092b4011226260whitegold",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795770416865-fa14c3b8-2fc1-4c31-b856-872a7d9c4b13",
       "name": "Sotto - White/Gold - 4",
-      "syncedAt": "2026-12-01T11:08:59.071Z"
+      "syncedAt": "2026-12-01T12:49:26.986Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::5": {
       "hash": "{\"name\":\"Sotto - White/Gold - 5\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b5011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
@@ -13036,7 +13036,7 @@
       "syncedAt": "2026-12-01T11:08:36.015Z"
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::Silver::5": {
-      "hash": "{\"name\":\"Sotto - Silver - 5\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b5011226260silver\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg\"}",
+      "hash": "{\"name\":\"Sotto - Silver - 5\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b5011226260silver\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg\"}",
       "fields": {
         "name": "Sotto - Silver - 5",
         "description": "Comfortable high sole Ladies Sneakers",
@@ -13044,12 +13044,12 @@
         "barcode": "w25092b5011226260silver",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df7cee06-db27-497a-a91a-c3e651e3a6b4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795778735648-eafdc575-d9e4-45b0-bccf-35074d327093",
       "name": "Sotto - Silver - 5",
-      "syncedAt": "2026-12-01T11:08:43.621Z"
+      "syncedAt": "2026-12-01T12:49:09.779Z"
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::4": {
       "hash": "{\"name\":\"TTP - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
@@ -16544,6 +16544,166 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795703293779-c6cc9a10-41c9-4cf6-bf31-f199288a8d4c",
       "name": "Cotton Road",
       "syncedAt": "2026-12-01T12:19:45.752Z"
+    },
+    "prod-90549751-7903-4cd3-a5ee-a88f9bc612bd": {
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Ladies shoulder strap handbag.\",\"price\":200,\"barcode\":\"B85039\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/afaaae0e-d82f-4a25-9f84-79f6bb38c5d4.jpg\"}",
+      "fields": {
+        "name": "Cotton Road",
+        "description": "Ladies shoulder strap handbag.",
+        "price": 200,
+        "barcode": "B85039",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/afaaae0e-d82f-4a25-9f84-79f6bb38c5d4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796128138657-14be43d3-6df9-4b95-bf1f-50113fff980e",
+      "name": "Cotton Road",
+      "syncedAt": "2026-12-01T12:29:07.891Z"
+    },
+    "prod-af4f87ec-ef84-488f-bbb8-11d20751c5a0::Pink::L": {
+      "hash": "{\"name\":\"Lunah - Pink - L\",\"description\":\"Ladies Blouse\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg\"}",
+      "fields": {
+        "name": "Lunah - Pink - L",
+        "description": "Ladies Blouse\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796129018731-f34016fa-7faf-483b-803d-45787b653ffe",
+      "name": "Lunah - Pink - L",
+      "syncedAt": "2026-12-01T12:43:47.083Z"
+    },
+    "prod-af4f87ec-ef84-488f-bbb8-11d20751c5a0::Pink::2XL": {
+      "hash": "{\"name\":\"Lunah - Pink - 2XL\",\"description\":\"Ladies Blouse\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg\"}",
+      "fields": {
+        "name": "Lunah - Pink - 2XL",
+        "description": "Ladies Blouse\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796129220336-3f907e37-ca14-4b6f-a744-a023cc48640f",
+      "name": "Lunah - Pink - 2XL",
+      "syncedAt": "2026-12-01T12:47:09.424Z"
+    },
+    "prod-af4f87ec-ef84-488f-bbb8-11d20751c5a0::Pink::3XL": {
+      "hash": "{\"name\":\"Lunah - Pink - 3XL\",\"description\":\"Ladies Blouse\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg\"}",
+      "fields": {
+        "name": "Lunah - Pink - 3XL",
+        "description": "Ladies Blouse\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796129252738-f397122e-818b-4c1c-a2d9-d2527b0535e7",
+      "name": "Lunah - Pink - 3XL",
+      "syncedAt": "2026-12-01T12:47:40.608Z"
+    },
+    "prod-af4f87ec-ef84-488f-bbb8-11d20751c5a0::White::XL": {
+      "hash": "{\"name\":\"Lunah - White - XL\",\"description\":\"Ladies Blouse\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c45ddf77-45ee-4de9-86c2-4fa15e011334.jpg\"}",
+      "fields": {
+        "name": "Lunah - White - XL",
+        "description": "Ladies Blouse\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c45ddf77-45ee-4de9-86c2-4fa15e011334.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796129283515-54a66f29-926b-4e94-9212-d36efbbd8e74",
+      "name": "Lunah - White - XL",
+      "syncedAt": "2026-12-01T12:48:12.688Z"
+    },
+    "prod-af4f87ec-ef84-488f-bbb8-11d20751c5a0::White::2XL": {
+      "hash": "{\"name\":\"Lunah - White - 2XL\",\"description\":\"Ladies Blouse\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c45ddf77-45ee-4de9-86c2-4fa15e011334.jpg\"}",
+      "fields": {
+        "name": "Lunah - White - 2XL",
+        "description": "Ladies Blouse\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c45ddf77-45ee-4de9-86c2-4fa15e011334.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796129314320-4a25f0cf-b47c-4b6c-86e5-305dc3e82a32",
+      "name": "Lunah - White - 2XL",
+      "syncedAt": "2026-12-01T12:48:42.424Z"
+    },
+    "prod-71cda4bd-1ed0-46f5-84e6-074b6481461a": {
+      "hash": "{\"name\":\"FairyBag\",\"description\":\"Last design FairyBag\",\"price\":380,\"barcode\":\"F11725\",\"category\":\"Bags\",\"subcategory\":\"Ladies Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/4f5a41d6-5a6f-4c0f-bd86-1c3da5fa73e3.jpg\"}",
+      "fields": {
+        "name": "FairyBag",
+        "description": "Last design FairyBag",
+        "price": 380,
+        "barcode": "F11725",
+        "category": "Bags",
+        "subcategory": "Ladies Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/4f5a41d6-5a6f-4c0f-bd86-1c3da5fa73e3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796129556921-0d531c19-7aef-43ee-a842-27edeb16bec6",
+      "name": "FairyBag",
+      "syncedAt": "2026-12-01T12:52:44.815Z"
+    },
+    "prod-9aa6e6f5-cecf-4388-8d0b-f8366fd7ca59::Gold::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Gold - One Size\",\"description\":\"Shining Girl Earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59bbc2f7-1e4a-411e-b6c1-b86ed7dbe53e.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Gold - One Size",
+        "description": "Shining Girl Earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59bbc2f7-1e4a-411e-b6c1-b86ed7dbe53e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036383789-195cd807-da33-4426-a2a9-8cec8c58b147",
+      "name": "Shining Girl - Gold - One Size",
+      "syncedAt": "2026-12-01T12:58:31.583Z"
+    },
+    "prod-9aa6e6f5-cecf-4388-8d0b-f8366fd7ca59::Silver::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Shining Girl Earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7b628e9f-40b0-400d-9b5c-978d4d2fa2d7.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Silver - One Size",
+        "description": "Shining Girl Earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7b628e9f-40b0-400d-9b5c-978d4d2fa2d7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036418702-2a2ee1fb-65fe-4008-bba9-b7e1804d7afc",
+      "name": "Shining Girl - Silver - One Size",
+      "syncedAt": "2026-12-01T13:01:25.844Z"
+    },
+    "prod-9fb44691-2663-407c-94b0-4d0a9de1c6ae::Blue::One Size": {
+      "hash": null,
+      "fields": {
+        "name": "Shining Girl",
+        "description": "Shining Girl Earrings",
+        "price": 20,
+        "barcode": "4301",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d1a18843-6a0d-4765-bfe1-bcbf6c13d642.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
+      "name": "Shining Girl",
+      "syncedAt": "2026-12-01T13:04:19.764Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
