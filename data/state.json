@@ -273,20 +273,20 @@
       "baseline": true
     },
     "prod-61e47a6c-7358-4e64-ae9a-b63a2ad7faf6": {
-      "hash": "{\"name\":\"New Fashion\",\"description\":\"Colourful light see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c4746b29-d1ab-43d5-ad4d-8c629cfcd93c.png\"}",
+      "hash": "{\"name\":\"New Fashion\",\"description\":\"Colourful light see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm153xl011226250brightfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c4746b29-d1ab-43d5-ad4d-8c629cfcd93c.png\"}",
       "fields": {
         "name": "New Fashion",
         "description": "Colourful light see through Blouse.\n65% Cotton\n35% Polyester",
         "price": 250,
-        "barcode": "",
+        "barcode": "hm153xl011226250brightfloral",
         "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c4746b29-d1ab-43d5-ad4d-8c629cfcd93c.png"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108971035-dd7f07ef-ff16-44a8-8833-020a1383fb04",
       "name": "New Fashion",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:09:39.513Z"
     },
     "prod-81d07ff9-66dd-46a3-a7ff-d1e937327a5c": {
       "hash": "{\"name\":\"Safari\",\"description\":\"Comfortable Men's Vellies.\\nStock Code: 7018\",\"price\":370,\"barcode\":\"7018\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/38c06728-b513-4f6d-91a0-3dd5002983b2.jpg\"}",
@@ -1893,52 +1893,132 @@
       "baseline": true
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::M": {
-      "hash": "{\"name\":\"Future Stars - Red - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Stars - Red - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "fields": {
+        "name": "Future Stars - Red - M",
+        "description": "Future Star Tops\n35% Cotton\n65% Polyester",
+        "price": 120,
+        "barcode": "sh008m011226120red",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111397597-637951e9-4029-4335-b6b3-88a03fd98177",
       "name": "Future Stars - Red - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:50:06.652Z"
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::S": {
-      "hash": "{\"name\":\"Future Stars - Red - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Stars - Red - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008s011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "fields": {
+        "name": "Future Stars - Red - S",
+        "description": "Future Star Tops\n35% Cotton\n65% Polyester",
+        "price": 120,
+        "barcode": "sh008s011226120red",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111429944-4a34a6e6-61d9-4c31-9cd6-d7ee49dab4e7",
       "name": "Future Stars - Red - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:50:38.137Z"
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::2XL": {
-      "hash": "{\"name\":\"Future Stars - Red - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Stars - Red - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "fields": {
+        "name": "Future Stars - Red - 2XL",
+        "description": "Future Star Tops\n35% Cotton\n65% Polyester",
+        "price": 120,
+        "barcode": "sh0082xl011226120red",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111461420-6ac23824-4ecc-4bbe-a61c-1a69067d0cbb",
       "name": "Future Stars - Red - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:51:10.130Z"
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Pink::2XL": {
-      "hash": "{\"name\":\"Future Stars - Pink - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bb100159-f436-497d-a2e3-d0e360f21acd.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Stars - Pink - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bb100159-f436-497d-a2e3-d0e360f21acd.jpg\"}",
+      "fields": {
+        "name": "Future Stars - Pink - 2XL",
+        "description": "Future Star Tops\n35% Cotton\n65% Polyester",
+        "price": 120,
+        "barcode": "sh0082xl011226120pink",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bb100159-f436-497d-a2e3-d0e360f21acd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111493094-ab8d4e11-76c0-46ec-b3fd-97dc961d5602",
       "name": "Future Stars - Pink - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:51:41.886Z"
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Black::L": {
-      "hash": "{\"name\":\"Future Stars - Black - L\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Stars - Black - L\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008l011226120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
+      "fields": {
+        "name": "Future Stars - Black - L",
+        "description": "Future Star Tops\n35% Cotton\n65% Polyester",
+        "price": 120,
+        "barcode": "sh008l011226120black",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111525546-134c5e34-23b4-4b66-be16-08289f1f0bd8",
       "name": "Future Stars - Black - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:52:14.053Z"
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Black::M": {
-      "hash": "{\"name\":\"Future Stars - Black - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Stars - Black - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
+      "fields": {
+        "name": "Future Stars - Black - M",
+        "description": "Future Star Tops\n35% Cotton\n65% Polyester",
+        "price": 120,
+        "barcode": "sh008m011226120black",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111556847-a4c47b1a-5e80-4834-91dc-59e0590928fc",
       "name": "Future Stars - Black - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:52:45.244Z"
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Black::S": {
-      "hash": "{\"name\":\"Future Stars - Black - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Stars - Black - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008s011226120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
+      "fields": {
+        "name": "Future Stars - Black - S",
+        "description": "Future Star Tops\n35% Cotton\n65% Polyester",
+        "price": 120,
+        "barcode": "sh008s011226120black",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111587571-7da4e66b-8cec-4208-8c17-c7f50f95b802",
       "name": "Future Stars - Black - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:53:16.895Z"
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Black::XL": {
-      "hash": "{\"name\":\"Future Stars - Black - XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Stars - Black - XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008xl011226120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
+      "fields": {
+        "name": "Future Stars - Black - XL",
+        "description": "Future Star Tops\n35% Cotton\n65% Polyester",
+        "price": 120,
+        "barcode": "sh008xl011226120black",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111619670-c29950ec-fd32-414e-b7b0-d38ca9e537c6",
       "name": "Future Stars - Black - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:53:48.099Z"
     },
     "prod-cc1c11a2-9157-42ef-9c7d-f5472c63a45b::Light Blue::L": {
       "hash": "{\"name\":\"New Fashion - Light Blue - L\",\"description\":\"Light Floral see through Blouse\\n65% Cotton \\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eeda6a12-74df-4aa8-b864-5df191aea007.jpg\"}",
@@ -2079,22 +2159,52 @@
       "baseline": true
     },
     "prod-d2bbcff9-911d-43cb-b47b-485fcd3e0cde::White/Blue::M": {
-      "hash": "{\"name\":\"New Fashion - White/Blue - M\",\"description\":\"Colourful light see through blouse. \\n65% Cotton \\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - White/Blue - M\",\"description\":\"Colourful light see through blouse. \\n65% Cotton \\n35% Polyester\",\"price\":250,\"barcode\":\"hm163m011226250whiteblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - White/Blue - M",
+        "description": "Colourful light see through blouse. \n65% Cotton \n35% Polyester",
+        "price": 250,
+        "barcode": "hm163m011226250whiteblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109646397-2889885e-e3cd-4115-ab4a-6c744b9a4d7b",
       "name": "New Fashion - White/Blue - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:20:55.235Z"
     },
     "prod-d2bbcff9-911d-43cb-b47b-485fcd3e0cde::White/Blue::S": {
-      "hash": "{\"name\":\"New Fashion - White/Blue - S\",\"description\":\"Colourful light see through blouse. \\n65% Cotton \\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - White/Blue - S\",\"description\":\"Colourful light see through blouse. \\n65% Cotton \\n35% Polyester\",\"price\":250,\"barcode\":\"hm163s011226250whiteblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - White/Blue - S",
+        "description": "Colourful light see through blouse. \n65% Cotton \n35% Polyester",
+        "price": 250,
+        "barcode": "hm163s011226250whiteblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109678556-fd094482-1f62-4aef-a403-4b3874b74b02",
       "name": "New Fashion - White/Blue - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:21:27.886Z"
     },
     "prod-d2bbcff9-911d-43cb-b47b-485fcd3e0cde::White/Blue::XL": {
-      "hash": "{\"name\":\"New Fashion - White/Blue - XL\",\"description\":\"Colourful light see through blouse. \\n65% Cotton \\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - White/Blue - XL\",\"description\":\"Colourful light see through blouse. \\n65% Cotton \\n35% Polyester\",\"price\":250,\"barcode\":\"hm163xl011226250whiteblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - White/Blue - XL",
+        "description": "Colourful light see through blouse. \n65% Cotton \n35% Polyester",
+        "price": 250,
+        "barcode": "hm163xl011226250whiteblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109710315-f950942b-aafe-4af2-aced-02759769073b",
       "name": "New Fashion - White/Blue - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:21:59.083Z"
     },
     "prod-3ef9a484-afdc-45a3-b75a-37e4347bb17f::Blue::4": {
       "hash": "{\"name\":\"PAIER - Blue - 4\",\"description\":\"PAIER sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a0b9880f-eb98-4412-b0ed-919c451d824a.jpg\"}",
@@ -2313,22 +2423,52 @@
       "baseline": true
     },
     "prod-afae4343-9493-4702-b6b9-ca29472be510::Cream/Green::L": {
-      "hash": "{\"name\":\"New Fashion - Cream/Green - L\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Cream/Green - L\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"h163l011226250creamgreen\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Cream/Green - L",
+        "description": "Colourful light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "h163l011226250creamgreen",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109475014-a36ab72d-7d5c-49ca-9858-b52685814603",
       "name": "New Fashion - Cream/Green - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:18:03.534Z"
     },
     "prod-afae4343-9493-4702-b6b9-ca29472be510::Cream/Green::S": {
-      "hash": "{\"name\":\"New Fashion - Cream/Green - S\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Cream/Green - S\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"h163s011226250creamgreen\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Cream/Green - S",
+        "description": "Colourful light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "h163s011226250creamgreen",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109506773-29f694e2-08d7-44f4-aa5c-ffe4ee200d31",
       "name": "New Fashion - Cream/Green - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:18:36.075Z"
     },
     "prod-afae4343-9493-4702-b6b9-ca29472be510::Cream/Green::XL": {
-      "hash": "{\"name\":\"New Fashion - Cream/Green - XL\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Cream/Green - XL\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"h163xl011226250creamgreen\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Cream/Green - XL",
+        "description": "Colourful light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "h163xl011226250creamgreen",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109539146-5fce1e90-a7c5-4261-a840-62f97532526a",
       "name": "New Fashion - Cream/Green - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:19:07.582Z"
     },
     "prod-59221d7e-1bc5-4260-9c5a-260bd57f7e11::Dark Blue::M": {
       "hash": "{\"name\":\"Bozz - Dark Blue - M\",\"description\":\"3/4 Spandex Everyday Wear Pants.\",\"price\":220,\"barcode\":\"bz177m191126220darkblue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3b5ac298-a7bf-47a6-a0f7-87eb684663c5.jpg\"}",
@@ -2521,52 +2661,132 @@
       "baseline": true
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Green::L": {
-      "hash": "{\"name\":\"New Fashion - Green - L\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Green - L\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbonl011226140green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Green - L",
+        "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
+        "price": 140,
+        "barcode": "bonbonl011226140green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110323559-3dcd9ef2-0f28-44ab-befc-a86f443effd0",
       "name": "New Fashion - Green - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:32:12.077Z"
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Green::XL": {
-      "hash": "{\"name\":\"New Fashion - Green - XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Green - XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbonxl011226140green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Green - XL",
+        "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
+        "price": 140,
+        "barcode": "bonbonxl011226140green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110354971-857bf09c-adf9-44cb-bd64-8b2f4b4e3a89",
       "name": "New Fashion - Green - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:32:43.849Z"
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Green::2XL": {
-      "hash": "{\"name\":\"New Fashion - Green - 2XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Green - 2XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbon2xl011226140green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Green - 2XL",
+        "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
+        "price": 140,
+        "barcode": "bonbon2xl011226140green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110386729-3d3a70b2-4025-490f-918c-a3098803817c",
       "name": "New Fashion - Green - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:33:15.410Z"
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Green::3XL": {
-      "hash": "{\"name\":\"New Fashion - Green - 3XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Green - 3XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbon3xl011226140green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Green - 3XL",
+        "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
+        "price": 140,
+        "barcode": "bonbon3xl011226140green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9b596a1f-34bc-4267-bb06-73649a595c4e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110417850-40c22038-8761-438a-bd3f-1be59db5fab9",
       "name": "New Fashion - Green - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:33:46.721Z"
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Light Pink::L": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - L\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - L\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbonl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - L",
+        "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
+        "price": 140,
+        "barcode": "bonbonl011226140lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110290765-85af45e8-30b4-42ef-b8da-0e8acef69f63",
       "name": "New Fashion - Light Pink - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:31:39.746Z"
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Light Pink::XL": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbonxl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - XL",
+        "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
+        "price": 140,
+        "barcode": "bonbonxl011226140lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110449405-257a41c4-40e0-4efa-9f28-6f5ebafc9e88",
       "name": "New Fashion - Light Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:34:18.504Z"
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Light Pink::2XL": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - 2XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - 2XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbon2xl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - 2XL",
+        "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
+        "price": 140,
+        "barcode": "bonbon2xl011226140lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110481163-c2057732-8ec8-4ec5-bd14-b483a78732d6",
       "name": "New Fashion - Light Pink - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:34:50.537Z"
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Light Pink::3XL": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - 3XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - 3XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbon3xl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - 3XL",
+        "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
+        "price": 140,
+        "barcode": "bonbon3xl011226140lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110547607-e1137908-4ad2-4b19-b5fe-940f38c1390c",
       "name": "New Fashion - Light Pink - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:35:56.350Z"
     },
     "prod-79b21386-ffac-4aa9-b60c-46029c2c66f5::Red::L": {
       "hash": "{\"name\":\"NFC Short Capri Pants - Red - L\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116l191126180red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6560d948-eab7-4899-b9c3-a2e2d113dd72.jpg\"}",
@@ -2677,22 +2897,52 @@
       "baseline": true
     },
     "prod-86e871cc-d87e-4bb7-b02d-9d2ec11818d5::Dark Floral::L": {
-      "hash": "{\"name\":\"New Fashion - Dark Floral - L\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Dark Floral - L\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm142l011226250darkfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Dark Floral - L",
+        "description": "Colourful light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm142l011226250darkfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109135704-b4f9d965-d245-433f-942c-bfe503b14d8c",
       "name": "New Fashion - Dark Floral - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:12:24.197Z"
     },
     "prod-86e871cc-d87e-4bb7-b02d-9d2ec11818d5::Dark Floral::M": {
-      "hash": "{\"name\":\"New Fashion - Dark Floral - M\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Dark Floral - M\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm142m011226250darkfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Dark Floral - M",
+        "description": "Colourful light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm142m011226250darkfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108503368-8a42e8bc-f891-43df-b7be-43d506254fc6",
       "name": "New Fashion - Dark Floral - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:12:29.802Z"
     },
     "prod-86e871cc-d87e-4bb7-b02d-9d2ec11818d5::Dark Floral::XL": {
-      "hash": "{\"name\":\"New Fashion - Dark Floral - XL\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Dark Floral - XL\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm142xl011226250darkfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Dark Floral - XL",
+        "description": "Colourful light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm142xl011226250darkfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a4df6f06-cef8-405d-83bd-114f1a120f0b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109172239-1aa82a38-5382-4b83-be4d-7744c787e086",
       "name": "New Fashion - Dark Floral - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:13:00.541Z"
     },
     "prod-949cea37-d91c-47bb-a647-59f06f34ff99::Beige::34": {
       "hash": "{\"name\":\"H.Twenty One - Beige - 34\",\"description\":\"Hipster stretchy Jean\",\"price\":230,\"barcode\":\"oy234534231126230beige\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec66c3ca-1ee9-4ac4-b3cd-323f01dfce1c.jpg\"}",
@@ -2965,34 +3215,84 @@
       "baseline": true
     },
     "prod-1296887b-3548-434e-b0af-01eea46869ec::Light Pink::L": {
-      "hash": "{\"name\":\"Lunah - Light Pink - L\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Light Pink - L\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"619l011226150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
+      "fields": {
+        "name": "Lunah - Light Pink - L",
+        "description": "Beautiful stylish loose fit blouse.\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "619l011226150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109876303-632d9fcb-aa61-42b3-be45-76aa2ee55a62",
       "name": "Lunah - Light Pink - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:24:44.822Z"
     },
     "prod-1296887b-3548-434e-b0af-01eea46869ec::Light Pink::M": {
-      "hash": "{\"name\":\"Lunah - Light Pink - M\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Light Pink - M\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"619m011226150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
+      "fields": {
+        "name": "Lunah - Light Pink - M",
+        "description": "Beautiful stylish loose fit blouse.\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "619m011226150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109907376-f2bcadfa-ebae-4771-a06e-a20f3b01021a",
       "name": "Lunah - Light Pink - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:25:16.732Z"
     },
     "prod-1296887b-3548-434e-b0af-01eea46869ec::Light Pink::XL": {
-      "hash": "{\"name\":\"Lunah - Light Pink - XL\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Light Pink - XL\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"619xl011226150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
+      "fields": {
+        "name": "Lunah - Light Pink - XL",
+        "description": "Beautiful stylish loose fit blouse.\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "619xl011226150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109938869-b4419582-0037-4b6c-b1bb-2510100e85a0",
       "name": "Lunah - Light Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:25:47.574Z"
     },
     "prod-1296887b-3548-434e-b0af-01eea46869ec::Light Pink::2XL": {
-      "hash": "{\"name\":\"Lunah - Light Pink - 2XL\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Light Pink - 2XL\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"6192xl011226150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
+      "fields": {
+        "name": "Lunah - Light Pink - 2XL",
+        "description": "Beautiful stylish loose fit blouse.\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "6192xl011226150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109971325-67be0f7e-8fb5-400c-9911-0f0cb971553f",
       "name": "Lunah - Light Pink - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:26:19.783Z"
     },
     "prod-1296887b-3548-434e-b0af-01eea46869ec::Light Pink::3XL": {
-      "hash": "{\"name\":\"Lunah - Light Pink - 3XL\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Light Pink - 3XL\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"6193xl011226150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
+      "fields": {
+        "name": "Lunah - Light Pink - 3XL",
+        "description": "Beautiful stylish loose fit blouse.\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "6193xl011226150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110003155-1039f50f-3c40-4fdd-8dd9-7300ccf94fc6",
       "name": "Lunah - Light Pink - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:26:51.470Z"
     },
     "prod-d70ce978-6894-40d0-83c4-f5a211ce9963::Bright Abstract::L": {
       "hash": "{\"name\":\"New Fashion - Bright Abstract - L\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134l011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
@@ -4611,58 +4911,148 @@
       "syncedAt": "2026-12-01T06:24:44.677Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Green::L": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Green - L",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbonl011226110green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110515036-ad0b8011-bbf2-412c-9eed-c5cae9f81d73",
       "name": "New Fashion BonBon Blouse - Green - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:35:24.333Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Green::XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Green - XL",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbonxl011226110green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110578840-ebabde41-fa29-4f2d-b325-b46d48d58221",
       "name": "New Fashion BonBon Blouse - Green - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:36:28.045Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Green::4XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - 4XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - 4XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbon4xl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Green - 4XL",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbon4xl011226110green",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110612085-d79153c1-ba69-46a4-a118-1ca4a383dbd0",
       "name": "New Fashion BonBon Blouse - Green - 4XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:37:01.508Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::White::L": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - White - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0966198-655c-4422-81c8-d401bd2dee55.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - White - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0966198-655c-4422-81c8-d401bd2dee55.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - White - L",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbonl011226110white",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0966198-655c-4422-81c8-d401bd2dee55.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110645196-f5fc7e5d-ce59-44b0-b9e1-2a88e6855fb8",
       "name": "New Fashion BonBon Blouse - White - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:37:34.247Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::L": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Navy Blue - L",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbonl011226110navyblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110678213-c1e4d72f-390e-4882-9242-cb49d09c0501",
       "name": "New Fashion BonBon Blouse - Navy Blue - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:38:08.021Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Navy Blue - XL",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbonxl011226110navyblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110711872-eaf60fbe-c030-430b-8c90-75d7d0fb7941",
       "name": "New Fashion BonBon Blouse - Navy Blue - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:38:40.928Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Light Pink::L": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Light Pink - L",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbonl011226110lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111708344-2c91332a-3f1f-415a-8594-343d459ace5f",
       "name": "New Fashion BonBon Blouse - Light Pink - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:55:17.227Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Light Pink::XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Light Pink - XL",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbonxl011226110lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111740699-21ed1d3f-8985-4115-aea2-ebbb81c2096b",
       "name": "New Fashion BonBon Blouse - Light Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:55:50.120Z"
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Powder Blue::XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Powder Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5495ba2e-2e05-4a8a-8dc2-b546a95bb4bf.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Powder Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110powderblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5495ba2e-2e05-4a8a-8dc2-b546a95bb4bf.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Powder Blue - XL",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "bonbonxl011226110powderblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5495ba2e-2e05-4a8a-8dc2-b546a95bb4bf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111773695-69a35448-1d93-449e-aeae-869aa91ac0e5",
       "name": "New Fashion BonBon Blouse - Powder Blue - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:56:22.256Z"
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Black::7": {
       "hash": "{\"name\":\"QING - Black - 7\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0f2961eb-efb1-4365-891c-b29e40e1157b.jpg\"}",
@@ -4901,34 +5291,84 @@
       "syncedAt": "2026-12-01T07:03:27.751Z"
     },
     "prod-c1788be1-53c3-4bed-955c-4cf165e7fb25::Dark Floral::L": {
-      "hash": "{\"name\":\"New Fashion - Dark Floral - L\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf26dfe7-53fa-4607-b26b-2b969474467d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Dark Floral - L\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134l011226250darkfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf26dfe7-53fa-4607-b26b-2b969474467d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Dark Floral - L",
+        "description": "Colourful Light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm134l011226250darkfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf26dfe7-53fa-4607-b26b-2b969474467d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109135704-b4f9d965-d245-433f-942c-bfe503b14d8c",
       "name": "New Fashion - Dark Floral - L",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:15:00.766Z"
     },
     "prod-c1788be1-53c3-4bed-955c-4cf165e7fb25::Light Floral::M": {
-      "hash": "{\"name\":\"New Fashion - Light Floral - M\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Floral - M\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134m011226250lightfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Floral - M",
+        "description": "Colourful Light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm134m011226250lightfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108568691-d6d70b37-f01b-45ff-92ff-80499a8cd227",
       "name": "New Fashion - Light Floral - M",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:14:54.082Z"
     },
     "prod-c1788be1-53c3-4bed-955c-4cf165e7fb25::Light Floral::S": {
-      "hash": "{\"name\":\"New Fashion - Light Floral - S\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Floral - S\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134s011226250lightfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Floral - S",
+        "description": "Colourful Light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm134s011226250lightfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109324519-da6da0ec-b86c-44fe-9f37-bd1ec0e9fc03",
       "name": "New Fashion - Light Floral - S",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:15:33.108Z"
     },
     "prod-c1788be1-53c3-4bed-955c-4cf165e7fb25::Light Floral::XL": {
-      "hash": "{\"name\":\"New Fashion - Light Floral - XL\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Floral - XL\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134xl011226250lightfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Floral - XL",
+        "description": "Colourful Light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm134xl011226250lightfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108598652-2ebf6f05-8f07-4cea-a76f-dcad48d0e5f3",
       "name": "New Fashion - Light Floral - XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:15:39.142Z"
     },
     "prod-c1788be1-53c3-4bed-955c-4cf165e7fb25::Light Floral::2XL": {
-      "hash": "{\"name\":\"New Fashion - Light Floral - 2XL\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Floral - 2XL\",\"description\":\"Colourful Light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm1342xl011226250lightfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Floral - 2XL",
+        "description": "Colourful Light see through blouse.\n65% Cotton\n35% Polyester",
+        "price": 250,
+        "barcode": "hm1342xl011226250lightfloral",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/67fb83e8-a6d3-450e-b4d8-3e060cd62880.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109361664-1ab8c26f-590e-4d06-92c6-1de0318c6846",
       "name": "New Fashion - Light Floral - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:16:10.273Z"
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern::S/M": {
       "hash": "{\"name\":\"BonBon Pants - Pattern - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5fc2eb53-70f9-41e8-81aa-91ecc5b95a6d.jpg\"}",
@@ -5021,148 +5461,388 @@
       "baseline": true
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Red::8": {
-      "hash": "{\"name\":\"Fliegen - Red - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Red - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130red\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Red - 8",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21058011226130red",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110741227-20c1b6fe-8995-4595-8cb2-40dc225d42a8",
       "name": "Fliegen - Red - 8",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:39:10.447Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Red::9": {
-      "hash": "{\"name\":\"Fliegen - Red - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Red - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130red\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Red - 9",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21059011226130red",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110770963-3e976014-90f5-4d94-9dff-d17222a627be",
       "name": "Fliegen - Red - 9",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:39:39.865Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Red::10": {
-      "hash": "{\"name\":\"Fliegen - Red - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Red - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130red\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Red - 10",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210510011226130red",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110798859-99f25acc-7aa8-4c17-b8d3-21966a152fef",
       "name": "Fliegen - Red - 10",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:40:07.726Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Red::11": {
-      "hash": "{\"name\":\"Fliegen - Red - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Red - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210511011226130red\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Red - 11",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210511011226130red",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7cfe1e9-c0bd-427d-9268-73aeadf4bf2d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110827625-c610716d-4860-46a2-9b17-c1f0bb9a44c0",
       "name": "Fliegen - Red - 11",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:40:36.178Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::6": {
-      "hash": "{\"name\":\"Fliegen - Camo - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Camo - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21056011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Camo - 6",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21056011226130camo",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110856195-e01a00be-7899-4169-9fff-45497abdea91",
       "name": "Fliegen - Camo - 6",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:41:04.742Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::7": {
-      "hash": "{\"name\":\"Fliegen - Camo - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Camo - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21057011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Camo - 7",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21057011226130camo",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110884186-148dcac0-2ad0-4355-80d0-a37c1bbf4b5d",
       "name": "Fliegen - Camo - 7",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:41:32.970Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::8": {
-      "hash": "{\"name\":\"Fliegen - Camo - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Camo - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Camo - 8",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21058011226130camo",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110912371-08476411-285c-471c-9210-482878fd3871",
       "name": "Fliegen - Camo - 8",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:42:00.760Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::9": {
-      "hash": "{\"name\":\"Fliegen - Camo - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Camo - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Camo - 9",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21059011226130camo",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110940214-0737d02f-73fe-4a01-8720-f0a5505ab786",
       "name": "Fliegen - Camo - 9",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:42:28.838Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::10": {
-      "hash": "{\"name\":\"Fliegen - Camo - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Camo - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Camo - 10",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210510011226130camo",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110967958-1701da02-ac0d-4664-b06c-7ee2dc6ddb71",
       "name": "Fliegen - Camo - 10",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:42:56.433Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::11": {
-      "hash": "{\"name\":\"Fliegen - Camo - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Camo - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210511011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Camo - 11",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210511011226130camo",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110996001-9cbebffe-c913-4459-bdab-2c55ff3e6be5",
       "name": "Fliegen - Camo - 11",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:43:24.489Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::6": {
-      "hash": "{\"name\":\"Fliegen - Grey - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Grey - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21056011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Grey - 6",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21056011226130grey",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111025569-e5701177-474b-4947-bb6f-e986ce32d83f",
       "name": "Fliegen - Grey - 6",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:43:54.173Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::7": {
-      "hash": "{\"name\":\"Fliegen - Grey - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Grey - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21057011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Grey - 7",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21057011226130grey",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111053790-91dcaaf1-c530-4bba-9bd8-8ef429543b06",
       "name": "Fliegen - Grey - 7",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:44:22.697Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::8": {
-      "hash": "{\"name\":\"Fliegen - Grey - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Grey - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Grey - 8",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21058011226130grey",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111081872-8d3acec5-c191-4ace-b301-7049582ae6b6",
       "name": "Fliegen - Grey - 8",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:44:50.366Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::9": {
-      "hash": "{\"name\":\"Fliegen - Grey - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Grey - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Grey - 9",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21059011226130grey",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111109723-e065641a-a384-4a59-b0b7-4982ffa9e7fc",
       "name": "Fliegen - Grey - 9",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:45:17.744Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::10": {
-      "hash": "{\"name\":\"Fliegen - Grey - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Grey - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Grey - 10",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210510011226130grey",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111136619-412ebf8b-cb37-471c-b8ea-899cea6391d7",
       "name": "Fliegen - Grey - 10",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:45:44.733Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::11": {
-      "hash": "{\"name\":\"Fliegen - Grey - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Grey - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210511011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Grey - 11",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210511011226130grey",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111163656-d83b49f8-ac07-4430-95fd-9e69e924b3ec",
       "name": "Fliegen - Grey - 11",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:46:12.148Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::6": {
-      "hash": "{\"name\":\"Fliegen - White - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - White - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21056011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "fields": {
+        "name": "Fliegen - White - 6",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21056011226130white",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111192020-c0c9bffb-8738-4896-8a87-4e93c4bd7261",
       "name": "Fliegen - White - 6",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:46:40.549Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::7": {
-      "hash": "{\"name\":\"Fliegen - White - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - White - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21057011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "fields": {
+        "name": "Fliegen - White - 7",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21057011226130white",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111219815-a46eb8d1-99b9-49c1-87eb-6992c400d90d",
       "name": "Fliegen - White - 7",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:47:07.799Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::8": {
-      "hash": "{\"name\":\"Fliegen - White - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - White - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "fields": {
+        "name": "Fliegen - White - 8",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21058011226130white",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111247678-26e826c0-8505-4cfe-9031-4353b8da2783",
       "name": "Fliegen - White - 8",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:47:35.934Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::9": {
-      "hash": "{\"name\":\"Fliegen - White - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - White - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "fields": {
+        "name": "Fliegen - White - 9",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21059011226130white",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111275337-06ea9a30-a5bf-4814-945a-1c8eba7bcc6a",
       "name": "Fliegen - White - 9",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:48:03.694Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::10": {
-      "hash": "{\"name\":\"Fliegen - White - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - White - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "fields": {
+        "name": "Fliegen - White - 10",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210510011226130white",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111303311-94dc74e9-4429-4de4-86dd-b68a3f03ad2b",
       "name": "Fliegen - White - 10",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:48:31.456Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::11": {
-      "hash": "{\"name\":\"Fliegen - White - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - White - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210511011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "fields": {
+        "name": "Fliegen - White - 11",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210511011226130white",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111365053-7523f71d-d437-4568-aa38-c9e96cbeb94f",
       "name": "Fliegen - White - 11",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:49:33.566Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::8": {
-      "hash": "{\"name\":\"Fliegen - Navy Blue - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Navy Blue - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130navyblue\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Navy Blue - 8",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m21058011226130navyblue",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111648297-42e8b8d4-a060-4218-b38b-56bdad88ba3d",
       "name": "Fliegen - Navy Blue - 8",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:54:16.702Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::10": {
-      "hash": "{\"name\":\"Fliegen - Navy Blue - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fliegen - Navy Blue - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130navyblue\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
+      "fields": {
+        "name": "Fliegen - Navy Blue - 10",
+        "description": "Multi Colour Men's Sneakers",
+        "price": 130,
+        "barcode": "m210510011226130navyblue",
+        "category": "Shoes",
+        "subcategory": "Men's Sneakers",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111676218-1a125a82-15da-4626-9a5f-aa1c9ee17df2",
       "name": "Fliegen - Navy Blue - 10",
-      "baseline": true
+      "syncedAt": "2026-12-01T07:54:44.513Z"
     },
     "prod-61862fff-7e2b-4d5f-a56a-a8f80a10bebb::Red::S": {
       "hash": "{\"name\":\"New Test Body Suit - Red - S\",\"description\":\"New Test Bodysuit\",\"price\":70,\"barcode\":\"bodysuits20112670red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd2ac0c3-b40b-4960-8639-4c0cc35906d2.jpg\"}",
@@ -6553,12 +7233,12 @@
       "syncedAt": "2026-11-27T08:28:43.933Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::9": {
-      "hash": "{\"name\":\"Fliegen - Navy Blue - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Navy Blue - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130navyblue\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
       "fields": {
         "name": "Fliegen - Navy Blue - 9",
         "description": "Multi Colour Men's Sneakers",
         "price": 130,
-        "barcode": "",
+        "barcode": "m21059011226130navyblue",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
         "stock": 1,
@@ -6566,7 +7246,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599465466-3913e588-400a-43f6-9edd-c8d0f061f38c",
       "name": "Fliegen - Navy Blue - 9",
-      "syncedAt": "2026-11-25T09:37:54.814Z"
+      "syncedAt": "2026-12-01T07:58:29.592Z"
     },
     "prod-ca072338-ab85-4b1b-b720-49ab89026ab5": {
       "hash": "{\"name\":\"Filo\",\"description\":\"Last pair of comfortable navy blue sandals.\",\"price\":160,\"barcode\":\"ALI002\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a715b3d7-6814-4295-85c8-aeee872de1ad.jpg\"}",
@@ -12552,22 +13232,6 @@
       "name": "Shining Girl - White - One Size",
       "syncedAt": "2026-11-30T06:41:02.755Z"
     },
-    "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa07057e-49d6-4145-8d41-21dd8255ee6d.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "5.5cm long shell earrings.",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa07057e-49d6-4145-8d41-21dd8255ee6d.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T06:41:09.520Z"
-    },
     "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73b0fc42-939b-4c95-8caf-08d9d459caed.jpg\"}",
       "fields": {
@@ -12647,22 +13311,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
       "name": "Shining Girl - White - One Size",
       "syncedAt": "2026-11-30T06:41:45.990Z"
-    },
-    "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ed3f56d-8cf9-428a-8688-e38b2f0e5769.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "Stylish Earings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ed3f56d-8cf9-428a-8688-e38b2f0e5769.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T06:41:53.170Z"
     },
     "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e5213163-ebab-4d7a-9f05-98b86e1b595d.jpg\"}",
@@ -12760,22 +13408,6 @@
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T06:40:21.849Z"
     },
-    "prod-b121752c-531a-4ab1-8497-913ad1580276::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Star Fish stylish earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5a7566f0-103d-4a42-91ac-0e49089b9b8b.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "Star Fish stylish earrings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5a7566f0-103d-4a42-91ac-0e49089b9b8b.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T06:40:28.047Z"
-    },
     "prod-b121752c-531a-4ab1-8497-913ad1580276::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Star Fish stylish earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a2a94105-805d-46e0-b8ec-cdafb97f4a06.jpg\"}",
       "fields": {
@@ -12855,22 +13487,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
       "name": "Shining Girl - White - One Size",
       "syncedAt": "2026-11-30T06:48:38.271Z"
-    },
-    "prod-4018ce90-9fb8-4111-928a-9597c49810b9::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish Shell Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1f31b92e-f3f1-4e70-a970-10062ecab651.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "Stylish Shell Earrings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1f31b92e-f3f1-4e70-a970-10062ecab651.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T06:48:44.500Z"
     },
     "prod-4018ce90-9fb8-4111-928a-9597c49810b9::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish Shell Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3b5b6228-7a54-4328-9147-d10a129b60a2.jpg\"}",
@@ -12952,22 +13568,6 @@
       "name": "Shining Girl - White - One Size",
       "syncedAt": "2026-11-30T06:56:51.792Z"
     },
-    "prod-c20d5137-5eb4-48f4-9352-9ff744a6c43e::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish J Hook earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/546ec017-9ad7-4b5a-af12-dbb1b7784f57.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "Stylish J Hook earrings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/546ec017-9ad7-4b5a-af12-dbb1b7784f57.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T06:56:57.703Z"
-    },
     "prod-c20d5137-5eb4-48f4-9352-9ff744a6c43e::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish J Hook earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a5a3089e-4f95-4300-b6ef-c07cd53c84c2.jpg\"}",
       "fields": {
@@ -13048,22 +13648,6 @@
       "name": "Shining Girl - White - One Size",
       "syncedAt": "2026-11-30T07:03:50.794Z"
     },
-    "prod-607401b9-c357-494d-ae5d-9ef30e5cc055::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish Leaf earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/84a0df92-b993-4742-b02a-8f32db5405e3.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "Stylish Leaf earrings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/84a0df92-b993-4742-b02a-8f32db5405e3.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T07:03:56.831Z"
-    },
     "prod-607401b9-c357-494d-ae5d-9ef30e5cc055::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish Leaf earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7402d380-3fb7-42d8-a710-e6eceea70ed8.jpg\"}",
       "fields": {
@@ -13128,22 +13712,6 @@
       "name": "Shining Girl - White - One Size",
       "syncedAt": "2026-11-30T07:20:33.804Z"
     },
-    "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d507a79a-07a7-4551-99ec-ba75c91d3f21.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "Stylish horse shoe earrings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d507a79a-07a7-4551-99ec-ba75c91d3f21.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T07:20:43.199Z"
-    },
     "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfead75e-8033-460f-bf2c-495560cf61ce.jpg\"}",
       "fields": {
@@ -13175,22 +13743,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789053364-7995853d-9567-4888-a7b3-16f995ee3f33",
       "name": "Shining Girl - Blue - One Size",
       "syncedAt": "2026-11-30T07:26:02.521Z"
-    },
-    "prod-505d4168-411e-4933-827c-3ba47044e0a6::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a4c67ab-8061-4179-8435-218927a0bd7e.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "Stylish diamond flower earrings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a4c67ab-8061-4179-8435-218927a0bd7e.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T07:26:08.389Z"
     },
     "prod-505d4168-411e-4933-827c-3ba47044e0a6::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a54f125e-092d-4dcc-92f3-0a9cfca09fbe.jpg\"}",
@@ -13255,22 +13807,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
       "name": "Shining Girl - White - One Size",
       "syncedAt": "2026-11-30T07:40:47.725Z"
-    },
-    "prod-1abcd4ba-e87b-402f-b6f2-40b262486f49::Maroon::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Maroon - One Size\",\"description\":\"Stylish small Shell earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/14a59afa-3d2e-469a-9195-f7ac4df1a61d.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - Maroon - One Size",
-        "description": "Stylish small Shell earrings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/14a59afa-3d2e-469a-9195-f7ac4df1a61d.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789190092-caa1a941-e838-42c8-80cb-0552cfa36a83",
-      "name": "Shining Girl - Maroon - One Size",
-      "syncedAt": "2026-11-30T07:47:01.692Z"
     },
     "prod-1abcd4ba-e87b-402f-b6f2-40b262486f49::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish small Shell earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e450b062-b181-4e5d-94ad-86bfa72d92f7.jpg\"}",
@@ -14663,6 +15199,214 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796104685440-f7f0861f-a2b8-4fd4-96f5-902056752bfe",
       "name": "Stainless Steel - Silver - One Size",
       "syncedAt": "2026-12-01T05:58:15.048Z"
+    },
+    "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381ce569-25dd-414a-a871-f91ef589f186.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "5.5cm long shell earrings.",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381ce569-25dd-414a-a871-f91ef589f186.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-12-01T07:10:35.763Z"
+    },
+    "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66962c86-6e35-4a9a-895f-0e92309c4731.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "Stylish Earings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66962c86-6e35-4a9a-895f-0e92309c4731.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-12-01T07:22:05.123Z"
+    },
+    "prod-b121752c-531a-4ab1-8497-913ad1580276::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Star Fish stylish earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1bba0577-4f9b-4d72-8d3b-0359ac8ea454.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "Star Fish stylish earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1bba0577-4f9b-4d72-8d3b-0359ac8ea454.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-12-01T07:26:56.932Z"
+    },
+    "prod-c20d5137-5eb4-48f4-9352-9ff744a6c43e::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish J Hook earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c092d2ba-eb5b-4e35-afe0-85b3a3d1dc39.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "Stylish J Hook earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c092d2ba-eb5b-4e35-afe0-85b3a3d1dc39.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-12-01T07:27:35.209Z"
+    },
+    "prod-607401b9-c357-494d-ae5d-9ef30e5cc055::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish Leaf earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7c315bc-3ade-4fca-940b-6bd9aa6cac1c.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "Stylish Leaf earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7c315bc-3ade-4fca-940b-6bd9aa6cac1c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-12-01T07:30:35.664Z"
+    },
+    "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Grey::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8c9b0ee7-a52e-4e30-9115-3f0b7e7bc499.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Grey - One Size",
+        "description": "Ladies secret socks.\nBuy 5 for only R90",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Socks",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8c9b0ee7-a52e-4e30-9115-3f0b7e7bc499.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111335772-f565792a-5644-4f51-8f03-9e2285d4daec",
+      "name": "Y&P Beauty - Grey - One Size",
+      "syncedAt": "2026-12-01T07:49:04.821Z"
+    },
+    "prod-505d4168-411e-4933-827c-3ba47044e0a6::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/49cfdc9a-1a0e-4527-a327-0bed8786aa4e.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "Stylish diamond flower earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/49cfdc9a-1a0e-4527-a327-0bed8786aa4e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-12-01T07:56:28.024Z"
+    },
+    "prod-1abcd4ba-e87b-402f-b6f2-40b262486f49::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish small Shell earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf3e8e57-cab8-4c78-a76e-7e7380a919d0.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "Stylish small Shell earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf3e8e57-cab8-4c78-a76e-7e7380a919d0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-12-01T07:56:33.825Z"
+    },
+    "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Red::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec91505c-0857-499f-9389-ada2b576b624.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Red - One Size",
+        "description": "Stylish horse shoe earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec91505c-0857-499f-9389-ada2b576b624.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
+      "name": "Shining Girl - Red - One Size",
+      "syncedAt": "2026-12-01T07:56:39.721Z"
+    },
+    "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Black::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0aa0d98d-6cb6-4796-9af0-538a9fe826d0.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Black - One Size",
+        "description": "Ladies secret socks.\nBuy 5 for only R90",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Socks",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0aa0d98d-6cb6-4796-9af0-538a9fe826d0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796032452591-ed914495-ac58-4393-b0bf-7b55aea3c811",
+      "name": "Y&P Beauty - Black - One Size",
+      "syncedAt": "2026-12-01T07:56:45.180Z"
+    },
+    "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Light Pink::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Light Pink - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9e76e0b0-68be-4037-926a-07debdb9f069.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Light Pink - One Size",
+        "description": "Ladies secret socks.\nBuy 5 for only R90",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Socks",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9e76e0b0-68be-4037-926a-07debdb9f069.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111828447-f6d236d9-499b-4bdf-b83f-86cc2562d0d4",
+      "name": "Y&P Beauty - Light Pink - One Size",
+      "syncedAt": "2026-12-01T07:57:17.458Z"
+    },
+    "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Peach Pink::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Peach Pink - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd1dd644-bff3-4e8a-a73f-a9b846aee99f.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Peach Pink - One Size",
+        "description": "Ladies secret socks.\nBuy 5 for only R90",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Socks",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd1dd644-bff3-4e8a-a73f-a9b846aee99f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111860714-7679a5ff-f874-42fa-b488-d30a17076cc2",
+      "name": "Y&P Beauty - Peach Pink - One Size",
+      "syncedAt": "2026-12-01T07:57:49.988Z"
+    },
+    "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Light Green::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Light Green - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for only R90\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f06b4e34-c351-4d3b-aece-ff347e4f4116.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Light Green - One Size",
+        "description": "Ladies secret socks.\nBuy 5 for only R90",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Socks",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f06b4e34-c351-4d3b-aece-ff347e4f4116.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111893143-7f59327d-2501-4cd2-9ebb-f1470364f587",
+      "name": "Y&P Beauty - Light Green - One Size",
+      "syncedAt": "2026-12-01T07:58:22.305Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
