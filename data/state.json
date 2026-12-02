@@ -17906,6 +17906,294 @@
       "yocoUrl": null,
       "name": "FASHION - Charcoal - S",
       "baseline": true
+    },
+    "prod-5f8dd301-368e-441f-b2da-9401f088173a::Black::8": {
+      "hash": "{\"name\":\"GC - Black - 8\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/818f60ff-97bf-423b-b3fc-88e12a723f18.jpg\"}",
+      "fields": {
+        "name": "GC - Black - 8",
+        "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/818f60ff-97bf-423b-b3fc-88e12a723f18.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796214383899-229b0f47-2e39-4dab-bc46-d53d5c8a9eba",
+      "name": "GC - Black - 8",
+      "syncedAt": "2026-12-02T12:26:32.301Z"
+    },
+    "prod-a9c48327-7be3-43e0-829e-3c277e66c7ce": {
+      "hash": "{\"name\":\"JH\",\"description\":\"Boy's Shirt & Pants Combo\\n65% Polyester\\n35% Cotton\",\"price\":100,\"barcode\":\"TSB6029\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/36891607-9266-4c70-912d-612c45a2eeee.jpg\"}",
+      "fields": {
+        "name": "JH",
+        "description": "Boy's Shirt & Pants Combo\n65% Polyester\n35% Cotton",
+        "price": 100,
+        "barcode": "TSB6029",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/36891607-9266-4c70-912d-612c45a2eeee.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796214412006-4a38bac9-d58b-4772-8792-a2144392ed82",
+      "name": "JH",
+      "syncedAt": "2026-12-02T12:26:59.819Z"
+    },
+    "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Pink::16": {
+      "hash": "{\"name\":\"GC - Pink - 16\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd7f4964-b6a0-477e-a090-dafa0a0e1f43.jpg\"}",
+      "fields": {
+        "name": "GC - Pink - 16",
+        "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd7f4964-b6a0-477e-a090-dafa0a0e1f43.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796214439687-138a3ded-0afc-4e87-9943-20a9ce4bcf3f",
+      "name": "GC - Pink - 16",
+      "syncedAt": "2026-12-02T12:27:27.357Z"
+    },
+    "prod-3097353c-752c-4a8a-b6c6-51f0f42a7caa": {
+      "hash": "{\"name\":\"JH\",\"description\":\"Boy's Shirt & Pants Combo\\n65% Polyester\\n35% Cotton\",\"price\":100,\"barcode\":\"TSB6031\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c7508de0-aee0-49ef-a2fe-96bb6d5ce5bb.jpg\"}",
+      "fields": {
+        "name": "JH",
+        "description": "Boy's Shirt & Pants Combo\n65% Polyester\n35% Cotton",
+        "price": 100,
+        "barcode": "TSB6031",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c7508de0-aee0-49ef-a2fe-96bb6d5ce5bb.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796214412006-4a38bac9-d58b-4772-8792-a2144392ed82",
+      "name": "JH",
+      "syncedAt": "2026-12-02T12:33:14.810Z"
+    },
+    "prod-5f8dd301-368e-441f-b2da-9401f088173a::Black::12": {
+      "hash": "{\"name\":\"GC - Black - 12\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/818f60ff-97bf-423b-b3fc-88e12a723f18.jpg\"}",
+      "fields": {
+        "name": "GC - Black - 12",
+        "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/818f60ff-97bf-423b-b3fc-88e12a723f18.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796214984611-55737106-b6af-4eeb-93ec-678a87153d94",
+      "name": "GC - Black - 12",
+      "syncedAt": "2026-12-02T12:36:32.811Z"
+    },
+    "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::6": {
+      "hash": "{\"name\":\"GC - Orange - 6\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
+      "fields": {
+        "name": "GC - Orange - 6",
+        "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215013329-74638880-30ee-42ce-bd5f-065bc3986316",
+      "name": "GC - Orange - 6",
+      "syncedAt": "2026-12-02T12:37:05.845Z"
+    },
+    "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::10": {
+      "hash": "{\"name\":\"GC - Orange - 10\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
+      "fields": {
+        "name": "GC - Orange - 10",
+        "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215046427-e1555176-d519-49f1-8b47-b3fde8741f66",
+      "name": "GC - Orange - 10",
+      "syncedAt": "2026-12-02T12:37:45.091Z"
+    },
+    "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::12": {
+      "hash": "{\"name\":\"GC - Orange - 12\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
+      "fields": {
+        "name": "GC - Orange - 12",
+        "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215084585-65ccae1d-9455-4d82-bf43-791f03357c0b",
+      "name": "GC - Orange - 12",
+      "syncedAt": "2026-12-02T12:38:14.798Z"
+    },
+    "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::16": {
+      "hash": "{\"name\":\"GC - Orange - 16\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
+      "fields": {
+        "name": "GC - Orange - 16",
+        "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Shirt & Pants Combo",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215118985-a6cbe8b5-a71c-44f5-a615-bff0ca3cf8d8",
+      "name": "GC - Orange - 16",
+      "syncedAt": "2026-12-02T12:38:49.970Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::7/8": {
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 7/8\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Grey - 7/8",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215830169-792ceaf2-489c-40cb-a187-75cfdc0273ba",
+      "name": "JH - Navy Blue/Grey - 7/8",
+      "syncedAt": "2026-12-02T12:50:38.232Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::9/10": {
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 9/10\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Grey - 9/10",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216367606-83145f22-b676-477e-a0e1-068cffb0c7e3",
+      "name": "JH - Navy Blue/Grey - 9/10",
+      "syncedAt": "2026-12-02T12:59:35.919Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::11/12": {
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 11/12\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Grey - 11/12",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216394747-5654c79e-1bfd-4fc1-8971-97ba22abaf7a",
+      "name": "JH - Navy Blue/Grey - 11/12",
+      "syncedAt": "2026-12-02T13:00:03.693Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::13/14": {
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 13/14\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Grey - 13/14",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216423072-bc17c79a-c55e-47b7-88c6-1dc6941a428f",
+      "name": "JH - Navy Blue/Grey - 13/14",
+      "syncedAt": "2026-12-02T13:00:31.451Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::15/16": {
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 15/16\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Grey - 15/16",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216451740-da85ed8d-bd66-4f29-81aa-8ee5fac25517",
+      "name": "JH - Navy Blue/Grey - 15/16",
+      "syncedAt": "2026-12-02T13:01:00.135Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::7/8": {
+      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 7/8\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Dusty Pink - 7/8",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216480013-18e4bf47-7456-4610-aed7-587bb18d4c6d",
+      "name": "JH - Navy Blue/Dusty Pink - 7/8",
+      "syncedAt": "2026-12-02T13:01:27.988Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::9/10": {
+      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 9/10\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Dusty Pink - 9/10",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216507049-8fc84a6a-fe79-4f62-8331-56c0c8df3054",
+      "name": "JH - Navy Blue/Dusty Pink - 9/10",
+      "syncedAt": "2026-12-02T13:01:56.094Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::11/12": {
+      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 11/12\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Dusty Pink - 11/12",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216535245-3458dab4-368d-4bee-b5f7-c723a5458528",
+      "name": "JH - Navy Blue/Dusty Pink - 11/12",
+      "syncedAt": "2026-12-02T13:02:23.786Z"
+    },
+    "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::13/14": {
+      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 13/14\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
+      "fields": {
+        "name": "JH - Navy Blue/Dusty Pink - 13/14",
+        "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216563453-d0b4e78b-4191-49af-8353-04504e03be6d",
+      "name": "JH - Navy Blue/Dusty Pink - 13/14",
+      "syncedAt": "2026-12-02T13:02:52.530Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
