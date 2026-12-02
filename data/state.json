@@ -17188,6 +17188,66 @@
       "yocoUrl": null,
       "name": "Stainless Steel Bracelet",
       "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+    },
+    "prod-aadc9c9c-bcb2-46be-9c97-4356ff682abc": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet\",\"description\":\"Stainless Steel smooth, polished bangle.\\n22cm/8.66 INCH\\n1.2cm Width\",\"price\":80,\"barcode\":\"SSD1270\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/890fc944-dd06-4096-b3d9-b56d0010a271.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet",
+        "description": "Stainless Steel smooth, polished bangle.\n22cm/8.66 INCH\n1.2cm Width",
+        "price": 80,
+        "barcode": "SSD1270",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/890fc944-dd06-4096-b3d9-b56d0010a271.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796197868126-11c97648-a3e3-4fe8-b43d-a6fda90e04da",
+      "name": "Stainless Steel Bracelet",
+      "syncedAt": "2026-12-02T07:51:16.549Z"
+    },
+    "prod-bd940fad-0a95-4bc0-a0ce-e0e50b79f35e": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n1.2cm Width\",\"price\":80,\"barcode\":\"SSB1275\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/90c4e059-c5a5-4b2e-8b37-893628a20c83.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet",
+        "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n1.2cm Width",
+        "price": 80,
+        "barcode": "SSB1275",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/90c4e059-c5a5-4b2e-8b37-893628a20c83.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796197868126-11c97648-a3e3-4fe8-b43d-a6fda90e04da",
+      "name": "Stainless Steel Bracelet",
+      "syncedAt": "2026-12-02T07:57:01.685Z"
+    },
+    "prod-5ac5b32f-35ec-4c50-abc3-04df42839050": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Stainless Steel Bracelet",
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+    },
+    "prod-10b56de9-4c3d-4ae2-a264-175c6d8fe4d2": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet\",\"description\":\"Stainless Steel smooth, polished bangle.\\n22cm/8.66 INCH\\n0.8cm Width\",\"price\":80,\"barcode\":\"SSD870\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b13600af-2cb0-4cb0-9d3e-dbadc99348f5.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet",
+        "description": "Stainless Steel smooth, polished bangle.\n22cm/8.66 INCH\n0.8cm Width",
+        "price": 80,
+        "barcode": "SSD870",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b13600af-2cb0-4cb0-9d3e-dbadc99348f5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796197868126-11c97648-a3e3-4fe8-b43d-a6fda90e04da",
+      "name": "Stainless Steel Bracelet",
+      "syncedAt": "2026-12-02T08:05:36.573Z"
+    },
+    "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Stainless Steel Bracelet",
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
