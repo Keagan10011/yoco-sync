@@ -17182,6 +17182,12 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796195719474-ee3155a1-710e-40f9-8c3d-fbbe6cbec3fe",
       "name": "Silver Necklace - Silver - 55cm/21.65 inch",
       "syncedAt": "2026-12-02T07:15:29.204Z"
+    },
+    "prod-848d65f8-b9d7-4496-be19-4e705a779d02": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Stainless Steel Bracelet",
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
