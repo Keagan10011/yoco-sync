@@ -17456,6 +17456,118 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796203300176-b0cd38aa-2e79-4ea5-9644-58d423d06c37",
       "name": "Active Men - Black - M",
       "syncedAt": "2026-12-02T09:21:50.123Z"
+    },
+    "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Black::M": {
+      "hash": "{\"name\":\"Fashion - Black - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69c58f67-deaa-47f6-a842-62f078c13de0.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black - M",
+        "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69c58f67-deaa-47f6-a842-62f078c13de0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796203267953-58b33cc4-b6a4-487d-a86e-3ce38f3911c0",
+      "name": "Fashion - Black - M",
+      "syncedAt": "2026-12-02T09:59:01.057Z"
+    },
+    "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Black::S": {
+      "hash": "{\"name\":\"Fashion - Black - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69c58f67-deaa-47f6-a842-62f078c13de0.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black - S",
+        "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69c58f67-deaa-47f6-a842-62f078c13de0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206092690-2def56e8-bf34-4d99-9e18-4e15797760e4",
+      "name": "Fashion - Black - S",
+      "syncedAt": "2026-12-02T10:08:24.251Z"
+    },
+    "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Khaki::M": {
+      "hash": "{\"name\":\"Fashion - Khaki - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/91fe7801-3343-487a-b625-3c9db0c71049.jpg\"}",
+      "fields": {
+        "name": "Fashion - Khaki - M",
+        "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/91fe7801-3343-487a-b625-3c9db0c71049.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206128767-7420c7aa-e305-429f-aab6-5b4891f294d7",
+      "name": "Fashion - Khaki - M",
+      "syncedAt": "2026-12-02T10:08:59.170Z"
+    },
+    "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::White::M": {
+      "hash": "{\"name\":\"Fashion - White - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg\"}",
+      "fields": {
+        "name": "Fashion - White - M",
+        "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206163750-d0690885-a3f0-443c-a259-483d7f9b4c6d",
+      "name": "Fashion - White - M",
+      "syncedAt": "2026-12-02T10:09:33.501Z"
+    },
+    "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::White::S": {
+      "hash": "{\"name\":\"Fashion - White - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg\"}",
+      "fields": {
+        "name": "Fashion - White - S",
+        "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206197356-a9d2d3d7-792a-4252-8994-0c74c0dec1e1",
+      "name": "Fashion - White - S",
+      "syncedAt": "2026-12-02T10:10:07.947Z"
+    },
+    "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Olive Green::M": {
+      "hash": "{\"name\":\"Fashion - Olive Green - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
+      "fields": {
+        "name": "Fashion - Olive Green - M",
+        "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206232902-940c26ef-9108-4679-84e9-d3a9783776b6",
+      "name": "Fashion - Olive Green - M",
+      "syncedAt": "2026-12-02T10:10:42.583Z"
+    },
+    "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Olive Green::S": {
+      "hash": "{\"name\":\"Fashion - Olive Green - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
+      "fields": {
+        "name": "Fashion - Olive Green - S",
+        "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206266092-1b8f7318-1ee0-486a-a09e-c7168379a424",
+      "name": "Fashion - Olive Green - S",
+      "syncedAt": "2026-12-02T10:11:15.457Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
