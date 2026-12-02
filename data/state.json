@@ -144,22 +144,6 @@
       "name": "Direct",
       "syncedAt": "2026-11-25T09:33:34.878Z"
     },
-    "prod-c68b1999-7103-4550-91d4-7ab318d16123": {
-      "hash": "{\"name\":\"FASHION\",\"description\":\"Fashion T Shirt\",\"price\":125,\"barcode\":\"2028m100926125green\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e6b3b857-015e-4d8a-8782-76effbe951fa.png\"}",
-      "fields": {
-        "name": "FASHION",
-        "description": "Fashion T Shirt",
-        "price": 125,
-        "barcode": "2028m100926125green",
-        "category": "Tops",
-        "subcategory": "",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e6b3b857-015e-4d8a-8782-76effbe951fa.png"
-      },
-      "yocoUrl": null,
-      "name": "FASHION",
-      "baseline": true
-    },
     "prod-52e9e114-5774-412a-987a-712f2e5b8f14": {
       "hash": "{\"name\":\"New Fashion Collection\",\"description\":\"Light Pink Denim Jacket\\n65% Cotton \\n35% Polyester\",\"price\":280,\"barcode\":\"1339m250926280lp\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5604b8f2-8cbd-4ca2-84d0-fb33040a2575.png\"}",
       "fields": {
@@ -944,7 +928,7 @@
       "yocoUrl": null,
       "name": "Bozz - Dusty Pink - 2XL",
       "baseline": true,
-      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('input[placeholder=\"Search products\"]').filter({ visible: true }).first() to be visible\n"
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::3XL": {
       "hash": "{\"name\":\"Bozz - Dusty Pink - 3XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
@@ -5318,10 +5302,20 @@
       "syncedAt": "2026-11-27T11:48:08.157Z"
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Black::8": {
-      "hash": "{\"name\":\"QING - Black - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/26ecf870-c7c8-4328-a70b-6de40178043f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Black - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/26ecf870-c7c8-4328-a70b-6de40178043f.jpg\"}",
+      "fields": {
+        "name": "QING - Black - 8",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/26ecf870-c7c8-4328-a70b-6de40178043f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796212062998-5838047f-d97f-4ff3-ab23-bfb5afcad98c",
       "name": "QING - Black - 8",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:47:49.966Z"
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Black::9": {
       "hash": "{\"name\":\"QING - Black - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/26ecf870-c7c8-4328-a70b-6de40178043f.jpg\"}",
@@ -5352,16 +5346,36 @@
       "baseline": true
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Cream::8": {
-      "hash": "{\"name\":\"QING - Cream - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Cream - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
+      "fields": {
+        "name": "QING - Cream - 8",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796212010135-0862722a-72e3-431c-a069-43513fa52f61",
       "name": "QING - Cream - 8",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:46:57.365Z"
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Cream::9": {
-      "hash": "{\"name\":\"QING - Cream - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":8,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Cream - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
+      "fields": {
+        "name": "QING - Cream - 9",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 7,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796212036448-c77360c3-31d8-4eda-8fab-0136c2abff2a",
       "name": "QING - Cream - 9",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:47:24.262Z"
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Cream::10": {
       "hash": "{\"name\":\"QING - Cream - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
@@ -5442,16 +5456,36 @@
       "baseline": true
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Dusty Pink::4": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 4",
+        "description": "Comfortable Sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211869465-aab89fe7-c3fc-4dd4-836f-658ca5b7b367",
       "name": "QING - Dusty Pink - 4",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:44:36.602Z"
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Dusty Pink::5": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 5",
+        "description": "Comfortable Sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602295415-31a65b28-b33b-4446-8fc9-bfc35986b523",
       "name": "QING - Dusty Pink - 5",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:44:10.806Z"
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Dusty Pink::6": {
       "hash": "{\"name\":\"QING - Dusty Pink - 6\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
@@ -5460,10 +5494,20 @@
       "baseline": true
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Black::4": {
-      "hash": "{\"name\":\"Qing - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Qing - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg\"}",
+      "fields": {
+        "name": "Qing - Black - 4",
+        "description": "Comfortable Sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
       "name": "Qing - Black - 4",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:47:54.569Z"
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Black::5": {
       "hash": "{\"name\":\"Qing - Black - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg\"}",
@@ -5472,16 +5516,36 @@
       "baseline": true
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Cream::4": {
-      "hash": "{\"name\":\"Qing - Cream - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Qing - Cream - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg\"}",
+      "fields": {
+        "name": "Qing - Cream - 4",
+        "description": "Comfortable Sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211500710-d8c133b8-06ff-4e39-805f-9b1ab6aeffd6",
       "name": "Qing - Cream - 4",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:38:27.824Z"
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Cream::5": {
-      "hash": "{\"name\":\"Qing - Cream - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Qing - Cream - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg\"}",
+      "fields": {
+        "name": "Qing - Cream - 5",
+        "description": "Comfortable Sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796212093109-52e93ad2-e2f2-4df1-bfe2-ccfdcb0c8d6c",
       "name": "Qing - Cream - 5",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:48:21.189Z"
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Dusty Pink::4": {
       "hash": "{\"name\":\"Qing - Dusty Pink - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e3fa9988-30c9-4214-a758-3b312ac0dd7e.jpg\"}",
@@ -5710,16 +5774,36 @@
       "baseline": true
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::8": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 8",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211896852-2eec1159-d14a-4b57-a472-22f39b0ee8c3",
       "name": "QING - Dusty Pink - 8",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:45:04.217Z"
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::9": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 9",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211982525-85110cd2-3c64-484d-b306-d7e4aed0d28d",
       "name": "QING - Dusty Pink - 9",
-      "baseline": true
+      "syncedAt": "2026-12-02T11:46:30.134Z"
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::10": {
       "hash": "{\"name\":\"QING - Dusty Pink - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
@@ -17712,6 +17796,116 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796210191639-25e5dbd2-17da-4c4c-9f8c-b1f49df5554a",
       "name": "Active Man - Navy Blue/White - S",
       "syncedAt": "2026-12-02T11:16:40.514Z"
+    },
+    "prod-ac2473ca-e405-4389-a640-a4d0a1a4d0de": {
+      "hash": "{\"name\":\"Active\",\"description\":\"Comfy Active Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":90,\"barcode\":\"335\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8180c059-3014-491a-9646-4f28d1852abd.jpg\"}",
+      "fields": {
+        "name": "Active",
+        "description": "Comfy Active Men's T-Shirt\n65% Polyester\n35% Cotton",
+        "price": 90,
+        "barcode": "335",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8180c059-3014-491a-9646-4f28d1852abd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211270831-b6bf4828-75fe-425f-9b33-b16dd1cd100f",
+      "name": "Active",
+      "syncedAt": "2026-12-02T11:34:39.419Z"
+    },
+    "prod-b48af820-c15d-4e1a-a438-6a3e80bc58fb::Grey::L": {
+      "hash": "{\"name\":\"Active - Grey - L\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
+      "fields": {
+        "name": "Active - Grey - L",
+        "description": "Men's T-Shirt\n65% Polyester\n35% Cotton",
+        "price": 70,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211302524-301d151c-ad56-4ee3-8b32-258979135e1f",
+      "name": "Active - Grey - L",
+      "syncedAt": "2026-12-02T11:35:10.177Z"
+    },
+    "prod-b48af820-c15d-4e1a-a438-6a3e80bc58fb::Grey::M": {
+      "hash": "{\"name\":\"Active - Grey - M\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
+      "fields": {
+        "name": "Active - Grey - M",
+        "description": "Men's T-Shirt\n65% Polyester\n35% Cotton",
+        "price": 70,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211925962-232c3101-c67f-40d8-8771-0e04a60c9044",
+      "name": "Active - Grey - M",
+      "syncedAt": "2026-12-02T11:45:33.632Z"
+    },
+    "prod-b48af820-c15d-4e1a-a438-6a3e80bc58fb::Grey::S": {
+      "hash": "{\"name\":\"Active - Grey - S\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
+      "fields": {
+        "name": "Active - Grey - S",
+        "description": "Men's T-Shirt\n65% Polyester\n35% Cotton",
+        "price": 70,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211955964-d0019eb2-cc52-4d0e-a983-6ddb38f8ff29",
+      "name": "Active - Grey - S",
+      "syncedAt": "2026-12-02T11:46:03.787Z"
+    },
+    "prod-549ac703-7aa0-47ee-a1b2-f233a81bd728": {
+      "hash": "{\"name\":\"Fashion\",\"description\":\"Men's T-Shirt\\n68.8% Cotton\\n24.7% Polyester\\n6.5% Spandex\",\"price\":100,\"barcode\":\"DT7705\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a3cbdf27-8ce4-4ae0-bed5-abde62b75502.png\"}",
+      "fields": {
+        "name": "Fashion",
+        "description": "Men's T-Shirt\n68.8% Cotton\n24.7% Polyester\n6.5% Spandex",
+        "price": 100,
+        "barcode": "DT7705",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a3cbdf27-8ce4-4ae0-bed5-abde62b75502.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796212804238-6d1f249d-45a7-463a-bf80-104b9eeeee2d",
+      "name": "Fashion",
+      "syncedAt": "2026-12-02T12:00:12.386Z"
+    },
+    "prod-c68b1999-7103-4550-91d4-7ab318d16123::Green::M": {
+      "hash": "{\"name\":\"FASHION - Green - M\",\"description\":\"Fashion Men's T-Shirt\\n42% Cotton\\n58% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/06561ab7-5ae5-464b-a161-0d9eed6431f0.jpg\"}",
+      "yocoUrl": null,
+      "name": "FASHION - Green - M",
+      "baseline": true
+    },
+    "prod-c68b1999-7103-4550-91d4-7ab318d16123::Green::S": {
+      "hash": "{\"name\":\"FASHION - Green - S\",\"description\":\"Fashion Men's T-Shirt\\n42% Cotton\\n58% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/06561ab7-5ae5-464b-a161-0d9eed6431f0.jpg\"}",
+      "yocoUrl": null,
+      "name": "FASHION - Green - S",
+      "baseline": true
+    },
+    "prod-c68b1999-7103-4550-91d4-7ab318d16123::Charcoal::L": {
+      "hash": "{\"name\":\"FASHION - Charcoal - L\",\"description\":\"Fashion Men's T-Shirt\\n42% Cotton\\n58% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6a0e2c6-dd44-486d-87de-b54e74a69442.jpg\"}",
+      "yocoUrl": null,
+      "name": "FASHION - Charcoal - L",
+      "baseline": true
+    },
+    "prod-c68b1999-7103-4550-91d4-7ab318d16123::Charcoal::M": {
+      "hash": "{\"name\":\"FASHION - Charcoal - M\",\"description\":\"Fashion Men's T-Shirt\\n42% Cotton\\n58% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6a0e2c6-dd44-486d-87de-b54e74a69442.jpg\"}",
+      "yocoUrl": null,
+      "name": "FASHION - Charcoal - M",
+      "baseline": true
+    },
+    "prod-c68b1999-7103-4550-91d4-7ab318d16123::Charcoal::S": {
+      "hash": "{\"name\":\"FASHION - Charcoal - S\",\"description\":\"Fashion Men's T-Shirt\\n42% Cotton\\n58% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6a0e2c6-dd44-486d-87de-b54e74a69442.jpg\"}",
+      "yocoUrl": null,
+      "name": "FASHION - Charcoal - S",
+      "baseline": true
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
