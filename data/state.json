@@ -65,7 +65,7 @@
       "baseline": true
     },
     "prod-b17830f1-a431-4b60-bb6d-34343cf82a05": {
-      "hash": "{\"name\":\"NFC Knee Capri Pants\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118m260926200K\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/6487f2ae-2231-46db-9575-126f5543b4e1.jpg\"}",
+      "hash": "{\"name\":\"NFC Knee Capri Pants\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118m260926200K\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e0ad813e-ca68-414b-b46c-d151e474c708.jpg\"}",
       "fields": {
         "name": "NFC Knee Capri Pants",
         "description": "Fashionable Knee Length Capri Spandex Pants",
@@ -74,14 +74,14 @@
         "category": "Pants",
         "subcategory": "",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/6487f2ae-2231-46db-9575-126f5543b4e1.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e0ad813e-ca68-414b-b46c-d151e474c708.jpg"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796221461919-8745ac7c-c272-49ae-98a1-391d863a6296",
       "name": "NFC Knee Capri Pants",
-      "baseline": true
+      "syncedAt": "2026-12-02T14:24:31.845Z"
     },
     "prod-7fa93cfb-2246-46b2-99a6-23d6b01a9e1e": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119m181126220pattern\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8173ddad-8938-4333-b8a2-1b7c91f77a3a.jpg\"}",
+      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119m181126220pattern\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3f2e3565-6591-47c7-8fce-a43ff013010f.jpg\"}",
       "fields": {
         "name": "NFC 3 Quarter Capri Pants",
         "description": "Fashionable 3 Quarter Capri Spandex Pants",
@@ -90,11 +90,11 @@
         "category": "Pants",
         "subcategory": "",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8173ddad-8938-4333-b8a2-1b7c91f77a3a.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3f2e3565-6591-47c7-8fce-a43ff013010f.jpg"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220545271-78e199ca-2c13-4acb-a1b5-9367d3163790",
       "name": "NFC 3 Quarter Capri Pants",
-      "baseline": true
+      "syncedAt": "2026-12-02T14:09:14.700Z"
     },
     "prod-d4639a1d-9df6-4259-890e-f77b10336457": {
       "hash": "{\"name\":\"Bozz\",\"description\":\"Light thin material flowy blouse.\\n70% Polyester \\n30% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5b6ed434-cef7-4be5-ae62-7924c61c117b.png\"}",
@@ -17445,38 +17445,6 @@
       "name": "QXL Fashion - Army Green - 30",
       "syncedAt": "2026-12-02T08:58:19.151Z"
     },
-    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Army Green Camo::30": {
-      "hash": "{\"name\":\"QXL Fashion - Army Green Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31e238a6-26b8-4a9c-90ae-197df1dec5b4.jpg\"}",
-      "fields": {
-        "name": "QXL Fashion - Army Green Camo - 30",
-        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
-        "price": 175,
-        "barcode": "",
-        "category": "Pants",
-        "subcategory": "Men's",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31e238a6-26b8-4a9c-90ae-197df1dec5b4.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201925408-513068b6-4096-4d94-87aa-f157bf774f94",
-      "name": "QXL Fashion - Army Green Camo - 30",
-      "syncedAt": "2026-12-02T08:58:54.543Z"
-    },
-    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Army Green Camo::34": {
-      "hash": "{\"name\":\"QXL Fashion - Army Green Camo - 34\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31e238a6-26b8-4a9c-90ae-197df1dec5b4.jpg\"}",
-      "fields": {
-        "name": "QXL Fashion - Army Green Camo - 34",
-        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
-        "price": 175,
-        "barcode": "",
-        "category": "Pants",
-        "subcategory": "Men's",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31e238a6-26b8-4a9c-90ae-197df1dec5b4.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201956716-e5ece2ea-867a-4cbe-9fa2-0ed27355904a",
-      "name": "QXL Fashion - Army Green Camo - 34",
-      "syncedAt": "2026-12-02T08:59:24.903Z"
-    },
     "prod-109968fd-3e8c-429c-805c-a8ab86b78025::Black::L": {
       "hash": "{\"name\":\"Fashion - Black - L\",\"description\":\"Printed Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2801188b-394e-4f4c-b361-3716b4cb4038.jpg\"}",
       "fields": {
@@ -18194,6 +18162,214 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216563453-d0b4e78b-4191-49af-8353-04504e03be6d",
       "name": "JH - Navy Blue/Dusty Pink - 13/14",
       "syncedAt": "2026-12-02T13:02:52.530Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Green Camo::30": {
+      "hash": "{\"name\":\"QXL Fashion - Green Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2c1d8f-37b5-4674-a624-55f285180bc5.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Green Camo - 30",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2c1d8f-37b5-4674-a624-55f285180bc5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219574478-ab174049-4d89-4ed6-8b37-ad47b96ef80a",
+      "name": "QXL Fashion - Green Camo - 30",
+      "syncedAt": "2026-12-02T13:53:04.547Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Green Camo::34": {
+      "hash": "{\"name\":\"QXL Fashion - Green Camo - 34\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2c1d8f-37b5-4674-a624-55f285180bc5.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Green Camo - 34",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2c1d8f-37b5-4674-a624-55f285180bc5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219782605-dbd5ed58-c221-4505-bc94-61e7f2801945",
+      "name": "QXL Fashion - Green Camo - 34",
+      "syncedAt": "2026-12-02T13:56:32.546Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Blue/Grey Camo::30": {
+      "hash": "{\"name\":\"QXL Fashion - Blue/Grey Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/650b368e-f6ad-47de-bae1-99d7e0d8ccf9.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Blue/Grey Camo - 30",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/650b368e-f6ad-47de-bae1-99d7e0d8ccf9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219817125-55c170f6-395d-4170-9deb-6f0ef4f30ff5",
+      "name": "QXL Fashion - Blue/Grey Camo - 30",
+      "syncedAt": "2026-12-02T13:57:06.921Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Blue/Grey Camo::34": {
+      "hash": "{\"name\":\"QXL Fashion - Blue/Grey Camo - 34\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/650b368e-f6ad-47de-bae1-99d7e0d8ccf9.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Blue/Grey Camo - 34",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/650b368e-f6ad-47de-bae1-99d7e0d8ccf9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219851167-d4ea4fe1-08b8-4aab-845b-566761ee00c1",
+      "name": "QXL Fashion - Blue/Grey Camo - 34",
+      "syncedAt": "2026-12-02T13:57:41.087Z"
+    },
+    "prod-2a5de3cc-488a-4419-bcf0-93cc65d03fdb::Tan/Green Camo::32": {
+      "hash": "{\"name\":\"Classic New Fashion - Tan/Green Camo - 32\",\"description\":\"Light Brown Camo Pants\\n100% Cotton\",\"price\":240,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1732eb72-de38-4797-a426-e4cfa68330cf.jpg\"}",
+      "fields": {
+        "name": "Classic New Fashion - Tan/Green Camo - 32",
+        "description": "Light Brown Camo Pants\n100% Cotton",
+        "price": 240,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1732eb72-de38-4797-a426-e4cfa68330cf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219888179-164a6d05-6ae6-45a7-8d43-8afaaa35458a",
+      "name": "Classic New Fashion - Tan/Green Camo - 32",
+      "syncedAt": "2026-12-02T13:58:18.216Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::30": {
+      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Tan/Brown Camo - 30",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219923396-5a2fc273-6f4e-4e30-b056-8f8e30a4516b",
+      "name": "QXL Fashion - Tan/Brown Camo - 30",
+      "syncedAt": "2026-12-02T13:58:53.355Z"
+    },
+    "prod-c183a2d3-5c69-4813-9077-346a75abdbd0::Dark Green Camo::30": {
+      "hash": "{\"name\":\"JIU Design - Dark Green Camo - 30\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
+      "fields": {
+        "name": "JIU Design - Dark Green Camo - 30",
+        "description": "Men's Green Camo Pants\n95% Cotton\n5% Polyester",
+        "price": 240,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219958191-01f4449c-fc2b-4e24-8abb-0453cb53f112",
+      "name": "JIU Design - Dark Green Camo - 30",
+      "syncedAt": "2026-12-02T13:59:28.279Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::32": {
+      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 32\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Tan/Brown Camo - 32",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219992613-d0087665-dbd2-42e7-b334-fb754672678e",
+      "name": "QXL Fashion - Tan/Brown Camo - 32",
+      "syncedAt": "2026-12-02T14:00:02.620Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::34": {
+      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 34\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Tan/Brown Camo - 34",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220025298-eca9c65b-27f1-4abe-b82f-dea31edde697",
+      "name": "QXL Fashion - Tan/Brown Camo - 34",
+      "syncedAt": "2026-12-02T14:00:35.557Z"
+    },
+    "prod-2a5de3cc-488a-4419-bcf0-93cc65d03fdb::Tan/Green Camo::38": {
+      "hash": "{\"name\":\"Classic New Fashion - Tan/Green Camo - 38\",\"description\":\"Light Brown Camo Pants\\n100% Cotton\",\"price\":240,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1732eb72-de38-4797-a426-e4cfa68330cf.jpg\"}",
+      "fields": {
+        "name": "Classic New Fashion - Tan/Green Camo - 38",
+        "description": "Light Brown Camo Pants\n100% Cotton",
+        "price": 240,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1732eb72-de38-4797-a426-e4cfa68330cf.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220059400-b215df1e-a6ac-486e-b647-6b2f5911e57e",
+      "name": "Classic New Fashion - Tan/Green Camo - 38",
+      "syncedAt": "2026-12-02T14:01:09.821Z"
+    },
+    "prod-c183a2d3-5c69-4813-9077-346a75abdbd0::Dark Green Camo::32": {
+      "hash": "{\"name\":\"JIU Design - Dark Green Camo - 32\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
+      "fields": {
+        "name": "JIU Design - Dark Green Camo - 32",
+        "description": "Men's Green Camo Pants\n95% Cotton\n5% Polyester",
+        "price": 240,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220093036-a18f4856-ece3-44b2-9b58-c19e5a98edaf",
+      "name": "JIU Design - Dark Green Camo - 32",
+      "syncedAt": "2026-12-02T14:01:42.728Z"
+    },
+    "prod-c183a2d3-5c69-4813-9077-346a75abdbd0::Dark Green Camo::38": {
+      "hash": "{\"name\":\"JIU Design - Dark Green Camo - 38\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
+      "fields": {
+        "name": "JIU Design - Dark Green Camo - 38",
+        "description": "Men's Green Camo Pants\n95% Cotton\n5% Polyester",
+        "price": 240,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220126003-97789118-1def-426e-b200-af9f0b8e550c",
+      "name": "JIU Design - Dark Green Camo - 38",
+      "syncedAt": "2026-12-02T14:02:15.801Z"
+    },
+    "prod-c183a2d3-5c69-4813-9077-346a75abdbd0::Dark Green Camo::40": {
+      "hash": "{\"name\":\"JIU Design - Dark Green Camo - 40\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
+      "fields": {
+        "name": "JIU Design - Dark Green Camo - 40",
+        "description": "Men's Green Camo Pants\n95% Cotton\n5% Polyester",
+        "price": 240,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220159759-beb1bfe5-e4c4-455e-93db-b1dc0b52fcc5",
+      "name": "JIU Design - Dark Green Camo - 40",
+      "syncedAt": "2026-12-02T14:02:50.665Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
