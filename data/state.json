@@ -944,7 +944,7 @@
       "yocoUrl": null,
       "name": "Bozz - Dusty Pink - 2XL",
       "baseline": true,
-      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('input[placeholder=\"Search products\"]').filter({ visible: true }).first() to be visible\n"
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::3XL": {
       "hash": "{\"name\":\"Bozz - Dusty Pink - 3XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
@@ -17410,9 +17410,9 @@
       "syncedAt": "2026-12-02T09:11:31.433Z"
     },
     "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Black::L": {
-      "hash": "{\"name\":\"Active Men - Black - L\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg\"}",
+      "hash": "{\"name\":\"Active Man - Black - L\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg\"}",
       "fields": {
-        "name": "Active Men - Black - L",
+        "name": "Active Man - Black - L",
         "description": "Active Men T-Shirt\n73% Cotton\n27% Polyester",
         "price": 100,
         "barcode": "",
@@ -17422,8 +17422,8 @@
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796202889406-3c83d8d4-9caf-4066-998f-68d33a14fe92",
-      "name": "Active Men - Black - L",
-      "syncedAt": "2026-12-02T09:14:59.097Z"
+      "name": "Active Man - Black - L",
+      "syncedAt": "2026-12-02T10:54:39.403Z"
     },
     "prod-109968fd-3e8c-429c-805c-a8ab86b78025::Black::M": {
       "hash": "{\"name\":\"Fashion - Black - M\",\"description\":\"Printed Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2801188b-394e-4f4c-b361-3716b4cb4038.jpg\"}",
@@ -17442,9 +17442,9 @@
       "syncedAt": "2026-12-02T09:21:17.510Z"
     },
     "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Black::M": {
-      "hash": "{\"name\":\"Active Men - Black - M\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg\"}",
+      "hash": "{\"name\":\"Active Man - Black - M\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg\"}",
       "fields": {
-        "name": "Active Men - Black - M",
+        "name": "Active Man - Black - M",
         "description": "Active Men T-Shirt\n73% Cotton\n27% Polyester",
         "price": 100,
         "barcode": "",
@@ -17454,8 +17454,8 @@
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796203300176-b0cd38aa-2e79-4ea5-9644-58d423d06c37",
-      "name": "Active Men - Black - M",
-      "syncedAt": "2026-12-02T09:21:50.123Z"
+      "name": "Active Man - Black - M",
+      "syncedAt": "2026-12-02T10:54:47.117Z"
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Black::M": {
       "hash": "{\"name\":\"Fashion - Black - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69c58f67-deaa-47f6-a842-62f078c13de0.jpg\"}",
@@ -17568,6 +17568,150 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206266092-1b8f7318-1ee0-486a-a09e-c7168379a424",
       "name": "Fashion - Olive Green - S",
       "syncedAt": "2026-12-02T10:11:15.457Z"
+    },
+    "prod-70dfbbb9-8dcf-42bb-bb71-b0ed76d20bfd": {
+      "hash": "{\"name\":\"Active Man\",\"description\":\"Men's Golf Shirt\",\"price\":180,\"barcode\":\"346#\",\"category\":\"Tops\",\"subcategory\":\"Men's Golf Shirts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b32781ff-1ecd-4ae8-b565-832b883ee17b.png\"}",
+      "fields": {
+        "name": "Active Man",
+        "description": "Men's Golf Shirt",
+        "price": 180,
+        "barcode": "346#",
+        "category": "Tops",
+        "subcategory": "Men's Golf Shirts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b32781ff-1ecd-4ae8-b565-832b883ee17b.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796208763700-069c8b19-6c15-4055-af25-0183638fec1a",
+      "name": "Active Man",
+      "syncedAt": "2026-12-02T10:52:52.207Z"
+    },
+    "prod-109968fd-3e8c-429c-805c-a8ab86b78025::Pink::M": {
+      "hash": "{\"name\":\"Fashion - Pink - M\",\"description\":\"Printed Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ebd5f3c-9c10-404c-aa53-8243e2ab526c.jpg\"}",
+      "fields": {
+        "name": "Fashion - Pink - M",
+        "description": "Printed Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ebd5f3c-9c10-404c-aa53-8243e2ab526c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796208795278-1a58d357-1ce0-4879-9fd7-40baecd43c5d",
+      "name": "Fashion - Pink - M",
+      "syncedAt": "2026-12-02T10:53:24.676Z"
+    },
+    "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Green::2XL": {
+      "hash": "{\"name\":\"Active Man - Green - 2XL\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c040250-491d-4d8d-b47a-b72552824e10.jpg\"}",
+      "fields": {
+        "name": "Active Man - Green - 2XL",
+        "description": "Active Men T-Shirt\n73% Cotton\n27% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c040250-491d-4d8d-b47a-b72552824e10.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796208829134-d661d3bc-4d44-4a9e-8119-5405dc78ed4a",
+      "name": "Active Man - Green - 2XL",
+      "syncedAt": "2026-12-02T10:53:58.011Z"
+    },
+    "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Khaki::S": {
+      "hash": "{\"name\":\"Active Man - Khaki - S\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e628fa11-0478-47ca-9085-a070d096a4f0.jpg\"}",
+      "fields": {
+        "name": "Active Man - Khaki - S",
+        "description": "Active Men T-Shirt\n73% Cotton\n27% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e628fa11-0478-47ca-9085-a070d096a4f0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796208861557-a242e376-61b9-423e-890a-195073717f86",
+      "name": "Active Man - Khaki - S",
+      "syncedAt": "2026-12-02T10:54:30.714Z"
+    },
+    "prod-c52e9356-65f9-4e5e-b3f4-753f3bf0eb69::Navy Blue/Grey::M": {
+      "hash": "{\"name\":\"Active Man - Navy Blue/Grey - M\",\"description\":\"Comfortable Active Man Golf Shirts\\n70% Cotton\\n30% Polyester\",\"price\":180,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's Golf Shirts\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/89ea2b60-0244-4a9e-92f2-f765119eea09.jpg\"}",
+      "fields": {
+        "name": "Active Man - Navy Blue/Grey - M",
+        "description": "Comfortable Active Man Golf Shirts\n70% Cotton\n30% Polyester",
+        "price": 180,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's Golf Shirts",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/89ea2b60-0244-4a9e-92f2-f765119eea09.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796209774015-defc1910-ed69-4d54-873b-d3a1513a1dca",
+      "name": "Active Man - Navy Blue/Grey - M",
+      "syncedAt": "2026-12-02T11:09:43.581Z"
+    },
+    "prod-4721aa16-5cd2-424a-9710-3769489a0251": {
+      "hash": "{\"name\":\"Active Man\",\"description\":\"Comfy Man's T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"8006\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/72051852-c545-4473-b92a-b26c77f25e69.jpg\"}",
+      "fields": {
+        "name": "Active Man",
+        "description": "Comfy Man's T-Shirt\n73% Cotton\n27% Polyester",
+        "price": 100,
+        "barcode": "8006",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/72051852-c545-4473-b92a-b26c77f25e69.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796210095290-0eead045-ec96-4a46-870d-8a2deec4ef3e",
+      "name": "Active Man",
+      "syncedAt": "2026-12-02T11:15:04.102Z"
+    },
+    "prod-c52e9356-65f9-4e5e-b3f4-753f3bf0eb69::Navy Blue/Grey::S": {
+      "hash": "{\"name\":\"Active Man - Navy Blue/Grey - S\",\"description\":\"Comfortable Active Man Golf Shirts\\n70% Cotton\\n30% Polyester\",\"price\":180,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's Golf Shirts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/89ea2b60-0244-4a9e-92f2-f765119eea09.jpg\"}",
+      "fields": {
+        "name": "Active Man - Navy Blue/Grey - S",
+        "description": "Comfortable Active Man Golf Shirts\n70% Cotton\n30% Polyester",
+        "price": 180,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's Golf Shirts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/89ea2b60-0244-4a9e-92f2-f765119eea09.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796210126445-4d956624-dd19-433a-85fc-9ac8b3b10b15",
+      "name": "Active Man - Navy Blue/Grey - S",
+      "syncedAt": "2026-12-02T11:15:35.302Z"
+    },
+    "prod-c52e9356-65f9-4e5e-b3f4-753f3bf0eb69::Navy Blue/White::M": {
+      "hash": "{\"name\":\"Active Man - Navy Blue/White - M\",\"description\":\"Comfortable Active Man Golf Shirts\\n70% Cotton\\n30% Polyester\",\"price\":180,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's Golf Shirts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/478516d9-f0a3-47e0-bceb-4bc3bbaf099d.jpg\"}",
+      "fields": {
+        "name": "Active Man - Navy Blue/White - M",
+        "description": "Comfortable Active Man Golf Shirts\n70% Cotton\n30% Polyester",
+        "price": 180,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's Golf Shirts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/478516d9-f0a3-47e0-bceb-4bc3bbaf099d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796210159082-8dd7022c-078e-49a8-84ca-45b01bf062cd",
+      "name": "Active Man - Navy Blue/White - M",
+      "syncedAt": "2026-12-02T11:16:08.466Z"
+    },
+    "prod-c52e9356-65f9-4e5e-b3f4-753f3bf0eb69::Navy Blue/White::S": {
+      "hash": "{\"name\":\"Active Man - Navy Blue/White - S\",\"description\":\"Comfortable Active Man Golf Shirts\\n70% Cotton\\n30% Polyester\",\"price\":180,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's Golf Shirts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/478516d9-f0a3-47e0-bceb-4bc3bbaf099d.jpg\"}",
+      "fields": {
+        "name": "Active Man - Navy Blue/White - S",
+        "description": "Comfortable Active Man Golf Shirts\n70% Cotton\n30% Polyester",
+        "price": 180,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's Golf Shirts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/478516d9-f0a3-47e0-bceb-4bc3bbaf099d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796210191639-25e5dbd2-17da-4c4c-9f8c-b1f49df5554a",
+      "name": "Active Man - Navy Blue/White - S",
+      "syncedAt": "2026-12-02T11:16:40.514Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
