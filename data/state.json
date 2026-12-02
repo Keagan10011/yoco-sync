@@ -17248,6 +17248,214 @@
       "yocoUrl": null,
       "name": "Stainless Steel Bracelet",
       "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+    },
+    "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Black::30": {
+      "hash": "{\"name\":\"QXL Fashion - Black - 30\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6f945518-31f9-4e11-831d-41ebc4a1ff14.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Black - 30",
+        "description": "Men's Shorts\n98% Cotton\n2% Sandex",
+        "price": 190,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6f945518-31f9-4e11-831d-41ebc4a1ff14.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201522420-f4aa5760-5b49-474b-b331-47d2ce4e75ad",
+      "name": "QXL Fashion - Black - 30",
+      "syncedAt": "2026-12-02T08:52:11.129Z"
+    },
+    "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Black::32": {
+      "hash": "{\"name\":\"QXL Fashion - Black - 32\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6f945518-31f9-4e11-831d-41ebc4a1ff14.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Black - 32",
+        "description": "Men's Shorts\n98% Cotton\n2% Sandex",
+        "price": 190,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6f945518-31f9-4e11-831d-41ebc4a1ff14.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201727968-0854cc42-e426-4a84-a271-e723f0af4f4c",
+      "name": "QXL Fashion - Black - 32",
+      "syncedAt": "2026-12-02T08:55:36.417Z"
+    },
+    "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Khaki::30": {
+      "hash": "{\"name\":\"QXL Fashion - Khaki - 30\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7b75de0f-d1b3-4e4b-bde1-e80699e080c2.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Khaki - 30",
+        "description": "Men's Shorts\n98% Cotton\n2% Sandex",
+        "price": 190,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7b75de0f-d1b3-4e4b-bde1-e80699e080c2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201760766-3d3d4be8-db5f-4fb4-96fe-985ec52481e1",
+      "name": "QXL Fashion - Khaki - 30",
+      "syncedAt": "2026-12-02T08:56:09.740Z"
+    },
+    "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Khaki::32": {
+      "hash": "{\"name\":\"QXL Fashion - Khaki - 32\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7b75de0f-d1b3-4e4b-bde1-e80699e080c2.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Khaki - 32",
+        "description": "Men's Shorts\n98% Cotton\n2% Sandex",
+        "price": 190,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7b75de0f-d1b3-4e4b-bde1-e80699e080c2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201792896-29947ad3-b9b4-4e8f-adaa-7b13ce1ed498",
+      "name": "QXL Fashion - Khaki - 32",
+      "syncedAt": "2026-12-02T08:56:41.590Z"
+    },
+    "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Charcoal::30": {
+      "hash": "{\"name\":\"QXL Fashion - Charcoal - 30\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3ca86fee-10e2-405e-8ce3-6520b3aa0000.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Charcoal - 30",
+        "description": "Men's Shorts\n98% Cotton\n2% Sandex",
+        "price": 190,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3ca86fee-10e2-405e-8ce3-6520b3aa0000.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201825891-84c588c2-b0bb-403c-b182-050d34503f47",
+      "name": "QXL Fashion - Charcoal - 30",
+      "syncedAt": "2026-12-02T08:57:14.877Z"
+    },
+    "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Charcoal::32": {
+      "hash": "{\"name\":\"QXL Fashion - Charcoal - 32\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3ca86fee-10e2-405e-8ce3-6520b3aa0000.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Charcoal - 32",
+        "description": "Men's Shorts\n98% Cotton\n2% Sandex",
+        "price": 190,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3ca86fee-10e2-405e-8ce3-6520b3aa0000.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201858305-fb33ddd4-398a-4a02-95e0-b25ef692939e",
+      "name": "QXL Fashion - Charcoal - 32",
+      "syncedAt": "2026-12-02T08:57:46.754Z"
+    },
+    "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Army Green::30": {
+      "hash": "{\"name\":\"QXL Fashion - Army Green - 30\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6240b66e-9d32-4dd3-8709-eea18c182e8a.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Army Green - 30",
+        "description": "Men's Shorts\n98% Cotton\n2% Sandex",
+        "price": 190,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6240b66e-9d32-4dd3-8709-eea18c182e8a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201890544-af5b2145-e1f8-4d7f-92ec-7c7214aa86e8",
+      "name": "QXL Fashion - Army Green - 30",
+      "syncedAt": "2026-12-02T08:58:19.151Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Army Green Camo::30": {
+      "hash": "{\"name\":\"QXL Fashion - Army Green Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31e238a6-26b8-4a9c-90ae-197df1dec5b4.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Army Green Camo - 30",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31e238a6-26b8-4a9c-90ae-197df1dec5b4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201925408-513068b6-4096-4d94-87aa-f157bf774f94",
+      "name": "QXL Fashion - Army Green Camo - 30",
+      "syncedAt": "2026-12-02T08:58:54.543Z"
+    },
+    "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Army Green Camo::34": {
+      "hash": "{\"name\":\"QXL Fashion - Army Green Camo - 34\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31e238a6-26b8-4a9c-90ae-197df1dec5b4.jpg\"}",
+      "fields": {
+        "name": "QXL Fashion - Army Green Camo - 34",
+        "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
+        "price": 175,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Men's",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31e238a6-26b8-4a9c-90ae-197df1dec5b4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796201956716-e5ece2ea-867a-4cbe-9fa2-0ed27355904a",
+      "name": "QXL Fashion - Army Green Camo - 34",
+      "syncedAt": "2026-12-02T08:59:24.903Z"
+    },
+    "prod-109968fd-3e8c-429c-805c-a8ab86b78025::Black::L": {
+      "hash": "{\"name\":\"Fashion - Black - L\",\"description\":\"Printed Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2801188b-394e-4f4c-b361-3716b4cb4038.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black - L",
+        "description": "Printed Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2801188b-394e-4f4c-b361-3716b4cb4038.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796202681995-4be42759-dd4b-4ec5-8275-c8548b7b0c83",
+      "name": "Fashion - Black - L",
+      "syncedAt": "2026-12-02T09:11:31.433Z"
+    },
+    "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Black::L": {
+      "hash": "{\"name\":\"Active Men - Black - L\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg\"}",
+      "fields": {
+        "name": "Active Men - Black - L",
+        "description": "Active Men T-Shirt\n73% Cotton\n27% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796202889406-3c83d8d4-9caf-4066-998f-68d33a14fe92",
+      "name": "Active Men - Black - L",
+      "syncedAt": "2026-12-02T09:14:59.097Z"
+    },
+    "prod-109968fd-3e8c-429c-805c-a8ab86b78025::Black::M": {
+      "hash": "{\"name\":\"Fashion - Black - M\",\"description\":\"Printed Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2801188b-394e-4f4c-b361-3716b4cb4038.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black - M",
+        "description": "Printed Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2801188b-394e-4f4c-b361-3716b4cb4038.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796203267953-58b33cc4-b6a4-487d-a86e-3ce38f3911c0",
+      "name": "Fashion - Black - M",
+      "syncedAt": "2026-12-02T09:21:17.510Z"
+    },
+    "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Black::M": {
+      "hash": "{\"name\":\"Active Men - Black - M\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg\"}",
+      "fields": {
+        "name": "Active Men - Black - M",
+        "description": "Active Men T-Shirt\n73% Cotton\n27% Polyester",
+        "price": 100,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ad50ca9-d6f7-4893-a692-15d178d7d9ef.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796203300176-b0cd38aa-2e79-4ea5-9644-58d423d06c37",
+      "name": "Active Men - Black - M",
+      "syncedAt": "2026-12-02T09:21:50.123Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
