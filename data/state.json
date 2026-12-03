@@ -12206,7 +12206,7 @@
       "syncedAt": "2026-11-27T08:18:48.309Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::6": {
-      "hash": "{\"name\":\"Eleven - Beige/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29986011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Beige/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29986011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
       "fields": {
         "name": "Eleven - Beige/White - 6",
         "description": "Comfortable as stylish high sole Platform Loafers.",
@@ -12214,12 +12214,12 @@
         "barcode": "29986011226220beigewhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767879351-36783988-f3b1-4e1e-863a-46a68e49356d",
       "name": "Eleven - Beige/White - 6",
-      "syncedAt": "2026-12-01T14:01:16.197Z"
+      "syncedAt": "2026-12-03T11:06:09.725Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::7": {
       "hash": "{\"name\":\"Eleven - Beige/White - 7\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29987011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
@@ -12238,7 +12238,7 @@
       "syncedAt": "2026-12-01T14:01:23.637Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::9": {
-      "hash": "{\"name\":\"Eleven - Beige/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29989011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Beige/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29989011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
       "fields": {
         "name": "Eleven - Beige/White - 9",
         "description": "Comfortable as stylish high sole Platform Loafers.",
@@ -12246,15 +12246,15 @@
         "barcode": "29989011226220beigewhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767940411-6403fc06-bf49-44b7-8bb1-0504177ece58",
       "name": "Eleven - Beige/White - 9",
-      "syncedAt": "2026-12-01T14:01:32.162Z"
+      "syncedAt": "2026-12-03T11:06:19.779Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::5": {
-      "hash": "{\"name\":\"Eleven - Black/White - 5\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29985011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Black/White - 5\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29985011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
       "fields": {
         "name": "Eleven - Black/White - 5",
         "description": "Comfortable as stylish high sole Platform Loafers.",
@@ -12262,12 +12262,12 @@
         "barcode": "29985011226220blackwhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767969014-c2ec59c8-36a9-499a-b30c-265c1522ddb6",
       "name": "Eleven - Black/White - 5",
-      "syncedAt": "2026-12-01T14:01:47.209Z"
+      "syncedAt": "2026-12-03T11:06:29.558Z"
     },
     "prod-bc078474-a173-4579-b203-6e1c1b22bab2::1::": {
       "hash": "{\"name\":\"Fun Foam Blocks - 1\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052swonesize2711262501\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46de2ab-5e55-4a23-aeb7-5eaee028a39d.jpg\"}",
@@ -12334,7 +12334,7 @@
       "syncedAt": "2026-12-01T14:02:10.582Z"
     },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Black/White::9": {
-      "hash": "{\"name\":\"Eleven - Black/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29989011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
+      "hash": "{\"name\":\"Eleven - Black/White - 9\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29989011226220blackwhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg\"}",
       "fields": {
         "name": "Eleven - Black/White - 9",
         "description": "Comfortable as stylish high sole Platform Loafers.",
@@ -12342,12 +12342,12 @@
         "barcode": "29989011226220blackwhite",
         "category": "Shoes",
         "subcategory": "Ladies Loafers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24ff8f8e-6464-436d-a794-c05c5828af8e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768079837-a24f4c6c-1e82-4c4f-922e-d7651e4c8e44",
       "name": "Eleven - Black/White - 9",
-      "syncedAt": "2026-12-01T14:02:18.171Z"
+      "syncedAt": "2026-12-03T11:06:38.493Z"
     },
     "prod-bc078474-a173-4579-b203-6e1c1b22bab2::1::One Size": {
       "hash": "{\"name\":\"Fun Foam Blocks - 1 - One Size\",\"description\":\"Enjoy the basic building 52pcs chunky fun foam blocks in assorted geometric shapes.\\nFoam floats for bath time fun!\\nAge 3+\\nWidth of the blocks 3.5cm\",\"price\":250,\"barcode\":\"8052swonesize2711262501\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46de2ab-5e55-4a23-aeb7-5eaee028a39d.jpg\"}",
