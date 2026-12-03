@@ -13854,7 +13854,7 @@
       "syncedAt": "2026-11-27T12:52:12.751Z"
     },
     "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::3": {
-      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 3\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
+      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 3\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
       "fields": {
         "name": "Slip-on Shoes - Navy Blue - 3",
         "description": "Easy Slip-on Shoes",
@@ -13862,12 +13862,12 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Slip-on Shoes",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795783956545-e279712c-d84b-4482-93ce-ca9ce4d5f108",
       "name": "Slip-on Shoes - Navy Blue - 3",
-      "syncedAt": "2026-11-27T12:52:45.865Z"
+      "syncedAt": "2026-12-03T13:20:15.135Z"
     },
     "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::4": {
       "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 4\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
@@ -17574,7 +17574,7 @@
       "syncedAt": "2026-12-03T12:17:26.020Z"
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::White::S": {
-      "hash": "{\"name\":\"Fashion - White - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125white\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg\"}",
+      "hash": "{\"name\":\"Fashion - White - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125white\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg\"}",
       "fields": {
         "name": "Fashion - White - S",
         "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
@@ -17582,12 +17582,12 @@
         "barcode": "22001s031226125white",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
-        "stock": 1,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206197356-a9d2d3d7-792a-4252-8994-0c74c0dec1e1",
       "name": "Fashion - White - S",
-      "syncedAt": "2026-12-03T12:17:32.808Z"
+      "syncedAt": "2026-12-03T13:20:30.973Z"
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Olive Green::M": {
       "hash": "{\"name\":\"Fashion - Olive Green - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001m031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
@@ -17606,7 +17606,7 @@
       "syncedAt": "2026-12-03T12:17:39.942Z"
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Olive Green::S": {
-      "hash": "{\"name\":\"Fashion - Olive Green - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
+      "hash": "{\"name\":\"Fashion - Olive Green - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
       "fields": {
         "name": "Fashion - Olive Green - S",
         "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
@@ -17614,12 +17614,12 @@
         "barcode": "22001s031226125olivegreen",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206266092-1b8f7318-1ee0-486a-a09e-c7168379a424",
       "name": "Fashion - Olive Green - S",
-      "syncedAt": "2026-12-03T12:17:46.921Z"
+      "syncedAt": "2026-12-03T13:20:39.737Z"
     },
     "prod-70dfbbb9-8dcf-42bb-bb71-b0ed76d20bfd": {
       "hash": "{\"name\":\"Active Man\",\"description\":\"Men's Golf Shirt\",\"price\":180,\"barcode\":\"346#\",\"category\":\"Tops\",\"subcategory\":\"Men's Golf Shirts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b32781ff-1ecd-4ae8-b565-832b883ee17b.png\"}",
@@ -18100,12 +18100,12 @@
       "syncedAt": "2026-12-02T13:01:00.135Z"
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::7/8": {
-      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 7/8\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 7/8\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt05687803122650navybluedustypink\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Dusty Pink - 7/8",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt05687803122650navybluedustypink",
         "category": "Kids",
         "subcategory": "",
         "stock": 2,
@@ -18113,7 +18113,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216480013-18e4bf47-7456-4610-aed7-587bb18d4c6d",
       "name": "JH - Navy Blue/Dusty Pink - 7/8",
-      "syncedAt": "2026-12-02T13:01:27.988Z"
+      "syncedAt": "2026-12-03T13:20:22.418Z"
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::9/10": {
       "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 9/10\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
@@ -18888,6 +18888,470 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796293016930-c092a4eb-7b9a-4dbd-ac8a-6ec9a1767e4d",
       "name": "Buloss - Hot P/Turquoise/Purple - 8-10",
       "syncedAt": "2026-12-03T10:17:06.801Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Grey::2": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Grey - 2\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e8085ea1-6b4c-4582-906b-73d528997540.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Grey - 2",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e8085ea1-6b4c-4582-906b-73d528997540.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796302701524-2525af1b-a466-4813-b9fc-f4942df9184f",
+      "name": "Junior Slip-on Shoes - Grey - 2",
+      "syncedAt": "2026-12-03T12:58:30.053Z"
+    },
+    "prod-7df3adce-f00a-47d2-a7be-1c867db3f890::Grey::11": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Grey - 11\",\"description\":\"Stretchy slip-on shoes for Junior Kids\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2499ed61-5ff0-4a69-a15e-8830d165f7f8.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Grey - 11",
+        "description": "Stretchy slip-on shoes for Junior Kids",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2499ed61-5ff0-4a69-a15e-8830d165f7f8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796302730995-67f57c7f-86f2-42bd-a69f-63fc1218f080",
+      "name": "Junior Slip-on Shoes - Grey - 11",
+      "syncedAt": "2026-12-03T12:58:59.619Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Grey::1.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Grey - 1.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e8085ea1-6b4c-4582-906b-73d528997540.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Grey - 1.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e8085ea1-6b4c-4582-906b-73d528997540.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303268977-59f9d7b2-9545-4dc7-945e-df9c9c8f757a",
+      "name": "Junior Slip-on Shoes - Grey - 1.5",
+      "syncedAt": "2026-12-03T13:07:57.665Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Grey::2.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Grey - 2.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e8085ea1-6b4c-4582-906b-73d528997540.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Grey - 2.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e8085ea1-6b4c-4582-906b-73d528997540.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303296051-0a400518-693d-4347-b0bd-1a7c40415989",
+      "name": "Junior Slip-on Shoes - Grey - 2.5",
+      "syncedAt": "2026-12-03T13:08:24.482Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Grey::13.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Grey - 13.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e8085ea1-6b4c-4582-906b-73d528997540.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Grey - 13.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e8085ea1-6b4c-4582-906b-73d528997540.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303323205-45b65b08-7df5-44ba-804c-3dbee21d2f3f",
+      "name": "Junior Slip-on Shoes - Grey - 13.5",
+      "syncedAt": "2026-12-03T13:08:52.334Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Pink::2": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Pink - 2\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a74c6f67-1ab6-471c-a736-7878fc7cc6fd.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Pink - 2",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a74c6f67-1ab6-471c-a736-7878fc7cc6fd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303352220-72f1ca56-d09a-459d-8961-d3ef9481945e",
+      "name": "Junior Slip-on Shoes - Pink - 2",
+      "syncedAt": "2026-12-03T13:09:20.896Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Pink::1.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Pink - 1.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a74c6f67-1ab6-471c-a736-7878fc7cc6fd.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Pink - 1.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a74c6f67-1ab6-471c-a736-7878fc7cc6fd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303380071-54c4e455-86bb-4a05-8369-5e1700b1dee3",
+      "name": "Junior Slip-on Shoes - Pink - 1.5",
+      "syncedAt": "2026-12-03T13:09:48.357Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Black::2": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Black - 2\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Black - 2",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303408754-b4ab0254-8fc7-4c8e-b0b7-2e73df89496d",
+      "name": "Junior Slip-on Shoes - Black - 2",
+      "syncedAt": "2026-12-03T13:10:17.588Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Black::1.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Black - 1.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Black - 1.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303435188-d2f786fd-583b-4693-bff1-2b3350051dce",
+      "name": "Junior Slip-on Shoes - Black - 1.5",
+      "syncedAt": "2026-12-03T13:10:43.707Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Black::2.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Black - 2.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Black - 2.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303462226-b4eb2827-acea-4687-9386-fb17cb096fab",
+      "name": "Junior Slip-on Shoes - Black - 2.5",
+      "syncedAt": "2026-12-03T13:11:10.359Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Black::12.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Black - 12.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Black - 12.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303488821-9dac6d03-ad4d-4c8f-866c-a04d664d5540",
+      "name": "Junior Slip-on Shoes - Black - 12.5",
+      "syncedAt": "2026-12-03T13:11:36.989Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Black::13.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Black - 13.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Black - 13.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303516602-1bf7a846-dd14-4b2a-8cdd-9124d8c686ff",
+      "name": "Junior Slip-on Shoes - Black - 13.5",
+      "syncedAt": "2026-12-03T13:12:04.825Z"
+    },
+    "prod-878c253a-9019-411e-840a-40d342ead1a0::Grey::8": {
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Grey - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984f27d7-97cc-46af-9f1f-578842c4f520.jpg\"}",
+      "fields": {
+        "name": "Infant Slip-on Shoes - Grey - 8",
+        "description": "Stretchy slip-on shoes for Infants.",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Infant Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984f27d7-97cc-46af-9f1f-578842c4f520.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303545636-fcb9ee4b-7710-44b1-9991-8f0c5583457c",
+      "name": "Infant Slip-on Shoes - Grey - 8",
+      "syncedAt": "2026-12-03T13:12:33.323Z"
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Navy Blue::2": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Navy Blue - 2\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4441daf4-39f4-4a56-80c4-63bd0c0d572b.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Navy Blue - 2",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4441daf4-39f4-4a56-80c4-63bd0c0d572b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303573560-1a61f7ad-6df5-42ee-94d3-ada88bfdfd02",
+      "name": "Junior Slip-on Shoes - Navy Blue - 2",
+      "syncedAt": "2026-12-03T13:13:02.784Z"
+    },
+    "prod-7df3adce-f00a-47d2-a7be-1c867db3f890::Grey::10.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Grey - 10.5\",\"description\":\"Stretchy slip-on shoes for Junior Kids\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2499ed61-5ff0-4a69-a15e-8830d165f7f8.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Grey - 10.5",
+        "description": "Stretchy slip-on shoes for Junior Kids",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2499ed61-5ff0-4a69-a15e-8830d165f7f8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303601240-5e1d93b1-b8bd-47e1-805d-1c485214ebf3",
+      "name": "Junior Slip-on Shoes - Grey - 10.5",
+      "syncedAt": "2026-12-03T13:13:29.958Z"
+    },
+    "prod-7df3adce-f00a-47d2-a7be-1c867db3f890::Black::11": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Black - 11\",\"description\":\"Stretchy slip-on shoes for Junior Kids\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fbbff7f4-429f-4f6e-ba7f-42312564c46a.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Black - 11",
+        "description": "Stretchy slip-on shoes for Junior Kids",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fbbff7f4-429f-4f6e-ba7f-42312564c46a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303629372-e92eecda-0236-4ef5-815d-91b7249f94b1",
+      "name": "Junior Slip-on Shoes - Black - 11",
+      "syncedAt": "2026-12-03T13:13:57.811Z"
+    },
+    "prod-7df3adce-f00a-47d2-a7be-1c867db3f890::Black::10.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Black - 10.5\",\"description\":\"Stretchy slip-on shoes for Junior Kids\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fbbff7f4-429f-4f6e-ba7f-42312564c46a.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Black - 10.5",
+        "description": "Stretchy slip-on shoes for Junior Kids",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fbbff7f4-429f-4f6e-ba7f-42312564c46a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303657222-b2df52c3-671d-4933-9fe9-f2888ef7e8e0",
+      "name": "Junior Slip-on Shoes - Black - 10.5",
+      "syncedAt": "2026-12-03T13:14:25.318Z"
+    },
+    "prod-7df3adce-f00a-47d2-a7be-1c867db3f890::Navy Blue::10.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Navy Blue - 10.5\",\"description\":\"Stretchy slip-on shoes for Junior Kids\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff6cee6e-e8ff-46d8-a954-e7d1aaf95321.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Navy Blue - 10.5",
+        "description": "Stretchy slip-on shoes for Junior Kids",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff6cee6e-e8ff-46d8-a954-e7d1aaf95321.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303684255-a75a6577-92cc-48c1-8443-819d27b0005b",
+      "name": "Junior Slip-on Shoes - Navy Blue - 10.5",
+      "syncedAt": "2026-12-03T13:14:53.012Z"
+    },
+    "prod-878c253a-9019-411e-840a-40d342ead1a0::Grey::9": {
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Grey - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984f27d7-97cc-46af-9f1f-578842c4f520.jpg\"}",
+      "fields": {
+        "name": "Infant Slip-on Shoes - Grey - 9",
+        "description": "Stretchy slip-on shoes for Infants.",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Infant Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984f27d7-97cc-46af-9f1f-578842c4f520.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303711682-912f6f42-54af-4314-b7d3-acc4952106a9",
+      "name": "Infant Slip-on Shoes - Grey - 9",
+      "syncedAt": "2026-12-03T13:15:19.263Z"
+    },
+    "prod-878c253a-9019-411e-840a-40d342ead1a0::Pink::9": {
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Pink - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcff2e2d-00d4-477f-9ee1-29e397fd1668.jpg\"}",
+      "fields": {
+        "name": "Infant Slip-on Shoes - Pink - 9",
+        "description": "Stretchy slip-on shoes for Infants.",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Infant Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcff2e2d-00d4-477f-9ee1-29e397fd1668.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303738513-8ebcf00d-013a-49c8-99f7-33a72867c8ba",
+      "name": "Infant Slip-on Shoes - Pink - 9",
+      "syncedAt": "2026-12-03T13:15:46.932Z"
+    },
+    "prod-878c253a-9019-411e-840a-40d342ead1a0::Pink::9.5": {
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Pink - 9.5\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcff2e2d-00d4-477f-9ee1-29e397fd1668.jpg\"}",
+      "fields": {
+        "name": "Infant Slip-on Shoes - Pink - 9.5",
+        "description": "Stretchy slip-on shoes for Infants.",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Infant Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcff2e2d-00d4-477f-9ee1-29e397fd1668.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303766573-45210c9f-595a-4d01-84ca-b60cb98f643f",
+      "name": "Infant Slip-on Shoes - Pink - 9.5",
+      "syncedAt": "2026-12-03T13:16:14.375Z"
+    },
+    "prod-878c253a-9019-411e-840a-40d342ead1a0::Black::8": {
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
+      "fields": {
+        "name": "Infant Slip-on Shoes - Black - 8",
+        "description": "Stretchy slip-on shoes for Infants.",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Infant Slip-on Shoes",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303794206-06004c6c-9009-47cb-b864-473870049e11",
+      "name": "Infant Slip-on Shoes - Black - 8",
+      "syncedAt": "2026-12-03T13:16:42.324Z"
+    },
+    "prod-878c253a-9019-411e-840a-40d342ead1a0::Black::9": {
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
+      "fields": {
+        "name": "Infant Slip-on Shoes - Black - 9",
+        "description": "Stretchy slip-on shoes for Infants.",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Infant Slip-on Shoes",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303821525-7d1bbac5-4f33-478e-97a9-2415d5af621d",
+      "name": "Infant Slip-on Shoes - Black - 9",
+      "syncedAt": "2026-12-03T13:17:09.300Z"
+    },
+    "prod-878c253a-9019-411e-840a-40d342ead1a0::Black::9.5": {
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 9.5\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
+      "fields": {
+        "name": "Infant Slip-on Shoes - Black - 9.5",
+        "description": "Stretchy slip-on shoes for Infants.",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Infant Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303848344-e5a5841d-9507-495e-abc6-5a3285eba4b5",
+      "name": "Infant Slip-on Shoes - Black - 9.5",
+      "syncedAt": "2026-12-03T13:17:35.994Z"
+    },
+    "prod-f8e19438-19a8-48ce-892a-162d539da51c::Black::6": {
+      "hash": "{\"name\":\"Slip-on Shoes - Black - 6\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08fb2fe0-cd6c-4653-9e56-29ad58008330.jpg\"}",
+      "fields": {
+        "name": "Slip-on Shoes - Black - 6",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08fb2fe0-cd6c-4653-9e56-29ad58008330.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303878989-beba732d-c8ac-4963-9883-cce82bc144ff",
+      "name": "Slip-on Shoes - Black - 6",
+      "syncedAt": "2026-12-03T13:18:07.589Z"
+    },
+    "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::2": {
+      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 2\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
+      "fields": {
+        "name": "Slip-on Shoes - Navy Blue - 2",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303910271-2baf0392-5ed8-4360-8664-f0d84748662f",
+      "name": "Slip-on Shoes - Navy Blue - 2",
+      "syncedAt": "2026-12-03T13:18:38.312Z"
+    },
+    "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::5": {
+      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 5\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
+      "fields": {
+        "name": "Slip-on Shoes - Navy Blue - 5",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303939464-a429a40a-2613-4f12-8ec1-1d178a8042b8",
+      "name": "Slip-on Shoes - Navy Blue - 5",
+      "syncedAt": "2026-12-03T13:19:08.014Z"
+    },
+    "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::6": {
+      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 6\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
+      "fields": {
+        "name": "Slip-on Shoes - Navy Blue - 6",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303968911-fb3e38c1-a469-4dbf-8aae-61cdf398c2b2",
+      "name": "Slip-on Shoes - Navy Blue - 6",
+      "syncedAt": "2026-12-03T13:19:38.289Z"
+    },
+    "prod-878c253a-9019-411e-840a-40d342ead1a0::Navy Blue::8": {
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Navy Blue - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a2702362-1f7c-4989-909f-ba2874846809.jpg\"}",
+      "fields": {
+        "name": "Infant Slip-on Shoes - Navy Blue - 8",
+        "description": "Stretchy slip-on shoes for Infants.",
+        "price": 80,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Infant Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a2702362-1f7c-4989-909f-ba2874846809.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303998414-572278ba-f627-4ec5-a616-22eb702cdaf4",
+      "name": "Infant Slip-on Shoes - Navy Blue - 8",
+      "syncedAt": "2026-12-03T13:20:06.607Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
