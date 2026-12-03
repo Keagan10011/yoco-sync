@@ -1138,11 +1138,11 @@
       "baseline": true
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::32": {
-      "hash": "{\"name\":\"Glow - Black - 32\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"l024263201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "hash": "{\"name\":\"Glow - Black - 32\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024263201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
       "fields": {
         "name": "Glow - Black - 32",
         "description": "Glow brand dresses",
-        "price": 110,
+        "price": 95,
         "barcode": "l024263201122695black",
         "category": "Dresses",
         "subcategory": "",
@@ -1151,14 +1151,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132051160-406a278b-bad0-4970-9c26-ca987cc75fdd",
       "name": "Glow - Black - 32",
-      "syncedAt": "2026-12-01T13:34:19.525Z"
+      "syncedAt": "2026-12-03T06:57:12.498Z"
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::36": {
-      "hash": "{\"name\":\"Glow - Black - 36\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"l024263601122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "hash": "{\"name\":\"Glow - Black - 36\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024263601122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
       "fields": {
         "name": "Glow - Black - 36",
         "description": "Glow brand dresses",
-        "price": 110,
+        "price": 95,
         "barcode": "l024263601122695black",
         "category": "Dresses",
         "subcategory": "",
@@ -1167,14 +1167,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132552731-05d7a295-99ab-4c9e-ade4-2d87708e3be5",
       "name": "Glow - Black - 36",
-      "syncedAt": "2026-12-01T13:42:41.695Z"
+      "syncedAt": "2026-12-03T06:57:22.908Z"
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::38": {
-      "hash": "{\"name\":\"Glow - Black - 38\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"l024263801122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "hash": "{\"name\":\"Glow - Black - 38\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024263801122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
       "fields": {
         "name": "Glow - Black - 38",
         "description": "Glow brand dresses",
-        "price": 110,
+        "price": 95,
         "barcode": "l024263801122695black",
         "category": "Dresses",
         "subcategory": "",
@@ -1183,14 +1183,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132581535-d2831dee-232d-4b28-aaaa-bcb23bd9c2e0",
       "name": "Glow - Black - 38",
-      "syncedAt": "2026-12-01T13:43:11.268Z"
+      "syncedAt": "2026-12-03T06:57:31.145Z"
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::42": {
-      "hash": "{\"name\":\"Glow - Black - 42\",\"description\":\"Glow brand dresses\",\"price\":110,\"barcode\":\"l024264201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "hash": "{\"name\":\"Glow - Black - 42\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024264201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
       "fields": {
         "name": "Glow - Black - 42",
         "description": "Glow brand dresses",
-        "price": 110,
+        "price": 95,
         "barcode": "l024264201122695black",
         "category": "Dresses",
         "subcategory": "",
@@ -1199,7 +1199,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132611273-0df4ebea-9b2f-4667-b907-528e818b5aa2",
       "name": "Glow - Black - 42",
-      "syncedAt": "2026-12-01T13:43:39.968Z"
+      "syncedAt": "2026-12-03T06:57:39.764Z"
     },
     "prod-2fddb330-de2e-462e-8990-a7f1cfc4901d::Sand::L": {
       "hash": "{\"name\":\"New Fashion - Sand - L\",\"description\":\"Thin Breathable Material Blouse\\n100% Polyester\",\"price\":200,\"barcode\":\"cx502l011226200sand\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg\"}",
@@ -2810,11 +2810,11 @@
       "baseline": true
     },
     "prod-63a43227-5dc7-45b6-936a-5fc0193ee70e::Black::32": {
-      "hash": "{\"name\":\"R&S - Black - 32\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"dr3201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
+      "hash": "{\"name\":\"R&S - Black - 32\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"dr3201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
       "fields": {
         "name": "R&S - Black - 32",
         "description": "R&S DRESSES",
-        "price": 110,
+        "price": 95,
         "barcode": "dr3201122695black",
         "category": "Dresses",
         "subcategory": "",
@@ -2823,14 +2823,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132252695-37ec5ab9-eb47-46a1-9ebc-e5b9d62a6aa3",
       "name": "R&S - Black - 32",
-      "syncedAt": "2026-12-01T13:37:40.826Z"
+      "syncedAt": "2026-12-03T06:55:59.235Z"
     },
     "prod-63a43227-5dc7-45b6-936a-5fc0193ee70e::Black::34": {
-      "hash": "{\"name\":\"R&S - Black - 34\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"dr3401122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
+      "hash": "{\"name\":\"R&S - Black - 34\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"dr3401122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
       "fields": {
         "name": "R&S - Black - 34",
         "description": "R&S DRESSES",
-        "price": 110,
+        "price": 95,
         "barcode": "dr3401122695black",
         "category": "Dresses",
         "subcategory": "",
@@ -2839,14 +2839,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132639732-b16d59be-83a6-41bb-a40a-a8b2e02cd3b2",
       "name": "R&S - Black - 34",
-      "syncedAt": "2026-12-01T13:44:08.576Z"
+      "syncedAt": "2026-12-03T06:56:08.005Z"
     },
     "prod-63a43227-5dc7-45b6-936a-5fc0193ee70e::Black::36": {
-      "hash": "{\"name\":\"R&S - Black - 36\",\"description\":\"R&S DRESSES\",\"price\":110,\"barcode\":\"dr3601122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
+      "hash": "{\"name\":\"R&S - Black - 36\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"dr3601122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
       "fields": {
         "name": "R&S - Black - 36",
         "description": "R&S DRESSES",
-        "price": 110,
+        "price": 95,
         "barcode": "dr3601122695black",
         "category": "Dresses",
         "subcategory": "",
@@ -2855,7 +2855,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132669113-80cb58d4-82ae-4412-b1ca-ec8780783000",
       "name": "R&S - Black - 36",
-      "syncedAt": "2026-12-01T13:44:37.261Z"
+      "syncedAt": "2026-12-03T06:56:15.445Z"
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::6": {
       "hash": "{\"name\":\"Safari - Brown - 6\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c6011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
@@ -11902,100 +11902,100 @@
       "syncedAt": "2026-11-27T07:30:23.508Z"
     },
     "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Black::3": {
-      "hash": "{\"name\":\"Honeymoon - Black - 3\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Black - 3\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
       "fields": {
         "name": "Honeymoon - Black - 3",
         "description": "Comfortable and durable ankle boots. Furr inline.",
         "price": 300,
         "barcode": "",
-        "category": "Dresses",
-        "subcategory": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Boots",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765717395-a0835ec9-9629-4bed-837a-d8bda33f2c01",
       "name": "Honeymoon - Black - 3",
-      "syncedAt": "2026-11-27T07:48:46.906Z"
+      "syncedAt": "2026-12-03T06:56:22.536Z"
     },
     "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Black::4": {
-      "hash": "{\"name\":\"Honeymoon - Black - 4\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Black - 4\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
       "fields": {
         "name": "Honeymoon - Black - 4",
         "description": "Comfortable and durable ankle boots. Furr inline.",
         "price": 300,
         "barcode": "",
-        "category": "Dresses",
-        "subcategory": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Boots",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765745874-83f69dcb-d5d9-43af-8312-51fb1721eb8f",
       "name": "Honeymoon - Black - 4",
-      "syncedAt": "2026-11-27T07:49:14.911Z"
+      "syncedAt": "2026-12-03T06:56:30.628Z"
     },
     "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Black::5": {
-      "hash": "{\"name\":\"Honeymoon - Black - 5\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Black - 5\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg\"}",
       "fields": {
         "name": "Honeymoon - Black - 5",
         "description": "Comfortable and durable ankle boots. Furr inline.",
         "price": 300,
         "barcode": "",
-        "category": "Dresses",
-        "subcategory": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Boots",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/878daea7-ac21-42e2-b84a-3275f3c6b076.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765774415-8b52e063-c737-4cc7-800e-fcfa69538f4e",
       "name": "Honeymoon - Black - 5",
-      "syncedAt": "2026-11-27T07:49:43.218Z"
+      "syncedAt": "2026-12-03T06:56:39.102Z"
     },
     "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Coffee Brown::3": {
-      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 3\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 3\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
       "fields": {
         "name": "Honeymoon - Coffee Brown - 3",
         "description": "Comfortable and durable ankle boots. Furr inline.",
         "price": 300,
         "barcode": "",
-        "category": "Dresses",
-        "subcategory": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Boots",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765803748-13dc1711-37f2-4199-8a73-f3634b4ed0f0",
       "name": "Honeymoon - Coffee Brown - 3",
-      "syncedAt": "2026-11-27T07:50:12.932Z"
+      "syncedAt": "2026-12-03T06:56:47.334Z"
     },
     "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Coffee Brown::4": {
-      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 4\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 4\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
       "fields": {
         "name": "Honeymoon - Coffee Brown - 4",
         "description": "Comfortable and durable ankle boots. Furr inline.",
         "price": 300,
         "barcode": "",
-        "category": "Dresses",
-        "subcategory": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Boots",
         "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765831301-1255a58b-d271-43eb-89eb-f67836308af4",
       "name": "Honeymoon - Coffee Brown - 4",
-      "syncedAt": "2026-11-27T07:50:39.858Z"
+      "syncedAt": "2026-12-03T06:56:56.083Z"
     },
     "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Coffee Brown::5": {
-      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 5\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 5\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
       "fields": {
         "name": "Honeymoon - Coffee Brown - 5",
         "description": "Comfortable and durable ankle boots. Furr inline.",
         "price": 300,
         "barcode": "",
-        "category": "Dresses",
-        "subcategory": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Boots",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765859495-350ed898-a273-481d-9c2e-eb89855abccf",
       "name": "Honeymoon - Coffee Brown - 5",
-      "syncedAt": "2026-11-27T07:51:08.783Z"
+      "syncedAt": "2026-12-03T06:57:04.401Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::One Size": {
       "hash": "{\"name\":\"Nail Kit - Purple - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
@@ -18370,6 +18370,166 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220159759-beb1bfe5-e4c4-455e-93db-b1dc0b52fcc5",
       "name": "JIU Design - Dark Green Camo - 40",
       "syncedAt": "2026-12-02T14:02:50.665Z"
+    },
+    "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Blue::One Size": {
+      "hash": "{\"name\":\"Baby's Sun Hat - Blue - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ce43c1f9-b6a6-43ef-9471-1f9fb92158e5.jpg\"}",
+      "fields": {
+        "name": "Baby's Sun Hat - Blue - One Size",
+        "description": "Baby's Sun Hat\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ce43c1f9-b6a6-43ef-9471-1f9fb92158e5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796278930142-379ca5d5-77cd-4952-9888-ae2088ded23c",
+      "name": "Baby's Sun Hat - Blue - One Size",
+      "syncedAt": "2026-12-03T06:22:20.050Z"
+    },
+    "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Pink::One Size": {
+      "hash": "{\"name\":\"Baby's Sun Hat - Pink - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/811dc625-aec3-4f82-a5c6-1815006592dd.jpg\"}",
+      "fields": {
+        "name": "Baby's Sun Hat - Pink - One Size",
+        "description": "Baby's Sun Hat\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/811dc625-aec3-4f82-a5c6-1815006592dd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796279483887-879c03f5-7264-4c18-812d-087aab778bb3",
+      "name": "Baby's Sun Hat - Pink - One Size",
+      "syncedAt": "2026-12-03T06:31:33.408Z"
+    },
+    "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Beige::One Size": {
+      "hash": "{\"name\":\"Baby's Sun Hat - Beige - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/092beeeb-d602-4185-b45f-460046ffc5d5.jpg\"}",
+      "fields": {
+        "name": "Baby's Sun Hat - Beige - One Size",
+        "description": "Baby's Sun Hat\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/092beeeb-d602-4185-b45f-460046ffc5d5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796279514070-3b093db4-4aba-4cb4-802f-4df479a409bc",
+      "name": "Baby's Sun Hat - Beige - One Size",
+      "syncedAt": "2026-12-03T06:32:03.502Z"
+    },
+    "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Peach::One Size": {
+      "hash": "{\"name\":\"Baby's Sun Hat - Peach - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ce096d2c-2f0b-4d65-9b97-1c379f922821.jpg\"}",
+      "fields": {
+        "name": "Baby's Sun Hat - Peach - One Size",
+        "description": "Baby's Sun Hat\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ce096d2c-2f0b-4d65-9b97-1c379f922821.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796279545066-b2244c7c-00c7-41ab-b762-04624d701841",
+      "name": "Baby's Sun Hat - Peach - One Size",
+      "syncedAt": "2026-12-03T06:32:34.867Z"
+    },
+    "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Light Pink::One Size": {
+      "hash": "{\"name\":\"Baby's Sun Hat - Light Pink - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1421683e-7c86-4211-9211-3cf7466aabb4.jpg\"}",
+      "fields": {
+        "name": "Baby's Sun Hat - Light Pink - One Size",
+        "description": "Baby's Sun Hat\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1421683e-7c86-4211-9211-3cf7466aabb4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796279575368-2efaa950-94cd-4050-b7b0-faeb422ad7b0",
+      "name": "Baby's Sun Hat - Light Pink - One Size",
+      "syncedAt": "2026-12-03T06:33:04.869Z"
+    },
+    "prod-e806fc01-d03c-4937-a695-1114ea585ade::Red::One Size": {
+      "hash": "{\"name\":\"Baby Caps - Red - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/80cc3049-dc61-4713-9c5e-7eb6b4a14b36.jpg\"}",
+      "fields": {
+        "name": "Baby Caps - Red - One Size",
+        "description": "Baby Caps\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/80cc3049-dc61-4713-9c5e-7eb6b4a14b36.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280641703-dd62064a-afa3-4cd4-b9ee-665152f17ee0",
+      "name": "Baby Caps - Red - One Size",
+      "syncedAt": "2026-12-03T06:50:50.892Z"
+    },
+    "prod-e806fc01-d03c-4937-a695-1114ea585ade::Pink::One Size": {
+      "hash": "{\"name\":\"Baby Caps - Pink - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0ff35227-60aa-4952-8a71-98783768fb70.jpg\"}",
+      "fields": {
+        "name": "Baby Caps - Pink - One Size",
+        "description": "Baby Caps\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0ff35227-60aa-4952-8a71-98783768fb70.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280847076-85fe9bba-e31a-45bc-9e0b-990263afc3f9",
+      "name": "Baby Caps - Pink - One Size",
+      "syncedAt": "2026-12-03T06:54:16.995Z"
+    },
+    "prod-e806fc01-d03c-4937-a695-1114ea585ade::Beige::One Size": {
+      "hash": "{\"name\":\"Baby Caps - Beige - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cdc414ff-845b-4d8c-aeff-3d0ece042650.jpg\"}",
+      "fields": {
+        "name": "Baby Caps - Beige - One Size",
+        "description": "Baby Caps\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cdc414ff-845b-4d8c-aeff-3d0ece042650.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280878043-55b9979e-372d-4b32-b2fc-68cb4d471d2b",
+      "name": "Baby Caps - Beige - One Size",
+      "syncedAt": "2026-12-03T06:54:47.529Z"
+    },
+    "prod-e806fc01-d03c-4937-a695-1114ea585ade::Brown::One Size": {
+      "hash": "{\"name\":\"Baby Caps - Brown - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e7f75d32-e955-40ef-a248-854af31a5c77.jpg\"}",
+      "fields": {
+        "name": "Baby Caps - Brown - One Size",
+        "description": "Baby Caps\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e7f75d32-e955-40ef-a248-854af31a5c77.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280908920-5c9a7424-8305-4e12-a713-5dbdf7326b9e",
+      "name": "Baby Caps - Brown - One Size",
+      "syncedAt": "2026-12-03T06:55:20.018Z"
+    },
+    "prod-e806fc01-d03c-4937-a695-1114ea585ade::Yellow::One Size": {
+      "hash": "{\"name\":\"Baby Caps - Yellow - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e1a3ea10-2498-4fe8-837b-cd1d99dfc575.jpg\"}",
+      "fields": {
+        "name": "Baby Caps - Yellow - One Size",
+        "description": "Baby Caps\n100% Polyester",
+        "price": 40,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Hats",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e1a3ea10-2498-4fe8-837b-cd1d99dfc575.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280941512-8a666a73-67b1-4672-99b0-a2fba364eca5",
+      "name": "Baby Caps - Yellow - One Size",
+      "syncedAt": "2026-12-03T06:55:51.052Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
