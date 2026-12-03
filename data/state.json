@@ -5190,20 +5190,20 @@
       "syncedAt": "2026-12-01T10:59:56.341Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Black::5": {
-      "hash": "{\"name\":\"PAIER - Black - 5\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50501122670black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
+      "hash": "{\"name\":\"PAIER - Black - 5\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50503122670black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
       "fields": {
         "name": "PAIER - Black - 5",
         "description": "PAIER Sandals",
         "price": 70,
-        "barcode": "d50501122670black",
+        "barcode": "d50503122670black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122849482-1dbfce8c-b447-4c6a-8598-9b85dc217e56",
       "name": "PAIER - Black - 5",
-      "syncedAt": "2026-12-01T11:00:59.516Z"
+      "syncedAt": "2026-12-03T10:18:48.428Z"
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Bronze::4": {
       "hash": "{\"name\":\"PAIER - Bronze - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50401122670bronze\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e7063a4-ce52-4ef4-bc47-351202ffd296.jpg\"}",
@@ -6398,7 +6398,7 @@
       "syncedAt": "2026-12-01T07:41:04.742Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::7": {
-      "hash": "{\"name\":\"Fliegen - Camo - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21057011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Camo - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21057011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
       "fields": {
         "name": "Fliegen - Camo - 7",
         "description": "Multi Colour Men's Sneakers",
@@ -6406,12 +6406,12 @@
         "barcode": "m21057011226130camo",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110884186-148dcac0-2ad0-4355-80d0-a37c1bbf4b5d",
       "name": "Fliegen - Camo - 7",
-      "syncedAt": "2026-12-01T07:41:32.970Z"
+      "syncedAt": "2026-12-03T10:18:38.718Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::8": {
       "hash": "{\"name\":\"Fliegen - Camo - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
@@ -6430,7 +6430,7 @@
       "syncedAt": "2026-12-01T07:42:00.760Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::9": {
-      "hash": "{\"name\":\"Fliegen - Camo - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Camo - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
       "fields": {
         "name": "Fliegen - Camo - 9",
         "description": "Multi Colour Men's Sneakers",
@@ -6438,12 +6438,12 @@
         "barcode": "m21059011226130camo",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110940214-0737d02f-73fe-4a01-8720-f0a5505ab786",
       "name": "Fliegen - Camo - 9",
-      "syncedAt": "2026-12-01T07:42:28.838Z"
+      "syncedAt": "2026-12-03T10:17:16.830Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Camo::10": {
       "hash": "{\"name\":\"Fliegen - Camo - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130camo\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8fcf92b3-082d-4246-a707-797447db3b22.jpg\"}",
@@ -6510,7 +6510,7 @@
       "syncedAt": "2026-12-01T07:44:22.697Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::8": {
-      "hash": "{\"name\":\"Fliegen - Grey - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Grey - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
       "fields": {
         "name": "Fliegen - Grey - 8",
         "description": "Multi Colour Men's Sneakers",
@@ -6518,15 +6518,15 @@
         "barcode": "m21058011226130grey",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111081872-8d3acec5-c191-4ace-b301-7049582ae6b6",
       "name": "Fliegen - Grey - 8",
-      "syncedAt": "2026-12-01T07:44:50.366Z"
+      "syncedAt": "2026-12-03T10:17:27.788Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::9": {
-      "hash": "{\"name\":\"Fliegen - Grey - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Grey - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
       "fields": {
         "name": "Fliegen - Grey - 9",
         "description": "Multi Colour Men's Sneakers",
@@ -6534,15 +6534,15 @@
         "barcode": "m21059011226130grey",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111109723-e065641a-a384-4a59-b0b7-4982ffa9e7fc",
       "name": "Fliegen - Grey - 9",
-      "syncedAt": "2026-12-01T07:45:17.744Z"
+      "syncedAt": "2026-12-03T10:17:37.034Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::10": {
-      "hash": "{\"name\":\"Fliegen - Grey - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Grey - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
       "fields": {
         "name": "Fliegen - Grey - 10",
         "description": "Multi Colour Men's Sneakers",
@@ -6550,12 +6550,12 @@
         "barcode": "m210510011226130grey",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111136619-412ebf8b-cb37-471c-b8ea-899cea6391d7",
       "name": "Fliegen - Grey - 10",
-      "syncedAt": "2026-12-01T07:45:44.733Z"
+      "syncedAt": "2026-12-03T10:17:48.716Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::11": {
       "hash": "{\"name\":\"Fliegen - Grey - 11\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210511011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
@@ -6574,7 +6574,7 @@
       "syncedAt": "2026-12-01T07:46:12.148Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::6": {
-      "hash": "{\"name\":\"Fliegen - White - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21056011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White - 6\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21056011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
       "fields": {
         "name": "Fliegen - White - 6",
         "description": "Multi Colour Men's Sneakers",
@@ -6582,15 +6582,15 @@
         "barcode": "m21056011226130white",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111192020-c0c9bffb-8738-4896-8a87-4e93c4bd7261",
       "name": "Fliegen - White - 6",
-      "syncedAt": "2026-12-01T07:46:40.549Z"
+      "syncedAt": "2026-12-03T10:18:19.446Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::7": {
-      "hash": "{\"name\":\"Fliegen - White - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21057011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White - 7\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21057011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
       "fields": {
         "name": "Fliegen - White - 7",
         "description": "Multi Colour Men's Sneakers",
@@ -6598,12 +6598,12 @@
         "barcode": "m21057011226130white",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111219815-a46eb8d1-99b9-49c1-87eb-6992c400d90d",
       "name": "Fliegen - White - 7",
-      "syncedAt": "2026-12-01T07:47:07.799Z"
+      "syncedAt": "2026-12-03T10:18:28.924Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::8": {
       "hash": "{\"name\":\"Fliegen - White - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
@@ -6622,7 +6622,7 @@
       "syncedAt": "2026-12-01T07:47:35.934Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::9": {
-      "hash": "{\"name\":\"Fliegen - White - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
       "fields": {
         "name": "Fliegen - White - 9",
         "description": "Multi Colour Men's Sneakers",
@@ -6630,12 +6630,12 @@
         "barcode": "m21059011226130white",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111275337-06ea9a30-a5bf-4814-945a-1c8eba7bcc6a",
       "name": "Fliegen - White - 9",
-      "syncedAt": "2026-12-01T07:48:03.694Z"
+      "syncedAt": "2026-12-03T10:17:58.575Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::10": {
       "hash": "{\"name\":\"Fliegen - White - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
@@ -6670,7 +6670,7 @@
       "syncedAt": "2026-12-01T07:49:33.566Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::8": {
-      "hash": "{\"name\":\"Fliegen - Navy Blue - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130navyblue\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Navy Blue - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130navyblue\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
       "fields": {
         "name": "Fliegen - Navy Blue - 8",
         "description": "Multi Colour Men's Sneakers",
@@ -6678,12 +6678,12 @@
         "barcode": "m21058011226130navyblue",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 3,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111648297-42e8b8d4-a060-4218-b38b-56bdad88ba3d",
       "name": "Fliegen - Navy Blue - 8",
-      "syncedAt": "2026-12-01T07:54:16.702Z"
+      "syncedAt": "2026-12-03T10:18:08.166Z"
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Navy Blue::10": {
       "hash": "{\"name\":\"Fliegen - Navy Blue - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130navyblue\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef0d5376-aced-48c2-b189-6a69c0a472bc.jpg\"}",
@@ -6766,7 +6766,7 @@
       "syncedAt": "2026-11-25T05:21:14.856Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::5": {
-      "hash": "{\"name\":\"Direct - Black - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
+      "hash": "{\"name\":\"Direct - Black - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
       "fields": {
         "name": "Direct - Black - 5",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -6774,15 +6774,15 @@
         "barcode": "w145011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584109662-82a52fa1-7c15-4fee-8c30-c9421755ee3b",
       "name": "Direct - Black - 5",
-      "syncedAt": "2026-12-01T06:29:09.341Z"
+      "syncedAt": "2026-12-03T10:18:57.781Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::6": {
-      "hash": "{\"name\":\"Direct - Black - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w146011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
+      "hash": "{\"name\":\"Direct - Black - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w146011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
       "fields": {
         "name": "Direct - Black - 6",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -6790,15 +6790,15 @@
         "barcode": "w146011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584139846-59763d49-ceff-4a4c-9079-8f1ef4d97591",
       "name": "Direct - Black - 6",
-      "syncedAt": "2026-12-01T06:29:18.056Z"
+      "syncedAt": "2026-12-03T10:19:07.630Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Black::7": {
-      "hash": "{\"name\":\"Direct - Black - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w147011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
+      "hash": "{\"name\":\"Direct - Black - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w147011226200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg\"}",
       "fields": {
         "name": "Direct - Black - 7",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -6806,12 +6806,12 @@
         "barcode": "w147011226200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8c7e4ba-4880-4615-836d-4cd3cc1e6172.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584168377-f8605119-509b-49fc-8f95-ed7df4fb38cf",
       "name": "Direct - Black - 7",
-      "syncedAt": "2026-12-01T06:29:26.795Z"
+      "syncedAt": "2026-12-03T10:19:37.552Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::3": {
       "hash": "{\"name\":\"Direct - Khaki - 3\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w143011226200khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
@@ -6846,7 +6846,7 @@
       "syncedAt": "2026-12-01T06:29:46.083Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::5": {
-      "hash": "{\"name\":\"Direct - Khaki - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
+      "hash": "{\"name\":\"Direct - Khaki - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
       "fields": {
         "name": "Direct - Khaki - 5",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -6854,12 +6854,12 @@
         "barcode": "w145011226200khaki",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584260301-d6d26f08-55ee-489c-9b20-ef4f9a161299",
       "name": "Direct - Khaki - 5",
-      "syncedAt": "2026-12-01T06:29:54.438Z"
+      "syncedAt": "2026-12-03T10:19:18.208Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::6": {
       "hash": "{\"name\":\"Direct - Khaki - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w146011226200khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
@@ -6910,7 +6910,7 @@
       "syncedAt": "2026-12-01T06:30:18.743Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::4": {
-      "hash": "{\"name\":\"Direct - Hot Pink - 4\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w144011226200hotpink\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
+      "hash": "{\"name\":\"Direct - Hot Pink - 4\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w144011226200hotpink\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
       "fields": {
         "name": "Direct - Hot Pink - 4",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -6918,12 +6918,12 @@
         "barcode": "w144011226200hotpink",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584381074-8606b4a7-6a65-4118-b5c4-7ff98bec9b1f",
       "name": "Direct - Hot Pink - 4",
-      "syncedAt": "2026-12-01T06:30:26.788Z"
+      "syncedAt": "2026-12-03T10:19:27.566Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::5": {
       "hash": "{\"name\":\"Direct - Hot Pink - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200hotpink\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
@@ -7022,7 +7022,7 @@
       "syncedAt": "2026-12-01T06:31:15.693Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Forest Green::6": {
-      "hash": "{\"name\":\"Direct - Forest Green - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w146011226200forestgreen\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
+      "hash": "{\"name\":\"Direct - Forest Green - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w146011226200forestgreen\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
       "fields": {
         "name": "Direct - Forest Green - 6",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -7030,12 +7030,12 @@
         "barcode": "w146011226200forestgreen",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584597691-488fde46-3286-49c1-b011-556c4980dd14",
       "name": "Direct - Forest Green - 6",
-      "syncedAt": "2026-12-01T06:31:25.377Z"
+      "syncedAt": "2026-12-03T10:19:47.156Z"
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Forest Green::7": {
       "hash": "{\"name\":\"Direct - Forest Green - 7\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w147011226200forestgreen\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/00e97b08-b145-4cf8-8a35-94741c148ea8.jpg\"}",
@@ -18834,6 +18834,60 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288479053-9053dd71-f108-4c4c-9899-974098deea35",
       "name": "Buloss - Light Pink - 8-10",
       "syncedAt": "2026-12-03T09:01:27.455Z"
+    },
+    "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Yellow/Peach/Pink::5-7": {
+      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 5-7\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
+      "fields": {
+        "name": "Buloss - Yellow/Peach/Pink - 5-7",
+        "description": "3 Piece Girls Underwear.\nCombo 1- Yellow, Peach & Pink\nCombo 2- Hot Pink, Purple & Turquoise",
+        "price": 45,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796292281566-389cb914-b907-42ec-a668-20efb1383333",
+      "name": "Buloss - Yellow/Peach/Pink - 5-7",
+      "syncedAt": "2026-12-03T10:04:50.935Z"
+    },
+    "prod-bb0ebd3c-1c33-4792-981e-f70303546e22": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Cotton Road",
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+    },
+    "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Yellow/Peach/Pink::10-12": {
+      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 10-12\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
+      "fields": {
+        "name": "Buloss - Yellow/Peach/Pink - 10-12",
+        "description": "3 Piece Girls Underwear.\nCombo 1- Yellow, Peach & Pink\nCombo 2- Hot Pink, Purple & Turquoise",
+        "price": 45,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796292983318-5ae180ac-e785-4ee1-b91a-cc80a5e7d396",
+      "name": "Buloss - Yellow/Peach/Pink - 10-12",
+      "syncedAt": "2026-12-03T10:16:32.556Z"
+    },
+    "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Hot P/Turquoise/Purple::8-10": {
+      "hash": "{\"name\":\"Buloss - Hot P/Turquoise/Purple - 8-10\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1846984-0a9e-40e3-acd4-d7868b9749ae.jpg\"}",
+      "fields": {
+        "name": "Buloss - Hot P/Turquoise/Purple - 8-10",
+        "description": "3 Piece Girls Underwear.\nCombo 1- Yellow, Peach & Pink\nCombo 2- Hot Pink, Purple & Turquoise",
+        "price": 45,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1846984-0a9e-40e3-acd4-d7868b9749ae.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796293016930-c092a4eb-7b9a-4dbd-ac8a-6ec9a1767e4d",
+      "name": "Buloss - Hot P/Turquoise/Purple - 8-10",
+      "syncedAt": "2026-12-03T10:17:06.801Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
