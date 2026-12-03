@@ -18610,6 +18610,230 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796283897786-4ec04d7b-dc55-4060-8a58-37a93a07449e",
       "name": "Girls Underwear - Light Pink - One Size",
       "syncedAt": "2026-12-03T07:45:08.226Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Blue::4-6": {
+      "hash": "{\"name\":\"Buloss - Blue - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg\"}",
+      "fields": {
+        "name": "Buloss - Blue - 4-6",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796287553629-aee83846-32a1-4702-a054-3a1f9d4182c3",
+      "name": "Buloss - Blue - 4-6",
+      "syncedAt": "2026-12-03T08:46:02.504Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Blue::6-8": {
+      "hash": "{\"name\":\"Buloss - Blue - 6-8\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg\"}",
+      "fields": {
+        "name": "Buloss - Blue - 6-8",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288096224-5148005f-629e-4836-9019-befd18eae413",
+      "name": "Buloss - Blue - 6-8",
+      "syncedAt": "2026-12-03T08:55:04.893Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Blue::8-10": {
+      "hash": "{\"name\":\"Buloss - Blue - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg\"}",
+      "fields": {
+        "name": "Buloss - Blue - 8-10",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288127236-9b033897-a1b8-418c-a7b4-aa224194d68c",
+      "name": "Buloss - Blue - 8-10",
+      "syncedAt": "2026-12-03T08:55:35.316Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Pink::6-8": {
+      "hash": "{\"name\":\"Buloss - Pink - 6-8\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381bbe8f-9dfd-42ed-9574-133c0b7ad1d6.jpg\"}",
+      "fields": {
+        "name": "Buloss - Pink - 6-8",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381bbe8f-9dfd-42ed-9574-133c0b7ad1d6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288158889-2d4de971-5564-4012-9101-e7b880c3af71",
+      "name": "Buloss - Pink - 6-8",
+      "syncedAt": "2026-12-03T08:56:08.494Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Pink::8-10": {
+      "hash": "{\"name\":\"Buloss - Pink - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381bbe8f-9dfd-42ed-9574-133c0b7ad1d6.jpg\"}",
+      "fields": {
+        "name": "Buloss - Pink - 8-10",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381bbe8f-9dfd-42ed-9574-133c0b7ad1d6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288190271-e9c69d19-8d3b-4711-a148-81410c770349",
+      "name": "Buloss - Pink - 8-10",
+      "syncedAt": "2026-12-03T08:56:38.513Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Beige::4-6": {
+      "hash": "{\"name\":\"Buloss - Beige - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf7f240e-43f3-4126-93db-a77133536c9c.jpg\"}",
+      "fields": {
+        "name": "Buloss - Beige - 4-6",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf7f240e-43f3-4126-93db-a77133536c9c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288222204-0c7de0ec-eeca-4fa1-9fc1-98fa6b5622c3",
+      "name": "Buloss - Beige - 4-6",
+      "syncedAt": "2026-12-03T08:57:12.159Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Beige::8-10": {
+      "hash": "{\"name\":\"Buloss - Beige - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf7f240e-43f3-4126-93db-a77133536c9c.jpg\"}",
+      "fields": {
+        "name": "Buloss - Beige - 8-10",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf7f240e-43f3-4126-93db-a77133536c9c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288256022-2e25c0f1-1c08-49f6-a5ec-84a3eec67229",
+      "name": "Buloss - Beige - 8-10",
+      "syncedAt": "2026-12-03T08:57:44.959Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Hot Pink::6-8": {
+      "hash": "{\"name\":\"Buloss - Hot Pink - 6-8\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2e80d079-2c84-40d4-a12d-2cf58982b9cb.jpg\"}",
+      "fields": {
+        "name": "Buloss - Hot Pink - 6-8",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2e80d079-2c84-40d4-a12d-2cf58982b9cb.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288288514-7fd59650-7047-4c6e-a105-fc126db1f123",
+      "name": "Buloss - Hot Pink - 6-8",
+      "syncedAt": "2026-12-03T08:58:17.532Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Hot Pink::8-10": {
+      "hash": "{\"name\":\"Buloss - Hot Pink - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2e80d079-2c84-40d4-a12d-2cf58982b9cb.jpg\"}",
+      "fields": {
+        "name": "Buloss - Hot Pink - 8-10",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2e80d079-2c84-40d4-a12d-2cf58982b9cb.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288319349-295208b2-8aec-44d6-97a8-dd387ef90cff",
+      "name": "Buloss - Hot Pink - 8-10",
+      "syncedAt": "2026-12-03T08:58:47.764Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Turquoise::4-6": {
+      "hash": "{\"name\":\"Buloss - Turquoise - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8d7466f3-8766-41a0-aeb3-361507cbcd3d.jpg\"}",
+      "fields": {
+        "name": "Buloss - Turquoise - 4-6",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8d7466f3-8766-41a0-aeb3-361507cbcd3d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288350407-59d049af-f136-484b-b50b-68f1026da790",
+      "name": "Buloss - Turquoise - 4-6",
+      "syncedAt": "2026-12-03T08:59:19.331Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Turquoise::8-10": {
+      "hash": "{\"name\":\"Buloss - Turquoise - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8d7466f3-8766-41a0-aeb3-361507cbcd3d.jpg\"}",
+      "fields": {
+        "name": "Buloss - Turquoise - 8-10",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8d7466f3-8766-41a0-aeb3-361507cbcd3d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288381958-be0de67f-304f-4deb-a412-9405ff44b9a0",
+      "name": "Buloss - Turquoise - 8-10",
+      "syncedAt": "2026-12-03T08:59:51.650Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Light Pink::4-6": {
+      "hash": "{\"name\":\"Buloss - Light Pink - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg\"}",
+      "fields": {
+        "name": "Buloss - Light Pink - 4-6",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288415749-9d3ae13f-3b02-4a17-a4b6-3900f3be8177",
+      "name": "Buloss - Light Pink - 4-6",
+      "syncedAt": "2026-12-03T09:00:25.092Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Light Pink::6-8": {
+      "hash": "{\"name\":\"Buloss - Light Pink - 6-8\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg\"}",
+      "fields": {
+        "name": "Buloss - Light Pink - 6-8",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288447184-7b0160fa-75cf-4b75-9887-67d1a7918c65",
+      "name": "Buloss - Light Pink - 6-8",
+      "syncedAt": "2026-12-03T09:00:56.475Z"
+    },
+    "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Light Pink::8-10": {
+      "hash": "{\"name\":\"Buloss - Light Pink - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg\"}",
+      "fields": {
+        "name": "Buloss - Light Pink - 8-10",
+        "description": "Girls Underwear\n95% Cotton \n5% Spandex",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288479053-9053dd71-f108-4c4c-9899-974098deea35",
+      "name": "Buloss - Light Pink - 8-10",
+      "syncedAt": "2026-12-03T09:01:27.455Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
