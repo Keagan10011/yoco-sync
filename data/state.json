@@ -693,16 +693,36 @@
       "baseline": true
     },
     "prod-d5a16494-55eb-42c3-af7a-1f780d884aab::White::L": {
-      "hash": "{\"name\":\"Lunah Palazzo Pants - White - L\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"k284l171126200white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah Palazzo Pants - White - L\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"k284l171126200white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg\"}",
+      "fields": {
+        "name": "Lunah Palazzo Pants - White - L",
+        "description": "Palazzo white pants with black floral patterns.",
+        "price": 200,
+        "barcode": "k284l171126200white",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796394324453-74e24b8e-22ba-4cb0-852e-47c77505b0ec",
       "name": "Lunah Palazzo Pants - White - L",
-      "baseline": true
+      "syncedAt": "2026-12-04T14:25:32.301Z"
     },
     "prod-d5a16494-55eb-42c3-af7a-1f780d884aab::White::M": {
-      "hash": "{\"name\":\"Lunah Palazzo Pants - White - M\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"k284m171126200white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah Palazzo Pants - White - M\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"k284m171126200white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg\"}",
+      "fields": {
+        "name": "Lunah Palazzo Pants - White - M",
+        "description": "Palazzo white pants with black floral patterns.",
+        "price": 200,
+        "barcode": "k284m171126200white",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796393779263-142da8e7-6755-4e85-89ef-13c2e8fa1df6",
       "name": "Lunah Palazzo Pants - White - M",
-      "baseline": true
+      "syncedAt": "2026-12-04T14:16:28.435Z"
     },
     "prod-d5a16494-55eb-42c3-af7a-1f780d884aab::White::XL": {
       "hash": "{\"name\":\"Lunah Palazzo Pants - White - XL\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"k284xl171126200white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg\"}",
@@ -8590,7 +8610,7 @@
       "syncedAt": "2026-11-27T08:14:52.004Z"
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Black::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120black\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aad9d363-513d-49de-9113-5445de5fd8cc.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120black\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aad9d363-513d-49de-9113-5445de5fd8cc.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Black - L",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -8598,12 +8618,12 @@
         "barcode": "f1186l261126120black",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aad9d363-513d-49de-9113-5445de5fd8cc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609025687-add5ba0a-2d5d-47a8-ac15-ddca6405084b",
       "name": "Linda's Fashion - Black - L",
-      "syncedAt": "2026-11-26T06:59:32.375Z"
+      "syncedAt": "2026-12-04T14:25:41.843Z"
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Black::M": {
       "hash": "{\"name\":\"Linda's Fashion - Black - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120black\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aad9d363-513d-49de-9113-5445de5fd8cc.jpg\"}",
@@ -10414,7 +10434,7 @@
       "syncedAt": "2026-11-26T06:16:35.935Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::": {
-      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
       "fields": {
         "name": "Nail Kit - Blue",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
@@ -10422,12 +10442,12 @@
         "barcode": "nailkidonesize27112650blue",
         "category": "Accessories",
         "subcategory": "Grooming",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643014014-0196857a-1635-4f27-b087-11ef1177a4c5",
       "name": "Nail Kit - Blue",
-      "syncedAt": "2026-11-27T08:10:56.040Z"
+      "syncedAt": "2026-12-04T14:04:36.242Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::": {
       "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
@@ -12030,7 +12050,7 @@
       "syncedAt": "2026-11-27T08:09:44.343Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::One Size": {
-      "hash": "{\"name\":\"Nail Kit - Blue - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Blue - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
       "fields": {
         "name": "Nail Kit - Blue - One Size",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
@@ -12038,12 +12058,12 @@
         "barcode": "nailkidonesize27112650blue",
         "category": "Accessories",
         "subcategory": "Grooming",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767007011-d60f282a-c9e7-4016-bcc1-d22e32abb71c",
       "name": "Nail Kit - Blue - One Size",
-      "syncedAt": "2026-11-27T08:10:14.864Z"
+      "syncedAt": "2026-12-04T14:04:27.013Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::One Size": {
       "hash": "{\"name\":\"Nail Kit - Peach - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
@@ -20514,6 +20534,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796391075875-9d8c1eb0-a60d-49a9-a427-dd060833c62c",
       "name": "Jewelry Box",
       "syncedAt": "2026-12-04T13:31:24.267Z"
+    },
+    "prod-128795ca-fe37-4e15-aa6e-70db14f66302::Grey::3": {
+      "hash": "{\"name\":\"Rain Boots - Grey - 3\",\"description\":\"Rain Boots\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/661f013f-8e97-49d0-b748-07d7531e6b29.jpg\"}",
+      "fields": {
+        "name": "Rain Boots - Grey - 3",
+        "description": "Rain Boots",
+        "price": 120,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/661f013f-8e97-49d0-b748-07d7531e6b29.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796391995988-b41f5d17-0460-4c87-a616-1de042e72c37",
+      "name": "Rain Boots - Grey - 3",
+      "syncedAt": "2026-12-04T13:46:43.545Z"
+    },
+    "prod-128795ca-fe37-4e15-aa6e-70db14f66302::Black::6": {
+      "hash": "{\"name\":\"Rain Boots - Black - 6\",\"description\":\"Rain Boots\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11b5fa30-601a-4f45-ae6b-bcbe92a34b75.jpg\"}",
+      "fields": {
+        "name": "Rain Boots - Black - 6",
+        "description": "Rain Boots",
+        "price": 120,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11b5fa30-601a-4f45-ae6b-bcbe92a34b75.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796393050723-3e9fda96-145f-4e0c-b586-9ee49c87e6a7",
+      "name": "Rain Boots - Black - 6",
+      "syncedAt": "2026-12-04T14:04:19.277Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
