@@ -19512,6 +19512,102 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796306680555-fd57c7ec-73b6-4fb5-95bb-9f77d56b6d75",
       "name": "Y&P Beauty - Brown/White - 5-6",
       "syncedAt": "2026-12-03T14:04:49.201Z"
+    },
+    "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 1::One Size": {
+      "hash": "{\"name\":\"Hair Clips - Hair Clip 1 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3eeaeff7-8fd3-4426-bca5-4851b04e29b8.jpg\"}",
+      "fields": {
+        "name": "Hair Clips - Hair Clip 1 - One Size",
+        "description": "Various coloured and shapes of Hair Clips",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Hair Clips",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3eeaeff7-8fd3-4426-bca5-4851b04e29b8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366081738-b6802b7b-2346-461a-98a9-fbb37a7d464d",
+      "name": "Hair Clips - Hair Clip 1 - One Size",
+      "syncedAt": "2026-12-04T06:34:50.790Z"
+    },
+    "prod-39182b87-152f-4e62-94d9-e48abc6cce10": {
+      "hash": "{\"name\":\"Collagen Face Mask\",\"description\":\"Pamper yourself with this affordable Collagen Face Mask\",\"price\":10,\"barcode\":\"Face Mask\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":56,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg\"}",
+      "fields": {
+        "name": "Collagen Face Mask",
+        "description": "Pamper yourself with this affordable Collagen Face Mask",
+        "price": 10,
+        "barcode": "Face Mask",
+        "category": "Accessories",
+        "subcategory": "Grooming",
+        "stock": 56,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366631922-de2dd33b-11e9-44df-9c1c-2e1543159b38",
+      "name": "Collagen Face Mask",
+      "syncedAt": "2026-12-04T06:44:00.760Z"
+    },
+    "prod-9a689d1f-82cd-4334-97c5-e831546a3c6f": {
+      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":33,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
+      "fields": {
+        "name": "Eye Gel Patches",
+        "description": "Spoil yourself with this affordable Eye Gel Patches.",
+        "price": 5,
+        "barcode": "Eye Patches",
+        "category": "Accessories",
+        "subcategory": "Grooming",
+        "stock": 33,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366665260-88e1a151-39bd-4463-8141-4951781e3d01",
+      "name": "Eye Gel Patches",
+      "syncedAt": "2026-12-04T06:44:34.146Z"
+    },
+    "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 2::One Size": {
+      "hash": "{\"name\":\"Hair Clips - Hair Clip 2 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg\"}",
+      "fields": {
+        "name": "Hair Clips - Hair Clip 2 - One Size",
+        "description": "Various coloured and shapes of Hair Clips",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Hair Clips",
+        "stock": 7,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366698790-19221c7a-ad4a-412e-a1b5-1f5ef5db39e5",
+      "name": "Hair Clips - Hair Clip 2 - One Size",
+      "syncedAt": "2026-12-04T06:45:08.758Z"
+    },
+    "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 3::One Size": {
+      "hash": "{\"name\":\"Hair Clips - Hair Clip 3 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/13b38bef-edf8-4bc8-abe6-07b910cc36fc.jpg\"}",
+      "fields": {
+        "name": "Hair Clips - Hair Clip 3 - One Size",
+        "description": "Various coloured and shapes of Hair Clips",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Hair Clips",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/13b38bef-edf8-4bc8-abe6-07b910cc36fc.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366732324-ade66cd2-ba8a-4875-8b32-9955aa56783b",
+      "name": "Hair Clips - Hair Clip 3 - One Size",
+      "syncedAt": "2026-12-04T06:45:41.498Z"
+    },
+    "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 4::One Size": {
+      "hash": "{\"name\":\"Hair Clips - Hair Clip 4 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46091e2e-69d0-445c-b474-48242a63ca39.jpg\"}",
+      "fields": {
+        "name": "Hair Clips - Hair Clip 4 - One Size",
+        "description": "Various coloured and shapes of Hair Clips",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Hair Clips",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46091e2e-69d0-445c-b474-48242a63ca39.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366765745-c753069d-d281-4482-bdf2-596fd22927d5",
+      "name": "Hair Clips - Hair Clip 4 - One Size",
+      "syncedAt": "2026-12-04T06:46:14.993Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
