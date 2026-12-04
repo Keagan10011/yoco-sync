@@ -20216,6 +20216,118 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796385310723-80ed0404-dfe0-45b2-88ea-88dbe4fc474f",
       "name": "Leopard Print Belt - Brown - One Size",
       "syncedAt": "2026-12-04T11:55:20.559Z"
+    },
+    "prod-b10ca651-502d-4a6e-be44-853a5805b3a6::Pink::12": {
+      "hash": "{\"name\":\"Kids Rain Boots - Pink - 12\",\"description\":\"Kids Rain Boots\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/12db4883-2e36-4181-b9a1-1841990e3805.jpg\"}",
+      "fields": {
+        "name": "Kids Rain Boots - Pink - 12",
+        "description": "Kids Rain Boots",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Boots",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/12db4883-2e36-4181-b9a1-1841990e3805.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796386555647-e3ed6ba6-3356-4a40-9148-bf3d7282d71c",
+      "name": "Kids Rain Boots - Pink - 12",
+      "syncedAt": "2026-12-04T12:16:04.485Z"
+    },
+    "prod-b10ca651-502d-4a6e-be44-853a5805b3a6::Hot Pink::10": {
+      "hash": "{\"name\":\"Kids Rain Boots - Hot Pink - 10\",\"description\":\"Kids Rain Boots\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d840ae48-abc6-4ef0-b910-090c3990afd6.jpg\"}",
+      "fields": {
+        "name": "Kids Rain Boots - Hot Pink - 10",
+        "description": "Kids Rain Boots",
+        "price": 90,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Boots",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d840ae48-abc6-4ef0-b910-090c3990afd6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796386928188-065bf07b-5e05-40c5-ab3c-5d38f74fc95d",
+      "name": "Kids Rain Boots - Hot Pink - 10",
+      "syncedAt": "2026-12-04T12:22:17.621Z"
+    },
+    "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 1::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Pattern 1 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/95ff8775-6cef-4574-add0-d5b4db1550b4.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Pattern 1 - One Size",
+        "description": "Beautiful light material Scarfs",
+        "price": 100,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Scarfs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/95ff8775-6cef-4574-add0-d5b4db1550b4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388161821-ddbe6ca0-1fec-4e56-8128-8386d797f064",
+      "name": "Cotton Road - Pattern 1 - One Size",
+      "syncedAt": "2026-12-04T12:42:51.206Z"
+    },
+    "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 2::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Pattern 2 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ba42e3-c7af-4525-945f-aad5a6731c07.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Pattern 2 - One Size",
+        "description": "Beautiful light material Scarfs",
+        "price": 100,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Scarfs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ba42e3-c7af-4525-945f-aad5a6731c07.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388366267-a42a49ee-6321-45b2-a02e-53003d82528f",
+      "name": "Cotton Road - Pattern 2 - One Size",
+      "syncedAt": "2026-12-04T12:46:15.593Z"
+    },
+    "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 3::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Pattern 3 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/062e8a96-8ea0-4ddc-b92c-a5e4002705ba.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Pattern 3 - One Size",
+        "description": "Beautiful light material Scarfs",
+        "price": 100,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Scarfs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/062e8a96-8ea0-4ddc-b92c-a5e4002705ba.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388395668-1b37609c-c4cd-4a1a-b397-c61b54dbfba3",
+      "name": "Cotton Road - Pattern 3 - One Size",
+      "syncedAt": "2026-12-04T12:46:44.778Z"
+    },
+    "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 4::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Pattern 4 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6edc3021-8d45-4995-ad8d-f404f31d86ec.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Pattern 4 - One Size",
+        "description": "Beautiful light material Scarfs",
+        "price": 100,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Scarfs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6edc3021-8d45-4995-ad8d-f404f31d86ec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388425353-dc6d27da-4ee0-4a49-9cf8-c10b4769897d",
+      "name": "Cotton Road - Pattern 4 - One Size",
+      "syncedAt": "2026-12-04T12:47:14.165Z"
+    },
+    "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 5::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Pattern 5 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2c9f40c3-0566-40cd-a317-4de6c5cf46a5.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Pattern 5 - One Size",
+        "description": "Beautiful light material Scarfs",
+        "price": 100,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Scarfs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2c9f40c3-0566-40cd-a317-4de6c5cf46a5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388455058-018aec60-92d7-4d45-9bff-2eeb7740821a",
+      "name": "Cotton Road - Pattern 5 - One Size",
+      "syncedAt": "2026-12-04T12:47:44.076Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
