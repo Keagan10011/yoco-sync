@@ -19608,6 +19608,230 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366765745-c753069d-d281-4482-bdf2-596fd22927d5",
       "name": "Hair Clips - Hair Clip 4 - One Size",
       "syncedAt": "2026-12-04T06:46:14.993Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Pink::4": {
+      "hash": "{\"name\":\"Goodie - Pink - 4\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg\"}",
+      "fields": {
+        "name": "Goodie - Pink - 4",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796370742418-2ee8c449-aa44-4191-afc5-6c5f504c54f4",
+      "name": "Goodie - Pink - 4",
+      "syncedAt": "2026-12-04T07:52:30.238Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Pink::6": {
+      "hash": "{\"name\":\"Goodie - Pink - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg\"}",
+      "fields": {
+        "name": "Goodie - Pink - 6",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371281128-7af45079-2c62-46c3-884a-49e72b56e2f2",
+      "name": "Goodie - Pink - 6",
+      "syncedAt": "2026-12-04T08:01:29.431Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::5": {
+      "hash": "{\"name\":\"Goodie - Black - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
+      "fields": {
+        "name": "Goodie - Black - 5",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371309792-4374fb00-cd5e-4f62-b056-67724999db8b",
+      "name": "Goodie - Black - 5",
+      "syncedAt": "2026-12-04T08:01:57.750Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::6": {
+      "hash": "{\"name\":\"Goodie - Black - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
+      "fields": {
+        "name": "Goodie - Black - 6",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371337267-2c25af87-c2ba-4727-a89a-72034d133b66",
+      "name": "Goodie - Black - 6",
+      "syncedAt": "2026-12-04T08:02:25.196Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::7": {
+      "hash": "{\"name\":\"Goodie - Black - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
+      "fields": {
+        "name": "Goodie - Black - 7",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371364304-800347be-bf17-4dc1-ab09-f5a42870d6e2",
+      "name": "Goodie - Black - 7",
+      "syncedAt": "2026-12-04T08:02:51.853Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::9": {
+      "hash": "{\"name\":\"Goodie - Black - 9\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
+      "fields": {
+        "name": "Goodie - Black - 9",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371390335-0926eef8-d984-4338-b81b-dddb05383cef",
+      "name": "Goodie - Black - 9",
+      "syncedAt": "2026-12-04T08:03:18.179Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::4": {
+      "hash": "{\"name\":\"Goodie - Cream - 4\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "fields": {
+        "name": "Goodie - Cream - 4",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371416786-cb7f5b8e-6978-4d3b-a60c-619580b8143a",
+      "name": "Goodie - Cream - 4",
+      "syncedAt": "2026-12-04T08:03:44.716Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::5": {
+      "hash": "{\"name\":\"Goodie - Cream - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "fields": {
+        "name": "Goodie - Cream - 5",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371444039-dc2de595-e5fb-49dc-a1b4-bba46dbadb59",
+      "name": "Goodie - Cream - 5",
+      "syncedAt": "2026-12-04T08:04:12.006Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::6": {
+      "hash": "{\"name\":\"Goodie - Cream - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "fields": {
+        "name": "Goodie - Cream - 6",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371470886-e782d9e3-a0f3-4dc6-863b-d884d563cbb0",
+      "name": "Goodie - Cream - 6",
+      "syncedAt": "2026-12-04T08:04:38.716Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::7": {
+      "hash": "{\"name\":\"Goodie - Cream - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "fields": {
+        "name": "Goodie - Cream - 7",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371497397-486a59df-4aa1-434f-9116-a6a7eafb9b89",
+      "name": "Goodie - Cream - 7",
+      "syncedAt": "2026-12-04T08:05:05.642Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::8": {
+      "hash": "{\"name\":\"Goodie - Cream - 8\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "fields": {
+        "name": "Goodie - Cream - 8",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371524019-d60bd50b-8d7c-4a71-a2d1-fff15089d92d",
+      "name": "Goodie - Cream - 8",
+      "syncedAt": "2026-12-04T08:05:31.930Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Purple::5": {
+      "hash": "{\"name\":\"Goodie - Purple - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
+      "fields": {
+        "name": "Goodie - Purple - 5",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371550928-5d4bb412-1979-4ecc-8bce-776295dffc57",
+      "name": "Goodie - Purple - 5",
+      "syncedAt": "2026-12-04T08:05:59.263Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Purple::7": {
+      "hash": "{\"name\":\"Goodie - Purple - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
+      "fields": {
+        "name": "Goodie - Purple - 7",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371578040-addc5ab5-ea9a-48f5-88c0-c330af6478c5",
+      "name": "Goodie - Purple - 7",
+      "syncedAt": "2026-12-04T08:06:25.994Z"
+    },
+    "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Purple::9": {
+      "hash": "{\"name\":\"Goodie - Purple - 9\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
+      "fields": {
+        "name": "Goodie - Purple - 9",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371604812-8ee7b45a-005b-4866-ae15-749d8bc8a11d",
+      "name": "Goodie - Purple - 9",
+      "syncedAt": "2026-12-04T08:06:52.657Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
