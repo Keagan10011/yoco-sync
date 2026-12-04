@@ -709,7 +709,7 @@
       "syncedAt": "2026-12-04T14:25:32.301Z"
     },
     "prod-d5a16494-55eb-42c3-af7a-1f780d884aab::White::M": {
-      "hash": "{\"name\":\"Lunah Palazzo Pants - White - M\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"k284m171126200white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg\"}",
+      "hash": "{\"name\":\"Lunah Palazzo Pants - White - M\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"k284m171126200white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg\"}",
       "fields": {
         "name": "Lunah Palazzo Pants - White - M",
         "description": "Palazzo white pants with black floral patterns.",
@@ -717,12 +717,12 @@
         "barcode": "k284m171126200white",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796393779263-142da8e7-6755-4e85-89ef-13c2e8fa1df6",
       "name": "Lunah Palazzo Pants - White - M",
-      "syncedAt": "2026-12-04T14:16:28.435Z"
+      "syncedAt": "2026-12-04T14:55:15.993Z"
     },
     "prod-d5a16494-55eb-42c3-af7a-1f780d884aab::White::XL": {
       "hash": "{\"name\":\"Lunah Palazzo Pants - White - XL\",\"description\":\"Palazzo white pants with black floral patterns.\",\"price\":200,\"barcode\":\"k284xl171126200white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfb0d582-093a-4a06-9425-27c0bdd92004.jpg\"}",
