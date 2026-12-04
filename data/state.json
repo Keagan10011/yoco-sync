@@ -20104,6 +20104,38 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796378602712-1e27bc54-6e0e-416d-a5e7-d3c2e016aae8",
       "name": "Y&P Home - Grey - One Size",
       "syncedAt": "2026-12-04T10:03:32.319Z"
+    },
+    "prod-730f5bfd-a7ab-4f31-8f89-6c798e427ec7::Pink::One Size": {
+      "hash": "{\"name\":\"Y&P Home - Pink - One Size\",\"description\":\"4 Piece Bath Set.\\nShowering Cap\\nBath Scrunchy\\nHair Clip\\nToothbrush & Toothpaste Holder\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Cosmetics\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/72d9deb9-6a06-459c-96d5-eaacf45df25d.jpg\"}",
+      "fields": {
+        "name": "Y&P Home - Pink - One Size",
+        "description": "4 Piece Bath Set.\nShowering Cap\nBath Scrunchy\nHair Clip\nToothbrush & Toothpaste Holder",
+        "price": 50,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "Cosmetics",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/72d9deb9-6a06-459c-96d5-eaacf45df25d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796380719720-b15b5b75-c7b1-4aae-bb1d-2fb27d85de16",
+      "name": "Y&P Home - Pink - One Size",
+      "syncedAt": "2026-12-04T10:38:49.993Z"
+    },
+    "prod-730f5bfd-a7ab-4f31-8f89-6c798e427ec7::Beige::One Size": {
+      "hash": "{\"name\":\"Y&P Home - Beige - One Size\",\"description\":\"4 Piece Bath Set.\\nShowering Cap\\nBath Scrunchy\\nHair Clip\\nToothbrush & Toothpaste Holder\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Cosmetics\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e77b3463-6156-4828-8eb1-f31b26865d89.jpg\"}",
+      "fields": {
+        "name": "Y&P Home - Beige - One Size",
+        "description": "4 Piece Bath Set.\nShowering Cap\nBath Scrunchy\nHair Clip\nToothbrush & Toothpaste Holder",
+        "price": 50,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "Cosmetics",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e77b3463-6156-4828-8eb1-f31b26865d89.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796380751619-cc4de3ba-919e-4704-9bc0-684188c4c69b",
+      "name": "Y&P Home - Beige - One Size",
+      "syncedAt": "2026-12-04T10:39:21.840Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
