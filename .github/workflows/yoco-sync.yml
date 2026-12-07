@@ -1,13 +1,16 @@
 # Black Daisy Closet → Yoco sync on GitHub Actions (free, no server).
 # Runs when the website asks (a product was saved or an order was paid),
-# every 6 hours as a backup, or by hand (Actions → Yoco sync → Run workflow).
-# After the website starts it, it keeps checking every 5 seconds and stops
-# when nothing has changed for 3 minutes (to stay inside the free minutes).
+# every 20 minutes in shop hours to pick up in-store (till) sales, every
+# 6 hours as a backup, or by hand (Actions → Yoco sync → Run workflow).
+# After the website starts it, it keeps checking every 5 seconds (till sales
+# every 30 s) and stops when nothing has changed for 5 minutes (to stay
+# inside the free minutes).
 name: Yoco sync
 
 on:
   workflow_dispatch: {}
   schedule:
+    - cron: "7,27,47 5-15 * * *" # every 20 min, 07:07–17:47 South African time: till sales → website stock
     - cron: "17 */6 * * *" # every 6 hours (backup)
 
 # One run at a time; a running bot sees new saves itself within 5 seconds.
@@ -67,7 +70,8 @@ jobs:
           SHOW_BROWSER: "false"
           POLL_SECONDS: "5"
           WATCH_MINUTES: "5"
-        # Backup runs check once; website-started runs keep watching for 5 quiet minutes.
+          STOCK_CHECK_SECONDS: "30"
+        # Timed runs check once; website-started runs keep watching for 5 quiet minutes.
         run: |
           if command -v google-chrome >/dev/null; then export BROWSER_CHANNEL=chrome; fi
           node sync.mjs ${{ github.event_name == 'schedule' && '--once' || '' }}

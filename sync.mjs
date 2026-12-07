@@ -14,6 +14,7 @@
 //   node sync.mjs --product "Name"   copy just this one product (for testing)
 
 import "dotenv/config";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -46,6 +47,10 @@ const env = {
   maxRunMs: Math.max(5, Number(process.env.MAX_RUN_MINUTES) || 50) * 60 * 1000,
   // GitHub: after the last change, keep watching this long, then stop (0 = never stop).
   watchMs: Math.max(0, Number(process.env.WATCH_MINUTES) || 0) * 60 * 1000,
+  // How often to look at Yoco's stock for in-store sales while running.
+  stockCheckMs: Math.max(10, Number(process.env.STOCK_CHECK_SECONDS) || 30) * 1000,
+  // A bigger drop than this at once is treated as a stock correction, not a sale.
+  maxSaleDrop: Math.max(1, Number(process.env.MAX_SALE_DROP) || 10),
 };
 const argv = process.argv.slice(2);
 const onlyProduct = argv.includes("--product") ? (argv[argv.indexOf("--product") + 1] ?? "").trim().toLowerCase() : "";
@@ -119,11 +124,17 @@ if (process.env.PORT) {
 
 // ── Website catalogue ─────────────────────────────────────────────────────────
 async function fetchWebsiteProducts() {
-  const response = await fetch(`${env.supabaseUrl}/rest/v1/products?select=id,data`, {
-    headers: { apikey: env.anonKey, Authorization: `Bearer ${env.anonKey}` },
-  });
-  if (!response.ok) throw new Error(`Website catalogue returned ${response.status}`);
-  const rows = await response.json();
+  // The website hands out at most 1000 rows at a time, so read in pages.
+  const rows = [];
+  for (let from = 0; ; from += 1000) {
+    const response = await fetch(`${env.supabaseUrl}/rest/v1/products?select=id,data&order=id`, {
+      headers: { apikey: env.anonKey, Authorization: `Bearer ${env.anonKey}`, Range: `${from}-${from + 999}` },
+    });
+    if (!response.ok) throw new Error(`Website catalogue returned ${response.status}`);
+    const page = await response.json();
+    rows.push(...page);
+    if (page.length < 1000) break;
+  }
   return rows.map((row) => ({ id: row.id, ...row.data }));
 }
 
@@ -237,7 +248,7 @@ export function yocoItems(product, labels, state) {
   if (variants.length <= 1) {
     const only = variants[0];
     const barcode = base.barcode || (only ? barcodeFor(labels, only.color, only.size) : "");
-    return [{ key: product.id, product, fields: { ...base, barcode } }];
+    return [{ key: product.id, product, color: only?.color ?? "", size: only?.size ?? "", fields: { ...base, barcode } }];
   }
   return variants.map(({ color, size }) => {
     const sizeStock = pick(product.variantStock, color);
@@ -245,6 +256,8 @@ export function yocoItems(product, labels, state) {
     return {
       key: variantKey(product.id, color, size),
       product,
+      color,
+      size,
       fields: {
         ...base,
         name: [base.name, color, size].filter(Boolean).join(" - "),
@@ -276,9 +289,20 @@ async function getPage() {
       locale: "en-ZA",
     });
     page = await context.newPage();
+    // Remember the Yoco app's own sign-in header (in memory only, never saved or
+    // logged), so the bot can read the stock list the same way the app does.
+    page.on("request", (request) => {
+      if (!request.url().startsWith(YOCO_HUB)) return;
+      const headers = request.headers();
+      if (headers.authorization && headers["x-business-uuid"]) {
+        hubAuth = { authorization: headers.authorization, "x-business-uuid": headers["x-business-uuid"] };
+      }
+    });
   }
   return page;
 }
+const YOCO_HUB = "https://yoco-hub-backend.yoco.com/";
+let hubAuth = null;
 async function saveSession() {
   if (context) await context.storageState({ path: sessionPath }).catch(() => undefined);
 }
@@ -319,6 +343,161 @@ async function fetchCatalog() {
   const [products, labelsByProduct] = await Promise.all([fetchWebsiteProducts(), fetchBarcodeLabels()]);
   catalogCache = { fingerprint, products, labelsByProduct };
   return catalogCache;
+}
+
+// ── In-store sales (Yoco till → website stock) ───────────────────────────────
+// Yoco lowers a product's stock count when it is sold at the till. The bot
+// remembers the last count it saw (yocoStock); when it goes down, the
+// difference is taken off the website stock for that colour + size. Online
+// orders don't touch Yoco's counts, so only in-store sales are picked up.
+
+/** Every product's stock count in Yoco: Map(yocoProductUuid → count). */
+async function fetchYocoStock(page) {
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    if (!hubAuth) {
+      await ensureLoggedIn(page, { email: env.email, password: env.password, twoFactorCode, log });
+      if (!hubAuth) await page.goto("https://app.yoco.com/hub", { waitUntil: "domcontentloaded" });
+      for (let i = 0; i < 40 && !hubAuth; i += 1) await sleep(500);
+      if (!hubAuth) throw new Error("couldn't read Yoco's stock list (no sign-in from the Yoco app)");
+    }
+    const result = await page.evaluate(
+      async ({ hub, auth }) => {
+        const input = { 0: { search: "", direction: "forward", pageSize: 20000 } };
+        const response = await fetch(`${hub}stock.list?batch=1&input=${encodeURIComponent(JSON.stringify(input))}`, { headers: auth });
+        if (!response.ok) return { status: response.status };
+        const body = await response.json();
+        const rows = body?.[0]?.result?.data ?? [];
+        return {
+          status: response.status,
+          rows: rows
+            // Only stock kept per product (the way the bot sets it up).
+            .filter((r) => !r.trackStockAtVariantLevel && r.product?.trackStockForProduct !== false)
+            .map((r) => [r.productUUID, Number(r.stockAtLocations?.default?.stockCount)]),
+        };
+      },
+      { hub: YOCO_HUB, auth: hubAuth },
+    );
+    if (result.status === 401 || result.status === 403) {
+      hubAuth = null; // sign-in expired: load the app again and retry once
+      continue;
+    }
+    if (!result.rows) throw new Error(`Yoco's stock list returned ${result.status}`);
+    return new Map(result.rows.filter(([uuid, count]) => uuid && Number.isFinite(count)));
+  }
+  throw new Error("Yoco's stock list kept refusing the sign-in");
+}
+
+const yocoUuidOf = (url) => {
+  try {
+    return new URL(url).searchParams.get("uuid");
+  } catch {
+    return null;
+  }
+};
+const saleId = (text) => createHash("sha256").update(text).digest("hex").slice(0, 40);
+
+/** Sends in-store sales to the website (bot-key protected). Returns the handled ids. */
+async function sendInStoreSales(sales) {
+  const response = await fetch(`${env.supabaseUrl}/functions/v1/yoco-bot-data`, {
+    method: "POST",
+    headers: {
+      "x-bot-key": env.botKey,
+      apikey: env.anonKey,
+      Authorization: `Bearer ${env.anonKey}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ action: "instore_sales", sales }),
+  });
+  if (!response.ok) throw new Error(`website returned ${response.status} for the in-store sales`);
+  const { handled = [] } = await response.json();
+  return new Set(handled);
+}
+
+/**
+ * Checks Yoco's stock counts and takes in-store sales off the website stock.
+ * Returns how many items were taken off.
+ */
+async function checkInStoreSales(state, page) {
+  if (!env.botKey) return 0;
+  const counts = await fetchYocoStock(page);
+  const { products, labelsByProduct } = await fetchCatalog();
+  const items = new Map();
+  for (const product of products) {
+    for (const item of yocoItems(product, labelsByProduct[product.id] ?? [], state)) items.set(item.key, item);
+  }
+  const sales = [];
+  for (const [key, known] of Object.entries(state.products)) {
+    const now = counts.get(yocoUuidOf(known.yocoUrl));
+    if (!known.yocoUrl || now === undefined) continue;
+    if (typeof known.yocoStock !== "number" || now > known.yocoStock) {
+      // First look (or stock was added in Yoco): just remember the count.
+      if (!args.has("--dry-run")) known.yocoStock = now;
+      continue;
+    }
+    if (now === known.yocoStock) continue;
+    const drop = known.yocoStock - now;
+    const item = items.get(key);
+    if (!item) continue; // no longer on the website
+    if (drop > env.maxSaleDrop) {
+      log(`Yoco stock of "${known.name}" went from ${known.yocoStock} to ${now} — too big a drop for a sale, so the website was not changed (fix it by hand if it was a sale).`);
+      if (!args.has("--dry-run")) known.yocoStock = now;
+      continue;
+    }
+    sales.push({
+      id: saleId(`${key}|${known.saleCount ?? 0}|${known.yocoStock}|${now}|${known.syncedAt ?? ""}`),
+      productId: String(item.product.id),
+      color: item.color ?? "",
+      size: item.size ?? "",
+      quantity: drop,
+      yocoBefore: known.yocoStock,
+      yocoAfter: now,
+      name: known.name,
+      key,
+    });
+  }
+  if (!checkInStoreSales.reported || args.has("--dry-run")) {
+    checkInStoreSales.reported = true;
+    const watched = Object.values(state.products).filter((k) => k.yocoUrl && counts.has(yocoUuidOf(k.yocoUrl))).length;
+    log(`Watching Yoco stock of ${watched} product(s) for in-store sales (${counts.size} stock counts read).`);
+  }
+  if (!sales.length) return 0;
+  if (args.has("--dry-run")) {
+    for (const sale of sales) log(`DRY RUN — sold in store: ${sale.quantity} × ${sale.name} (Yoco ${sale.yocoBefore} → ${sale.yocoAfter}); would take it off the website.`);
+    return 0;
+  }
+  const handled = await sendInStoreSales(sales.map(({ key, ...sale }) => sale));
+  let taken = 0;
+  for (const sale of sales) {
+    if (!handled.has(sale.id)) continue;
+    const known = state.products[sale.key];
+    known.yocoStock = sale.yocoAfter;
+    known.saleCount = (known.saleCount ?? 0) + 1;
+    // The website now has this many fewer too; note it, so the same count isn't
+    // copied back to Yoco for nothing.
+    if (known.fields && known.hash === hashOf(known.fields)) {
+      known.fields = { ...known.fields, stock: Math.max(0, Math.floor(known.fields.stock) - sale.quantity) };
+      known.hash = hashOf(known.fields);
+    }
+    taken += sale.quantity;
+    log(`✓ Sold in store: ${sale.quantity} × ${sale.name} — taken off the website stock (Yoco ${sale.yocoBefore} → ${sale.yocoAfter}).`);
+  }
+  catalogCache = null; // the website stock just changed
+  saveState(state);
+  return taken;
+}
+
+/** Runs the in-store sales check if the last one is older than maxAgeMs; never throws. */
+let lastStockCheck = 0;
+async function stockCheck(state, page, maxAgeMs) {
+  if (!env.botKey || Date.now() - lastStockCheck < maxAgeMs) return 0;
+  lastStockCheck = Date.now();
+  try {
+    page ??= await getPage();
+    return await checkInStoreSales(state, page);
+  } catch (error) {
+    log(`(couldn't check Yoco for in-store sales: ${error instanceof Error ? error.message : error} — will try again)`);
+    return 0;
+  }
 }
 
 // ── Planning: what needs doing right now ──────────────────────────────────────
@@ -438,12 +617,23 @@ async function runJob(page, job, state) {
         throw error;
       }
     });
+    const previous = state.products[key] ?? {};
+    const stockSet = job.type === "update" && previous.fields?.stock !== fields.stock;
     state.products[key] = {
       hash: hashOf(fields),
       fields,
-      yocoUrl: yocoUrl ?? state.products[key]?.yocoUrl ?? null,
+      yocoUrl: yocoUrl ?? previous.yocoUrl ?? null,
       name: fields.name,
       syncedAt: new Date().toISOString(),
+      // Yoco's count is now what the bot just set (checked after saving); a new
+      // or linked product's count is read on the next stock check.
+      yocoStock:
+        job.type === "create" || (yocoUrl && yocoUrl !== previous.yocoUrl)
+          ? undefined
+          : stockSet
+            ? Math.max(0, Math.floor(fields.stock))
+            : previous.yocoStock,
+      saleCount: previous.saleCount,
     };
     log(`✓ ${job.type === "create" ? "Added to" : "Updated in"} Yoco: ${fields.name} (R${fields.price})`);
     status.lastAdded = `${fields.name} (R${fields.price}) at ${new Date().toISOString()}`;
@@ -498,6 +688,11 @@ async function syncOnce(state) {
       await saveSession();
     }
     const job = todo[0];
+    // About to overwrite a Yoco stock count: first pick up any till sale since
+    // the last look, so it isn't lost (then plan again with the new stock).
+    if (job.type === "update" && state.products[job.key]?.fields?.stock !== job.fields.stock) {
+      if ((await stockCheck(state, page, 5000)) > 0) continue;
+    }
     attempted.add(job.key ?? job.id);
     // Only real successes count, so a product that keeps failing doesn't keep the run awake.
     if (await runJob(page, job, state)) done += 1;
@@ -531,6 +726,14 @@ let lastFingerprint = null;
 let lastPass = 0;
 let quietSince = Date.now();
 do {
+  // In-store sales first (every STOCK_CHECK_SECONDS), so the website stock is
+  // right before anything is copied to Yoco.
+  const checkedBefore = lastStockCheck;
+  if ((await stockCheck(state, null, env.stockCheckMs)) > 0) quietSince = Date.now();
+  if (lastStockCheck !== checkedBefore) {
+    await saveSession();
+    await pushStateIfChanged(state);
+  }
   const fingerprint = await fetchFingerprint().catch(() => null);
   const hasErrors = Object.values(state.products).some((p) => p.error);
   const due =
