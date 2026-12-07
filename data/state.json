@@ -14637,7 +14637,7 @@
       "yocoStock": 0
     },
     "prod-b91a6c75-452c-401a-b28c-4d6f26a7e78f::Brown::8": {
-      "hash": "{\"name\":\"Sotto - Brown - 8\",\"description\":\"Comfortable Sanddals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ad5e0d2-ae51-467b-b355-3a3b390e0e24.jpg\"}",
+      "hash": "{\"name\":\"Sotto - Brown - 8\",\"description\":\"Comfortable Sanddals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ad5e0d2-ae51-467b-b355-3a3b390e0e24.jpg\"}",
       "fields": {
         "name": "Sotto - Brown - 8",
         "description": "Comfortable Sanddals",
@@ -14645,13 +14645,13 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ad5e0d2-ae51-467b-b355-3a3b390e0e24.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795781038973-b9eb19fd-ddde-43e4-be9f-2a78d7612075",
       "name": "Sotto - Brown - 8",
-      "syncedAt": "2026-12-07T11:44:18.559Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T13:49:39.683Z",
+      "yocoStock": 4
     },
     "prod-e977cc46-ae9e-44b6-9db8-4e4ff33066bc": {
       "hash": "{\"name\":\"Sotto\",\"description\":\"Comfortable Sandals Last Pair\",\"price\":250,\"barcode\":\"W24037\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9d7ddc8a-dfb2-47a4-8002-446dab9f54fe.jpg\"}",
