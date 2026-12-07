@@ -5802,7 +5802,7 @@
       "syncedAt": "2026-12-07T11:10:27.452Z"
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Black::4": {
-      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35cd0d1c-ded7-489c-b249-66c87895bc00.jpg\"}",
+      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35cd0d1c-ded7-489c-b249-66c87895bc00.jpg\"}",
       "fields": {
         "name": "QING - Black - 4",
         "description": "Comfortable Sandals",
@@ -5810,13 +5810,14 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35cd0d1c-ded7-489c-b249-66c87895bc00.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
       "name": "QING - Black - 4",
       "syncedAt": "2026-12-07T11:06:07.748Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Black::5": {
       "hash": "{\"name\":\"QING - Black - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35cd0d1c-ded7-489c-b249-66c87895bc00.jpg\"}",
@@ -5910,7 +5911,7 @@
       "syncedAt": "2026-12-07T11:07:08.124Z"
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Black::4": {
-      "hash": "{\"name\":\"Qing - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg\"}",
+      "hash": "{\"name\":\"Qing - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg\"}",
       "fields": {
         "name": "Qing - Black - 4",
         "description": "Comfortable Sandals",
@@ -5918,13 +5919,13 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
       "name": "Qing - Black - 4",
-      "syncedAt": "2026-12-02T11:47:54.569Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:49:49.492Z",
+      "yocoStock": 0
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Black::5": {
       "hash": "{\"name\":\"Qing - Black - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg\"}",
@@ -5944,7 +5945,7 @@
       "yocoStock": 2
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Cream::4": {
-      "hash": "{\"name\":\"Qing - Cream - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg\"}",
+      "hash": "{\"name\":\"Qing - Cream - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg\"}",
       "fields": {
         "name": "Qing - Cream - 4",
         "description": "Comfortable Sandals",
@@ -5952,16 +5953,16 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211500710-d8c133b8-06ff-4e39-805f-9b1ab6aeffd6",
       "name": "Qing - Cream - 4",
-      "syncedAt": "2026-12-02T11:38:27.824Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:49:26.375Z",
+      "yocoStock": 1
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Cream::5": {
-      "hash": "{\"name\":\"Qing - Cream - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg\"}",
+      "hash": "{\"name\":\"Qing - Cream - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg\"}",
       "fields": {
         "name": "Qing - Cream - 5",
         "description": "Comfortable Sandals",
@@ -5969,13 +5970,13 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 6,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1016a695-7d30-4ae5-8a8a-5a52b55da192.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796212093109-52e93ad2-e2f2-4df1-bfe2-ccfdcb0c8d6c",
       "name": "Qing - Cream - 5",
-      "syncedAt": "2026-12-02T11:48:21.189Z",
-      "yocoStock": 6
+      "syncedAt": "2026-12-07T11:49:38.122Z",
+      "yocoStock": 1
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Dusty Pink::4": {
       "hash": "{\"name\":\"Qing - Dusty Pink - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e3fa9988-30c9-4214-a758-3b312ac0dd7e.jpg\"}",
@@ -8237,7 +8238,7 @@
       "yocoStock": 3
     },
     "prod-f2a54236-504f-40a3-ad1d-60b809f92b35::Black::6": {
-      "hash": "{\"name\":\"Hicorp Group - Black - 6\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"6076011226110black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
+      "hash": "{\"name\":\"Hicorp Group - Black - 6\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"6076011226110black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
       "fields": {
         "name": "Hicorp Group - Black - 6",
         "description": "Beautiful Comfortable Ladies Sneakers",
@@ -8245,13 +8246,13 @@
         "barcode": "6076011226110black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585763480-10d3834f-1718-4ec3-97d0-d8ddbe217dd1",
       "name": "Hicorp Group - Black - 6",
-      "syncedAt": "2026-12-01T06:25:04.352Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:50:47.471Z",
+      "yocoStock": 2
     },
     "prod-f2a54236-504f-40a3-ad1d-60b809f92b35::Black::7": {
       "hash": "{\"name\":\"Hicorp Group - Black - 7\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"6077011226110black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
@@ -9104,7 +9105,7 @@
       "yocoStock": 1
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::4": {
-      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125524271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
+      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125524271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
       "fields": {
         "name": "QING - Black - 4",
         "description": "Very comfortable Ladies Sandal",
@@ -9112,13 +9113,14 @@
         "barcode": "ff125524271126100black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
       "name": "QING - Black - 4",
       "syncedAt": "2026-11-27T08:59:31.982Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::5": {
       "hash": "{\"name\":\"QING - Black - 5\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125525271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
@@ -13955,7 +13957,7 @@
       "yocoStock": 3
     },
     "prod-d5feccf7-58f9-4794-89e6-14520904c610::White::5": {
-      "hash": "{\"name\":\"Anna by Safari - White - 5\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87fa4793-2981-4ed9-83ab-1fd27cda2b6f.jpg\"}",
+      "hash": "{\"name\":\"Anna by Safari - White - 5\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87fa4793-2981-4ed9-83ab-1fd27cda2b6f.jpg\"}",
       "fields": {
         "name": "Anna by Safari - White - 5",
         "description": "Very Comfortable Ladies Sneakers with a bit of sparkle in them.",
@@ -13963,13 +13965,13 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87fa4793-2981-4ed9-83ab-1fd27cda2b6f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795777754199-36c2a15b-3ea1-4d20-b6c8-29caac7d9cae",
       "name": "Anna by Safari - White - 5",
-      "syncedAt": "2026-11-27T11:09:22.177Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:48:06.812Z",
+      "yocoStock": 3
     },
     "prod-483ee8b1-9e64-448e-afd4-f2e2e5d71180::Beige::7": {
       "hash": "{\"name\":\"Anna by Safari - Beige - 7\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":250,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7fb0974e-a87a-462c-8c96-101267f4308b.jpg\"}",
@@ -14499,29 +14501,29 @@
       "yocoStock": 1
     },
     "prod-fc145a82-188b-4ed8-97a6-65de4773240d::Black::4": {
-      "hash": "{\"name\":\"TTP - Black - 4\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 4\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"21064041226250black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
       "fields": {
         "name": "TTP - Black - 4",
         "description": "Comfortable Ladies Sandals",
         "price": 250,
-        "barcode": "",
+        "barcode": "21064041226250black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795780322191-583c8644-e9dc-4638-8540-1d674e122452",
       "name": "TTP - Black - 4",
-      "syncedAt": "2026-11-27T11:52:11.269Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:50:58.281Z",
+      "yocoStock": 2
     },
     "prod-fc145a82-188b-4ed8-97a6-65de4773240d::Black::5": {
-      "hash": "{\"name\":\"TTP - Black - 5\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 5\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"21065041226250black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
       "fields": {
         "name": "TTP - Black - 5",
         "description": "Comfortable Ladies Sandals",
         "price": 250,
-        "barcode": "",
+        "barcode": "21065041226250black",
         "category": "Sandals",
         "subcategory": "",
         "stock": 1,
@@ -14529,84 +14531,84 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795780352499-1a7a2db0-7cff-46d2-8708-beea3f91c030",
       "name": "TTP - Black - 5",
-      "syncedAt": "2026-11-27T11:52:41.027Z",
+      "syncedAt": "2026-12-07T11:51:05.902Z",
       "yocoStock": 1
     },
     "prod-fc145a82-188b-4ed8-97a6-65de4773240d::Black::6": {
-      "hash": "{\"name\":\"TTP - Black - 6\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 6\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"21066041226250black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
       "fields": {
         "name": "TTP - Black - 6",
         "description": "Comfortable Ladies Sandals",
         "price": 250,
-        "barcode": "",
+        "barcode": "21066041226250black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795780381353-99332c13-a288-4f5b-ad69-a61a9e53550b",
       "name": "TTP - Black - 6",
-      "syncedAt": "2026-11-27T11:53:09.199Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:51:36.134Z",
+      "yocoStock": 0
     },
     "prod-fc145a82-188b-4ed8-97a6-65de4773240d::Black::7": {
-      "hash": "{\"name\":\"TTP - Black - 7\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 7\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"21067041226250black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
       "fields": {
         "name": "TTP - Black - 7",
         "description": "Comfortable Ladies Sandals",
         "price": 250,
-        "barcode": "",
+        "barcode": "21067041226250black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795780408771-8b5e70d9-a3a7-4ff4-939d-c7caf8419c43",
       "name": "TTP - Black - 7",
-      "syncedAt": "2026-11-27T11:53:37.506Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:51:48.258Z",
+      "yocoStock": 0
     },
     "prod-fc145a82-188b-4ed8-97a6-65de4773240d::Black::8": {
-      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"21068041226250black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg\"}",
       "fields": {
         "name": "TTP - Black - 8",
         "description": "Comfortable Ladies Sandals",
         "price": 250,
-        "barcode": "",
+        "barcode": "21068041226250black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6e1c06e-283e-44f3-bcdc-99da29e61923.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795780436842-394e9ed8-5bef-4cb3-9766-0d4ff92816a9",
       "name": "TTP - Black - 8",
-      "syncedAt": "2026-11-27T11:54:05.539Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:52:00.445Z",
+      "yocoStock": 0
     },
     "prod-fc145a82-188b-4ed8-97a6-65de4773240d::Brown::4": {
-      "hash": "{\"name\":\"TTP - Brown - 4\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a09428dc-19e6-4a6b-a81f-305aae2ff27c.jpg\"}",
+      "hash": "{\"name\":\"TTP - Brown - 4\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"21064041226250brown\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a09428dc-19e6-4a6b-a81f-305aae2ff27c.jpg\"}",
       "fields": {
         "name": "TTP - Brown - 4",
         "description": "Comfortable Ladies Sandals",
         "price": 250,
-        "barcode": "",
+        "barcode": "21064041226250brown",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a09428dc-19e6-4a6b-a81f-305aae2ff27c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795780465482-43908fa5-f3dd-418d-8243-86e018f06c61",
       "name": "TTP - Brown - 4",
-      "syncedAt": "2026-11-27T11:54:34.813Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:51:17.596Z",
+      "yocoStock": 1
     },
     "prod-fc145a82-188b-4ed8-97a6-65de4773240d::Brown::5": {
-      "hash": "{\"name\":\"TTP - Brown - 5\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a09428dc-19e6-4a6b-a81f-305aae2ff27c.jpg\"}",
+      "hash": "{\"name\":\"TTP - Brown - 5\",\"description\":\"Comfortable Ladies Sandals\",\"price\":250,\"barcode\":\"21065041226250brown\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a09428dc-19e6-4a6b-a81f-305aae2ff27c.jpg\"}",
       "fields": {
         "name": "TTP - Brown - 5",
         "description": "Comfortable Ladies Sandals",
         "price": 250,
-        "barcode": "",
+        "barcode": "21065041226250brown",
         "category": "Sandals",
         "subcategory": "",
         "stock": 1,
@@ -14614,7 +14616,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795780494311-5ef374d1-6215-43d4-aa88-aa80092f96da",
       "name": "TTP - Brown - 5",
-      "syncedAt": "2026-11-27T11:55:02.784Z",
+      "syncedAt": "2026-12-07T11:51:24.793Z",
       "yocoStock": 1
     },
     "prod-b91a6c75-452c-401a-b28c-4d6f26a7e78f::Brown::7": {
@@ -19118,12 +19120,12 @@
       "yocoStock": 1
     },
     "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Pink::16": {
-      "hash": "{\"name\":\"GC - Pink - 16\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd7f4964-b6a0-477e-a090-dafa0a0e1f43.jpg\"}",
+      "hash": "{\"name\":\"GC - Pink - 16\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"tsg62216031226100pink\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd7f4964-b6a0-477e-a090-dafa0a0e1f43.jpg\"}",
       "fields": {
         "name": "GC - Pink - 16",
         "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
         "price": 100,
-        "barcode": "",
+        "barcode": "tsg62216031226100pink",
         "category": "Kids",
         "subcategory": "Shirt & Pants Combo",
         "stock": 1,
@@ -19131,7 +19133,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796214439687-138a3ded-0afc-4e87-9943-20a9ce4bcf3f",
       "name": "GC - Pink - 16",
-      "syncedAt": "2026-12-02T12:27:27.357Z",
+      "syncedAt": "2026-12-07T11:49:57.357Z",
       "yocoStock": 1
     },
     "prod-3097353c-752c-4a8a-b6c6-51f0f42a7caa": {
@@ -19169,12 +19171,12 @@
       "yocoStock": 1
     },
     "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::6": {
-      "hash": "{\"name\":\"GC - Orange - 6\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
+      "hash": "{\"name\":\"GC - Orange - 6\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"tsg6226031226100orange\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
       "fields": {
         "name": "GC - Orange - 6",
         "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
         "price": 100,
-        "barcode": "",
+        "barcode": "tsg6226031226100orange",
         "category": "Kids",
         "subcategory": "Shirt & Pants Combo",
         "stock": 1,
@@ -19182,16 +19184,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215013329-74638880-30ee-42ce-bd5f-065bc3986316",
       "name": "GC - Orange - 6",
-      "syncedAt": "2026-12-02T12:37:05.845Z",
+      "syncedAt": "2026-12-07T11:50:05.305Z",
       "yocoStock": 1
     },
     "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::10": {
-      "hash": "{\"name\":\"GC - Orange - 10\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
+      "hash": "{\"name\":\"GC - Orange - 10\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"tsg62210031226100orange\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
       "fields": {
         "name": "GC - Orange - 10",
         "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
         "price": 100,
-        "barcode": "",
+        "barcode": "tsg62210031226100orange",
         "category": "Kids",
         "subcategory": "Shirt & Pants Combo",
         "stock": 1,
@@ -19199,16 +19201,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215046427-e1555176-d519-49f1-8b47-b3fde8741f66",
       "name": "GC - Orange - 10",
-      "syncedAt": "2026-12-02T12:37:45.091Z",
+      "syncedAt": "2026-12-07T11:50:14.216Z",
       "yocoStock": 1
     },
     "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::12": {
-      "hash": "{\"name\":\"GC - Orange - 12\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
+      "hash": "{\"name\":\"GC - Orange - 12\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"tsg62212031226100orange\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
       "fields": {
         "name": "GC - Orange - 12",
         "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
         "price": 100,
-        "barcode": "",
+        "barcode": "tsg62212031226100orange",
         "category": "Kids",
         "subcategory": "Shirt & Pants Combo",
         "stock": 1,
@@ -19216,16 +19218,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215084585-65ccae1d-9455-4d82-bf43-791f03357c0b",
       "name": "GC - Orange - 12",
-      "syncedAt": "2026-12-02T12:38:14.798Z",
+      "syncedAt": "2026-12-07T11:50:28.586Z",
       "yocoStock": 1
     },
     "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::16": {
-      "hash": "{\"name\":\"GC - Orange - 16\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
+      "hash": "{\"name\":\"GC - Orange - 16\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"tsg62216031226100orange\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/845ad4c2-8f55-497c-997c-8452b3ff4a62.jpg\"}",
       "fields": {
         "name": "GC - Orange - 16",
         "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
         "price": 100,
-        "barcode": "",
+        "barcode": "tsg62216031226100orange",
         "category": "Kids",
         "subcategory": "Shirt & Pants Combo",
         "stock": 1,
@@ -19233,16 +19235,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215118985-a6cbe8b5-a71c-44f5-a615-bff0ca3cf8d8",
       "name": "GC - Orange - 16",
-      "syncedAt": "2026-12-02T12:38:49.970Z",
+      "syncedAt": "2026-12-07T11:50:36.054Z",
       "yocoStock": 1
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::7/8": {
-      "hash": "{\"name\":\"JH - Navy Blue/Grey - 7/8\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 7/8\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt05687803122650navybluegrey\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Grey - 7/8",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt05687803122650navybluegrey",
         "category": "Kids",
         "subcategory": "",
         "stock": 2,
@@ -19250,16 +19252,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796215830169-792ceaf2-489c-40cb-a187-75cfdc0273ba",
       "name": "JH - Navy Blue/Grey - 7/8",
-      "syncedAt": "2026-12-02T12:50:38.232Z",
+      "syncedAt": "2026-12-07T11:48:14.701Z",
       "yocoStock": 2
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::9/10": {
-      "hash": "{\"name\":\"JH - Navy Blue/Grey - 9/10\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 9/10\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt056891003122650navybluegrey\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Grey - 9/10",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt056891003122650navybluegrey",
         "category": "Kids",
         "subcategory": "",
         "stock": 2,
@@ -19267,16 +19269,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216367606-83145f22-b676-477e-a0e1-068cffb0c7e3",
       "name": "JH - Navy Blue/Grey - 9/10",
-      "syncedAt": "2026-12-02T12:59:35.919Z",
+      "syncedAt": "2026-12-07T11:48:22.733Z",
       "yocoStock": 2
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::11/12": {
-      "hash": "{\"name\":\"JH - Navy Blue/Grey - 11/12\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 11/12\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt0568111203122650navybluegrey\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Grey - 11/12",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt0568111203122650navybluegrey",
         "category": "Kids",
         "subcategory": "",
         "stock": 2,
@@ -19284,16 +19286,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216394747-5654c79e-1bfd-4fc1-8971-97ba22abaf7a",
       "name": "JH - Navy Blue/Grey - 11/12",
-      "syncedAt": "2026-12-02T13:00:03.693Z",
+      "syncedAt": "2026-12-07T11:48:30.840Z",
       "yocoStock": 2
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::13/14": {
-      "hash": "{\"name\":\"JH - Navy Blue/Grey - 13/14\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 13/14\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt0568131403122650navybluegrey\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Grey - 13/14",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt0568131403122650navybluegrey",
         "category": "Kids",
         "subcategory": "",
         "stock": 2,
@@ -19301,16 +19303,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216423072-bc17c79a-c55e-47b7-88c6-1dc6941a428f",
       "name": "JH - Navy Blue/Grey - 13/14",
-      "syncedAt": "2026-12-02T13:00:31.451Z",
+      "syncedAt": "2026-12-07T11:48:41.312Z",
       "yocoStock": 2
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Grey::15/16": {
-      "hash": "{\"name\":\"JH - Navy Blue/Grey - 15/16\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Grey - 15/16\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt0568151603122650navybluegrey\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a486cc4-16f6-4ad9-8e26-4489fb1a2159.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Grey - 15/16",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt0568151603122650navybluegrey",
         "category": "Kids",
         "subcategory": "",
         "stock": 1,
@@ -19318,7 +19320,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216451740-da85ed8d-bd66-4f29-81aa-8ee5fac25517",
       "name": "JH - Navy Blue/Grey - 15/16",
-      "syncedAt": "2026-12-02T13:01:00.135Z",
+      "syncedAt": "2026-12-07T11:48:49.099Z",
       "yocoStock": 1
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::7/8": {
@@ -19339,12 +19341,12 @@
       "yocoStock": 2
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::9/10": {
-      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 9/10\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 9/10\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt056891003122650navybluedustypink\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Dusty Pink - 9/10",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt056891003122650navybluedustypink",
         "category": "Kids",
         "subcategory": "",
         "stock": 2,
@@ -19352,16 +19354,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216507049-8fc84a6a-fe79-4f62-8331-56c0c8df3054",
       "name": "JH - Navy Blue/Dusty Pink - 9/10",
-      "syncedAt": "2026-12-02T13:01:56.094Z",
+      "syncedAt": "2026-12-07T11:48:56.299Z",
       "yocoStock": 2
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::11/12": {
-      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 11/12\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 11/12\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt0568111203122650navybluedustypink\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Dusty Pink - 11/12",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt0568111203122650navybluedustypink",
         "category": "Kids",
         "subcategory": "",
         "stock": 2,
@@ -19369,16 +19371,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216535245-3458dab4-368d-4bee-b5f7-c723a5458528",
       "name": "JH - Navy Blue/Dusty Pink - 11/12",
-      "syncedAt": "2026-12-02T13:02:23.786Z",
+      "syncedAt": "2026-12-07T11:49:04.557Z",
       "yocoStock": 2
     },
     "prod-dd16c33f-ae59-4e26-82ac-57147d2d2574::Navy Blue/Dusty Pink::13/14": {
-      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 13/14\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
+      "hash": "{\"name\":\"JH - Navy Blue/Dusty Pink - 13/14\",\"description\":\"Kid's T-Shirts\\n65% Polyester\\n35% Cotton\",\"price\":50,\"barcode\":\"tt0568131403122650navybluedustypink\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c51e9afa-9d17-428b-a8a5-7ab690b52be2.jpg\"}",
       "fields": {
         "name": "JH - Navy Blue/Dusty Pink - 13/14",
         "description": "Kid's T-Shirts\n65% Polyester\n35% Cotton",
         "price": 50,
-        "barcode": "",
+        "barcode": "tt0568131403122650navybluedustypink",
         "category": "Kids",
         "subcategory": "",
         "stock": 1,
@@ -19386,7 +19388,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796216563453-d0b4e78b-4191-49af-8353-04504e03be6d",
       "name": "JH - Navy Blue/Dusty Pink - 13/14",
-      "syncedAt": "2026-12-02T13:02:52.530Z",
+      "syncedAt": "2026-12-07T11:49:14.709Z",
       "yocoStock": 1
     },
     "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Green Camo::30": {
