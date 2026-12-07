@@ -2846,16 +2846,36 @@
       "baseline": true
     },
     "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern::": {
-      "hash": "{\"name\":\"Future Star - Pattern\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110s231126180pattern\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b715ff62-34a5-4024-a64d-ace59c8034fa.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Star - Pattern\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110s231126180pattern\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b715ff62-34a5-4024-a64d-ace59c8034fa.jpg\"}",
+      "fields": {
+        "name": "Future Star - Pattern",
+        "description": "Good breathable dress",
+        "price": 180,
+        "barcode": "dr110s231126180pattern",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b715ff62-34a5-4024-a64d-ace59c8034fa.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796652586583-91e09f10-ae6a-4cfd-a3d6-caae12a3334c",
       "name": "Future Star - Pattern",
-      "baseline": true
+      "syncedAt": "2026-12-07T14:09:55.054Z"
     },
     "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern 2::": {
-      "hash": "{\"name\":\"Future Star - Pattern 2\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110s231126180pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Star - Pattern 2\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110s231126180pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg\"}",
+      "fields": {
+        "name": "Future Star - Pattern 2",
+        "description": "Good breathable dress",
+        "price": 180,
+        "barcode": "dr110s231126180pattern2",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796652617310-c3b15698-c569-4a97-a449-0cfff8088f0c",
       "name": "Future Star - Pattern 2",
-      "baseline": true
+      "syncedAt": "2026-12-07T14:10:26.143Z"
     },
     "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern::L": {
       "hash": "{\"name\":\"Future Star - Pattern - L\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110l231126180pattern\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b715ff62-34a5-4024-a64d-ace59c8034fa.jpg\"}",
@@ -2871,13 +2891,25 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796652520660-85fb083e-095e-4df5-bc2b-74d38329c92b",
       "name": "Future Star - Pattern - L",
-      "syncedAt": "2026-12-07T14:08:49.318Z"
+      "syncedAt": "2026-12-07T14:08:49.318Z",
+      "yocoStock": 1
     },
     "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern 2::L": {
-      "hash": "{\"name\":\"Future Star - Pattern 2 - L\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110l231126180pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Future Star - Pattern 2 - L\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110l231126180pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg\"}",
+      "fields": {
+        "name": "Future Star - Pattern 2 - L",
+        "description": "Good breathable dress",
+        "price": 180,
+        "barcode": "dr110l231126180pattern2",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796652556308-9e03bb27-b974-46f2-9d1c-9251f2037239",
       "name": "Future Star - Pattern 2 - L",
-      "baseline": true
+      "syncedAt": "2026-12-07T14:09:24.888Z",
+      "yocoStock": 1
     },
     "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern 2::S": {
       "hash": "{\"name\":\"Future Star - Pattern 2 - S\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110s231126180pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg\"}",
