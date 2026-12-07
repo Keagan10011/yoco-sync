@@ -117,7 +117,7 @@
       "baseline": true
     },
     "prod-6f85d119-78a6-42dd-9467-f9190748251e": {
-      "hash": "{\"name\":\"AIXIR\",\"description\":\"AIXIR Sandals\",\"price\":130,\"barcode\":\"Sand01\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d319e339-6d4a-4ea7-9237-faeb84a33def.webp\"}",
+      "hash": "{\"name\":\"AIXIR\",\"description\":\"AIXIR Sandals\",\"price\":130,\"barcode\":\"Sand01\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d319e339-6d4a-4ea7-9237-faeb84a33def.webp\"}",
       "fields": {
         "name": "AIXIR",
         "description": "AIXIR Sandals",
@@ -125,16 +125,16 @@
         "barcode": "Sand01",
         "category": "Sale",
         "subcategory": "",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d319e339-6d4a-4ea7-9237-faeb84a33def.webp"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599836152-626765da-f13d-447f-80e7-e41a50881fdf",
       "name": "AIXIR",
-      "syncedAt": "2026-11-25T09:44:04.743Z",
+      "syncedAt": "2026-12-07T11:38:42.425Z",
       "yocoStock": 0
     },
     "prod-ad7e29f1-8f0f-479c-baff-80e015e5275f": {
-      "hash": "{\"name\":\"Direct\",\"description\":\"White leopard print shoes\",\"price\":170,\"barcode\":\"qy165c\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/85a0621f-aba2-4925-b0b3-7d2863e75b82.png\"}",
+      "hash": "{\"name\":\"Direct\",\"description\":\"White leopard print shoes\",\"price\":170,\"barcode\":\"qy165c\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/85a0621f-aba2-4925-b0b3-7d2863e75b82.png\"}",
       "fields": {
         "name": "Direct",
         "description": "White leopard print shoes",
@@ -142,12 +142,13 @@
         "barcode": "qy165c",
         "category": "Sale",
         "subcategory": "",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/85a0621f-aba2-4925-b0b3-7d2863e75b82.png"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599207007-7a90955b-0c55-4c45-bfb6-71d1baa7653d",
       "name": "Direct",
-      "syncedAt": "2026-11-25T09:33:34.878Z"
+      "syncedAt": "2026-12-07T11:43:42.674Z",
+      "yocoStock": 1
     },
     "prod-52e9e114-5774-412a-987a-712f2e5b8f14": {
       "hash": "{\"name\":\"New Fashion Collection\",\"description\":\"Light Pink Denim Jacket\\n65% Cotton \\n35% Polyester\",\"price\":280,\"barcode\":\"1339m250926280lp\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5604b8f2-8cbd-4ca2-84d0-fb33040a2575.png\"}",
@@ -3650,7 +3651,7 @@
       "yocoStock": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Black::5": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Black - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Black - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Black - 5",
         "description": "Espadril Wedges",
@@ -3658,16 +3659,16 @@
         "barcode": "m1005011226200black",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121419258-2ee94c21-a769-4de8-b660-b1f09a175b75",
       "name": "MOC MOC Wedges - Black - 5",
-      "syncedAt": "2026-12-01T10:37:08.437Z",
-      "yocoStock": 4
+      "syncedAt": "2026-12-07T11:41:36.222Z",
+      "yocoStock": 3
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Black::6": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Black - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Black - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Black - 6",
         "description": "Espadril Wedges",
@@ -3675,16 +3676,16 @@
         "barcode": "m1006011226200black",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121448718-0f678d11-c2a7-4760-a620-4da2f100b755",
       "name": "MOC MOC Wedges - Black - 6",
-      "syncedAt": "2026-12-01T10:37:39.105Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:41:47.089Z",
+      "yocoStock": 2
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Khaki::3": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Khaki - 3",
         "description": "Espadril Wedges",
@@ -3692,12 +3693,12 @@
         "barcode": "m1003011226200khaki",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121478808-6f792e8e-afa1-42b3-9e25-4eb02a97e0f4",
       "name": "MOC MOC Wedges - Khaki - 3",
-      "syncedAt": "2026-12-01T10:38:07.993Z",
+      "syncedAt": "2026-12-07T11:41:58.900Z",
       "yocoStock": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Khaki::4": {
@@ -3735,7 +3736,7 @@
       "yocoStock": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Khaki::6": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Khaki - 6",
         "description": "Espadril Wedges",
@@ -3743,16 +3744,16 @@
         "barcode": "m1006011226200khaki",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 6,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121568312-1eb6fcca-c997-44a6-b3d8-2beee5f41293",
       "name": "MOC MOC Wedges - Khaki - 6",
-      "syncedAt": "2026-12-01T10:39:37.331Z",
-      "yocoStock": 5
+      "syncedAt": "2026-12-07T11:42:10.323Z",
+      "yocoStock": 4
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::3": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - White - 3",
         "description": "Espadril Wedges",
@@ -3760,16 +3761,16 @@
         "barcode": "m1003011226200white",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121599060-727208fa-424a-430a-a20f-e69b36ae691d",
       "name": "MOC MOC Wedges - White - 3",
-      "syncedAt": "2026-12-01T10:40:08.438Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:42:21.838Z",
+      "yocoStock": 2
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::4": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - White - 4",
         "description": "Espadril Wedges",
@@ -3777,16 +3778,16 @@
         "barcode": "m1004011226200white",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121628669-4dacdbc7-9da7-4e25-a920-9aee14a44719",
       "name": "MOC MOC Wedges - White - 4",
-      "syncedAt": "2026-12-01T10:40:37.027Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:42:34.436Z",
+      "yocoStock": 2
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::5": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - White - 5",
         "description": "Espadril Wedges",
@@ -3794,16 +3795,16 @@
         "barcode": "m1005011226200white",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 6,
+        "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122412250-ea564dd5-c04c-45ad-8afd-cfe742ea54b3",
       "name": "MOC MOC Wedges - White - 5",
-      "syncedAt": "2026-12-01T10:53:41.405Z",
-      "yocoStock": 6
+      "syncedAt": "2026-12-07T11:42:46.760Z",
+      "yocoStock": 5
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::6": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - White - 6",
         "description": "Espadril Wedges",
@@ -3811,16 +3812,16 @@
         "barcode": "m1006011226200white",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 7,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122555334-304eb56d-18d7-4e26-b1d9-af55a2259e74",
       "name": "MOC MOC Wedges - White - 6",
-      "syncedAt": "2026-12-01T10:56:04.456Z",
-      "yocoStock": 7
+      "syncedAt": "2026-12-07T11:42:58.559Z",
+      "yocoStock": 4
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::8": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 8\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1008011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 8\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1008011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - White - 8",
         "description": "Espadril Wedges",
@@ -3828,13 +3829,13 @@
         "barcode": "m1008011226200white",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122583547-1a60f96e-fff6-4b0c-ae16-a417fff6c658",
       "name": "MOC MOC Wedges - White - 8",
-      "syncedAt": "2026-12-01T10:56:32.416Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:43:33.126Z",
+      "yocoStock": 0
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::3": {
       "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
@@ -3871,7 +3872,7 @@
       "yocoStock": 4
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::5": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":8,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Dark Teal - 5",
         "description": "Espadril Wedges",
@@ -3879,16 +3880,16 @@
         "barcode": "m1005011226200darkteal",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 5,
+        "stock": 8,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122671249-d771df1a-01a6-49b8-987e-d50090052fb4",
       "name": "MOC MOC Wedges - Dark Teal - 5",
-      "syncedAt": "2026-12-01T10:57:59.916Z",
-      "yocoStock": 5
+      "syncedAt": "2026-12-07T11:43:09.546Z",
+      "yocoStock": 8
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::6": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Dark Teal - 6",
         "description": "Espadril Wedges",
@@ -3896,12 +3897,12 @@
         "barcode": "m1006011226200darkteal",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 6,
+        "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122700436-ce5d5570-8041-4084-8e56-2176c06690a4",
       "name": "MOC MOC Wedges - Dark Teal - 6",
-      "syncedAt": "2026-12-01T10:58:29.089Z",
+      "syncedAt": "2026-12-07T11:43:21.512Z",
       "yocoStock": 5
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::7": {
@@ -5731,7 +5732,7 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211896852-2eec1159-d14a-4b57-a472-22f39b0ee8c3",
       "name": "QING - Dusty Pink - 8",
       "syncedAt": "2026-12-07T11:08:26.605Z",
-      "yocoStock": 1
+      "yocoStock": 5
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Dusty Pink::9": {
       "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
@@ -5748,7 +5749,7 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211982525-85110cd2-3c64-484d-b306-d7e4aed0d28d",
       "name": "QING - Dusty Pink - 9",
       "syncedAt": "2026-12-07T11:08:32.412Z",
-      "yocoStock": 1
+      "yocoStock": 3
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Dusty Pink::10": {
       "hash": "{\"name\":\"QING - Dusty Pink - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
@@ -6297,7 +6298,7 @@
       "baseline": true
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::8": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
+      "hash": "{\"name\":\"QING - Dusty Pink - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
       "fields": {
         "name": "QING - Dusty Pink - 8",
         "description": "Comfortable Sandals",
@@ -6305,16 +6306,16 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211896852-2eec1159-d14a-4b57-a472-22f39b0ee8c3",
       "name": "QING - Dusty Pink - 8",
-      "syncedAt": "2026-12-02T11:45:04.217Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:38:55.018Z",
+      "yocoStock": 5
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::9": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
+      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
       "fields": {
         "name": "QING - Dusty Pink - 9",
         "description": "Comfortable Sandals",
@@ -6322,13 +6323,13 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211982525-85110cd2-3c64-484d-b306-d7e4aed0d28d",
       "name": "QING - Dusty Pink - 9",
-      "syncedAt": "2026-12-02T11:46:30.134Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:39:05.947Z",
+      "yocoStock": 3
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::10": {
       "hash": "{\"name\":\"QING - Dusty Pink - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
@@ -7675,7 +7676,7 @@
       "yocoStock": 1
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Black::4": {
-      "hash": "{\"name\":\"Fliegen - Black - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21044271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Black - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21044271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
       "fields": {
         "name": "Fliegen - Black - 4",
         "description": "Various Colourful Sneakers",
@@ -7683,16 +7684,16 @@
         "barcode": "w21044271126130black",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584702942-be5ee003-4944-4c1e-8cbd-a9a09f6eb87c",
       "name": "Fliegen - Black - 4",
-      "syncedAt": "2026-11-27T11:48:16.247Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:39:17.265Z",
+      "yocoStock": 1
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Black::5": {
-      "hash": "{\"name\":\"Fliegen - Black - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Black - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
       "fields": {
         "name": "Fliegen - Black - 5",
         "description": "Various Colourful Sneakers",
@@ -7700,16 +7701,16 @@
         "barcode": "w21045271126130black",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584732866-2fabdbc9-0ac7-4f96-8411-5924d50ccbcd",
       "name": "Fliegen - Black - 5",
-      "syncedAt": "2026-11-27T11:48:23.717Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:39:29.246Z",
+      "yocoStock": 3
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Black::6": {
-      "hash": "{\"name\":\"Fliegen - Black - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Black - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
       "fields": {
         "name": "Fliegen - Black - 6",
         "description": "Various Colourful Sneakers",
@@ -7717,16 +7718,16 @@
         "barcode": "w21046271126130black",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584763726-ebc16512-5d9c-4167-9464-6056fd9ccc95",
       "name": "Fliegen - Black - 6",
-      "syncedAt": "2026-11-27T11:48:31.566Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:39:41.224Z",
+      "yocoStock": 1
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Black::8": {
-      "hash": "{\"name\":\"Fliegen - Black - 8\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21048271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Black - 8\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21048271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
       "fields": {
         "name": "Fliegen - Black - 8",
         "description": "Various Colourful Sneakers",
@@ -7734,13 +7735,13 @@
         "barcode": "w21048271126130black",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584795876-6988c6da-168b-47f4-a23f-86c385d1c766",
       "name": "Fliegen - Black - 8",
-      "syncedAt": "2026-11-27T11:48:39.066Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:41:13.084Z",
+      "yocoStock": 0
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Yellow::3": {
       "hash": "{\"name\":\"Fliegen - Yellow - 3\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21043271126130yellow\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg\"}",
@@ -7777,7 +7778,7 @@
       "yocoStock": 5
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Yellow::5": {
-      "hash": "{\"name\":\"Fliegen - Yellow - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130yellow\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":8,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Yellow - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130yellow\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":9,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg\"}",
       "fields": {
         "name": "Fliegen - Yellow - 5",
         "description": "Various Colourful Sneakers",
@@ -7785,13 +7786,13 @@
         "barcode": "w21045271126130yellow",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 8,
+        "stock": 9,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584888467-85d21a7e-a3a9-4447-9eff-c10f3a397c92",
       "name": "Fliegen - Yellow - 5",
-      "syncedAt": "2026-11-27T11:49:00.666Z",
-      "yocoStock": 8
+      "syncedAt": "2026-12-07T11:39:52.938Z",
+      "yocoStock": 9
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Yellow::6": {
       "hash": "{\"name\":\"Fliegen - Yellow - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130yellow\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":8,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg\"}",
@@ -7896,7 +7897,7 @@
       "yocoStock": 2
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Lake Blue::8": {
-      "hash": "{\"name\":\"Fliegen - Lake Blue - 8\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21048271126130lakeblue\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/575e8631-da66-4222-a47e-7e9d2dad6e99.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Lake Blue - 8\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21048271126130lakeblue\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/575e8631-da66-4222-a47e-7e9d2dad6e99.jpg\"}",
       "fields": {
         "name": "Fliegen - Lake Blue - 8",
         "description": "Various Colourful Sneakers",
@@ -7904,13 +7905,13 @@
         "barcode": "w21048271126130lakeblue",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/575e8631-da66-4222-a47e-7e9d2dad6e99.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585113095-d7ba5baf-f4e2-44bf-bf19-f7764bbfe792",
       "name": "Fliegen - Lake Blue - 8",
-      "syncedAt": "2026-11-27T11:49:54.356Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:40:38.680Z",
+      "yocoStock": 0
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Plum Pink::3": {
       "hash": "{\"name\":\"Fliegen - Plum Pink - 3\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21043271126130plumpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg\"}",
@@ -7947,7 +7948,7 @@
       "yocoStock": 3
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Plum Pink::5": {
-      "hash": "{\"name\":\"Fliegen - Plum Pink - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130plumpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Plum Pink - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130plumpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg\"}",
       "fields": {
         "name": "Fliegen - Plum Pink - 5",
         "description": "Various Colourful Sneakers",
@@ -7955,13 +7956,13 @@
         "barcode": "w21045271126130plumpink",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 6,
+        "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585206050-c7463e0c-44fa-4b1a-a438-bd86be8d99d9",
       "name": "Fliegen - Plum Pink - 5",
-      "syncedAt": "2026-11-27T11:50:16.952Z",
-      "yocoStock": 6
+      "syncedAt": "2026-12-07T11:40:04.164Z",
+      "yocoStock": 5
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Plum Pink::6": {
       "hash": "{\"name\":\"Fliegen - Plum Pink - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130plumpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg\"}",
@@ -7981,7 +7982,7 @@
       "yocoStock": 4
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::White&Red::3": {
-      "hash": "{\"name\":\"Fliegen - White&Red - 3\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21043271126130whitered\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White&Red - 3\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21043271126130whitered\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg\"}",
       "fields": {
         "name": "Fliegen - White&Red - 3",
         "description": "Various Colourful Sneakers",
@@ -7989,16 +7990,16 @@
         "barcode": "w21043271126130whitered",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585270655-88705075-4ad1-4085-98a9-a59fd6749eb1",
       "name": "Fliegen - White&Red - 3",
-      "syncedAt": "2026-11-27T11:50:32.277Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:40:16.441Z",
+      "yocoStock": 2
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::White&Red::4": {
-      "hash": "{\"name\":\"Fliegen - White&Red - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21044271126130whitered\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White&Red - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21044271126130whitered\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg\"}",
       "fields": {
         "name": "Fliegen - White&Red - 4",
         "description": "Various Colourful Sneakers",
@@ -8006,13 +8007,13 @@
         "barcode": "w21044271126130whitered",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585302496-7a2e0eb3-1696-4c7f-b4b2-f17a11ea6cf4",
       "name": "Fliegen - White&Red - 4",
-      "syncedAt": "2026-11-27T11:50:39.512Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:41:24.607Z",
+      "yocoStock": 0
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::White&Red::5": {
       "hash": "{\"name\":\"Fliegen - White&Red - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130whitered\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg\"}",
@@ -8032,7 +8033,7 @@
       "yocoStock": 2
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::White&Red::6": {
-      "hash": "{\"name\":\"Fliegen - White&Red - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130whitered\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White&Red - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130whitered\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg\"}",
       "fields": {
         "name": "Fliegen - White&Red - 6",
         "description": "Various Colourful Sneakers",
@@ -8040,12 +8041,12 @@
         "barcode": "w21046271126130whitered",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3cb183d-c9c8-4536-97cb-4fb35b399ac8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585362694-13f8326f-e9a5-48c7-a84d-88dbb569530f",
       "name": "Fliegen - White&Red - 6",
-      "syncedAt": "2026-11-27T11:50:55.008Z",
+      "syncedAt": "2026-12-07T11:40:27.706Z",
       "yocoStock": 1
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Army Green::3": {
@@ -8117,7 +8118,7 @@
       "yocoStock": 1
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Light Pink::4": {
-      "hash": "{\"name\":\"Fliegen - Light Pink - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21044271126130lightpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/93ffcf75-83d2-42e4-baf7-007735215924.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Light Pink - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21044271126130lightpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/93ffcf75-83d2-42e4-baf7-007735215924.jpg\"}",
       "fields": {
         "name": "Fliegen - Light Pink - 4",
         "description": "Various Colourful Sneakers",
@@ -8125,13 +8126,13 @@
         "barcode": "w21044271126130lightpink",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/93ffcf75-83d2-42e4-baf7-007735215924.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585521116-e72668cb-93d2-4f96-8be9-849906d45529",
       "name": "Fliegen - Light Pink - 4",
-      "syncedAt": "2026-11-27T11:51:33.939Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:40:50.122Z",
+      "yocoStock": 0
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Light Green::3": {
       "hash": "{\"name\":\"Fliegen - Light Green - 3\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21043271126130lightgreen\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c75f3357-faf2-488b-a846-64a3cacdf4b7.jpg\"}",
@@ -8185,7 +8186,7 @@
       "yocoStock": 2
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Light Green::6": {
-      "hash": "{\"name\":\"Fliegen - Light Green - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130lightgreen\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c75f3357-faf2-488b-a846-64a3cacdf4b7.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Light Green - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130lightgreen\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c75f3357-faf2-488b-a846-64a3cacdf4b7.jpg\"}",
       "fields": {
         "name": "Fliegen - Light Green - 6",
         "description": "Various Colourful Sneakers",
@@ -8193,12 +8194,12 @@
         "barcode": "w21046271126130lightgreen",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c75f3357-faf2-488b-a846-64a3cacdf4b7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585649342-6973387e-31ad-4582-a20d-e974ce304401",
       "name": "Fliegen - Light Green - 6",
-      "syncedAt": "2026-11-27T11:55:25.265Z",
+      "syncedAt": "2026-12-07T11:41:01.894Z",
       "yocoStock": 0
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Light Green::7": {
@@ -8270,7 +8271,7 @@
       "yocoStock": 3
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::4": {
-      "hash": "{\"name\":\"Fashion Love Rose - Grey - 4\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1234271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Grey - 4\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1234271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Grey - 4",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8278,13 +8279,13 @@
         "barcode": "1234271126130grey",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585837424-e1e1ddcb-a0f9-4237-85a5-210ccda7faa9",
       "name": "Fashion Love Rose - Grey - 4",
-      "syncedAt": "2026-11-27T11:37:37.278Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:47:30.306Z",
+      "yocoStock": 0
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::5": {
       "hash": "{\"name\":\"Fashion Love Rose - Grey - 5\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1235271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
@@ -8304,7 +8305,7 @@
       "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::6": {
-      "hash": "{\"name\":\"Fashion Love Rose - Grey - 6\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1236271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Grey - 6\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1236271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Grey - 6",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8312,16 +8313,16 @@
         "barcode": "1236271126130grey",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 3,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585902243-68898c58-6c23-4b12-981f-2ec6d5022f5e",
       "name": "Fashion Love Rose - Grey - 6",
-      "syncedAt": "2026-11-27T11:37:52.786Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:46:21.518Z",
+      "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::8": {
-      "hash": "{\"name\":\"Fashion Love Rose - Grey - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Grey - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Grey - 8",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8329,13 +8330,13 @@
         "barcode": "1238271126130grey",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585933035-110d4d54-8fae-435c-8963-6b1991b3a00b",
       "name": "Fashion Love Rose - Grey - 8",
-      "syncedAt": "2026-11-27T11:38:00.522Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:47:42.043Z",
+      "yocoStock": 0
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::5": {
       "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 5\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1235271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
@@ -8355,7 +8356,7 @@
       "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::6": {
-      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 6\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1236271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 6\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1236271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Dark Blue - 6",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8363,16 +8364,16 @@
         "barcode": "1236271126130darkblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585998570-c5751b5d-8f69-4b28-bd21-84701edb4b87",
       "name": "Fashion Love Rose - Dark Blue - 6",
-      "syncedAt": "2026-11-27T11:38:15.744Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:47:07.851Z",
+      "yocoStock": 0
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::7": {
-      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 7\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1237271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 7\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1237271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Dark Blue - 7",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8380,16 +8381,16 @@
         "barcode": "1237271126130darkblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586038391-d60b9e6f-ed2d-4008-8ea7-eaf26f9217c6",
       "name": "Fashion Love Rose - Dark Blue - 7",
-      "syncedAt": "2026-11-27T11:38:23.008Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:47:19.182Z",
+      "yocoStock": 0
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::8": {
-      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Dark Blue - 8",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8397,13 +8398,13 @@
         "barcode": "1238271126130darkblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586069249-0816373e-bb09-46f8-b02a-a9a63b88e0fd",
       "name": "Fashion Love Rose - Dark Blue - 8",
-      "syncedAt": "2026-11-27T11:38:30.417Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:46:33.498Z",
+      "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Light Blue::3": {
       "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 3\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1233271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
@@ -8423,7 +8424,7 @@
       "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Light Blue::5": {
-      "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 5\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1235271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 5\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1235271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Light Blue - 5",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8431,16 +8432,16 @@
         "barcode": "1235271126130lightblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586134273-24add3fb-0f17-4d42-8d2b-43e5ef0f98dd",
       "name": "Fashion Love Rose - Light Blue - 5",
-      "syncedAt": "2026-11-27T11:38:38.490Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:46:44.761Z",
+      "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Light Blue::8": {
-      "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Light Blue - 8",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8448,13 +8449,13 @@
         "barcode": "1238271126130lightblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586168460-828d96c2-0aa9-4cf0-9861-e7dbe9d8239f",
       "name": "Fashion Love Rose - Light Blue - 8",
-      "syncedAt": "2026-11-27T11:55:40.581Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:46:56.411Z",
+      "yocoStock": 1
     },
     "prod-9fe8df60-7c0c-4034-9376-57443b4ac4af::Beige::4": {
       "hash": "{\"name\":\"Blakes - Beige - 4\",\"description\":\"High Sole Ladies Sneakers\",\"price\":200,\"barcode\":\"51574271126200beige\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/14f4550d-a8ad-463e-a8b1-bf80f1b8d710.jpg\"}",
@@ -8661,7 +8662,7 @@
       "yocoStock": 1
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::5": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 5\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g93111355271126230champaign\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Champaign - 5\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g93111355271126230champaign\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
         "name": "Chun Sen - Champaign - 5",
         "description": "Beautiful Comfortable Wedges",
@@ -8669,13 +8670,13 @@
         "barcode": "g93111355271126230champaign",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592671135-2c0a77e3-c82a-4fce-8b66-4e9fde0f6209",
       "name": "Chun Sen - Champaign - 5",
-      "syncedAt": "2026-11-27T11:21:07.352Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:38:18.946Z",
+      "yocoStock": 2
     },
     "prod-aff3ecff-6077-4155-9791-ea744f199438::Leopard::3": {
       "hash": "{\"name\":\"Safari - Leopard - 3\",\"description\":\"Comfortable and durable safari Ladies Vellies\\nStock Code: 6023\",\"price\":320,\"barcode\":\"6023110926320007z3011226320leopard\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/671409fe-18ff-4219-a997-9324cbc639eb.jpg\"}",
@@ -13410,7 +13411,7 @@
       "yocoStock": 2
     },
     "prod-69fcb8d3-89e8-4b60-a5de-f9028d570b7c::Black::8": {
-      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg\"}",
       "fields": {
         "name": "TTP - Black - 8",
         "description": "Comfortable Ladies Sandals",
@@ -13418,13 +13419,13 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a2a278e-f818-4699-be33-8ad72765b572.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769365156-6f19775c-50a0-4233-8ccc-b0883801e2f2",
       "name": "TTP - Black - 8",
-      "syncedAt": "2026-11-27T08:49:33.878Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-07T11:38:30.672Z",
+      "yocoStock": 0
     },
     "prod-69fcb8d3-89e8-4b60-a5de-f9028d570b7c::White::4": {
       "hash": "{\"name\":\"TTP - White - 4\",\"description\":\"Comfortable Ladies Sandals\",\"price\":210,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83f893bb-866b-49e4-a0e7-9bebce312254.jpg\"}",
@@ -13869,7 +13870,7 @@
       "yocoStock": 3
     },
     "prod-d5feccf7-58f9-4794-89e6-14520904c610::Black::3": {
-      "hash": "{\"name\":\"Anna by Safari - Black - 3\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/18907714-d8fc-46e7-8a69-f5ed125a9bb9.jpg\"}",
+      "hash": "{\"name\":\"Anna by Safari - Black - 3\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/18907714-d8fc-46e7-8a69-f5ed125a9bb9.jpg\"}",
       "fields": {
         "name": "Anna by Safari - Black - 3",
         "description": "Very Comfortable Ladies Sneakers with a bit of sparkle in them.",
@@ -13877,13 +13878,13 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/18907714-d8fc-46e7-8a69-f5ed125a9bb9.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795777616890-c132cb39-16f0-45b0-80d5-38053b845d2b",
       "name": "Anna by Safari - Black - 3",
-      "syncedAt": "2026-11-27T11:07:05.001Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-07T11:47:53.689Z",
+      "yocoStock": 2
     },
     "prod-d5feccf7-58f9-4794-89e6-14520904c610::Black::4": {
       "hash": "{\"name\":\"Anna by Safari - Black - 4\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/18907714-d8fc-46e7-8a69-f5ed125a9bb9.jpg\"}",
@@ -14158,12 +14159,12 @@
       "yocoStock": 3
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::4": {
-      "hash": "{\"name\":\"TTP - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0144041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 4",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0144041226150black",
         "category": "Sandals",
         "subcategory": "",
         "stock": 1,
@@ -14171,101 +14172,101 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779541287-e5ff419b-ac78-4478-b5ad-dd476b57f325",
       "name": "TTP - Black - 4",
-      "syncedAt": "2026-11-27T11:39:09.582Z",
+      "syncedAt": "2026-12-07T11:44:26.091Z",
       "yocoStock": 1
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::5": {
-      "hash": "{\"name\":\"TTP - Black - 5\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 5\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0145041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 5",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0145041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 4,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779567866-fda376c0-6f18-4827-985a-ff770e67410f",
       "name": "TTP - Black - 5",
-      "syncedAt": "2026-12-03T12:20:12.159Z",
-      "yocoStock": 4
+      "syncedAt": "2026-12-07T11:44:39.507Z",
+      "yocoStock": 1
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::6": {
-      "hash": "{\"name\":\"TTP - Black - 6\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 6\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0146041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 6",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0146041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 3,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779597330-0fa48f46-bceb-4a97-ae30-d106f6190b9b",
       "name": "TTP - Black - 6",
-      "syncedAt": "2026-12-03T12:20:20.797Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:44:51.383Z",
+      "yocoStock": 1
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::7": {
-      "hash": "{\"name\":\"TTP - Black - 7\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 7\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0147041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 7",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0147041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779624441-e784b75e-5631-43bc-8456-1d7f07b425a7",
       "name": "TTP - Black - 7",
-      "syncedAt": "2026-12-03T12:20:29.589Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:45:02.589Z",
+      "yocoStock": 2
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::8": {
-      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0148041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 8",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0148041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 4,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779651734-862609e2-aa9c-443f-9f7f-d0d47373b427",
       "name": "TTP - Black - 8",
-      "syncedAt": "2026-12-03T12:20:38.327Z",
-      "yocoStock": 4
+      "syncedAt": "2026-12-07T11:45:14.368Z",
+      "yocoStock": 2
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::9": {
-      "hash": "{\"name\":\"TTP - Black - 9\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 9\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0149041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 9",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0149041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779678858-e97d60df-6dc0-4883-ba68-ff3df074b2b1",
       "name": "TTP - Black - 9",
-      "syncedAt": "2026-12-03T12:20:46.431Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:45:26.914Z",
+      "yocoStock": 2
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::White::4": {
-      "hash": "{\"name\":\"TTP - White - 4\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
+      "hash": "{\"name\":\"TTP - White - 4\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0144041226150white\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
       "fields": {
         "name": "TTP - White - 4",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0144041226150white",
         "category": "Sandals",
         "subcategory": "",
         "stock": 1,
@@ -14273,59 +14274,59 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779707388-d26da29f-3e37-486c-b312-eb5c1ee90437",
       "name": "TTP - White - 4",
-      "syncedAt": "2026-11-27T11:41:55.679Z",
+      "syncedAt": "2026-12-07T11:45:34.720Z",
       "yocoStock": 1
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::White::6": {
-      "hash": "{\"name\":\"TTP - White - 6\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
+      "hash": "{\"name\":\"TTP - White - 6\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0146041226150white\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
       "fields": {
         "name": "TTP - White - 6",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0146041226150white",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779734370-469867f0-b24f-4c8c-893b-c265a323e6e7",
+      "name": "TTP - White - 6",
+      "syncedAt": "2026-12-07T11:46:09.073Z",
+      "yocoStock": 0
+    },
+    "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::White::7": {
+      "hash": "{\"name\":\"TTP - White - 7\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0147041226150white\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
+      "fields": {
+        "name": "TTP - White - 7",
+        "description": "Comfortable Sandals",
+        "price": 150,
+        "barcode": "ht0147041226150white",
         "category": "Sandals",
         "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779734370-469867f0-b24f-4c8c-893b-c265a323e6e7",
-      "name": "TTP - White - 6",
-      "syncedAt": "2026-12-03T12:20:54.947Z",
-      "yocoStock": 2
-    },
-    "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::White::7": {
-      "hash": "{\"name\":\"TTP - White - 7\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
-      "fields": {
-        "name": "TTP - White - 7",
-        "description": "Comfortable Sandals",
-        "price": 150,
-        "barcode": "",
-        "category": "Sandals",
-        "subcategory": "",
-        "stock": 3,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg"
-      },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779763629-bffa8089-97da-4a89-9958-c8b3111d0d85",
       "name": "TTP - White - 7",
-      "syncedAt": "2026-12-03T12:21:03.441Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:45:46.603Z",
+      "yocoStock": 2
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::White::8": {
-      "hash": "{\"name\":\"TTP - White - 8\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
+      "hash": "{\"name\":\"TTP - White - 8\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0148041226150white\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
       "fields": {
         "name": "TTP - White - 8",
         "description": "Comfortable Sandals",
         "price": 150,
-        "barcode": "",
+        "barcode": "ht0148041226150white",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779790683-d198231c-c2d3-4cc5-afb8-2d04cfd53a02",
       "name": "TTP - White - 8",
-      "syncedAt": "2026-11-27T11:43:19.074Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:45:57.498Z",
+      "yocoStock": 2
     },
     "prod-8df97a59-98c7-44eb-8937-65f6bcd80efd::Beige/Khaki::3": {
       "hash": "{\"name\":\"Honeymoon - Beige/Khaki - 3\",\"description\":\"Comfortable Ladies Sneakers\",\"price\":200,\"barcode\":\"d2183301126200beigekhaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e5d234c-efe8-46e1-a63d-f0f2382ff21e.jpg\"}",
@@ -14634,7 +14635,7 @@
       "yocoStock": 0
     },
     "prod-b91a6c75-452c-401a-b28c-4d6f26a7e78f::Brown::8": {
-      "hash": "{\"name\":\"Sotto - Brown - 8\",\"description\":\"Comfortable Sanddals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ad5e0d2-ae51-467b-b355-3a3b390e0e24.jpg\"}",
+      "hash": "{\"name\":\"Sotto - Brown - 8\",\"description\":\"Comfortable Sanddals\",\"price\":250,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ad5e0d2-ae51-467b-b355-3a3b390e0e24.jpg\"}",
       "fields": {
         "name": "Sotto - Brown - 8",
         "description": "Comfortable Sanddals",
@@ -14642,13 +14643,13 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 3,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ad5e0d2-ae51-467b-b355-3a3b390e0e24.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795781038973-b9eb19fd-ddde-43e4-be9f-2a78d7612075",
       "name": "Sotto - Brown - 8",
-      "syncedAt": "2026-12-04T11:31:08.796Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-07T11:44:18.559Z",
+      "yocoStock": 1
     },
     "prod-e977cc46-ae9e-44b6-9db8-4e4ff33066bc": {
       "hash": "{\"name\":\"Sotto\",\"description\":\"Comfortable Sandals Last Pair\",\"price\":250,\"barcode\":\"W24037\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9d7ddc8a-dfb2-47a4-8002-446dab9f54fe.jpg\"}",
@@ -18985,12 +18986,12 @@
       "yocoStock": 1
     },
     "prod-b48af820-c15d-4e1a-a438-6a3e80bc58fb::Grey::L": {
-      "hash": "{\"name\":\"Active - Grey - L\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
+      "hash": "{\"name\":\"Active - Grey - L\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"336l04122670grey\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
       "fields": {
         "name": "Active - Grey - L",
         "description": "Men's T-Shirt\n65% Polyester\n35% Cotton",
         "price": 70,
-        "barcode": "",
+        "barcode": "336l04122670grey",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
         "stock": 1,
@@ -18998,16 +18999,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211302524-301d151c-ad56-4ee3-8b32-258979135e1f",
       "name": "Active - Grey - L",
-      "syncedAt": "2026-12-02T11:35:10.177Z",
+      "syncedAt": "2026-12-07T11:43:50.751Z",
       "yocoStock": 1
     },
     "prod-b48af820-c15d-4e1a-a438-6a3e80bc58fb::Grey::M": {
-      "hash": "{\"name\":\"Active - Grey - M\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
+      "hash": "{\"name\":\"Active - Grey - M\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"336m04122670grey\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
       "fields": {
         "name": "Active - Grey - M",
         "description": "Men's T-Shirt\n65% Polyester\n35% Cotton",
         "price": 70,
-        "barcode": "",
+        "barcode": "336m04122670grey",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
         "stock": 1,
@@ -19015,16 +19016,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211925962-232c3101-c67f-40d8-8771-0e04a60c9044",
       "name": "Active - Grey - M",
-      "syncedAt": "2026-12-02T11:45:33.632Z",
+      "syncedAt": "2026-12-07T11:43:58.525Z",
       "yocoStock": 1
     },
     "prod-b48af820-c15d-4e1a-a438-6a3e80bc58fb::Grey::S": {
-      "hash": "{\"name\":\"Active - Grey - S\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
+      "hash": "{\"name\":\"Active - Grey - S\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"336s04122670grey\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
       "fields": {
         "name": "Active - Grey - S",
         "description": "Men's T-Shirt\n65% Polyester\n35% Cotton",
         "price": 70,
-        "barcode": "",
+        "barcode": "336s04122670grey",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
         "stock": 2,
@@ -19032,7 +19033,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211955964-d0019eb2-cc52-4d0e-a983-6ddb38f8ff29",
       "name": "Active - Grey - S",
-      "syncedAt": "2026-12-02T11:46:03.787Z",
+      "syncedAt": "2026-12-07T11:44:06.270Z",
       "yocoStock": 2
     },
     "prod-549ac703-7aa0-47ee-a1b2-f233a81bd728": {
@@ -19083,12 +19084,12 @@
       "baseline": true
     },
     "prod-5f8dd301-368e-441f-b2da-9401f088173a::Black::8": {
-      "hash": "{\"name\":\"GC - Black - 8\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/818f60ff-97bf-423b-b3fc-88e12a723f18.jpg\"}",
+      "hash": "{\"name\":\"GC - Black - 8\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"tsg6218031226100black\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/818f60ff-97bf-423b-b3fc-88e12a723f18.jpg\"}",
       "fields": {
         "name": "GC - Black - 8",
         "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
         "price": 100,
-        "barcode": "",
+        "barcode": "tsg6218031226100black",
         "category": "Kids",
         "subcategory": "Shirt & Pants Combo",
         "stock": 1,
@@ -19096,7 +19097,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796214383899-229b0f47-2e39-4dab-bc46-d53d5c8a9eba",
       "name": "GC - Black - 8",
-      "syncedAt": "2026-12-02T12:26:32.301Z",
+      "syncedAt": "2026-12-07T11:37:58.838Z",
       "yocoStock": 1
     },
     "prod-a9c48327-7be3-43e0-829e-3c277e66c7ce": {
@@ -19151,12 +19152,12 @@
       "yocoStock": 1
     },
     "prod-5f8dd301-368e-441f-b2da-9401f088173a::Black::12": {
-      "hash": "{\"name\":\"GC - Black - 12\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/818f60ff-97bf-423b-b3fc-88e12a723f18.jpg\"}",
+      "hash": "{\"name\":\"GC - Black - 12\",\"description\":\"Girls Shirt & Pants Combo\\n35% Cotton\\n65% Polyester\",\"price\":100,\"barcode\":\"tsg62112031226100black\",\"category\":\"Kids\",\"subcategory\":\"Shirt & Pants Combo\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/818f60ff-97bf-423b-b3fc-88e12a723f18.jpg\"}",
       "fields": {
         "name": "GC - Black - 12",
         "description": "Girls Shirt & Pants Combo\n35% Cotton\n65% Polyester",
         "price": 100,
-        "barcode": "",
+        "barcode": "tsg62112031226100black",
         "category": "Kids",
         "subcategory": "Shirt & Pants Combo",
         "stock": 1,
@@ -19164,7 +19165,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796214984611-55737106-b6af-4eeb-93ec-678a87153d94",
       "name": "GC - Black - 12",
-      "syncedAt": "2026-12-02T12:36:32.811Z",
+      "syncedAt": "2026-12-07T11:38:07.120Z",
       "yocoStock": 1
     },
     "prod-ec296a67-00cd-45bd-a3d0-76d3a587ba31::Orange::6": {
