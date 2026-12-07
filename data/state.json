@@ -828,10 +828,21 @@
       "baseline": true
     },
     "prod-f5ccc396-eb68-479b-9686-ab212daf10d4::Black::7": {
-      "hash": "{\"name\":\"KY KY - Black - 7\",\"description\":\"Comfortable and durable\",\"price\":60,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5c8b4d0-c8a2-4422-9842-2b0c2d1ca118.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"KY KY - Black - 7\",\"description\":\"Comfortable and durable\",\"price\":60,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5c8b4d0-c8a2-4422-9842-2b0c2d1ca118.jpg\"}",
+      "fields": {
+        "name": "KY KY - Black - 7",
+        "description": "Comfortable and durable",
+        "price": 60,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5c8b4d0-c8a2-4422-9842-2b0c2d1ca118.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641549692-337cf6e2-36cb-4c3b-8e6d-990cf845229f",
       "name": "KY KY - Black - 7",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:05:58.049Z",
+      "yocoStock": 1
     },
     "prod-af90eaf0-614f-49fc-bb40-a41adaa982f8::Patch Pants 1::One Size": {
       "hash": "{\"name\":\"Fashion Original - Patch Pants 1 - One Size\",\"description\":\"Various Patch Pants\",\"price\":150,\"barcode\":\"patchpantsonesize231126150patchpants1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bd1c0a5a-f1b0-4678-aec1-c2fff5e655a5.jpg\"}",
@@ -2655,10 +2666,20 @@
       "baseline": true
     },
     "prod-3ef9a484-afdc-45a3-b75a-37e4347bb17f::Black::5": {
-      "hash": "{\"name\":\"PAIER - Black - 5\",\"description\":\"PAIER sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df458802-cfd2-4b9b-b9ed-056cdfadadb3.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"PAIER - Black - 5\",\"description\":\"PAIER sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df458802-cfd2-4b9b-b9ed-056cdfadadb3.jpg\"}",
+      "fields": {
+        "name": "PAIER - Black - 5",
+        "description": "PAIER sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df458802-cfd2-4b9b-b9ed-056cdfadadb3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122849482-1dbfce8c-b447-4c6a-8598-9b85dc217e56",
       "name": "PAIER - Black - 5",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:11:10.426Z"
     },
     "prod-adbaded5-2503-4d13-b860-7c79563a6bf5::Pattern::L/XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c27a0b26-450e-4dbb-89eb-2a4f84878ffd.jpg\"}",
@@ -5551,10 +5572,20 @@
       "baseline": true
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Cream::7": {
-      "hash": "{\"name\":\"QING - Cream - 7\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Cream - 7\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
+      "fields": {
+        "name": "QING - Cream - 7",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641792698-83b733c2-5155-4c8c-ad5d-41ff159f2aa5",
       "name": "QING - Cream - 7",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:10:00.093Z"
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Cream::8": {
       "hash": "{\"name\":\"QING - Cream - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
@@ -5591,52 +5622,139 @@
       "yocoStock": 7
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Cream::10": {
-      "hash": "{\"name\":\"QING - Cream - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Cream - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg\"}",
+      "fields": {
+        "name": "QING - Cream - 10",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87827f73-31ea-4503-b59a-7aafbc99e386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641656738-622ea47e-21ce-4980-82c8-32c792a2773d",
       "name": "QING - Cream - 10",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:07:45.727Z",
+      "yocoStock": 1
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Dusty Pink::7": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 7\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 7\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 7",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641690567-b1bc3874-6a6a-4582-9007-b7e8a6293f16",
       "name": "QING - Dusty Pink - 7",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:08:18.693Z",
+      "yocoStock": 1
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Dusty Pink::8": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 8\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 8",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211896852-2eec1159-d14a-4b57-a472-22f39b0ee8c3",
       "name": "QING - Dusty Pink - 8",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:08:26.605Z",
+      "yocoStock": 1
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Dusty Pink::9": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 9",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211982525-85110cd2-3c64-484d-b306-d7e4aed0d28d",
       "name": "QING - Dusty Pink - 9",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:08:32.412Z",
+      "yocoStock": 1
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Dusty Pink::10": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 10",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641731186-539b6814-fdd7-45c7-a383-f74be4ad1657",
       "name": "QING - Dusty Pink - 10",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:08:59.259Z",
+      "yocoStock": 1
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Light Blue::9": {
-      "hash": "{\"name\":\"QING - Light Blue - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70e4644d-52f2-4995-9add-b9918bafc8c2.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Light Blue - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70e4644d-52f2-4995-9add-b9918bafc8c2.jpg\"}",
+      "fields": {
+        "name": "QING - Light Blue - 9",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70e4644d-52f2-4995-9add-b9918bafc8c2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641762794-0ab1eeb3-483f-4a56-9136-614ecb2f1d3c",
       "name": "QING - Light Blue - 9",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:09:31.497Z",
+      "yocoStock": 1
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Light Blue::10": {
-      "hash": "{\"name\":\"QING - Light Blue - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70e4644d-52f2-4995-9add-b9918bafc8c2.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Light Blue - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70e4644d-52f2-4995-9add-b9918bafc8c2.jpg\"}",
+      "fields": {
+        "name": "QING - Light Blue - 10",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70e4644d-52f2-4995-9add-b9918bafc8c2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641818992-5b1709af-03fb-48ad-bae3-af5bafd48977",
       "name": "QING - Light Blue - 10",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:10:27.452Z"
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Black::4": {
-      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35cd0d1c-ded7-489c-b249-66c87895bc00.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35cd0d1c-ded7-489c-b249-66c87895bc00.jpg\"}",
+      "fields": {
+        "name": "QING - Black - 4",
+        "description": "Comfortable Sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35cd0d1c-ded7-489c-b249-66c87895bc00.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
       "name": "QING - Black - 4",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:06:07.748Z",
+      "yocoStock": 1
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Black::5": {
       "hash": "{\"name\":\"QING - Black - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/35cd0d1c-ded7-489c-b249-66c87895bc00.jpg\"}",
@@ -5663,10 +5781,21 @@
       "baseline": true
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Dark Teal::5": {
-      "hash": "{\"name\":\"QING - Dark Teal - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1707f88-f65f-4113-bc7c-2374334fd051.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dark Teal - 5\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1707f88-f65f-4113-bc7c-2374334fd051.jpg\"}",
+      "fields": {
+        "name": "QING - Dark Teal - 5",
+        "description": "Comfortable Sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1707f88-f65f-4113-bc7c-2374334fd051.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641588712-499cc2f3-d16a-4fc0-91f1-a914a20ef371",
       "name": "QING - Dark Teal - 5",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:06:36.295Z",
+      "yocoStock": 1
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Dusty Pink::4": {
       "hash": "{\"name\":\"QING - Dusty Pink - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
@@ -5702,10 +5831,20 @@
       "yocoStock": 1
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Dusty Pink::6": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 6\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"QING - Dusty Pink - 6\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 6",
+        "description": "Comfortable Sandals",
+        "price": 70,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641620087-3c0b5946-24a0-4ebf-a197-d1cc24453b99",
       "name": "QING - Dusty Pink - 6",
-      "baseline": true
+      "syncedAt": "2026-12-07T11:07:08.124Z"
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Black::4": {
       "hash": "{\"name\":\"Qing - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg\"}",
@@ -21636,6 +21775,57 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796640764014-f98fddca-1211-41b6-86ed-5a6db9e1c063",
       "name": "Fashion - Red - 3",
       "syncedAt": "2026-12-07T10:52:53.372Z",
+      "yocoStock": 1
+    },
+    "prod-c760273f-edb8-4180-95a5-66f406bb1c7e::Black/Bronze::4": {
+      "hash": "{\"name\":\"Fashion - Black/Bronze - 4\",\"description\":\"Cheap and Comfy Sandals\",\"price\":35,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2e204e94-cacc-4f84-824e-89924f399dd1.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black/Bronze - 4",
+        "description": "Cheap and Comfy Sandals",
+        "price": 35,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 6,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2e204e94-cacc-4f84-824e-89924f399dd1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641354914-c6dcb5cf-df2f-4ab5-8b82-45ab23e5bed4",
+      "name": "Fashion - Black/Bronze - 4",
+      "syncedAt": "2026-12-07T11:02:43.400Z",
+      "yocoStock": 6
+    },
+    "prod-314a6499-0cf9-4382-a425-6cc414add66a::Black::3": {
+      "hash": "{\"name\":\"Fashion - Black - 3\",\"description\":\"Fashion Sandals\",\"price\":35,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70ec3716-0e3b-4fe7-8ff5-4c0d88d95ce8.jpg\"}",
+      "fields": {
+        "name": "Fashion - Black - 3",
+        "description": "Fashion Sandals",
+        "price": 35,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 7,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70ec3716-0e3b-4fe7-8ff5-4c0d88d95ce8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795605387103-e3dee9df-531a-4a6a-a0ab-a7953787d0a7",
+      "name": "Fashion - Black - 3",
+      "syncedAt": "2026-12-07T11:07:16.300Z",
+      "yocoStock": 4
+    },
+    "prod-3e893be0-64d3-4598-91d8-545d4bc23744::Black::5": {
+      "hash": "{\"name\":\"Six Seven - Black - 5\",\"description\":\"Comfortable All Black Ladies Sneakers\",\"price\":200,\"barcode\":\"w221035271126200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecdeb2fa-a7ea-4662-8fb4-d020d8babf80.jpg\"}",
+      "fields": {
+        "name": "Six Seven - Black - 5",
+        "description": "Comfortable All Black Ladies Sneakers",
+        "price": 200,
+        "barcode": "w221035271126200black",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecdeb2fa-a7ea-4662-8fb4-d020d8babf80.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641852493-5f26d376-5f18-4800-b06f-7b673d888d46",
+      "name": "Six Seven - Black - 5",
+      "syncedAt": "2026-12-07T11:11:01.084Z",
       "yocoStock": 1
     }
   },
