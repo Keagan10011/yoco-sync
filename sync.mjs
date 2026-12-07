@@ -385,6 +385,7 @@ async function fetchYocoStock(page) {
             // Only stock kept per product (the way the bot sets it up).
             .filter((r) => !r.trackStockAtVariantLevel && r.product?.trackStockForProduct !== false)
             .map((r) => [r.productUUID, Number(r.stockAtLocations?.default?.stockCount)]),
+          skus: rows.filter((r) => r.sku?.sku && r.productUUID).map((r) => [String(r.sku.sku), r.productUUID]),
         };
       },
       { hub: YOCO_HUB, auth: hubAuth },
@@ -394,9 +395,30 @@ async function fetchYocoStock(page) {
       continue;
     }
     if (!result.rows) throw new Error(`Yoco's stock list returned ${result.status}`);
+    // Product code (SKU) → Yoco product, only for codes used by exactly one product.
+    const owners = new Map();
+    for (const [sku, uuid] of result.skus) {
+      const key = sku.trim().toLowerCase();
+      owners.set(key, owners.has(key) && owners.get(key) !== uuid ? null : uuid);
+    }
+    yocoSkus = { at: Date.now(), owners };
     return new Map(result.rows.filter(([uuid, count]) => uuid && Number.isFinite(count)));
   }
   throw new Error("Yoco's stock list kept refusing the sign-in");
+}
+
+/** The Yoco product whose product code (SKU) is exactly this barcode, if one. */
+let yocoSkus = { at: 0, owners: new Map() };
+async function findYocoProductBySku(code) {
+  try {
+    if (Date.now() - yocoSkus.at > 60_000) await fetchYocoStock(await getPage());
+  } catch {
+    return null;
+  }
+  const uuid = yocoSkus.owners.get(String(code).trim().toLowerCase()) ?? null;
+  // Already the Yoco product of another website item: don't share it.
+  if (uuid && Object.values(state.products).some((known) => yocoUuidOf(known.yocoUrl) === uuid)) return null;
+  return uuid;
 }
 
 const yocoUuidOf = (url) => {
@@ -612,7 +634,7 @@ async function runJob(page, job, state) {
     const yocoUrl = await withRetries(`${job.type === "create" ? "Add" : "Update"} "${fields.name}"`, async () => {
       await ensureLoggedIn(page, { email: env.email, password: env.password, twoFactorCode, log });
       const before = state.products[key]?.fields ?? {};
-      if (job.type === "create") return createYocoProduct(page, fields, { log });
+      if (job.type === "create") return createYocoProduct(page, fields, { log, findBySku: findYocoProductBySku });
       try {
         return await updateYocoProduct(
           page,
@@ -624,7 +646,7 @@ async function runJob(page, job, state) {
         // Deleted inside Yoco? Add it again instead of failing every time.
         if (error instanceof Error && /not found/i.test(error.message)) {
           log(`  "${fields.name}" is no longer in Yoco — adding it again.`);
-          return createYocoProduct(page, fields, { log });
+          return createYocoProduct(page, fields, { log, findBySku: findYocoProductBySku });
         }
         throw error;
       }

@@ -261,9 +261,30 @@ async function save(page, refill) {
     if (!(await button.isEnabled().catch(() => false)) && refill) await refill();
   }
   await button.click({ timeout: 15000 });
-  await page.waitForURL((url) => !/\/product\/(new|edit)/.test(url.toString()), { timeout: 30000 });
+  // Either Yoco leaves the form (saved) or it shows why it won't save.
+  const skuTaken = page.getByText(/The SKU '.*' already exists/).first();
+  const saved = page.waitForURL((url) => !/\/product\/(new|edit)/.test(url.toString()), { timeout: 30000 }).then(() => "saved");
+  saved.catch(() => undefined); // its time-out is handled by the race below
+  const refused = skuTaken.waitFor({ state: "visible", timeout: 30000 }).then(
+    () => "sku",
+    () => new Promise(() => undefined), // never shown: leave it to "saved"
+  );
+  if ((await Promise.race([saved, refused])) === "sku") {
+    const text = (await skuTaken.textContent().catch(() => "")) ?? "";
+    throw new SkuTakenError(text.match(/The SKU '(.*)' already exists/)?.[1] ?? "");
+  }
   await settle(page);
 }
+
+/** Yoco refused to save because another Yoco product already uses this SKU. */
+export class SkuTakenError extends Error {
+  constructor(sku) {
+    super(`The SKU '${sku}' is already used by another Yoco product`);
+    this.sku = sku;
+  }
+}
+// Yoco's "Product code (SKU)" holds at most 32 characters.
+const SKU_MAX = 32;
 
 /**
  * Reads a product's Yoco page (…/view?uuid=) to double-check what was saved:
@@ -299,12 +320,31 @@ async function verifySaved(page, uuid, p, { checkStock }) {
  * a product with exactly the same name, it is linked instead (not changed),
  * so nothing is doubled in your Yoco catalogue.
  */
-export async function createYocoProduct(page, p, { log }) {
+export async function createYocoProduct(page, p, { log, findBySku }) {
   const existing = await findYocoProduct(page, p.name, p.price);
   if (existing) {
     log(`  "${p.name}" (R${p.price}) is already in Yoco — linked to it (not changed).`);
     return editUrl(existing);
   }
+  // Same barcode as a product already in Yoco (e.g. added by hand at the till):
+  // that is the same item, so link to it instead of adding a second one.
+  const sameCode = p.barcode && p.barcode.length <= SKU_MAX && findBySku ? await findBySku(p.barcode) : null;
+  if (sameCode) {
+    log(`  "${p.name}": barcode ${p.barcode} is already a Yoco product — linked to it (not changed).`);
+    return editUrl(sameCode);
+  }
+  try {
+    return await addNewYocoProduct(page, p, { log, useSku: p.barcode.length <= SKU_MAX });
+  } catch (error) {
+    if (!(error instanceof SkuTakenError)) throw error;
+    // The code is taken but couldn't be matched to one product: add it without a
+    // product code (SKU). The barcode itself is still saved, so it scans.
+    log(`  SKU ${error.sku} is already used in Yoco — adding "${p.name}" without a product code (barcode kept).`);
+    return addNewYocoProduct(page, p, { log, useSku: false });
+  }
+}
+
+async function addNewYocoProduct(page, p, { log, useSku }) {
 
   await page.goto(NEW_URL, { waitUntil: "domcontentloaded" });
   await waitForField(page, "Product name");
@@ -323,7 +363,7 @@ export async function createYocoProduct(page, p, { log }) {
   if (p.stock > 0) {
     await page.locator('[role="radio"]').filter({ hasText: /^Product$/ }).first().click();
     await pause();
-    if (p.barcode) await fill(page, "Product code (SKU)", p.barcode);
+    if (p.barcode && useSku) await fill(page, "Product code (SKU)", p.barcode);
     await fill(page, "Initial stock count", String(p.stock));
   }
 
