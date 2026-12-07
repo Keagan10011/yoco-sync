@@ -14,6 +14,7 @@
 //   node sync.mjs --product "Name"   copy just this one product (for testing)
 
 import "dotenv/config";
+import { execSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -51,6 +52,17 @@ const env = {
   stockCheckMs: Math.max(10, Number(process.env.STOCK_CHECK_SECONDS) || 30) * 1000,
   // A bigger drop than this at once is treated as a stock correction, not a sale.
   maxSaleDrop: Math.max(1, Number(process.env.MAX_SALE_DROP) || 10),
+  // GitHub: during shop hours (South African time, e.g. "7-18") keep running
+  // instead of stopping after WATCH_MINUTES, so till sales are seen within seconds.
+  shopHours: (process.env.SHOP_HOURS ?? "").match(/^(\d{1,2})-(\d{1,2})$/)?.slice(1).map(Number) ?? null,
+  // GitHub: save the sync memory to the repo this often during a long run.
+  gitSaveMs: Math.max(0, Number(process.env.GIT_SAVE_MINUTES) || 0) * 60 * 1000,
+};
+/** True between SHOP_HOURS (South African time, UTC+2). */
+const inShopHours = () => {
+  if (!env.shopHours) return false;
+  const hour = (new Date().getUTCHours() + 2) % 24;
+  return hour >= env.shopHours[0] && hour < env.shopHours[1];
 };
 const argv = process.argv.slice(2);
 const onlyProduct = argv.includes("--product") ? (argv[argv.indexOf("--product") + 1] ?? "").trim().toLowerCase() : "";
@@ -697,6 +709,8 @@ async function syncOnce(state) {
     // Only real successes count, so a product that keeps failing doesn't keep the run awake.
     if (await runJob(page, job, state)) done += 1;
     saveState(state); // save after every product, so a crash never causes doubles
+    if (env.gitSaveMs && Date.now() - lastGitSave > env.gitSaveMs) saveStateToGit();
+    await stockCheck(state, page, env.stockCheckMs); // keep picking up till sales during a long queue
   }
   saveState(state);
   if (page) await saveSession();
@@ -721,6 +735,29 @@ process.on("SIGINT", async () => {
   await browser?.close().catch(() => undefined);
   process.exit(0);
 });
+
+/**
+ * GitHub: commits data/state.json to the repo now and then during a long run,
+ * so a crash or time-out never loses which products are in Yoco or the last
+ * Yoco stock counts. (The workflow also saves it at the end.)
+ */
+let lastGitSave = Date.now();
+function saveStateToGit() {
+  lastGitSave = Date.now();
+  try {
+    execSync("git add data/state.json", { cwd: here, stdio: "ignore" });
+    try {
+      execSync("git diff --cached --quiet", { cwd: here, stdio: "ignore" });
+      return; // nothing changed
+    } catch {
+      // changed: commit below
+    }
+    execSync('git commit -q -m "Update Yoco sync memory"', { cwd: here, stdio: "ignore" });
+    execSync("git pull -q --rebase -X theirs && git push -q", { cwd: here, stdio: "ignore", shell: true });
+  } catch (error) {
+    log(`(couldn't save the sync memory to GitHub yet: ${error instanceof Error ? error.message.split("\n")[0] : error})`);
+  }
+}
 
 let lastFingerprint = null;
 let lastPass = 0;
@@ -756,11 +793,15 @@ do {
   }
   status.lastCheck = new Date().toISOString();
   if (args.has("--once") || args.has("--all") || args.has("--dry-run") || onlyProduct) break;
-  if (env.watchMs && Date.now() - quietSince > env.watchMs) {
+  if (env.gitSaveMs && Date.now() - lastGitSave > env.gitSaveMs) saveStateToGit();
+  if (env.watchMs && Date.now() - quietSince > env.watchMs && !inShopHours()) {
     log(`Nothing new for ${env.watchMs / 60000} min — stopping. The website starts me again when something changes.`);
     break;
   }
-  if (env.watchMs && Date.now() - processStarted > env.maxRunMs) break;
+  if (env.watchMs && Date.now() - processStarted > env.maxRunMs) {
+    log(`Run time limit reached — stopping; the next run carries on.`);
+    break;
+  }
   await sleep(env.pollMs);
 } while (true);
 
