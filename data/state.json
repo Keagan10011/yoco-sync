@@ -22433,6 +22433,23 @@
       "name": "Teeni Fashion",
       "syncedAt": "2026-12-08T12:12:02.712Z",
       "yocoStock": 1
+    },
+    "prod-bb9172ab-6dbb-459b-b3ee-b0ec6a050ed7::Black::2XL": {
+      "hash": "{\"name\":\"Teeni Fashion - Black - 2XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a26202xl181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ea8663d2-a2be-4367-b322-883180842428.png\"}",
+      "fields": {
+        "name": "Teeni Fashion - Black - 2XL",
+        "description": "Ladies T-Shirt\n75% Polyester\n25% Cotton",
+        "price": 120,
+        "barcode": "a26202xl181126120black",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ea8663d2-a2be-4367-b322-883180842428.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796732052099-3d238678-135e-4087-b46e-e2407c90200a",
+      "name": "Teeni Fashion - Black - 2XL",
+      "syncedAt": "2026-12-08T12:14:20.262Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
