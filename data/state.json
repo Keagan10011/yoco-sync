@@ -8653,7 +8653,7 @@
       "yocoStock": 1
     },
     "prod-66437caa-51d4-4ced-a8f1-5ba29c9c02f2::Champaign::5": {
-      "hash": "{\"name\":\"Chun Sen - Champaign - 5\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g93111355271126230champaign\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Champaign - 5\",\"description\":\"Beautiful Comfortable Wedges\",\"price\":230,\"barcode\":\"g93111355271126230champaign\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg\"}",
       "fields": {
         "name": "Chun Sen - Champaign - 5",
         "description": "Beautiful Comfortable Wedges",
@@ -8661,13 +8661,13 @@
         "barcode": "g93111355271126230champaign",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/395c2953-59f8-433b-924c-15d67b7e1ce3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795592671135-2c0a77e3-c82a-4fce-8b66-4e9fde0f6209",
       "name": "Chun Sen - Champaign - 5",
-      "syncedAt": "2026-12-07T11:38:18.946Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T07:45:37.693Z",
+      "yocoStock": 3
     },
     "prod-aff3ecff-6077-4155-9791-ea744f199438::Leopard::3": {
       "hash": "{\"name\":\"Safari - Leopard - 3\",\"description\":\"Comfortable and durable safari Ladies Vellies\\nStock Code: 6023\",\"price\":320,\"barcode\":\"6023110926320007z3011226320leopard\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/671409fe-18ff-4219-a997-9324cbc639eb.jpg\"}",
