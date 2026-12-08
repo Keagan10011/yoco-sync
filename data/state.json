@@ -13338,7 +13338,7 @@
       "yocoStock": 1
     },
     "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Army Green::4": {
-      "hash": "{\"name\":\"Slip-On Sneakers - Army Green - 4\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg\"}",
+      "hash": "{\"name\":\"Slip-On Sneakers - Army Green - 4\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg\"}",
       "fields": {
         "name": "Slip-On Sneakers - Army Green - 4",
         "description": "Comfortable Slip-On Ladies Sneakers",
@@ -13346,13 +13346,13 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795768947050-ebc511c5-9791-4f1b-a8f1-bf3271ad4ed0",
       "name": "Slip-On Sneakers - Army Green - 4",
-      "syncedAt": "2026-11-27T08:42:35.616Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T09:18:57.239Z",
+      "yocoStock": 2
     },
     "prod-c69fe06c-dc13-4ec2-bdfd-f38c0869a95f::Army Green::5": {
       "hash": "{\"name\":\"Slip-On Sneakers - Army Green - 5\",\"description\":\"Comfortable Slip-On Ladies Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dca4ff5d-72c8-4ddd-9d87-0270c0ee4c00.jpg\"}",
