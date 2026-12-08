@@ -2254,7 +2254,7 @@
       "baseline": true
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::M": {
-      "hash": "{\"name\":\"Future Stars - Red - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Red - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
       "fields": {
         "name": "Future Stars - Red - M",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
@@ -2262,12 +2262,12 @@
         "barcode": "sh008m011226120red",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111397597-637951e9-4029-4335-b6b3-88a03fd98177",
       "name": "Future Stars - Red - M",
-      "syncedAt": "2026-12-01T07:50:06.652Z",
+      "syncedAt": "2026-12-08T13:03:36.021Z",
       "yocoStock": 0
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::S": {
@@ -9273,7 +9273,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Coral - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Coral - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Coral - XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9281,12 +9281,12 @@
         "barcode": "f1186xl261126120coral",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609214268-9aac19a2-3206-44a5-a2e7-d20f75fd160d",
       "name": "Linda's Fashion - Coral - XL",
-      "syncedAt": "2026-11-26T07:00:13.509Z",
+      "syncedAt": "2026-12-08T12:55:00.759Z",
       "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::2XL": {
@@ -9324,7 +9324,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::White::L": {
-      "hash": "{\"name\":\"Linda's Fashion - White - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120white\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/93d1a3ec-8aa4-4bdb-9353-39246e20d3fe.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - White - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120white\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/93d1a3ec-8aa4-4bdb-9353-39246e20d3fe.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - White - L",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9332,13 +9332,13 @@
         "barcode": "f1186l261126120white",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/93d1a3ec-8aa4-4bdb-9353-39246e20d3fe.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609309934-b7720b2e-a16d-4940-88e9-00ce5187a6c5",
       "name": "Linda's Fashion - White - L",
-      "syncedAt": "2026-11-26T07:00:35.608Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:54:23.704Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::White::M": {
       "hash": "{\"name\":\"Linda's Fashion - White - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120white\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/93d1a3ec-8aa4-4bdb-9353-39246e20d3fe.jpg\"}",
@@ -9409,7 +9409,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Mustard::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Mustard - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120mustard\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3197f37-6b5b-4886-85cf-35389f50ff4d.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Mustard - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120mustard\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3197f37-6b5b-4886-85cf-35389f50ff4d.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Mustard - L",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9417,13 +9417,13 @@
         "barcode": "f1186l261126120mustard",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3197f37-6b5b-4886-85cf-35389f50ff4d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609469747-ea5ce23a-975c-4bc8-8ff5-30b1d9fc3cc9",
       "name": "Linda's Fashion - Mustard - L",
-      "syncedAt": "2026-11-26T07:01:10.196Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:56:30.669Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Mustard::M": {
       "hash": "{\"name\":\"Linda's Fashion - Mustard - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120mustard\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3197f37-6b5b-4886-85cf-35389f50ff4d.jpg\"}",
@@ -9443,7 +9443,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Mustard::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Mustard - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120mustard\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3197f37-6b5b-4886-85cf-35389f50ff4d.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Mustard - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120mustard\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3197f37-6b5b-4886-85cf-35389f50ff4d.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Mustard - S",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9451,13 +9451,13 @@
         "barcode": "f1186s261126120mustard",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3197f37-6b5b-4886-85cf-35389f50ff4d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609534058-c7f77277-4f21-43f6-96ff-31aeed3fe283",
       "name": "Linda's Fashion - Mustard - S",
-      "syncedAt": "2026-11-26T07:01:24.277Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:56:18.760Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Mustard::XL": {
       "hash": "{\"name\":\"Linda's Fashion - Mustard - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120mustard\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3197f37-6b5b-4886-85cf-35389f50ff4d.jpg\"}",
@@ -9528,7 +9528,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Sky Blue::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Sky Blue - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120skyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Sky Blue - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120skyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Sky Blue - M",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9536,16 +9536,16 @@
         "barcode": "f1186m261126120skyblue",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609695496-83ff9874-604d-47ac-83d5-bccafa6f2f2c",
       "name": "Linda's Fashion - Sky Blue - M",
-      "syncedAt": "2026-11-26T07:01:58.922Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:55:34.705Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Sky Blue::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Sky Blue - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120skyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Sky Blue - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120skyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Sky Blue - S",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9553,13 +9553,13 @@
         "barcode": "f1186s261126120skyblue",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609726338-62977b6b-55fb-4a0b-8db9-b6d13dcf673e",
       "name": "Linda's Fashion - Sky Blue - S",
-      "syncedAt": "2026-11-26T07:02:05.935Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:55:23.579Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Sky Blue::XL": {
       "hash": "{\"name\":\"Linda's Fashion - Sky Blue - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120skyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg\"}",
@@ -9613,7 +9613,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Navy Blue::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Navy Blue - L",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9621,16 +9621,16 @@
         "barcode": "f1186l261126120navyblue",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609853035-147cdb4a-3cbb-4688-8aeb-dfa64afb2a39",
       "name": "Linda's Fashion - Navy Blue - L",
-      "syncedAt": "2026-11-26T07:02:33.521Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:55:55.943Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Navy Blue::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Navy Blue - M",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9638,13 +9638,13 @@
         "barcode": "f1186m261126120navyblue",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609884048-77c0f7d4-3752-44df-9a98-589aca2db453",
       "name": "Linda's Fashion - Navy Blue - M",
-      "syncedAt": "2026-11-26T07:02:40.867Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:55:45.268Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Navy Blue::S": {
       "hash": "{\"name\":\"Linda's Fashion - Navy Blue - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
@@ -9664,7 +9664,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Navy Blue::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Navy Blue - XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9672,12 +9672,12 @@
         "barcode": "f1186xl261126120navyblue",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609948466-ef1ce67d-9f2f-41e2-93ac-85ab6a33add3",
       "name": "Linda's Fashion - Navy Blue - XL",
-      "syncedAt": "2026-11-26T07:02:54.975Z",
+      "syncedAt": "2026-12-08T12:56:07.320Z",
       "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Navy Blue::2XL": {
@@ -9715,7 +9715,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Army Green::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Army Green - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120armygreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Army Green - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120armygreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Army Green - L",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9723,13 +9723,13 @@
         "barcode": "f1186l261126120armygreen",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610044681-a0fa3cc2-1a01-443a-b43f-b84adefb41f0",
       "name": "Linda's Fashion - Army Green - L",
-      "syncedAt": "2026-11-26T07:03:16.209Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:55:11.761Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Army Green::M": {
       "hash": "{\"name\":\"Linda's Fashion - Army Green - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120armygreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
@@ -9817,7 +9817,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Dusty Pink::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Dusty Pink - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120dustypink\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Dusty Pink - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120dustypink\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Dusty Pink - M",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9825,16 +9825,16 @@
         "barcode": "f1186m261126120dustypink",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610235352-417a5652-991c-463d-b524-4532a93304e4",
       "name": "Linda's Fashion - Dusty Pink - M",
-      "syncedAt": "2026-11-26T07:03:58.657Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:54:49.118Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Dusty Pink::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Dusty Pink - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120dustypink\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Dusty Pink - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120dustypink\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Dusty Pink - S",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9842,12 +9842,12 @@
         "barcode": "f1186s261126120dustypink",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610268317-a76febc3-b678-4702-b4ed-bcb1bc7b07ad",
       "name": "Linda's Fashion - Dusty Pink - S",
-      "syncedAt": "2026-11-26T07:04:06.043Z",
+      "syncedAt": "2026-12-08T12:54:36.907Z",
       "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Dusty Pink::XL": {
@@ -9885,7 +9885,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Olive Green::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Olive Green - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Olive Green - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Olive Green - L",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9893,16 +9893,16 @@
         "barcode": "f1186l261126120olivegreen",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610363714-18a207ca-8944-4abd-b7a7-a6b78438bcb6",
       "name": "Linda's Fashion - Olive Green - L",
-      "syncedAt": "2026-11-26T07:04:26.731Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:57:06.338Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Olive Green::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Olive Green - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Olive Green - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Olive Green - M",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9910,13 +9910,13 @@
         "barcode": "f1186m261126120olivegreen",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610395649-838bb105-d7c9-4367-8046-97064a364f14",
       "name": "Linda's Fashion - Olive Green - M",
-      "syncedAt": "2026-11-26T07:04:33.672Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:56:54.970Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Olive Green::XL": {
       "hash": "{\"name\":\"Linda's Fashion - Olive Green - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
@@ -17782,7 +17782,7 @@
       "yocoStock": 1
     },
     "prod-af4f87ec-ef84-488f-bbb8-11d20751c5a0::Pink::2XL": {
-      "hash": "{\"name\":\"Lunah - Pink - 2XL\",\"description\":\"Ladies Blouse\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg\"}",
+      "hash": "{\"name\":\"Lunah - Pink - 2XL\",\"description\":\"Ladies Blouse\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg\"}",
       "fields": {
         "name": "Lunah - Pink - 2XL",
         "description": "Ladies Blouse\n95% Cotton\n5% Spandex",
@@ -17790,13 +17790,13 @@
         "barcode": "",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796129220336-3f907e37-ca14-4b6f-a744-a023cc48640f",
       "name": "Lunah - Pink - 2XL",
-      "syncedAt": "2026-12-01T12:47:09.424Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T12:56:43.640Z",
+      "yocoStock": 1
     },
     "prod-af4f87ec-ef84-488f-bbb8-11d20751c5a0::Pink::3XL": {
       "hash": "{\"name\":\"Lunah - Pink - 3XL\",\"description\":\"Ladies Blouse\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ef570052-ab5f-47dd-aa92-2985e6ce0ce6.jpg\"}",
