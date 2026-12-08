@@ -248,12 +248,12 @@
       "baseline": true
     },
     "prod-61e47a6c-7358-4e64-ae9a-b63a2ad7faf6": {
-      "hash": "{\"name\":\"New Fashion\",\"description\":\"Colourful light see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm153xl011226250brightfloral\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c4746b29-d1ab-43d5-ad4d-8c629cfcd93c.png\"}",
+      "hash": "{\"name\":\"New Fashion\",\"description\":\"Colourful light see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"HM1532\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c4746b29-d1ab-43d5-ad4d-8c629cfcd93c.png\"}",
       "fields": {
         "name": "New Fashion",
         "description": "Colourful light see through Blouse.\n65% Cotton\n35% Polyester",
         "price": 250,
-        "barcode": "hm153xl011226250brightfloral",
+        "barcode": "HM1532",
         "category": "Blouses",
         "subcategory": "",
         "stock": 1,
@@ -261,7 +261,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108971035-dd7f07ef-ff16-44a8-8833-020a1383fb04",
       "name": "New Fashion",
-      "syncedAt": "2026-12-01T07:09:39.513Z",
+      "syncedAt": "2026-12-08T14:04:41.425Z",
       "yocoStock": 1
     },
     "prod-81d07ff9-66dd-46a3-a7ff-d1e937327a5c": {
