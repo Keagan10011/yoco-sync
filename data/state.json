@@ -3215,7 +3215,7 @@
       "yocoStock": 1
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Light Pink::XL": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbonxl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Light Pink - XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbonxl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
       "fields": {
         "name": "New Fashion - Light Pink - XL",
         "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
@@ -3223,16 +3223,16 @@
         "barcode": "bonbonxl011226140lightpink",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110449405-257a41c4-40e0-4efa-9f28-6f5ebafc9e88",
       "name": "New Fashion - Light Pink - XL",
-      "syncedAt": "2026-12-01T07:34:18.504Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T13:50:23.035Z",
+      "yocoStock": 0
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Light Pink::2XL": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - 2XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbon2xl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Light Pink - 2XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbon2xl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
       "fields": {
         "name": "New Fashion - Light Pink - 2XL",
         "description": "Beautiful BonBon Short Dress/Long Blouse with Flowers.\n65% Polyester\n35% Cotton",
@@ -3240,13 +3240,13 @@
         "barcode": "bonbon2xl011226140lightpink",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110481163-c2057732-8ec8-4ec5-bd14-b483a78732d6",
       "name": "New Fashion - Light Pink - 2XL",
-      "syncedAt": "2026-12-01T07:34:50.537Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T13:50:34.662Z",
+      "yocoStock": 0
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Light Pink::3XL": {
       "hash": "{\"name\":\"New Fashion - Light Pink - 3XL\",\"description\":\"Beautiful BonBon Short Dress/Long Blouse with Flowers.\\n65% Polyester\\n35% Cotton\",\"price\":140,\"barcode\":\"bonbon3xl011226140lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/beefffa7-b260-4543-8a64-4bf454cd6710.jpg\"}",
@@ -4157,7 +4157,7 @@
       "baseline": true
     },
     "prod-2b21ca15-8768-4b16-a4c0-5b46d7bf2c88::Pink::L": {
-      "hash": "{\"name\":\"Bozz - Pink - L\",\"description\":\"Beautiful, colourful floral Blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz2851l301126110pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7f88c152-8f05-474d-a9ab-db1d12f9ddd1.jpg\"}",
+      "hash": "{\"name\":\"Bozz - Pink - L\",\"description\":\"Beautiful, colourful floral Blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz2851l301126110pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7f88c152-8f05-474d-a9ab-db1d12f9ddd1.jpg\"}",
       "fields": {
         "name": "Bozz - Pink - L",
         "description": "Beautiful, colourful floral Blouses.\n70% Polyester\n30% Cotton",
@@ -4165,12 +4165,12 @@
         "barcode": "bz2851l301126110pink",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7f88c152-8f05-474d-a9ab-db1d12f9ddd1.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796022267936-22e46891-5d6b-4982-a792-ba5c041a24ca",
       "name": "Bozz - Pink - L",
-      "syncedAt": "2026-11-30T07:04:36.259Z",
+      "syncedAt": "2026-12-08T13:53:54.277Z",
       "yocoStock": 0
     },
     "prod-2b21ca15-8768-4b16-a4c0-5b46d7bf2c88::Pink::2XL": {
@@ -4259,7 +4259,7 @@
       "yocoStock": 1
     },
     "prod-2b21ca15-8768-4b16-a4c0-5b46d7bf2c88::Green::3XL": {
-      "hash": "{\"name\":\"Bozz - Green - 3XL\",\"description\":\"Beautiful, colourful floral Blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28513xl301126110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c93836f-6b21-4bad-b4a7-d40c0e16e8aa.jpg\"}",
+      "hash": "{\"name\":\"Bozz - Green - 3XL\",\"description\":\"Beautiful, colourful floral Blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28513xl301126110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c93836f-6b21-4bad-b4a7-d40c0e16e8aa.jpg\"}",
       "fields": {
         "name": "Bozz - Green - 3XL",
         "description": "Beautiful, colourful floral Blouses.\n70% Polyester\n30% Cotton",
@@ -4267,13 +4267,13 @@
         "barcode": "bz28513xl301126110green",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c93836f-6b21-4bad-b4a7-d40c0e16e8aa.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796022456703-267e455f-63d1-4450-8c1c-a25e1fe9327a",
       "name": "Bozz - Green - 3XL",
-      "syncedAt": "2026-11-30T07:07:44.899Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T13:53:42.547Z",
+      "yocoStock": 0
     },
     "prod-2b21ca15-8768-4b16-a4c0-5b46d7bf2c88::Green::5XL": {
       "hash": "{\"name\":\"Bozz - Green - 5XL\",\"description\":\"Beautiful, colourful floral Blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28515xl301126110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c93836f-6b21-4bad-b4a7-d40c0e16e8aa.jpg\"}",
@@ -4310,7 +4310,7 @@
       "yocoStock": 1
     },
     "prod-2b21ca15-8768-4b16-a4c0-5b46d7bf2c88::Purple::3XL": {
-      "hash": "{\"name\":\"Bozz - Purple - 3XL\",\"description\":\"Beautiful, colourful floral Blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28513xl301126110purple\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/15db097d-9396-44ac-8fc2-4ca99315a684.jpg\"}",
+      "hash": "{\"name\":\"Bozz - Purple - 3XL\",\"description\":\"Beautiful, colourful floral Blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28513xl301126110purple\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/15db097d-9396-44ac-8fc2-4ca99315a684.jpg\"}",
       "fields": {
         "name": "Bozz - Purple - 3XL",
         "description": "Beautiful, colourful floral Blouses.\n70% Polyester\n30% Cotton",
@@ -4318,13 +4318,13 @@
         "barcode": "bz28513xl301126110purple",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/15db097d-9396-44ac-8fc2-4ca99315a684.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796022551885-68ef38ef-00c4-45f6-90c7-7f2608c34ed7",
       "name": "Bozz - Purple - 3XL",
-      "syncedAt": "2026-11-30T07:09:22.347Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T13:54:05.698Z",
+      "yocoStock": 0
     },
     "prod-2b21ca15-8768-4b16-a4c0-5b46d7bf2c88::Purple::4XL": {
       "hash": "{\"name\":\"Bozz - Purple - 4XL\",\"description\":\"Beautiful, colourful floral Blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28514xl301126110purple\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/15db097d-9396-44ac-8fc2-4ca99315a684.jpg\"}",
@@ -6035,7 +6035,7 @@
       "yocoStock": 1
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Green::XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
       "fields": {
         "name": "New Fashion BonBon Blouse - Green - XL",
         "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
@@ -6043,29 +6043,12 @@
         "barcode": "bonbonxl011226110green",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110578840-ebabde41-fa29-4f2d-b325-b46d48d58221",
       "name": "New Fashion BonBon Blouse - Green - XL",
-      "syncedAt": "2026-12-01T07:36:28.045Z",
-      "yocoStock": 1
-    },
-    "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Green::4XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - 4XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbon4xl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
-      "fields": {
-        "name": "New Fashion BonBon Blouse - Green - 4XL",
-        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
-        "price": 110,
-        "barcode": "bonbon4xl011226110green",
-        "category": "Blouses",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110612085-d79153c1-ba69-46a4-a118-1ca4a383dbd0",
-      "name": "New Fashion BonBon Blouse - Green - 4XL",
-      "syncedAt": "2026-12-01T07:37:01.508Z",
+      "syncedAt": "2026-12-08T13:48:01.080Z",
       "yocoStock": 0
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::White::L": {
@@ -6086,7 +6069,7 @@
       "yocoStock": 1
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::L": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
       "fields": {
         "name": "New Fashion BonBon Blouse - Navy Blue - L",
         "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
@@ -6094,13 +6077,13 @@
         "barcode": "bonbonl011226110navyblue",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110678213-c1e4d72f-390e-4882-9242-cb49d09c0501",
       "name": "New Fashion BonBon Blouse - Navy Blue - L",
-      "syncedAt": "2026-12-01T07:38:08.021Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T13:47:37.340Z",
+      "yocoStock": 2
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::XL": {
       "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
@@ -6137,7 +6120,7 @@
       "yocoStock": 1
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Light Pink::XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
       "fields": {
         "name": "New Fashion BonBon Blouse - Light Pink - XL",
         "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
@@ -6145,13 +6128,13 @@
         "barcode": "bonbonxl011226110lightpink",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111740699-21ed1d3f-8985-4115-aea2-ebbb81c2096b",
       "name": "New Fashion BonBon Blouse - Light Pink - XL",
-      "syncedAt": "2026-12-01T07:55:50.120Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-08T13:47:49.273Z",
+      "yocoStock": 2
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Powder Blue::XL": {
       "hash": "{\"name\":\"New Fashion BonBon Blouse - Powder Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110powderblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5495ba2e-2e05-4a8a-8dc2-b546a95bb4bf.jpg\"}",
@@ -22444,6 +22427,40 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796733758041-a5cdbb63-c36d-45d5-8b1f-a2ede01de8ea",
       "name": "Linda's Fashion - Powder Blue - S",
       "syncedAt": "2026-12-08T12:42:47.636Z",
+      "yocoStock": 1
+    },
+    "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::3XL": {
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - 3XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Navy Blue - 3XL",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796737599404-69114ab4-32e3-4e8f-961a-fc0cd2ec3351",
+      "name": "New Fashion BonBon Blouse - Navy Blue - 3XL",
+      "syncedAt": "2026-12-08T13:46:48.917Z",
+      "yocoStock": 2
+    },
+    "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Light Pink::2XL": {
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - 2XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
+      "fields": {
+        "name": "New Fashion BonBon Blouse - Light Pink - 2XL",
+        "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
+        "price": 110,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796737636168-0cb8af68-c878-4091-84be-fc079bae18ed",
+      "name": "New Fashion BonBon Blouse - Light Pink - 2XL",
+      "syncedAt": "2026-12-08T13:47:25.591Z",
       "yocoStock": 1
     }
   },
