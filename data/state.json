@@ -382,7 +382,7 @@
       "yocoStock": 1
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::11": {
-      "hash": "{\"name\":\"Safari Vellies - Fig - 11\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
+      "hash": "{\"name\":\"Safari Vellies - Fig - 11\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg\"}",
       "fields": {
         "name": "Safari Vellies - Fig - 11",
         "description": "Kids vellies\nStock Code 7016k",
@@ -390,13 +390,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/99537831-8881-41ce-8fff-104943e35adf.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600036062-b2839c50-bb83-45e9-82a9-c0d7f838efe0",
       "name": "Safari Vellies - Fig - 11",
-      "syncedAt": "2026-11-25T09:47:24.767Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T11:01:18.403Z",
+      "yocoStock": 0
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::1": {
       "hash": "{\"name\":\"Safari Vellies - Black - 1\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
@@ -5070,7 +5070,7 @@
       "yocoStock": 3
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Tan::6": {
-      "hash": "{\"name\":\"Hygrade - Tan - 6\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"30166011226320tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
+      "hash": "{\"name\":\"Hygrade - Tan - 6\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"30166011226320tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
       "fields": {
         "name": "Hygrade - Tan - 6",
         "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
@@ -5078,13 +5078,13 @@
         "barcode": "30166011226320tan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
-        "stock": 1,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600778848-8d8c1f08-f33c-4782-83c6-f394a30759a6",
       "name": "Hygrade - Tan - 6",
-      "syncedAt": "2026-12-01T10:19:55.638Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T11:03:09.414Z",
+      "yocoStock": 3
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Brown::4": {
       "hash": "{\"name\":\"Hygrade - Brown - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"30164011226320brown\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d9590c2-e574-432b-8f7e-7c037e943540.jpg\"}",
@@ -22341,6 +22341,40 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796726768637-81c993c4-d4dd-4e69-b838-310be20b9f5e",
       "name": "Safari - Camel - 6",
       "syncedAt": "2026-12-08T10:46:16.257Z",
+      "yocoStock": 1
+    },
+    "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Black::10": {
+      "hash": "{\"name\":\"Safari Vellies - Black - 10\",\"description\":\"Kids vellies\\nStock Code 7016k\",\"price\":280,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg\"}",
+      "fields": {
+        "name": "Safari Vellies - Black - 10",
+        "description": "Kids vellies\nStock Code 7016k",
+        "price": 280,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3946b654-4828-4314-bb13-4d0f084c8cec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796727659022-03cd3b31-548a-423b-89e5-849587ed1582",
+      "name": "Safari Vellies - Black - 10",
+      "syncedAt": "2026-12-08T11:01:07.297Z",
+      "yocoStock": 1
+    },
+    "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Tan::7": {
+      "hash": "{\"name\":\"Hygrade - Tan - 7\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
+      "fields": {
+        "name": "Hygrade - Tan - 7",
+        "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
+        "price": 320,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796727771409-fcf58bf2-41a0-4471-b34e-6cd52002ff89",
+      "name": "Hygrade - Tan - 7",
+      "syncedAt": "2026-12-08T11:02:59.177Z",
       "yocoStock": 1
     }
   },
