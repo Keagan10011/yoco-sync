@@ -13865,7 +13865,7 @@
       "yocoStock": 3
     },
     "prod-d5feccf7-58f9-4794-89e6-14520904c610::Black::3": {
-      "hash": "{\"name\":\"Anna by Safari - Black - 3\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/18907714-d8fc-46e7-8a69-f5ed125a9bb9.jpg\"}",
+      "hash": "{\"name\":\"Anna by Safari - Black - 3\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/18907714-d8fc-46e7-8a69-f5ed125a9bb9.jpg\"}",
       "fields": {
         "name": "Anna by Safari - Black - 3",
         "description": "Very Comfortable Ladies Sneakers with a bit of sparkle in them.",
@@ -13873,13 +13873,13 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/18907714-d8fc-46e7-8a69-f5ed125a9bb9.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795777616890-c132cb39-16f0-45b0-80d5-38053b845d2b",
       "name": "Anna by Safari - Black - 3",
-      "syncedAt": "2026-12-07T11:47:53.689Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T08:47:09.763Z",
+      "yocoStock": 1
     },
     "prod-d5feccf7-58f9-4794-89e6-14520904c610::Black::4": {
       "hash": "{\"name\":\"Anna by Safari - Black - 4\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/18907714-d8fc-46e7-8a69-f5ed125a9bb9.jpg\"}",
@@ -13933,7 +13933,7 @@
       "yocoStock": 3
     },
     "prod-483ee8b1-9e64-448e-afd4-f2e2e5d71180::Beige::6": {
-      "hash": "{\"name\":\"Anna by Safari - Beige - 6\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":250,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7fb0974e-a87a-462c-8c96-101267f4308b.jpg\"}",
+      "hash": "{\"name\":\"Anna by Safari - Beige - 6\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":250,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7fb0974e-a87a-462c-8c96-101267f4308b.jpg\"}",
       "fields": {
         "name": "Anna by Safari - Beige - 6",
         "description": "Very Comfortable Ladies Sneakers with a bit of sparkle in them.",
@@ -13941,13 +13941,13 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7fb0974e-a87a-462c-8c96-101267f4308b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795777727229-3c3b57b7-d850-4d8c-9493-3e61bd7292ef",
       "name": "Anna by Safari - Beige - 6",
-      "syncedAt": "2026-11-27T11:08:55.425Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-08T08:49:15.474Z",
+      "yocoStock": 2
     },
     "prod-d5feccf7-58f9-4794-89e6-14520904c610::White::5": {
       "hash": "{\"name\":\"Anna by Safari - White - 5\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":210,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87fa4793-2981-4ed9-83ab-1fd27cda2b6f.jpg\"}",
@@ -13984,7 +13984,7 @@
       "yocoStock": 0
     },
     "prod-483ee8b1-9e64-448e-afd4-f2e2e5d71180::Beige::8": {
-      "hash": "{\"name\":\"Anna by Safari - Beige - 8\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":250,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7fb0974e-a87a-462c-8c96-101267f4308b.jpg\"}",
+      "hash": "{\"name\":\"Anna by Safari - Beige - 8\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":250,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7fb0974e-a87a-462c-8c96-101267f4308b.jpg\"}",
       "fields": {
         "name": "Anna by Safari - Beige - 8",
         "description": "Very Comfortable Ladies Sneakers with a bit of sparkle in them.",
@@ -13992,13 +13992,13 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7fb0974e-a87a-462c-8c96-101267f4308b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795777807736-aad4fa38-0931-47af-aace-f224fcf50c8b",
       "name": "Anna by Safari - Beige - 8",
-      "syncedAt": "2026-12-07T11:37:49.315Z",
-      "yocoStock": 0
+      "syncedAt": "2026-12-08T08:49:26.089Z",
+      "yocoStock": 1
     },
     "prod-483ee8b1-9e64-448e-afd4-f2e2e5d71180::Black::6": {
       "hash": "{\"name\":\"Anna by Safari - Black - 6\",\"description\":\"Very Comfortable Ladies Sneakers with a bit of sparkle in them.\",\"price\":250,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e40ae13e-ea5f-4438-86fb-16b1bf357993.jpg\"}",
