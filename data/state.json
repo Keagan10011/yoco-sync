@@ -5777,7 +5777,7 @@
       "yocoStock": 5
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Dusty Pink::9": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
+      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
       "fields": {
         "name": "QING - Dusty Pink - 9",
         "description": "Comfortable Sandals",
@@ -5785,13 +5785,14 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211982525-85110cd2-3c64-484d-b306-d7e4aed0d28d",
       "name": "QING - Dusty Pink - 9",
       "syncedAt": "2026-12-07T11:08:32.412Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-36a05b38-e2c2-4d44-a3a8-5a82d28acde9::Dusty Pink::10": {
       "hash": "{\"name\":\"QING - Dusty Pink - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2eee627-196f-41e2-ae60-6540982932d5.jpg\"}",
@@ -5937,7 +5938,7 @@
       "yocoStock": 5
     },
     "prod-0a450afe-e7c9-4f94-93a6-3a4b833dfa00::Dusty Pink::6": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 6\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
+      "hash": "{\"name\":\"QING - Dusty Pink - 6\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg\"}",
       "fields": {
         "name": "QING - Dusty Pink - 6",
         "description": "Comfortable Sandals",
@@ -5945,12 +5946,13 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70d825ab-00c1-4bd9-8cca-5083db7911de.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641620087-3c0b5946-24a0-4ebf-a197-d1cc24453b99",
       "name": "QING - Dusty Pink - 6",
-      "syncedAt": "2026-12-07T11:07:08.124Z"
+      "syncedAt": "2026-12-08T06:42:52.543Z",
+      "yocoStock": 2
     },
     "prod-eb9fa246-81c0-48a0-b20f-a1934d9dc05e::Black::4": {
       "hash": "{\"name\":\"Qing - Black - 4\",\"description\":\"Comfortable Sandals\",\"price\":70,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8b9b663-cdba-4644-a649-10bf464397d8.jpg\"}",
@@ -6358,7 +6360,7 @@
       "yocoStock": 5
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::9": {
-      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
+      "hash": "{\"name\":\"QING - Dusty Pink - 9\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
       "fields": {
         "name": "QING - Dusty Pink - 9",
         "description": "Comfortable Sandals",
@@ -6366,13 +6368,13 @@
         "barcode": "",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211982525-85110cd2-3c64-484d-b306-d7e4aed0d28d",
       "name": "QING - Dusty Pink - 9",
-      "syncedAt": "2026-12-07T11:39:05.947Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-08T06:42:38.163Z",
+      "yocoStock": 2
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::10": {
       "hash": "{\"name\":\"QING - Dusty Pink - 10\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
@@ -22306,6 +22308,23 @@
       "name": "TTP - Brown - 8",
       "syncedAt": "2026-12-07T11:35:00.664Z",
       "yocoStock": 2
+    },
+    "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Dusty Pink::7": {
+      "hash": "{\"name\":\"QING - Dusty Pink - 7\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg\"}",
+      "fields": {
+        "name": "QING - Dusty Pink - 7",
+        "description": "Comfortable Sandals",
+        "price": 100,
+        "barcode": "",
+        "category": "Sandals",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e09694f-5a48-4c99-8f0d-cecf389d2de1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796641690567-b1bc3874-6a6a-4582-9007-b7e8a6293f16",
+      "name": "QING - Dusty Pink - 7",
+      "syncedAt": "2026-12-08T06:42:27.953Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
