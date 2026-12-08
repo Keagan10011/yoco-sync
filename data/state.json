@@ -4761,7 +4761,7 @@
       "yocoStock": 2
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Brown::9": {
-      "hash": "{\"name\":\"Safari vellies - Brown - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c9011226370brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
+      "hash": "{\"name\":\"Safari vellies - Brown - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c9011226370brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
       "fields": {
         "name": "Safari vellies - Brown - 9",
         "description": "Comfortable Safari Vellies for Men.",
@@ -4769,13 +4769,13 @@
         "barcode": "701610092635009c9011226370brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601561316-2281a070-fff3-4eb9-8a4d-003b5fdc123f",
       "name": "Safari vellies - Brown - 9",
-      "syncedAt": "2026-12-04T08:53:06.064Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-08T10:30:17.916Z",
+      "yocoStock": 2
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Brown::10": {
       "hash": "{\"name\":\"Safari vellies - Brown - 10\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c10011226370brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6986c5f0-8932-4d48-8008-ce4640759439.jpg\"}",
@@ -22305,7 +22305,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796725024324-2f4a94f4-5c92-4641-b625-bfdd84af7e4e",
       "name": "Direct - White - 6",
-      "syncedAt": "2026-12-08T10:17:11.696Z"
+      "syncedAt": "2026-12-08T10:17:11.696Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
