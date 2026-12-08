@@ -9095,7 +9095,7 @@
       "yocoStock": 1
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::4": {
-      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125524271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
+      "hash": "{\"name\":\"QING - Black - 4\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":70,\"barcode\":\"ff125524271126100black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg\"}",
       "fields": {
         "name": "QING - Black - 4",
         "description": "Very comfortable Ladies Sandal",
@@ -9103,12 +9103,12 @@
         "barcode": "ff125524271126100black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc2d317b-a087-4064-ac83-a531a99471c3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602236501-55dcca69-3838-4805-b3df-6149f93c18f3",
       "name": "QING - Black - 4",
-      "syncedAt": "2026-11-27T08:59:31.982Z",
+      "syncedAt": "2026-12-08T07:17:15.753Z",
       "yocoStock": 1,
       "saleCount": 1
     },
@@ -11868,7 +11868,7 @@
       "yocoStock": 1
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 2::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern2\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3dc0e30-3bbe-4a31-b027-e283ccdc90de.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern2\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3dc0e30-3bbe-4a31-b027-e283ccdc90de.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 2 - One Size",
         "description": "Have a relaxing time with these 5 different Diamond Dots",
@@ -11876,13 +11876,14 @@
         "barcode": "146448onesize27112650pattern2",
         "category": "Other",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a3dc0e30-3bbe-4a31-b027-e283ccdc90de.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695852716-440af8ae-8664-4305-9745-bcc7183f067f",
       "name": "Sunrise - Pattern 2 - One Size",
       "syncedAt": "2026-11-27T07:28:33.953Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 3::One Size": {
       "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern3\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9030a03-c52e-4ff3-ba19-c6c4dcb07d9c.jpg\"}",
@@ -13472,7 +13473,7 @@
       "yocoStock": 2
     },
     "prod-1c9f0c2d-975c-43fd-a030-04fea64296ab": {
-      "hash": "{\"name\":\"Qing\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":100,\"barcode\":\"FF12552-9\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f6131f5d-954f-4f84-8b75-af815523ec49.jpg\"}",
+      "hash": "{\"name\":\"Qing\",\"description\":\"Very comfortable Ladies Sandal\",\"price\":100,\"barcode\":\"FF12552-9\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f6131f5d-954f-4f84-8b75-af815523ec49.jpg\"}",
       "fields": {
         "name": "Qing",
         "description": "Very comfortable Ladies Sandal",
@@ -13480,13 +13481,13 @@
         "barcode": "FF12552-9",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f6131f5d-954f-4f84-8b75-af815523ec49.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795769945598-7d0409bc-033c-4782-9162-318819247dee",
       "name": "Qing",
-      "syncedAt": "2026-11-27T09:01:12.513Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T07:18:41.885Z",
+      "yocoStock": 2
     },
     "prod-044b662d-2c49-480b-af8f-03f0904ff93e::White/Gold::3": {
       "hash": "{\"name\":\"Sotto - White/Gold - 3\",\"description\":\"Comfortable high sole Ladies Sneakers\",\"price\":260,\"barcode\":\"w25092b3011226260whitegold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53d2c559-8806-4a3a-9429-96e9fd11e72b.jpg\"}",
