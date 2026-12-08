@@ -101,20 +101,21 @@
       "yocoStock": 1
     },
     "prod-d4639a1d-9df6-4259-890e-f77b10336457": {
-      "hash": "{\"name\":\"Bozz\",\"description\":\"Light thin material flowy blouse.\\n70% Polyester \\n30% Cotton\",\"price\":110,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5b6ed434-cef7-4be5-ae62-7924c61c117b.png\"}",
+      "hash": "{\"name\":\"Bozz\",\"description\":\"Light thin material flowy blouse.\\n70% Polyester \\n30% Cotton\",\"price\":110,\"barcode\":\"BZ2847\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5b6ed434-cef7-4be5-ae62-7924c61c117b.png\"}",
       "fields": {
         "name": "Bozz",
         "description": "Light thin material flowy blouse.\n70% Polyester \n30% Cotton",
         "price": 110,
-        "barcode": "",
+        "barcode": "BZ2847",
         "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5b6ed434-cef7-4be5-ae62-7924c61c117b.png"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796736940316-788c61f6-d36c-44d5-92f0-752488105358",
       "name": "Bozz",
-      "baseline": true
+      "syncedAt": "2026-12-08T13:35:49.324Z",
+      "yocoStock": 1
     },
     "prod-ad7e29f1-8f0f-479c-baff-80e015e5275f": {
       "hash": "{\"name\":\"Direct\",\"description\":\"White leopard print shoes\",\"price\":170,\"barcode\":\"qy165c\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/85a0621f-aba2-4925-b0b3-7d2863e75b82.png\"}",
