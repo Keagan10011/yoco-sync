@@ -4846,7 +4846,7 @@
       "yocoStock": 1
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::6": {
-      "hash": "{\"name\":\"Anna - Tan - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20156011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
+      "hash": "{\"name\":\"Anna - Tan - 6\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20156011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
       "fields": {
         "name": "Anna - Tan - 6",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
@@ -4854,13 +4854,13 @@
         "barcode": "20156011226380tan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601646106-391ddf02-1386-4e7d-ae66-3a13c66e75d7",
       "name": "Anna - Tan - 6",
-      "syncedAt": "2026-12-01T12:48:51.862Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T11:08:44.040Z",
+      "yocoStock": 3
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Tan::9": {
       "hash": "{\"name\":\"Anna - Tan - 9\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20159011226380tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e0291b2c-fa81-40b5-afe9-ba45e3ec9d6c.jpg\"}",
