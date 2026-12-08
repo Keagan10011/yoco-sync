@@ -7939,7 +7939,7 @@
       "yocoStock": 3
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Plum Pink::5": {
-      "hash": "{\"name\":\"Fliegen - Plum Pink - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130plumpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Plum Pink - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130plumpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg\"}",
       "fields": {
         "name": "Fliegen - Plum Pink - 5",
         "description": "Various Colourful Sneakers",
@@ -7947,16 +7947,16 @@
         "barcode": "w21045271126130plumpink",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 5,
+        "stock": 6,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585206050-c7463e0c-44fa-4b1a-a438-bd86be8d99d9",
       "name": "Fliegen - Plum Pink - 5",
-      "syncedAt": "2026-12-07T11:40:04.164Z",
-      "yocoStock": 5
+      "syncedAt": "2026-12-08T08:11:47.095Z",
+      "yocoStock": 6
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Plum Pink::6": {
-      "hash": "{\"name\":\"Fliegen - Plum Pink - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130plumpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Plum Pink - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130plumpink\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg\"}",
       "fields": {
         "name": "Fliegen - Plum Pink - 6",
         "description": "Various Colourful Sneakers",
@@ -7964,12 +7964,12 @@
         "barcode": "w21046271126130plumpink",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b973a58e-1e63-419d-8402-b5ae5404316d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585237480-b891bfd5-a061-4506-b75a-9002386e97b3",
       "name": "Fliegen - Plum Pink - 6",
-      "syncedAt": "2026-11-27T11:50:24.698Z",
+      "syncedAt": "2026-12-08T08:11:57.395Z",
       "yocoStock": 4
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::White&Red::3": {
@@ -8058,7 +8058,7 @@
       "yocoStock": 1
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Army Green::5": {
-      "hash": "{\"name\":\"Fliegen - Army Green - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130armygreen\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/02de6424-030c-49e7-afce-1c398f2a79c5.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Army Green - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130armygreen\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/02de6424-030c-49e7-afce-1c398f2a79c5.jpg\"}",
       "fields": {
         "name": "Fliegen - Army Green - 5",
         "description": "Various Colourful Sneakers",
@@ -8066,12 +8066,12 @@
         "barcode": "w21045271126130armygreen",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/02de6424-030c-49e7-afce-1c398f2a79c5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585426609-c4ac569a-3e9b-4eaf-aa26-ba62e45e998a",
       "name": "Fliegen - Army Green - 5",
-      "syncedAt": "2026-11-27T11:51:11.229Z",
+      "syncedAt": "2026-12-08T08:12:08.956Z",
       "yocoStock": 3
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Army Green::6": {
@@ -8194,7 +8194,7 @@
       "yocoStock": 0
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Light Green::7": {
-      "hash": "{\"name\":\"Fliegen - Light Green - 7\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21047271126130lightgreen\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c75f3357-faf2-488b-a846-64a3cacdf4b7.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Light Green - 7\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21047271126130lightgreen\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c75f3357-faf2-488b-a846-64a3cacdf4b7.jpg\"}",
       "fields": {
         "name": "Fliegen - Light Green - 7",
         "description": "Various Colourful Sneakers",
@@ -8202,16 +8202,16 @@
         "barcode": "w21047271126130lightgreen",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c75f3357-faf2-488b-a846-64a3cacdf4b7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585683499-b2ecd195-dd09-4fb4-9fc4-fa7725e8b2ab",
       "name": "Fliegen - Light Green - 7",
-      "syncedAt": "2026-11-27T11:55:33.375Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T08:12:20.012Z",
+      "yocoStock": 1
     },
     "prod-f2a54236-504f-40a3-ad1d-60b809f92b35::Black::5": {
-      "hash": "{\"name\":\"Hicorp Group - Black - 5\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"6075011226110black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
+      "hash": "{\"name\":\"Hicorp Group - Black - 5\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"6075011226110black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
       "fields": {
         "name": "Hicorp Group - Black - 5",
         "description": "Beautiful Comfortable Ladies Sneakers",
@@ -8219,13 +8219,14 @@
         "barcode": "6075011226110black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585732601-0ddff13f-914b-432f-ae1e-09d8c3f34a3c",
       "name": "Hicorp Group - Black - 5",
       "syncedAt": "2026-12-01T06:24:55.538Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-f2a54236-504f-40a3-ad1d-60b809f92b35::Black::6": {
       "hash": "{\"name\":\"Hicorp Group - Black - 6\",\"description\":\"Beautiful Comfortable Ladies Sneakers\",\"price\":110,\"barcode\":\"6076011226110black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d964baa-5938-4315-a40c-7716e79607cf.jpg\"}",
