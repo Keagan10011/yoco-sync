@@ -8908,23 +8908,6 @@
       "syncedAt": "2026-11-27T08:31:49.769Z",
       "yocoStock": 1
     },
-    "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::10": {
-      "hash": "{\"name\":\"Totto - Grey - 10\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c10271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
-      "fields": {
-        "name": "Totto - Grey - 10",
-        "description": "Comfortable Tekkies for Men",
-        "price": 300,
-        "barcode": "m25231c10271126300grey",
-        "category": "Shoes",
-        "subcategory": "Men's Tekkies",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600378787-9073809d-446e-4f21-8af9-a203efc96ff7",
-      "name": "Totto - Grey - 10",
-      "syncedAt": "2026-11-27T08:31:58.107Z",
-      "yocoStock": 1
-    },
     "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::11": {
       "hash": "{\"name\":\"Totto - Grey - 11\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c11271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
       "fields": {
@@ -8977,7 +8960,7 @@
       "yocoStock": 1
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::10": {
-      "hash": "{\"name\":\"Fliegen - Dark Grey - 10\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"600110271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 10\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"600110271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
       "fields": {
         "name": "Fliegen - Dark Grey - 10",
         "description": "Comfortable Men's Tekkies",
@@ -8985,16 +8968,16 @@
         "barcode": "600110271126300darkgrey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
-        "stock": 1,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600490580-308d3744-84dc-4c49-8005-c2a997413e7b",
       "name": "Fliegen - Dark Grey - 10",
-      "syncedAt": "2026-11-27T08:29:07.786Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T11:58:31.701Z",
+      "yocoStock": 3
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::11": {
-      "hash": "{\"name\":\"Fliegen - Dark Grey - 11\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"600111271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Dark Grey - 11\",\"description\":\"Comfortable Men's Tekkies\",\"price\":300,\"barcode\":\"600111271126300darkgrey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg\"}",
       "fields": {
         "name": "Fliegen - Dark Grey - 11",
         "description": "Comfortable Men's Tekkies",
@@ -9002,12 +8985,12 @@
         "barcode": "600111271126300darkgrey",
         "category": "Shoes",
         "subcategory": "Men's Tekkies",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/27056938-c4b0-4139-b62a-5ab576d2942e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600519428-98199fa7-7060-4c3a-9f9b-84c215d1a6e8",
       "name": "Fliegen - Dark Grey - 11",
-      "syncedAt": "2026-11-27T08:29:15.556Z",
+      "syncedAt": "2026-12-08T11:58:44.999Z",
       "yocoStock": 0
     },
     "prod-59724898-2793-4033-9259-234f54ddae97::Dark Grey::12": {
@@ -22442,7 +22425,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796730797299-64801201-71cd-48a4-86c6-fce56a5e85b7",
       "name": "Honeymoon - Coffee - 4",
-      "syncedAt": "2026-12-08T11:53:25.594Z"
+      "syncedAt": "2026-12-08T11:53:25.594Z",
+      "yocoStock": 2
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
