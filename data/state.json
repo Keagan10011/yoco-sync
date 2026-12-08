@@ -1293,28 +1293,10 @@
       "name": "Lunah - Black - 2XL",
       "baseline": true
     },
-    "prod-7ae13b0b-f17a-4c5e-ad05-28ee40d275a5::Light Blue::2XL": {
-      "hash": "{\"name\":\"Lunah - Light Blue - 2XL\",\"description\":\"Stylish Blouses with Floral on the Collar.\\n95% Cotton\\n5% Spandex\",\"price\":160,\"barcode\":\"6222xl201126160lightblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3089db61-478b-4d50-94b0-0e848a7dd8cf.jpg\"}",
-      "yocoUrl": null,
-      "name": "Lunah - Light Blue - 2XL",
-      "baseline": true
-    },
-    "prod-7ae13b0b-f17a-4c5e-ad05-28ee40d275a5::Light Blue::3XL": {
-      "hash": "{\"name\":\"Lunah - Light Blue - 3XL\",\"description\":\"Stylish Blouses with Floral on the Collar.\\n95% Cotton\\n5% Spandex\",\"price\":160,\"barcode\":\"6223xl201126160lightblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3089db61-478b-4d50-94b0-0e848a7dd8cf.jpg\"}",
-      "yocoUrl": null,
-      "name": "Lunah - Light Blue - 3XL",
-      "baseline": true
-    },
     "prod-7ae13b0b-f17a-4c5e-ad05-28ee40d275a5::Light Pink::XL": {
       "hash": "{\"name\":\"Lunah - Light Pink - XL\",\"description\":\"Stylish Blouses with Floral on the Collar.\\n95% Cotton\\n5% Spandex\",\"price\":160,\"barcode\":\"622xl201126160lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a5c2180-5673-471d-a335-a78befe664cf.jpg\"}",
       "yocoUrl": null,
       "name": "Lunah - Light Pink - XL",
-      "baseline": true
-    },
-    "prod-7ae13b0b-f17a-4c5e-ad05-28ee40d275a5::Light Blue::XL": {
-      "hash": "{\"name\":\"Lunah - Light Blue - XL\",\"description\":\"Stylish Blouses with Floral on the Collar.\\n95% Cotton\\n5% Spandex\",\"price\":160,\"barcode\":\"622xl201126160lightblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3089db61-478b-4d50-94b0-0e848a7dd8cf.jpg\"}",
-      "yocoUrl": null,
-      "name": "Lunah - Light Blue - XL",
       "baseline": true
     },
     "prod-fca72535-53d7-4119-9bce-f7153bf668cf::Light Blue::28": {
@@ -1893,10 +1875,21 @@
       "baseline": true
     },
     "prod-9423b35b-1a03-430f-9871-8fc702f9e4c9::Light Pink::XL": {
-      "hash": "{\"name\":\"Lunah - Light Pink - XL\",\"description\":\"Stylish Light Pink Blouse with Floral Lace Sleeves.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"621xl201126150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64d5febc-60ef-4ddd-92da-8aad7d8e2bec.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Light Pink - XL\",\"description\":\"Stylish Light Pink Blouse with Floral Lace Sleeves.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"621xl201126150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64d5febc-60ef-4ddd-92da-8aad7d8e2bec.jpg\"}",
+      "fields": {
+        "name": "Lunah - Light Pink - XL",
+        "description": "Stylish Light Pink Blouse with Floral Lace Sleeves.\n95% Cotton\n5% Spandex",
+        "price": 150,
+        "barcode": "621xl201126150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64d5febc-60ef-4ddd-92da-8aad7d8e2bec.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796109938869-b4419582-0037-4b6c-b1bb-2510100e85a0",
       "name": "Lunah - Light Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-08T13:28:14.923Z",
+      "yocoStock": 2
     },
     "prod-9423b35b-1a03-430f-9871-8fc702f9e4c9::Light Pink::2XL": {
       "hash": "{\"name\":\"Lunah - Light Pink - 2XL\",\"description\":\"Stylish Light Pink Blouse with Floral Lace Sleeves.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"6212xl201126150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/64d5febc-60ef-4ddd-92da-8aad7d8e2bec.jpg\"}",
