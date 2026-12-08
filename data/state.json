@@ -22410,6 +22410,39 @@
       "name": "Totto - Leopard Black - 4",
       "syncedAt": "2026-12-08T11:22:57.594Z",
       "yocoStock": 1
+    },
+    "prod-cfdb2b88-4c89-4c37-a2c6-721b9ed55c8f::Khaki::6": {
+      "hash": "{\"name\":\"Honeymoon - Khaki - 6\",\"description\":\"Comfortable Ladies Ankle High Boots\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6a86847b-ea99-4a62-9848-b609caf61f9c.jpg\"}",
+      "fields": {
+        "name": "Honeymoon - Khaki - 6",
+        "description": "Comfortable Ladies Ankle High Boots",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Boots",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6a86847b-ea99-4a62-9848-b609caf61f9c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796730760587-64b5c531-57ce-47bc-9c0e-ba2a0b403c39",
+      "name": "Honeymoon - Khaki - 6",
+      "syncedAt": "2026-12-08T11:52:49.585Z",
+      "yocoStock": 1
+    },
+    "prod-cfdb2b88-4c89-4c37-a2c6-721b9ed55c8f::Coffee::4": {
+      "hash": "{\"name\":\"Honeymoon - Coffee - 4\",\"description\":\"Comfortable Ladies Ankle High Boots\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56f7cfca-5de3-4ee0-b50c-8fcb506b0224.jpg\"}",
+      "fields": {
+        "name": "Honeymoon - Coffee - 4",
+        "description": "Comfortable Ladies Ankle High Boots",
+        "price": 300,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Boots",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56f7cfca-5de3-4ee0-b50c-8fcb506b0224.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796730797299-64801201-71cd-48a4-86c6-fce56a5e85b7",
+      "name": "Honeymoon - Coffee - 4",
+      "syncedAt": "2026-12-08T11:53:25.594Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
