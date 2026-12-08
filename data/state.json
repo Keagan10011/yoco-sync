@@ -12805,7 +12805,7 @@
       "yocoStock": 1
     },
     "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Coffee Brown::4": {
-      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 4\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Coffee Brown - 4\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
       "fields": {
         "name": "Honeymoon - Coffee Brown - 4",
         "description": "Comfortable and durable ankle boots. Furr inline.",
@@ -12813,13 +12813,13 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Ladies Boots",
-        "stock": 4,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795765831301-1255a58b-d271-43eb-89eb-f67836308af4",
       "name": "Honeymoon - Coffee Brown - 4",
-      "syncedAt": "2026-12-03T06:56:56.083Z",
-      "yocoStock": 4
+      "syncedAt": "2026-12-08T11:41:57.353Z",
+      "yocoStock": 2
     },
     "prod-85ef31b3-3446-410d-8b72-1282c9f1841a::Coffee Brown::5": {
       "hash": "{\"name\":\"Honeymoon - Coffee Brown - 5\",\"description\":\"Comfortable and durable ankle boots. Furr inline.\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef76776-5541-461f-a5d9-a5cacebb7c41.jpg\"}",
