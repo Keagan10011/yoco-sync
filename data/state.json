@@ -8705,7 +8705,7 @@
       "yocoStock": 1
     },
     "prod-02fea804-812d-4b7a-915c-735b16948c21::Leopard::4": {
-      "hash": "{\"name\":\"Totto - Leopard - 4\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"w2210344271126170leopard\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg\"}",
+      "hash": "{\"name\":\"Totto - Leopard - 4\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"w2210344271126170leopard\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg\"}",
       "fields": {
         "name": "Totto - Leopard - 4",
         "description": "Leopard Print Ladies Sneakers",
@@ -8713,13 +8713,13 @@
         "barcode": "w2210344271126170leopard",
         "category": "Sale",
         "subcategory": "",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599115369-2552aa86-ec1e-493f-aae6-4dd3d200f90b",
       "name": "Totto - Leopard - 4",
-      "syncedAt": "2026-11-27T08:33:42.550Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T11:23:09.485Z",
+      "yocoStock": 0
     },
     "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::7": {
       "hash": "{\"name\":\"Totto - Grey - 7\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c7271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
@@ -8841,7 +8841,7 @@
       "yocoStock": 1
     },
     "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Leopard::5": {
-      "hash": "{\"name\":\"JieHang - Leopard - 5\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41527112640leopard\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31fcfad3-c42e-446e-9e5c-7e0d6a39b843.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Leopard - 5\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41527112640leopard\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31fcfad3-c42e-446e-9e5c-7e0d6a39b843.jpg\"}",
       "fields": {
         "name": "JieHang - Leopard - 5",
         "description": "Leopard print comfy sandals",
@@ -8849,16 +8849,16 @@
         "barcode": "41527112640leopard",
         "category": "Sale",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/31fcfad3-c42e-446e-9e5c-7e0d6a39b843.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599893427-6cf4620d-ad4b-4766-ae9e-c302ee6801bf",
       "name": "JieHang - Leopard - 5",
-      "syncedAt": "2026-11-27T08:43:12.142Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T11:23:54.548Z",
+      "yocoStock": 0
     },
     "prod-02fea804-812d-4b7a-915c-735b16948c21::Leopard Black::3": {
-      "hash": "{\"name\":\"Totto - Leopard Black - 3\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"w2210343271126170leopardblack\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg\"}",
+      "hash": "{\"name\":\"Totto - Leopard Black - 3\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"w2210343271126170leopardblack\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg\"}",
       "fields": {
         "name": "Totto - Leopard Black - 3",
         "description": "Leopard Print Ladies Sneakers",
@@ -8866,13 +8866,13 @@
         "barcode": "w2210343271126170leopardblack",
         "category": "Sale",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600266642-e7b36e43-46ed-448e-a1ad-297140e5369d",
       "name": "Totto - Leopard Black - 3",
-      "syncedAt": "2026-11-27T08:33:52.121Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T11:23:19.786Z",
+      "yocoStock": 0
     },
     "prod-25dfae5e-fe2b-4226-bc68-8ef1f9a891d1::Grey::8": {
       "hash": "{\"name\":\"Totto - Grey - 8\",\"description\":\"Comfortable Tekkies for Men\",\"price\":300,\"barcode\":\"m25231c8271126300grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Tekkies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83ca4afc-d9be-4673-aae9-0b730f9227fc.jpg\"}",
@@ -9165,7 +9165,7 @@
       "yocoStock": 1
     },
     "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Navy Blue::6": {
-      "hash": "{\"name\":\"JieHang - Navy Blue - 6\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41627112640navyblue\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Navy Blue - 6\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41627112640navyblue\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
       "fields": {
         "name": "JieHang - Navy Blue - 6",
         "description": "Leopard print comfy sandals",
@@ -9173,13 +9173,13 @@
         "barcode": "41627112640navyblue",
         "category": "Sale",
         "subcategory": "",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602353572-7bab4629-c326-4255-9993-0bc5dd071a04",
       "name": "JieHang - Navy Blue - 6",
-      "syncedAt": "2026-11-27T08:43:20.160Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-08T11:23:43.763Z",
+      "yocoStock": 2
     },
     "prod-0cf1f15a-54bc-456a-8618-315427981d1a::Navy Blue::7": {
       "hash": "{\"name\":\"JieHang - Navy Blue - 7\",\"description\":\"Leopard print comfy sandals\",\"price\":40,\"barcode\":\"41727112640navyblue\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9a10b23-235a-45c5-ad43-a07f5a88c4ad.jpg\"}",
@@ -22375,6 +22375,40 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796727771409-fcf58bf2-41a0-4471-b34e-6cd52002ff89",
       "name": "Hygrade - Tan - 7",
       "syncedAt": "2026-12-08T11:02:59.177Z",
+      "yocoStock": 1
+    },
+    "prod-02fea804-812d-4b7a-915c-735b16948c21::Leopard::3": {
+      "hash": "{\"name\":\"Totto - Leopard - 3\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg\"}",
+      "fields": {
+        "name": "Totto - Leopard - 3",
+        "description": "Leopard Print Ladies Sneakers",
+        "price": 170,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f32518db-dfaa-4ad3-8d6a-ba7d8b204545.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796728939951-17f82e7c-6e40-456a-9105-714db0548168",
+      "name": "Totto - Leopard - 3",
+      "syncedAt": "2026-12-08T11:22:28.081Z",
+      "yocoStock": 1
+    },
+    "prod-02fea804-812d-4b7a-915c-735b16948c21::Leopard Black::4": {
+      "hash": "{\"name\":\"Totto - Leopard Black - 4\",\"description\":\"Leopard Print Ladies Sneakers\",\"price\":170,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg\"}",
+      "fields": {
+        "name": "Totto - Leopard Black - 4",
+        "description": "Leopard Print Ladies Sneakers",
+        "price": 170,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fc6ea53d-9275-4004-a384-bb2106a40661.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796728969829-7ba85dc7-c187-44be-a7a7-be1c23ca700a",
+      "name": "Totto - Leopard Black - 4",
+      "syncedAt": "2026-12-08T11:22:57.594Z",
       "yocoStock": 1
     }
   },
