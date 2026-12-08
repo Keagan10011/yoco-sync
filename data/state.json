@@ -298,12 +298,12 @@
       "baseline": true
     },
     "prod-a735a8f8-742c-4297-9738-f6287a613c8b": {
-      "hash": "{\"name\":\"New Fashion\",\"description\":\"Light Material Loose Fit Blouse\\n35% Cotton\\n65% Polyester\",\"price\":200,\"barcode\":\"t68357l011226200lightblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fd1c5360-7973-41c6-9d2a-d345a8381cf4.jpg\"}",
+      "hash": "{\"name\":\"New Fashion\",\"description\":\"Light Material Loose Fit Blouse\\n35% Cotton\\n65% Polyester\",\"price\":200,\"barcode\":\"T68359\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fd1c5360-7973-41c6-9d2a-d345a8381cf4.jpg\"}",
       "fields": {
         "name": "New Fashion",
         "description": "Light Material Loose Fit Blouse\n35% Cotton\n65% Polyester",
         "price": 200,
-        "barcode": "t68357l011226200lightblue",
+        "barcode": "T68359",
         "category": "Blouses",
         "subcategory": "",
         "stock": 1,
@@ -311,7 +311,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123207835-0041e0fb-462e-4c7b-a64e-34f58ec0f671",
       "name": "New Fashion",
-      "syncedAt": "2026-12-01T11:06:56.822Z",
+      "syncedAt": "2026-12-08T14:15:31.399Z",
       "yocoStock": 1
     },
     "prod-ca2171c9-6d46-4a66-8c23-e32485d405ec::Fig::4": {
