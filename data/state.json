@@ -13032,23 +13032,6 @@
       "syncedAt": "2026-11-27T08:18:20.461Z",
       "yocoStock": 1
     },
-    "prod-f6f14d5b-04a5-4134-884f-3aa327435a34::White::9": {
-      "hash": "{\"name\":\"Direct - White - 9\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5b98f8ec-c642-4263-b2e6-9a5856883d80.jpg\"}",
-      "fields": {
-        "name": "Direct - White - 9",
-        "description": "Comfortable crocodile pattern Slip-On Sneakers",
-        "price": 140,
-        "barcode": "",
-        "category": "Shoes",
-        "subcategory": "Ladies Sneakers",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5b98f8ec-c642-4263-b2e6-9a5856883d80.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767520327-6c946df3-4378-40a3-b571-0d1266702cbc",
-      "name": "Direct - White - 9",
-      "syncedAt": "2026-11-27T08:18:48.309Z",
-      "yocoStock": 1
-    },
     "prod-7ceb286e-b0af-43aa-bc32-5d8755783c6c::Beige/White::6": {
       "hash": "{\"name\":\"Eleven - Beige/White - 6\",\"description\":\"Comfortable as stylish high sole Platform Loafers.\",\"price\":220,\"barcode\":\"29986011226220beigewhite\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Loafers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66bfb5a7-33ce-4082-84c8-fe778c365e89.jpg\"}",
       "fields": {
@@ -22288,7 +22271,41 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795781289769-18a3db98-260c-4596-9d02-89004faa73d1",
       "name": "Sotto",
-      "syncedAt": "2026-12-08T10:09:44.895Z"
+      "syncedAt": "2026-12-08T10:09:44.895Z",
+      "yocoStock": 1
+    },
+    "prod-f6f14d5b-04a5-4134-884f-3aa327435a34::Black::5": {
+      "hash": "{\"name\":\"Direct - Black - 5\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6238c9b8-0730-4c94-bf70-2b7720e3d08d.jpg\"}",
+      "fields": {
+        "name": "Direct - Black - 5",
+        "description": "Comfortable crocodile pattern Slip-On Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6238c9b8-0730-4c94-bf70-2b7720e3d08d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796724995033-3a7ff064-fb4b-49c8-8833-199186b7a4f6",
+      "name": "Direct - Black - 5",
+      "syncedAt": "2026-12-08T10:16:43.231Z",
+      "yocoStock": 1
+    },
+    "prod-f6f14d5b-04a5-4134-884f-3aa327435a34::White::6": {
+      "hash": "{\"name\":\"Direct - White - 6\",\"description\":\"Comfortable crocodile pattern Slip-On Sneakers\",\"price\":140,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5b98f8ec-c642-4263-b2e6-9a5856883d80.jpg\"}",
+      "fields": {
+        "name": "Direct - White - 6",
+        "description": "Comfortable crocodile pattern Slip-On Sneakers",
+        "price": 140,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Ladies Sneakers",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5b98f8ec-c642-4263-b2e6-9a5856883d80.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796725024324-2f4a94f4-5c92-4641-b625-bfdd84af7e4e",
+      "name": "Direct - White - 6",
+      "syncedAt": "2026-12-08T10:17:11.696Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
