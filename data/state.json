@@ -7429,7 +7429,7 @@
       "yocoStock": 2
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::5": {
-      "hash": "{\"name\":\"Direct - Khaki - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
+      "hash": "{\"name\":\"Direct - Khaki - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
       "fields": {
         "name": "Direct - Khaki - 5",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -7437,16 +7437,16 @@
         "barcode": "w145011226200khaki",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584260301-d6d26f08-55ee-489c-9b20-ef4f9a161299",
       "name": "Direct - Khaki - 5",
-      "syncedAt": "2026-12-03T10:19:18.208Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T09:02:05.986Z",
+      "yocoStock": 1
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::6": {
-      "hash": "{\"name\":\"Direct - Khaki - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w146011226200khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
+      "hash": "{\"name\":\"Direct - Khaki - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w146011226200khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg\"}",
       "fields": {
         "name": "Direct - Khaki - 6",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -7454,12 +7454,12 @@
         "barcode": "w146011226200khaki",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c7a8134-64db-49eb-b5c6-93f22fa58d27.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584290757-3b2c8c49-b608-4555-9696-92252b95d90a",
       "name": "Direct - Khaki - 6",
-      "syncedAt": "2026-12-01T06:30:02.579Z",
+      "syncedAt": "2026-12-08T09:02:16.653Z",
       "yocoStock": 1
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Khaki::7": {
@@ -7514,7 +7514,7 @@
       "yocoStock": 4
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::5": {
-      "hash": "{\"name\":\"Direct - Hot Pink - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200hotpink\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
+      "hash": "{\"name\":\"Direct - Hot Pink - 5\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w145011226200hotpink\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
       "fields": {
         "name": "Direct - Hot Pink - 5",
         "description": "Comfortable Colourful Ladies Lacey Sneakers",
@@ -7522,13 +7522,13 @@
         "barcode": "w145011226200hotpink",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 3,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584410777-f8544f61-0a36-4ac3-93fd-c9b9c6a2b636",
       "name": "Direct - Hot Pink - 5",
-      "syncedAt": "2026-12-01T06:30:34.865Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-08T09:02:27.600Z",
+      "yocoStock": 4
     },
     "prod-3d596c03-391b-4e82-af5c-c09b04680e91::Hot Pink::6": {
       "hash": "{\"name\":\"Direct - Hot Pink - 6\",\"description\":\"Comfortable Colourful Ladies Lacey Sneakers\",\"price\":200,\"barcode\":\"w146011226200hotpink\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126c2642-2758-4fe1-9823-022957225884.jpg\"}",
