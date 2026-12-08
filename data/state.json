@@ -8807,11 +8807,11 @@
       "yocoStock": 1
     },
     "prod-e7c1922c-87b4-4bf6-918f-4d0818ea10ae::Pink::4": {
-      "hash": "{\"name\":\"JieHang - Pink - 4\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"29894271126120pink\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Pink - 4\",\"description\":\"Last 2 bright and confy sandals\",\"price\":80,\"barcode\":\"29894271126120pink\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
       "fields": {
         "name": "JieHang - Pink - 4",
         "description": "Last 2 bright and confy sandals",
-        "price": 120,
+        "price": 80,
         "barcode": "29894271126120pink",
         "category": "Sale",
         "subcategory": "",
@@ -8820,7 +8820,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599777362-c394a403-3052-495e-8d73-5f34b6167c08",
       "name": "JieHang - Pink - 4",
-      "syncedAt": "2026-11-27T08:19:18.766Z",
+      "syncedAt": "2026-12-08T11:26:27.829Z",
       "yocoStock": 1
     },
     "prod-33550ea4-00ce-4871-aa0d-87398287a75f::Nude::4": {
@@ -9079,11 +9079,11 @@
       "yocoStock": 2
     },
     "prod-e7c1922c-87b4-4bf6-918f-4d0818ea10ae::Pink::5": {
-      "hash": "{\"name\":\"JieHang - Pink - 5\",\"description\":\"Last 2 bright and confy sandals\",\"price\":120,\"barcode\":\"29895271126120pink\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
+      "hash": "{\"name\":\"JieHang - Pink - 5\",\"description\":\"Last 2 bright and confy sandals\",\"price\":80,\"barcode\":\"29895271126120pink\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/991cf8dc-f00a-4add-b2c7-eb32ed758b7d.jpg\"}",
       "fields": {
         "name": "JieHang - Pink - 5",
         "description": "Last 2 bright and confy sandals",
-        "price": 120,
+        "price": 80,
         "barcode": "29895271126120pink",
         "category": "Sale",
         "subcategory": "",
@@ -9092,7 +9092,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601841604-4cebf9f9-502b-41f8-b850-0e01bd869c73",
       "name": "JieHang - Pink - 5",
-      "syncedAt": "2026-11-27T08:19:27.209Z",
+      "syncedAt": "2026-12-08T11:26:34.336Z",
       "yocoStock": 1
     },
     "prod-9f921da3-1ae2-4c05-acb3-5cf13395735f::Black::4": {
