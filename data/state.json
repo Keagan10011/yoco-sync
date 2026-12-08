@@ -1978,41 +1978,22 @@
       "syncedAt": "2026-12-01T11:45:10.615Z",
       "yocoStock": 0
     },
-    "prod-26adc5f4-556c-4d12-a4dd-ca62f7126ada::Black::XL": {
-      "hash": "{\"name\":\"Teeni Fashion - Black - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"2618xl181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/42f6fb0a-a188-47ab-8955-d063d35c354d.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Black - XL",
-      "baseline": true
-    },
-    "prod-26adc5f4-556c-4d12-a4dd-ca62f7126ada::Black::2XL": {
-      "hash": "{\"name\":\"Teeni Fashion - Black - 2XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"26182xl181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/42f6fb0a-a188-47ab-8955-d063d35c354d.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Black - 2XL",
-      "baseline": true
-    },
-    "prod-26adc5f4-556c-4d12-a4dd-ca62f7126ada::Black::L": {
-      "hash": "{\"name\":\"Teeni Fashion - Black - L\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"2618l181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/42f6fb0a-a188-47ab-8955-d063d35c354d.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Black - L",
-      "baseline": true
-    },
-    "prod-bb9172ab-6dbb-459b-b3ee-b0ec6a050ed7::Black::M": {
-      "hash": "{\"name\":\"Teeni Fashion - Black - M\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620m181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ea8663d2-a2be-4367-b322-883180842428.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Black - M",
-      "baseline": true
-    },
     "prod-bb9172ab-6dbb-459b-b3ee-b0ec6a050ed7::Black::XL": {
-      "hash": "{\"name\":\"Teeni Fashion - Black - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ea8663d2-a2be-4367-b322-883180842428.png\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Teeni Fashion - Black - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ea8663d2-a2be-4367-b322-883180842428.png\"}",
+      "fields": {
+        "name": "Teeni Fashion - Black - XL",
+        "description": "Ladies T-Shirt\n75% Polyester\n25% Cotton",
+        "price": 120,
+        "barcode": "a2620xl181126120black",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ea8663d2-a2be-4367-b322-883180842428.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796731982210-88cf10fc-2912-435f-ae5c-2a6e9ee4f028",
       "name": "Teeni Fashion - Black - XL",
-      "baseline": true
-    },
-    "prod-bb9172ab-6dbb-459b-b3ee-b0ec6a050ed7::Black::S": {
-      "hash": "{\"name\":\"Teeni Fashion - Black - S\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620s181126120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ea8663d2-a2be-4367-b322-883180842428.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Black - S",
-      "baseline": true
+      "syncedAt": "2026-12-08T12:13:10.647Z",
+      "yocoStock": 1
     },
     "prod-74b69252-d9b0-4242-9c3c-4ce8aa7b4e93::White::": {
       "hash": "{\"name\":\"New Fashion Collection - White\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/004ca3b0-1b67-4310-9dfb-b33b9ff9c241.jpg\"}",
@@ -2048,24 +2029,6 @@
       "hash": "{\"name\":\"Teeni Fashion - Butter Yellow - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester \\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl181126120butteryellow\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/87520cf4-007b-4c86-9f98-25f76e080b31.png\"}",
       "yocoUrl": null,
       "name": "Teeni Fashion - Butter Yellow - XL",
-      "baseline": true
-    },
-    "prod-6508ec57-0189-4f96-8669-5bf8c667b138::White::M": {
-      "hash": "{\"name\":\"Teeni Fashion - White - M\",\"description\":\"Ladies T-Shirt \\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620m181126120white\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/05ae8284-94b5-4d82-b4c5-e6733719751d.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - White - M",
-      "baseline": true
-    },
-    "prod-6508ec57-0189-4f96-8669-5bf8c667b138::White::XL": {
-      "hash": "{\"name\":\"Teeni Fashion - White - XL\",\"description\":\"Ladies T-Shirt \\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl181126120white\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/05ae8284-94b5-4d82-b4c5-e6733719751d.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - White - XL",
-      "baseline": true
-    },
-    "prod-6508ec57-0189-4f96-8669-5bf8c667b138::White::2XL": {
-      "hash": "{\"name\":\"Teeni Fashion - White - 2XL\",\"description\":\"Ladies T-Shirt \\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a26202xl181126120white\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/05ae8284-94b5-4d82-b4c5-e6733719751d.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - White - 2XL",
       "baseline": true
     },
     "prod-86899910-b6e7-40ef-8899-20375443c83b::Blue::": {
@@ -3363,28 +3326,37 @@
       "baseline": true
     },
     "prod-829d8972-26d6-4c26-bae4-bf78cec09204::Pink 2::": {
-      "hash": "{\"name\":\"Teeni Fashion - Pink 2\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a26202xl191126120pink2\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Teeni Fashion - Pink 2\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a26202xl191126120pink2\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg\"}",
+      "fields": {
+        "name": "Teeni Fashion - Pink 2",
+        "description": "Ladies T-Shirt\n75% Polyester\n25% Cotton",
+        "price": 120,
+        "barcode": "a26202xl191126120pink2",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796732016270-b95651bb-00ca-480b-b936-40abd546c2a0",
       "name": "Teeni Fashion - Pink 2",
-      "baseline": true
-    },
-    "prod-829d8972-26d6-4c26-bae4-bf78cec09204::Pink 2::M": {
-      "hash": "{\"name\":\"Teeni Fashion - Pink 2 - M\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620m191126120pink2\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Pink 2 - M",
-      "baseline": true
+      "syncedAt": "2026-12-08T12:13:44.768Z"
     },
     "prod-829d8972-26d6-4c26-bae4-bf78cec09204::Pink 2::XL": {
-      "hash": "{\"name\":\"Teeni Fashion - Pink 2 - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl191126120pink2\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Teeni Fashion - Pink 2 - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl191126120pink2\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg\"}",
+      "fields": {
+        "name": "Teeni Fashion - Pink 2 - XL",
+        "description": "Ladies T-Shirt\n75% Polyester\n25% Cotton",
+        "price": 120,
+        "barcode": "a2620xl191126120pink2",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796731946019-a55cbb6b-48d5-48fb-81ba-86cad858e89e",
       "name": "Teeni Fashion - Pink 2 - XL",
-      "baseline": true
-    },
-    "prod-829d8972-26d6-4c26-bae4-bf78cec09204::Pink 2::2XL": {
-      "hash": "{\"name\":\"Teeni Fashion - Pink 2 - 2XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a26202xl191126120pink2\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Pink 2 - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-08T12:12:34.158Z",
+      "yocoStock": 1
     },
     "prod-f3f08f52-7624-4622-82de-a684ae57f664::Red::XL": {
       "hash": "{\"name\":\"NFC Short Capri Pants - Red - XL\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116xl191126180red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b517dd33-b77c-4c5a-9ad8-d9872742f700.jpg\"}",
@@ -8501,7 +8473,7 @@
       "yocoStock": 2
     },
     "prod-9fe8df60-7c0c-4034-9376-57443b4ac4af::Black::4": {
-      "hash": "{\"name\":\"Blakes - Black - 4\",\"description\":\"High Sole Ladies Sneakers\",\"price\":200,\"barcode\":\"51574271126200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg\"}",
+      "hash": "{\"name\":\"Blakes - Black - 4\",\"description\":\"High Sole Ladies Sneakers\",\"price\":200,\"barcode\":\"51574271126200black\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg\"}",
       "fields": {
         "name": "Blakes - Black - 4",
         "description": "High Sole Ladies Sneakers",
@@ -8509,13 +8481,13 @@
         "barcode": "51574271126200black",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ab250fe-5935-4daf-8228-7747b2605fb8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795591292336-cf734c28-98dc-4d1b-9983-64e1ca965a92",
       "name": "Blakes - Black - 4",
-      "syncedAt": "2026-11-27T11:32:53.124Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T12:07:17.678Z",
+      "yocoStock": 1
     },
     "prod-0f416d2a-81f4-4c04-9f1a-33bafff1a483::Black/Gold::7": {
       "hash": "{\"name\":\"Square Life - Black/Gold - 7\",\"description\":\"Beautiful Comfortable Stylish Ladies Sneakers\",\"price\":220,\"barcode\":\"hb067271126220blackgold\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62acf12-d2a5-4a4f-aa34-604c42071505.jpg\"}",
@@ -22427,6 +22399,40 @@
       "name": "Honeymoon - Coffee - 4",
       "syncedAt": "2026-12-08T11:53:25.594Z",
       "yocoStock": 2
+    },
+    "prod-6508ec57-0189-4f96-8669-5bf8c667b138": {
+      "hash": "{\"name\":\"Teeni Fashion\",\"description\":\"Ladies T-Shirt \\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620m111126120W\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/05ae8284-94b5-4d82-b4c5-e6733719751d.png\"}",
+      "fields": {
+        "name": "Teeni Fashion",
+        "description": "Ladies T-Shirt \n75% Polyester\n25% Cotton",
+        "price": 120,
+        "barcode": "a2620m111126120W",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/05ae8284-94b5-4d82-b4c5-e6733719751d.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796731902286-d77ae19c-e026-4d27-913c-0b069633384c",
+      "name": "Teeni Fashion",
+      "syncedAt": "2026-12-08T12:11:51.137Z",
+      "yocoStock": 1
+    },
+    "prod-26adc5f4-556c-4d12-a4dd-ca62f7126ada": {
+      "hash": "{\"name\":\"Teeni Fashion\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2618xl071026120blk\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/42f6fb0a-a188-47ab-8955-d063d35c354d.png\"}",
+      "fields": {
+        "name": "Teeni Fashion",
+        "description": "Ladies T-Shirt\n75% Polyester\n25% Cotton",
+        "price": 120,
+        "barcode": "a2618xl071026120blk",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/42f6fb0a-a188-47ab-8955-d063d35c354d.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796731902286-d77ae19c-e026-4d27-913c-0b069633384c",
+      "name": "Teeni Fashion",
+      "syncedAt": "2026-12-08T12:12:02.712Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
