@@ -14646,7 +14646,7 @@
       "yocoStock": 4
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Zoey::One Size": {
-      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Zoey - One Size\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"kpopdemononesize27112640zoey\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1ffdc807-53da-4040-97fc-3f4b0b07b1d2.jpg\"}",
+      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Zoey - One Size\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"kpopdemononesize27112640zoey\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1ffdc807-53da-4040-97fc-3f4b0b07b1d2.jpg\"}",
       "fields": {
         "name": "K-Pop Demon Hunter Bracelets - Zoey - One Size",
         "description": "Inside diameter 17cm but stretches to 19cm.",
@@ -14654,13 +14654,14 @@
         "barcode": "kpopdemononesize27112640zoey",
         "category": "Kids",
         "subcategory": "Bracelets",
-        "stock": 6,
+        "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1ffdc807-53da-4040-97fc-3f4b0b07b1d2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795781557355-9844cd8b-7600-4858-8795-11bf543ac8e4",
       "name": "K-Pop Demon Hunter Bracelets - Zoey - One Size",
       "syncedAt": "2026-11-27T12:12:47.403Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-fd9186f9-9305-4b5c-bd78-ecedfb2fcd5d::Black::3": {
       "hash": "{\"name\":\"Wangshi - Black - 3\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/658f9292-783d-4280-afc9-4d4986a9605d.jpg\"}",
@@ -22306,6 +22307,40 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796725024324-2f4a94f4-5c92-4641-b625-bfdd84af7e4e",
       "name": "Direct - White - 6",
       "syncedAt": "2026-12-08T10:17:11.696Z",
+      "yocoStock": 1
+    },
+    "prod-7cdbcf45-7aee-4c63-8cab-abfc3d9c9592::Camel::4": {
+      "hash": "{\"name\":\"Safari - Camel - 4\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"60164271126350camel\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
+      "fields": {
+        "name": "Safari - Camel - 4",
+        "description": "Last 3 pairs 9f this comfortable Ladies Vellies",
+        "price": 350,
+        "barcode": "60164271126350camel",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796726737704-5aaa0ea2-4548-4772-9a52-85dd66462fbe",
+      "name": "Safari - Camel - 4",
+      "syncedAt": "2026-12-08T10:45:45.814Z",
+      "yocoStock": 1
+    },
+    "prod-7cdbcf45-7aee-4c63-8cab-abfc3d9c9592::Camel::6": {
+      "hash": "{\"name\":\"Safari - Camel - 6\",\"description\":\"Last 3 pairs 9f this comfortable Ladies Vellies\",\"price\":350,\"barcode\":\"60166271126350camel\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg\"}",
+      "fields": {
+        "name": "Safari - Camel - 6",
+        "description": "Last 3 pairs 9f this comfortable Ladies Vellies",
+        "price": 350,
+        "barcode": "60166271126350camel",
+        "category": "Shoes",
+        "subcategory": "Ladies Vellies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/560c4d96-e842-49e2-a758-47c716b53a45.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796726768637-81c993c4-d4dd-4e69-b838-310be20b9f5e",
+      "name": "Safari - Camel - 6",
+      "syncedAt": "2026-12-08T10:46:16.257Z",
       "yocoStock": 1
     }
   },
