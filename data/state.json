@@ -14171,7 +14171,7 @@
       "yocoStock": 1
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::5": {
-      "hash": "{\"name\":\"TTP - Black - 5\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0145041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 5\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0145041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 5",
         "description": "Comfortable Sandals",
@@ -14179,16 +14179,16 @@
         "barcode": "ht0145041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779567866-fda376c0-6f18-4827-985a-ff770e67410f",
       "name": "TTP - Black - 5",
-      "syncedAt": "2026-12-07T11:44:39.507Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T08:34:55.120Z",
+      "yocoStock": 2
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::6": {
-      "hash": "{\"name\":\"TTP - Black - 6\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0146041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 6\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0146041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 6",
         "description": "Comfortable Sandals",
@@ -14196,16 +14196,16 @@
         "barcode": "ht0146041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 1,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779597330-0fa48f46-bceb-4a97-ae30-d106f6190b9b",
       "name": "TTP - Black - 6",
-      "syncedAt": "2026-12-07T11:44:51.383Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T08:35:05.860Z",
+      "yocoStock": 3
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::7": {
-      "hash": "{\"name\":\"TTP - Black - 7\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0147041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 7\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0147041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 7",
         "description": "Comfortable Sandals",
@@ -14213,16 +14213,16 @@
         "barcode": "ht0147041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779624441-e784b75e-5631-43bc-8456-1d7f07b425a7",
       "name": "TTP - Black - 7",
-      "syncedAt": "2026-12-07T11:45:02.589Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T08:35:16.667Z",
+      "yocoStock": 4
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::8": {
-      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0148041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 8\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0148041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 8",
         "description": "Comfortable Sandals",
@@ -14230,16 +14230,16 @@
         "barcode": "ht0148041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779651734-862609e2-aa9c-443f-9f7f-d0d47373b427",
       "name": "TTP - Black - 8",
-      "syncedAt": "2026-12-07T11:45:14.368Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T08:35:28.835Z",
+      "yocoStock": 4
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::Black::9": {
-      "hash": "{\"name\":\"TTP - Black - 9\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0149041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
+      "hash": "{\"name\":\"TTP - Black - 9\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0149041226150black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg\"}",
       "fields": {
         "name": "TTP - Black - 9",
         "description": "Comfortable Sandals",
@@ -14247,13 +14247,13 @@
         "barcode": "ht0149041226150black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7823c583-cf1e-44a4-bf66-d03bd2cdbe0d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795779678858-e97d60df-6dc0-4883-ba68-ff3df074b2b1",
       "name": "TTP - Black - 9",
-      "syncedAt": "2026-12-07T11:45:26.914Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-08T08:35:39.186Z",
+      "yocoStock": 3
     },
     "prod-d14d9215-d055-4def-9014-c2be21ee2d4a::White::4": {
       "hash": "{\"name\":\"TTP - White - 4\",\"description\":\"Comfortable Sandals\",\"price\":150,\"barcode\":\"ht0144041226150white\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96885166-db8a-4e88-95b1-b83ce7bc646c.jpg\"}",
