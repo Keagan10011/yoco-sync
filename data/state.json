@@ -9970,7 +9970,7 @@
       "yocoStock": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Mint::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Mint - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Mint - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Mint - L",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -9978,16 +9978,16 @@
         "barcode": "f191l261126130mint",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795612145838-d818fc3b-5efb-45c2-a96c-8426d3f09cf8",
       "name": "Linda's Fashion - Mint - L",
-      "syncedAt": "2026-11-26T07:13:00.198Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:43:02.014Z",
+      "yocoStock": 2
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Mint::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Mint - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Mint - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Mint - M",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -9995,16 +9995,16 @@
         "barcode": "f191m261126130mint",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795612178156-74ea2994-a017-4766-a9d2-0bebcd37171d",
       "name": "Linda's Fashion - Mint - M",
-      "syncedAt": "2026-11-26T07:13:08.265Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:43:15.737Z",
+      "yocoStock": 2
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Mint::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Mint - S\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191s261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Mint - S\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191s261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Mint - S",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -10012,16 +10012,16 @@
         "barcode": "f191s261126130mint",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795612208931-7d06e431-041d-496c-885c-c8b7d684d2a6",
       "name": "Linda's Fashion - Mint - S",
-      "syncedAt": "2026-11-26T07:13:16.515Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:43:33.552Z",
+      "yocoStock": 2
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Mint::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Mint - XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191xl261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Mint - XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191xl261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Mint - XL",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -10029,16 +10029,16 @@
         "barcode": "f191xl261126130mint",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795612239115-e1ce404b-708a-4124-9871-c4184e239d9b",
       "name": "Linda's Fashion - Mint - XL",
-      "syncedAt": "2026-11-26T07:13:24.175Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:43:45.635Z",
+      "yocoStock": 2
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Mint::2XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Mint - 2XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1912xl261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Mint - 2XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1912xl261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Mint - 2XL",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -10046,13 +10046,13 @@
         "barcode": "f1912xl261126130mint",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795612269423-cc148579-3959-4aec-8508-92b95c1c38eb",
       "name": "Linda's Fashion - Mint - 2XL",
-      "syncedAt": "2026-11-26T07:13:31.778Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T12:43:58.558Z",
+      "yocoStock": 2
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Mint::3XL": {
       "hash": "{\"name\":\"Linda's Fashion - Mint - 3XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1913xl261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
@@ -22449,6 +22449,23 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796732052099-3d238678-135e-4087-b46e-e2407c90200a",
       "name": "Teeni Fashion - Black - 2XL",
       "syncedAt": "2026-12-08T12:14:20.262Z",
+      "yocoStock": 1
+    },
+    "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Powder Blue::S": {
+      "hash": "{\"name\":\"Linda's Fashion - Powder Blue - S\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Powder Blue - S",
+        "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
+        "price": 130,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/07bb936c-b47f-406e-a6c1-90f68a953b03.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796733758041-a5cdbb63-c36d-45d5-8b1f-a2ede01de8ea",
+      "name": "Linda's Fashion - Powder Blue - S",
+      "syncedAt": "2026-12-08T12:42:47.636Z",
       "yocoStock": 1
     }
   },
