@@ -1732,7 +1732,7 @@
       "yocoStock": 1
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Green::2XL": {
-      "hash": "{\"name\":\"New Fashion - Green - 2XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm1282xl011226200green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Green - 2XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm1282xl011226200green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg\"}",
       "fields": {
         "name": "New Fashion - Green - 2XL",
         "description": "New Fashion loose fit, flowy blouses.\n75% Cotton\n20% Linen\n5% Elastane",
@@ -1740,13 +1740,13 @@
         "barcode": "hm1282xl011226200green",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e98553a2-ef57-45b1-b97e-ab607533fb58.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117362835-8111bf7c-6429-4bb5-8f80-07d42e98be3b",
       "name": "New Fashion - Green - 2XL",
-      "syncedAt": "2026-12-01T09:29:32.107Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T13:22:06.522Z",
+      "yocoStock": 0
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Orange::L": {
       "hash": "{\"name\":\"New Fashion - Orange - L\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm128l011226200orange\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
@@ -6312,7 +6312,7 @@
       "yocoStock": 1
     },
     "prod-3d6a5c85-5ad7-421d-bbe6-ece91e9c75d6::Blue::S": {
-      "hash": "{\"name\":\"Bozz - Blue - S\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"bz5206s011226190blue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5807c1d9-af29-4667-ab45-3737ad8d2026.jpg\"}",
+      "hash": "{\"name\":\"Bozz - Blue - S\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"bz5206s011226190blue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5807c1d9-af29-4667-ab45-3737ad8d2026.jpg\"}",
       "fields": {
         "name": "Bozz - Blue - S",
         "description": "Box Tops",
@@ -6320,13 +6320,13 @@
         "barcode": "bz5206s011226190blue",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5807c1d9-af29-4667-ab45-3737ad8d2026.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132525032-74b71db5-ea9b-489a-8227-4e16dc6c6e76",
       "name": "Bozz - Blue - S",
-      "syncedAt": "2026-12-01T13:42:13.378Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T13:17:03.380Z",
+      "yocoStock": 2
     },
     "prod-3d6a5c85-5ad7-421d-bbe6-ece91e9c75d6::Grey::L": {
       "hash": "{\"name\":\"Bozz - Grey - L\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"bz5206l011226190grey\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/faacd6f4-3ccb-4b69-a9e8-a1fb4482c67d.jpg\"}",
@@ -6360,23 +6360,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132733672-db82dd18-99bb-44f8-be99-5fc46307d841",
       "name": "Bozz - Green - S",
       "syncedAt": "2026-12-01T13:45:42.246Z",
-      "yocoStock": 1
-    },
-    "prod-3d6a5c85-5ad7-421d-bbe6-ece91e9c75d6::Green::4XL": {
-      "hash": "{\"name\":\"Bozz - Green - 4XL\",\"description\":\"Box Tops\",\"price\":190,\"barcode\":\"bz52064xl011226190green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bfbc6b14-ad5f-42db-b2d4-17c84949f4f5.jpg\"}",
-      "fields": {
-        "name": "Bozz - Green - 4XL",
-        "description": "Box Tops",
-        "price": 190,
-        "barcode": "bz52064xl011226190green",
-        "category": "Blouses",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bfbc6b14-ad5f-42db-b2d4-17c84949f4f5.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132766686-2a21c2a6-3a1b-4f87-afe5-91220589427c",
-      "name": "Bozz - Green - 4XL",
-      "syncedAt": "2026-12-01T13:46:15.568Z",
       "yocoStock": 1
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Red::L": {
