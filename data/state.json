@@ -11304,7 +11304,8 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795677664418-9876104c-ed12-42c0-8b15-6106f8461ace",
       "name": "K-Pop Demon Hunter Bracelets - Rumi",
       "syncedAt": "2026-11-27T12:13:07.639Z",
-      "yocoStock": -2
+      "yocoStock": -3,
+      "saleCount": 1
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Zoey::": {
       "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Zoey\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"kpopdemononesize27112640zoey\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1ffdc807-53da-4040-97fc-3f4b0b07b1d2.jpg\"}",
