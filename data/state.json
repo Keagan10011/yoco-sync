@@ -8263,7 +8263,7 @@
       "yocoStock": 3
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::4": {
-      "hash": "{\"name\":\"Fashion Love Rose - Grey - 4\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1234271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Grey - 4\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1234271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Grey - 4",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8271,13 +8271,13 @@
         "barcode": "1234271126130grey",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585837424-e1e1ddcb-a0f9-4237-85a5-210ccda7faa9",
       "name": "Fashion Love Rose - Grey - 4",
-      "syncedAt": "2026-12-07T11:47:30.306Z",
-      "yocoStock": 0
+      "syncedAt": "2026-12-08T08:19:20.596Z",
+      "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::5": {
       "hash": "{\"name\":\"Fashion Love Rose - Grey - 5\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1235271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
@@ -8297,7 +8297,7 @@
       "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::6": {
-      "hash": "{\"name\":\"Fashion Love Rose - Grey - 6\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1236271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Grey - 6\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1236271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Grey - 6",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8305,16 +8305,16 @@
         "barcode": "1236271126130grey",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585902243-68898c58-6c23-4b12-981f-2ec6d5022f5e",
       "name": "Fashion Love Rose - Grey - 6",
-      "syncedAt": "2026-12-07T11:46:21.518Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T08:19:31.472Z",
+      "yocoStock": 2
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Grey::8": {
-      "hash": "{\"name\":\"Fashion Love Rose - Grey - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Grey - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130grey\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Grey - 8",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8322,13 +8322,13 @@
         "barcode": "1238271126130grey",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f73c3817-25a8-4c6c-ba00-433ace77ab5b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585933035-110d4d54-8fae-435c-8963-6b1991b3a00b",
       "name": "Fashion Love Rose - Grey - 8",
-      "syncedAt": "2026-12-07T11:47:42.043Z",
-      "yocoStock": 0
+      "syncedAt": "2026-12-08T08:19:41.580Z",
+      "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::5": {
       "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 5\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1235271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
@@ -8348,7 +8348,7 @@
       "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::6": {
-      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 6\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1236271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 6\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1236271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Dark Blue - 6",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8356,16 +8356,16 @@
         "barcode": "1236271126130darkblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795585998570-c5751b5d-8f69-4b28-bd21-84701edb4b87",
       "name": "Fashion Love Rose - Dark Blue - 6",
-      "syncedAt": "2026-12-07T11:47:07.851Z",
-      "yocoStock": 0
+      "syncedAt": "2026-12-08T08:19:51.872Z",
+      "yocoStock": 2
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::7": {
-      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 7\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1237271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 7\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1237271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Dark Blue - 7",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8373,16 +8373,16 @@
         "barcode": "1237271126130darkblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 0,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586038391-d60b9e6f-ed2d-4008-8ea7-eaf26f9217c6",
       "name": "Fashion Love Rose - Dark Blue - 7",
-      "syncedAt": "2026-12-07T11:47:19.182Z",
-      "yocoStock": 0
+      "syncedAt": "2026-12-08T08:20:02.153Z",
+      "yocoStock": 2
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::8": {
-      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Dark Blue - 8",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8390,13 +8390,13 @@
         "barcode": "1238271126130darkblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586069249-0816373e-bb09-46f8-b02a-a9a63b88e0fd",
       "name": "Fashion Love Rose - Dark Blue - 8",
-      "syncedAt": "2026-12-07T11:46:33.498Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T08:20:12.125Z",
+      "yocoStock": 2
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Light Blue::3": {
       "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 3\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1233271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
@@ -8416,7 +8416,7 @@
       "yocoStock": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Light Blue::5": {
-      "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 5\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1235271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 5\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1235271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Light Blue - 5",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8424,13 +8424,13 @@
         "barcode": "1235271126130lightblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586134273-24add3fb-0f17-4d42-8d2b-43e5ef0f98dd",
       "name": "Fashion Love Rose - Light Blue - 5",
-      "syncedAt": "2026-12-07T11:46:44.761Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-08T08:20:23.040Z",
+      "yocoStock": 2
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Light Blue::8": {
       "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
