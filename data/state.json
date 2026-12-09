@@ -1845,12 +1845,6 @@
       "name": "Lunah - Pink - M",
       "baseline": true
     },
-    "prod-a367c815-4a4b-43c4-be01-b04f62f1d34c::Navy Blue::M": {
-      "hash": "{\"name\":\"Lunah - Navy Blue - M\",\"description\":\"Fashioned and comfortable top\",\"price\":170,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6a411ea3-6cd6-4d55-8543-7f1a84fb1a7e.jpg\"}",
-      "yocoUrl": null,
-      "name": "Lunah - Navy Blue - M",
-      "baseline": true
-    },
     "prod-9423b35b-1a03-430f-9871-8fc702f9e4c9::Navy Blue::L": {
       "hash": "{\"name\":\"Lunah - Navy Blue - L\",\"description\":\"Stylish Light Pink Blouse with Floral Lace Sleeves.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"621l201126150navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56fe762a-5f8a-43bb-9e9a-edd0cf5f57c6.jpg\"}",
       "yocoUrl": null,
@@ -2537,10 +2531,20 @@
       "baseline": true
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::XL": {
-      "hash": "{\"name\":\"New Fashion - Navy Blue - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Navy Blue - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Navy Blue - XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814xl201126150navyblue",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796797219055-e1e56b42-474a-4ad5-a157-eebfbbcf094f",
       "name": "New Fashion - Navy Blue - XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T06:20:28.246Z"
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::2XL": {
       "hash": "{\"name\":\"New Fashion - Navy Blue - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
