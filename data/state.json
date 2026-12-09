@@ -22800,6 +22800,91 @@
       "name": "Danielle Spandex Pants - Blue - S/M",
       "syncedAt": "2026-12-09T07:37:43.717Z",
       "yocoStock": 2
+    },
+    "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Nude::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Nude - One Size\",\"description\":\"9cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8d751bc-74af-4f75-a25f-d2fa21e55d46.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Nude - One Size",
+        "description": "9cm x 10cm Snake Skin Pettern Jewelry Boxes",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Jewelry Box",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8d751bc-74af-4f75-a25f-d2fa21e55d46.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806350383-782ea5b9-3508-4b9b-8b29-40f49a1dd880",
+      "name": "Y&P Beauty - Nude - One Size",
+      "syncedAt": "2026-12-09T08:52:39.687Z",
+      "yocoStock": 4
+    },
+    "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Sand::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Sand - One Size\",\"description\":\"9cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5930f6a9-f3a6-4fb2-8e7c-d0ba48df8f67.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Sand - One Size",
+        "description": "9cm x 10cm Snake Skin Pettern Jewelry Boxes",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Jewelry Box",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5930f6a9-f3a6-4fb2-8e7c-d0ba48df8f67.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806387123-3dd3aad2-7365-4f38-a8ab-57969f0a58d6",
+      "name": "Y&P Beauty - Sand - One Size",
+      "syncedAt": "2026-12-09T08:53:16.411Z",
+      "yocoStock": 2
+    },
+    "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Beige::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Beige - One Size\",\"description\":\"9cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e550ae7-31e6-45e3-a9e4-5be1bbadb310.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Beige - One Size",
+        "description": "9cm x 10cm Snake Skin Pettern Jewelry Boxes",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Jewelry Box",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e550ae7-31e6-45e3-a9e4-5be1bbadb310.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806423932-182967c9-a51c-45c6-b477-a80cc3521287",
+      "name": "Y&P Beauty - Beige - One Size",
+      "syncedAt": "2026-12-09T08:53:53.516Z",
+      "yocoStock": 2
+    },
+    "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Black::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"9cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e84c9eaa-ca01-4b94-9da7-9eac87a96e2b.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Black - One Size",
+        "description": "9cm x 10cm Snake Skin Pettern Jewelry Boxes",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Jewelry Box",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e84c9eaa-ca01-4b94-9da7-9eac87a96e2b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806460218-e7d69b41-8409-4191-900f-9ed9edc6e69d",
+      "name": "Y&P Beauty - Black - One Size",
+      "syncedAt": "2026-12-09T08:54:29.524Z",
+      "yocoStock": 2
+    },
+    "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Stone::One Size": {
+      "hash": "{\"name\":\"Y&P Beauty - Stone - One Size\",\"description\":\"9cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c8af157-f447-4c67-aeec-bad0f96b2095.jpg\"}",
+      "fields": {
+        "name": "Y&P Beauty - Stone - One Size",
+        "description": "9cm x 10cm Snake Skin Pettern Jewelry Boxes",
+        "price": 40,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Jewelry Box",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c8af157-f447-4c67-aeec-bad0f96b2095.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806495104-32f16d3c-dff9-4b2b-baff-2448d7fb791d",
+      "name": "Y&P Beauty - Stone - One Size",
+      "syncedAt": "2026-12-09T08:55:03.825Z",
+      "yocoStock": 2
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
