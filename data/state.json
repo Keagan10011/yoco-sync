@@ -2021,22 +2021,54 @@
       "baseline": true
     },
     "prod-86899910-b6e7-40ef-8899-20375443c83b::Blue::": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Blue\",\"description\":\"Blue Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100blue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":9,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Blue\",\"description\":\"Blue Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100blue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Blue",
+        "description": "Blue Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8lxl171126100blue",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801959674-c23fbf9e-7262-4e95-9d6a-f84f9bccb1a7",
       "name": "Danielle Spandex Pants - Blue",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:39:28.154Z"
     },
     "prod-86899910-b6e7-40ef-8899-20375443c83b::Blue::2XL/3XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Blue - 2XL/3XL\",\"description\":\"Blue Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100blue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Blue - 2XL/3XL\",\"description\":\"Blue Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100blue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Blue - 2XL/3XL",
+        "description": "Blue Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a82xl3xl171126100blue",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801926393-b577ca78-f399-41b5-86ec-26647babd144",
       "name": "Danielle Spandex Pants - Blue - 2XL/3XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:38:55.455Z",
+      "yocoStock": 4
     },
     "prod-86899910-b6e7-40ef-8899-20375443c83b::Blue::L/XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Blue - L/XL\",\"description\":\"Blue Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100blue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Blue - L/XL\",\"description\":\"Blue Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100blue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Blue - L/XL",
+        "description": "Blue Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8lxl171126100blue",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801889198-f7378660-fba7-45de-acd8-594be3bdebd4",
       "name": "Danielle Spandex Pants - Blue - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:38:18.993Z",
+      "yocoStock": 4
     },
     "prod-3c8aa4b3-48a9-48a6-a5cc-f01500a1139f::Black::": {
       "hash": "{\"name\":\"New Fashion Collection - Black\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"13392xl171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/11e23984-aeb5-4c06-856b-f4fbeacbdb53.png\"}",
@@ -2262,28 +2294,71 @@
       "baseline": true
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":9,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/cd7ff966-13a3-4aff-ae27-62f3e8d3ff93.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Red",
+        "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8sm171126100red",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801664594-8a72c1f7-8915-4932-9387-42a384fddddd",
       "name": "Danielle Spandex Pants - Red",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:34:34.176Z"
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::2XL/3XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red - 2XL/3XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/cd7ff966-13a3-4aff-ae27-62f3e8d3ff93.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red - 2XL/3XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Red - 2XL/3XL",
+        "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a82xl3xl171126100red",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801630446-e431fd69-8f0b-4fb4-bebd-1dae9c5e6c8b",
       "name": "Danielle Spandex Pants - Red - 2XL/3XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:33:59.057Z",
+      "yocoStock": 3
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::L/XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red - L/XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/cd7ff966-13a3-4aff-ae27-62f3e8d3ff93.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red - L/XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Red - L/XL",
+        "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8lxl171126100red",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801594519-4cf3328f-e96e-45ef-8cfa-b330310e699c",
       "name": "Danielle Spandex Pants - Red - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:33:24.010Z",
+      "yocoStock": 4
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::S/M": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red - S/M\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/cd7ff966-13a3-4aff-ae27-62f3e8d3ff93.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red - S/M\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Red - S/M",
+        "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8sm171126100red",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801558681-24d45de9-ec46-4ceb-a380-cc52f02b2a63",
       "name": "Danielle Spandex Pants - Red - S/M",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:32:48.272Z",
+      "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::M": {
       "hash": "{\"name\":\"Future Stars - Red - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
@@ -22639,6 +22714,23 @@
       "name": "Fashion - Khaki - S",
       "syncedAt": "2026-12-09T07:09:41.618Z",
       "yocoStock": 1
+    },
+    "prod-86899910-b6e7-40ef-8899-20375443c83b::Blue::S/M": {
+      "hash": "{\"name\":\"Danielle Spandex Pants - Blue - S/M\",\"description\":\"Blue Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Blue - S/M",
+        "description": "Blue Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801854558-2b58f919-3957-4dd8-b336-797f9eb0af87",
+      "name": "Danielle Spandex Pants - Blue - S/M",
+      "syncedAt": "2026-12-09T07:37:43.717Z",
+      "yocoStock": 2
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
