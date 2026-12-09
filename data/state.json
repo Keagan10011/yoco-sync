@@ -2143,22 +2143,54 @@
       "baseline": true
     },
     "prod-572e58fc-9bd1-4c08-83dd-deeb1eb6c8a4::Mint Green::": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":8,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0ca69aef-d041-4f52-9078-b1de9feb8ef8.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Mint Green",
+        "description": "Mint Green Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8sm171126100mintgreen",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796802756122-666152fd-003c-499e-a293-f6970fdb90c3",
       "name": "Danielle Spandex Pants - Mint Green",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:52:44.859Z"
     },
     "prod-572e58fc-9bd1-4c08-83dd-deeb1eb6c8a4::Mint Green::2XL/3XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green - 2XL/3XL\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0ca69aef-d041-4f52-9078-b1de9feb8ef8.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green - 2XL/3XL\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Mint Green - 2XL/3XL",
+        "description": "Mint Green Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a82xl3xl171126100mintgreen",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796802721404-872e43c9-9c1a-4aab-b93e-1b47b93a83fe",
       "name": "Danielle Spandex Pants - Mint Green - 2XL/3XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:52:10.446Z",
+      "yocoStock": 3
     },
     "prod-572e58fc-9bd1-4c08-83dd-deeb1eb6c8a4::Mint Green::L/XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green - L/XL\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0ca69aef-d041-4f52-9078-b1de9feb8ef8.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green - L/XL\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Mint Green - L/XL",
+        "description": "Mint Green Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8lxl171126100mintgreen",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796802686469-1f715e26-7448-4454-bef9-f87cd53c42ea",
       "name": "Danielle Spandex Pants - Mint Green - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:51:36.187Z",
+      "yocoStock": 5
     },
     "prod-572e58fc-9bd1-4c08-83dd-deeb1eb6c8a4::Mint Green::S/M": {
       "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green - S/M\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg\"}",
@@ -2174,7 +2206,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796802649943-a25b4c70-7694-43d6-8aed-4f611684019a",
       "name": "Danielle Spandex Pants - Mint Green - S/M",
-      "syncedAt": "2026-12-09T07:50:59.574Z"
+      "syncedAt": "2026-12-09T07:50:59.574Z",
+      "yocoStock": 2
     },
     "prod-1a54782b-94d7-47d7-b02b-3606bcba64dc::Maroon::": {
       "hash": "{\"name\":\"Danielle Spandex Pants - Maroon\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
