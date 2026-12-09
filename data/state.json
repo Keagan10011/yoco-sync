@@ -23722,7 +23722,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796032452591-ed914495-ac58-4393-b0bf-7b55aea3c811",
       "name": "Y&P Beauty - Black - One Size",
-      "syncedAt": "2026-12-09T13:18:06.331Z"
+      "syncedAt": "2026-12-09T13:18:06.331Z",
+      "yocoStock": 5
     },
     "prod-c7c6f38f-52ec-41f0-9a9f-8971107178ac::Muted Tan::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Muted Tan - One Size\",\"description\":\"Secret Socks non slip\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4de3637-a3c7-4b28-873f-ac67ff8a7dbd.jpg\"}",
