@@ -23199,10 +23199,10 @@
       "yocoStock": 2
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - S/M\",\"description\":\"Comfortable Thin BonBon Pants\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - S/M",
-        "description": "Comfortable Thin BonBon Pants",
+        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
         "barcode": "",
         "category": "Pants",
@@ -23212,14 +23212,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816927403-486b97e4-d6a8-48e1-8113-b482327d98d1",
       "name": "BonBon Pants - Pattern 1 - S/M",
-      "syncedAt": "2026-12-09T11:48:55.966Z",
+      "syncedAt": "2026-12-09T12:10:21.490Z",
       "yocoStock": 5
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - L/XL",
-        "description": "Comfortable Thin BonBon Pants",
+        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
         "barcode": "",
         "category": "Pants",
@@ -23229,14 +23229,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816960225-bb58802c-6a49-4549-8b49-ea1f2433d78c",
       "name": "BonBon Pants - Pattern 1 - L/XL",
-      "syncedAt": "2026-12-09T11:49:28.687Z",
+      "syncedAt": "2026-12-09T12:10:28.098Z",
       "yocoStock": 3
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - XL/2XL",
-        "description": "Comfortable Thin BonBon Pants",
+        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
         "barcode": "",
         "category": "Pants",
@@ -23246,14 +23246,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816992780-40e53d93-08d6-4f48-ab8e-d479c731329e",
       "name": "BonBon Pants - Pattern 1 - XL/2XL",
-      "syncedAt": "2026-12-09T11:50:01.099Z",
+      "syncedAt": "2026-12-09T12:10:37.387Z",
       "yocoStock": 4
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - S/M",
-        "description": "Comfortable Thin BonBon Pants",
+        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
         "barcode": "",
         "category": "Pants",
@@ -23263,14 +23263,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817030007-53cf01d1-16a4-4559-9ccc-101e301e59c7",
       "name": "BonBon Pants - Pattern 2 - S/M",
-      "syncedAt": "2026-12-09T11:50:38.433Z",
+      "syncedAt": "2026-12-09T12:10:44.152Z",
       "yocoStock": 4
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - L/XL",
-        "description": "Comfortable Thin BonBon Pants",
+        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
         "barcode": "",
         "category": "Pants",
@@ -23280,14 +23280,14 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817061980-0d7f731e-e012-4674-8de0-39834cc1823d",
       "name": "BonBon Pants - Pattern 2 - L/XL",
-      "syncedAt": "2026-12-09T11:51:10.489Z",
+      "syncedAt": "2026-12-09T12:10:50.857Z",
       "yocoStock": 4
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - XL/2XL",
-        "description": "Comfortable Thin BonBon Pants",
+        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
         "barcode": "",
         "category": "Pants",
@@ -23297,7 +23297,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817094612-a5088820-104e-41ec-9d9b-7c0c3b507749",
       "name": "BonBon Pants - Pattern 2 - XL/2XL",
-      "syncedAt": "2026-12-09T11:51:43.451Z",
+      "syncedAt": "2026-12-09T12:10:58.745Z",
       "yocoStock": 4
     },
     "prod-ac3b9bcd-9c2c-4e2e-92d5-9dd2e8e5b0cd::Pattern 1::One Size": {
