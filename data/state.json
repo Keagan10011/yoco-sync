@@ -18964,7 +18964,7 @@
       "yocoStock": 1
     },
     "prod-b48af820-c15d-4e1a-a438-6a3e80bc58fb::Grey::S": {
-      "hash": "{\"name\":\"Active - Grey - S\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"336s04122670grey\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
+      "hash": "{\"name\":\"Active - Grey - S\",\"description\":\"Men's T-Shirt\\n65% Polyester\\n35% Cotton\",\"price\":70,\"barcode\":\"336s04122670grey\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg\"}",
       "fields": {
         "name": "Active - Grey - S",
         "description": "Men's T-Shirt\n65% Polyester\n35% Cotton",
@@ -18972,13 +18972,13 @@
         "barcode": "336s04122670grey",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/69a916c0-4b31-4546-a460-393e354e2ab4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796211955964-d0019eb2-cc52-4d0e-a983-6ddb38f8ff29",
       "name": "Active - Grey - S",
-      "syncedAt": "2026-12-07T11:44:06.270Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-09T07:12:43.707Z",
+      "yocoStock": 1
     },
     "prod-549ac703-7aa0-47ee-a1b2-f233a81bd728": {
       "hash": "{\"name\":\"Fashion\",\"description\":\"Men's T-Shirt\\n68.8% Cotton\\n24.7% Polyester\\n6.5% Spandex\",\"price\":100,\"barcode\":\"DT7705\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a3cbdf27-8ce4-4ae0-bed5-abde62b75502.png\"}",
