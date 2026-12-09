@@ -2135,28 +2135,71 @@
       "baseline": true
     },
     "prod-1a54782b-94d7-47d7-b02b-3606bcba64dc::Maroon::": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Maroon\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":10,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Maroon\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Maroon",
+        "description": "Maroon Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a82xl3xl171126100maroon",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801187784-3d43f0a9-9c89-4bcb-92e0-6524128e32f3",
       "name": "Danielle Spandex Pants - Maroon",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:26:36.301Z"
     },
     "prod-1a54782b-94d7-47d7-b02b-3606bcba64dc::Maroon::S/M": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Maroon - S/M\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Maroon - S/M\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Maroon - S/M",
+        "description": "Maroon Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8sm171126100maroon",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801081506-22cd5caa-15d8-48f1-8d1f-0dbd56350a0d",
       "name": "Danielle Spandex Pants - Maroon - S/M",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:24:50.921Z",
+      "yocoStock": 2
     },
     "prod-1a54782b-94d7-47d7-b02b-3606bcba64dc::Maroon::L/XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Maroon - L/XL\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Maroon - L/XL\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Maroon - L/XL",
+        "description": "Maroon Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8lxl171126100maroon",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 7,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801117821-dcc5e586-fe4f-4b46-85cb-eaf0b941ec14",
       "name": "Danielle Spandex Pants - Maroon - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:25:27.123Z",
+      "yocoStock": 7
     },
     "prod-1a54782b-94d7-47d7-b02b-3606bcba64dc::Maroon::2XL/3XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Maroon - 2XL/3XL\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Maroon - 2XL/3XL\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Maroon - 2XL/3XL",
+        "description": "Maroon Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a82xl3xl171126100maroon",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801153047-19469112-b5bd-4591-a034-5f2b5abc3dbc",
       "name": "Danielle Spandex Pants - Maroon - 2XL/3XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:26:01.677Z",
+      "yocoStock": 1
     },
     "prod-7194ae89-324c-43fd-b3b3-9cb181748909::Blush Pink::": {
       "hash": "{\"name\":\"Danielle Spandex Pants - Blush Pink\",\"description\":\"Blush Pink Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100blushpink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":11,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp\"}",
