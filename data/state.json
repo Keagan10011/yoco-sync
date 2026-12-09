@@ -11339,71 +11339,71 @@
       "yocoStock": 1
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::": {
-      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Blue\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
       "fields": {
         "name": "Nail Kit - Blue",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "nailkidonesize27112650blue",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "",
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643014014-0196857a-1635-4f27-b087-11ef1177a4c5",
       "name": "Nail Kit - Blue",
-      "syncedAt": "2026-12-04T14:04:36.242Z",
+      "syncedAt": "2026-12-09T09:37:47.183Z",
       "yocoStock": 0
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::": {
-      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
       "fields": {
         "name": "Nail Kit - Mint",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "nailkidonesize27112650mint",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643047048-41510db6-330f-4c55-b682-7f3f40eb69a7",
       "name": "Nail Kit - Mint",
-      "syncedAt": "2026-11-27T08:11:03.845Z",
+      "syncedAt": "2026-12-09T09:37:57.410Z",
       "yocoStock": 1
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::": {
-      "hash": "{\"name\":\"Nail Kit - Peach\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Peach\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
       "fields": {
         "name": "Nail Kit - Peach",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "nailkidonesize27112650peach",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643079845-0b6f1d2e-239a-46cb-b8e7-4545f70822c4",
       "name": "Nail Kit - Peach",
-      "syncedAt": "2026-11-27T08:11:12.003Z",
+      "syncedAt": "2026-12-09T09:38:04.913Z",
       "yocoStock": -2
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::": {
-      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
       "fields": {
         "name": "Nail Kit - Purple",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "nailkidonesize27112650purple",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643112227-7dad6883-2047-447c-9f1a-a17fd59dcca0",
       "name": "Nail Kit - Purple",
-      "syncedAt": "2026-11-27T08:11:19.884Z",
+      "syncedAt": "2026-12-09T09:38:12.268Z",
       "yocoStock": 0
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Mira::": {
@@ -13024,68 +13024,68 @@
       "yocoStock": 2
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::One Size": {
-      "hash": "{\"name\":\"Nail Kit - Purple - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Purple - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
       "fields": {
         "name": "Nail Kit - Purple - One Size",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "nailkidonesize27112650purple",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "",
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795766943310-96b23d4e-a946-49d1-a808-be61df1bc6e5",
       "name": "Nail Kit - Purple - One Size",
-      "syncedAt": "2026-11-27T08:09:11.824Z"
+      "syncedAt": "2026-12-09T09:37:24.185Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::One Size": {
-      "hash": "{\"name\":\"Nail Kit - Mint - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Mint - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
       "fields": {
         "name": "Nail Kit - Mint - One Size",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "nailkidonesize27112650mint",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "",
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795766976210-7e738cbd-c558-4e06-9e92-79c593107f9a",
       "name": "Nail Kit - Mint - One Size",
-      "syncedAt": "2026-11-27T08:09:44.343Z"
+      "syncedAt": "2026-12-09T09:37:32.073Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::One Size": {
-      "hash": "{\"name\":\"Nail Kit - Blue - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Blue - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
       "fields": {
         "name": "Nail Kit - Blue - One Size",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "nailkidonesize27112650blue",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767007011-d60f282a-c9e7-4016-bcc1-d22e32abb71c",
       "name": "Nail Kit - Blue - One Size",
-      "syncedAt": "2026-12-04T14:04:27.013Z"
+      "syncedAt": "2026-12-09T09:37:13.458Z"
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::One Size": {
-      "hash": "{\"name\":\"Nail Kit - Peach - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Peach - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
       "fields": {
         "name": "Nail Kit - Peach - One Size",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
         "price": 50,
         "barcode": "nailkidonesize27112650peach",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "",
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767039031-a5444709-45ec-4ab1-98e1-ea9aa394948f",
       "name": "Nail Kit - Peach - One Size",
-      "syncedAt": "2026-11-27T08:10:47.563Z"
+      "syncedAt": "2026-12-09T09:37:39.166Z"
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Black::One Size": {
       "hash": "{\"name\":\"Kid's Card Caddies - Black - One Size\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620black\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79b454af-8baf-4274-ba14-4d1f5e997daa.jpg\"}",
@@ -21000,37 +21000,37 @@
       "yocoStock": 3
     },
     "prod-39182b87-152f-4e62-94d9-e48abc6cce10": {
-      "hash": "{\"name\":\"Collagen Face Mask\",\"description\":\"Pamper yourself with this affordable Collagen Face Mask\",\"price\":10,\"barcode\":\"Face Mask\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":56,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg\"}",
+      "hash": "{\"name\":\"Collagen Face Mask\",\"description\":\"Pamper yourself with this affordable Collagen Face Mask\",\"price\":10,\"barcode\":\"Face Mask\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":56,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg\"}",
       "fields": {
         "name": "Collagen Face Mask",
         "description": "Pamper yourself with this affordable Collagen Face Mask",
         "price": 10,
         "barcode": "Face Mask",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "Facial",
         "stock": 56,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366631922-de2dd33b-11e9-44df-9c1c-2e1543159b38",
       "name": "Collagen Face Mask",
-      "syncedAt": "2026-12-04T06:44:00.760Z",
+      "syncedAt": "2026-12-09T09:36:01.347Z",
       "yocoStock": 56
     },
     "prod-9a689d1f-82cd-4334-97c5-e831546a3c6f": {
-      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Accessories\",\"subcategory\":\"Grooming\",\"stock\":33,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
+      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":33,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
       "fields": {
         "name": "Eye Gel Patches",
         "description": "Spoil yourself with this affordable Eye Gel Patches.",
         "price": 5,
         "barcode": "Eye Patches",
-        "category": "Accessories",
-        "subcategory": "Grooming",
+        "category": "Beauty",
+        "subcategory": "Facial",
         "stock": 33,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366665260-88e1a151-39bd-4463-8141-4951781e3d01",
       "name": "Eye Gel Patches",
-      "syncedAt": "2026-12-04T06:44:34.146Z",
+      "syncedAt": "2026-12-09T09:36:13.234Z",
       "yocoStock": 33
     },
     "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 2::One Size": {
