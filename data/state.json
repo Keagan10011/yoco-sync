@@ -200,20 +200,21 @@
       "yocoStock": 1
     },
     "prod-304edd65-ee3d-4b83-a33f-ba2921ef6f48": {
-      "hash": "{\"name\":\"R&S\",\"description\":\"Girls Crop Top\",\"price\":30,\"barcode\":\"girlstopl20112630pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/04aed0d0-6459-423f-a7ee-7ff5df97e25d.png\"}",
+      "hash": "{\"name\":\"R&S\",\"description\":\"Girls Crop Top\",\"price\":30,\"barcode\":\"girlstop\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/04aed0d0-6459-423f-a7ee-7ff5df97e25d.png\"}",
       "fields": {
         "name": "R&S",
         "description": "Girls Crop Top",
         "price": 30,
-        "barcode": "",
+        "barcode": "girlstop",
         "category": "Tops",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/04aed0d0-6459-423f-a7ee-7ff5df97e25d.png"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796798840602-9734e561-5601-48a6-980f-1bec0d3ac2f9",
       "name": "R&S",
-      "baseline": true
+      "syncedAt": "2026-12-09T06:47:29.480Z",
+      "yocoStock": 1
     },
     "prod-6514b9fd-f620-4309-a04c-ef0b69c0b204": {
       "hash": "{\"name\":\"Cargo\",\"description\":\"Sand color Cargo Pants\",\"price\":250,\"barcode\":\"l370228231126250sand\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/08ccad0b-cbd7-498e-b242-7a988de36889.jpg\"}",
@@ -2667,10 +2668,21 @@
       "baseline": true
     },
     "prod-adbaded5-2503-4d13-b860-7c79563a6bf5::Pattern 2::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern2\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c4ce818-5e2d-4d6b-825c-93d466718c21.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern2\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c4ce818-5e2d-4d6b-825c-93d466718c21.jpg\"}",
+      "fields": {
+        "name": "BonBon Pants - Pattern 2 - L/XL",
+        "description": "Various BomBon Pants\n100% Viscose",
+        "price": 120,
+        "barcode": "bonbonpantslxl181126120pattern2",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c4ce818-5e2d-4d6b-825c-93d466718c21.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796798564250-0d0944b2-1fc1-4f54-9622-e4a00f449eac",
       "name": "BonBon Pants - Pattern 2 - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T06:42:57.692Z",
+      "yocoStock": 2
     },
     "prod-adbaded5-2503-4d13-b860-7c79563a6bf5::Pattern 3::L/XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 3 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern3\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b4e128b7-5f41-47ee-a508-1b5aeb06b5e5.jpg\"}",
@@ -4599,16 +4611,38 @@
       "baseline": true
     },
     "prod-8f48150f-5858-46d1-859c-19152c1115b9::Black::One Size": {
-      "hash": "{\"name\":\"Stretchy Spaghetti Tops - Black - One Size\",\"description\":\"Plain Stretchy Spaghetti Tops\",\"price\":50,\"barcode\":\"w008onesize20112650black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/976e6246-b937-4928-9018-487337e24d11.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Stretchy Spaghetti Tops - Black - One Size\",\"description\":\"Plain Stretchy Spaghetti Tops\",\"price\":50,\"barcode\":\"w008onesize20112650black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/976e6246-b937-4928-9018-487337e24d11.jpg\"}",
+      "fields": {
+        "name": "Stretchy Spaghetti Tops - Black - One Size",
+        "description": "Plain Stretchy Spaghetti Tops",
+        "price": 50,
+        "barcode": "w008onesize20112650black",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/976e6246-b937-4928-9018-487337e24d11.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796798743248-883b93e2-e09e-4b96-814d-1f88ec287628",
       "name": "Stretchy Spaghetti Tops - Black - One Size",
-      "baseline": true
+      "syncedAt": "2026-12-09T06:46:46.107Z",
+      "yocoStock": 1
     },
     "prod-8f48150f-5858-46d1-859c-19152c1115b9::White::One Size": {
-      "hash": "{\"name\":\"Stretchy Spaghetti Tops - White - One Size\",\"description\":\"Plain Stretchy Spaghetti Tops\",\"price\":50,\"barcode\":\"w008onesize20112650white\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5af6b76b-5ca7-4f77-96a4-2d0813b10f5e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Stretchy Spaghetti Tops - White - One Size\",\"description\":\"Plain Stretchy Spaghetti Tops\",\"price\":50,\"barcode\":\"w008onesize20112650white\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5af6b76b-5ca7-4f77-96a4-2d0813b10f5e.jpg\"}",
+      "fields": {
+        "name": "Stretchy Spaghetti Tops - White - One Size",
+        "description": "Plain Stretchy Spaghetti Tops",
+        "price": 50,
+        "barcode": "w008onesize20112650white",
+        "category": "Tops",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5af6b76b-5ca7-4f77-96a4-2d0813b10f5e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796798896049-0e6a5cf1-53c3-40bd-87e8-d232cc588654",
       "name": "Stretchy Spaghetti Tops - White - One Size",
-      "baseline": true
+      "syncedAt": "2026-12-09T06:48:37.922Z",
+      "yocoStock": 4
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Coco::7": {
       "hash": "{\"name\":\"Safari vellies - Coco - 7\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c7011226370coco\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg\"}",
@@ -6775,10 +6809,21 @@
       "baseline": true
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 5::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 5 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern5\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b927c6f-ee29-4c7f-8f1b-82c9c426b74d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"BonBon Pants - Pattern 5 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern5\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b927c6f-ee29-4c7f-8f1b-82c9c426b74d.jpg\"}",
+      "fields": {
+        "name": "BonBon Pants - Pattern 5 - S/M",
+        "description": "Various BomBon pattern pants\n100% Viscose",
+        "price": 120,
+        "barcode": "bonbonpantssm181126120pattern5",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b927c6f-ee29-4c7f-8f1b-82c9c426b74d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796798607035-3b4c7108-8530-405f-977c-d2ccb6625a50",
       "name": "BonBon Pants - Pattern 5 - S/M",
-      "baseline": true
+      "syncedAt": "2026-12-09T06:43:40.854Z",
+      "yocoStock": 2
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 6::S/M": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 6 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern6\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a7b8f2b-619a-4b9f-a8cf-599c3c091033.jpg\"}",
