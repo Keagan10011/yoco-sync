@@ -2855,7 +2855,7 @@
       "baseline": true
     },
     "prod-adbaded5-2503-4d13-b860-7c79563a6bf5::Pattern 2::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern2\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c4ce818-5e2d-4d6b-825c-93d466718c21.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern2\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c4ce818-5e2d-4d6b-825c-93d466718c21.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - L/XL",
         "description": "Various BomBon Pants\n100% Viscose",
@@ -2863,13 +2863,14 @@
         "barcode": "bonbonpantslxl181126120pattern2",
         "category": "Pants",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c4ce818-5e2d-4d6b-825c-93d466718c21.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796798564250-0d0944b2-1fc1-4f54-9622-e4a00f449eac",
       "name": "BonBon Pants - Pattern 2 - L/XL",
       "syncedAt": "2026-12-09T06:42:57.692Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-adbaded5-2503-4d13-b860-7c79563a6bf5::Pattern 3::L/XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 3 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern3\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b4e128b7-5f41-47ee-a508-1b5aeb06b5e5.jpg\"}",
@@ -9536,7 +9537,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::3XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Coral - 3XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11863xl261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Coral - 3XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11863xl261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Coral - 3XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9544,13 +9545,14 @@
         "barcode": "f11863xl261126120coral",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609277560-9da7a203-7bdc-4fe6-9255-d16710e94385",
       "name": "Linda's Fashion - Coral - 3XL",
       "syncedAt": "2026-11-26T07:00:28.904Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::White::L": {
       "hash": "{\"name\":\"Linda's Fashion - White - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120white\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/93d1a3ec-8aa4-4bdb-9353-39246e20d3fe.jpg\"}",
@@ -10795,7 +10797,7 @@
       "yocoStock": 2
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Pink::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Pink - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Pink - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Pink - L",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -10803,13 +10805,14 @@
         "barcode": "f191l261126130lightpink",
         "category": "Tops",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613216270-9e60b1e2-d087-4103-ad6c-aaf385f72b9a",
       "name": "Linda's Fashion - Light Pink - L",
       "syncedAt": "2026-12-08T12:47:19.655Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Pink::M": {
       "hash": "{\"name\":\"Linda's Fashion - Light Pink - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg\"}",
@@ -11203,7 +11206,7 @@
       "yocoStock": 1
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - L\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202l261126100navybluered\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - L\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202l261126100navybluered\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Navy Blue/Red - L",
         "description": "Loose Fit Ladies Swim Shorts",
@@ -11211,13 +11214,14 @@
         "barcode": "t202l261126100navybluered",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615131021-b753ad9f-7d61-4f2d-967b-b5d99e3a2473",
       "name": "Linda's Fashion - Navy Blue/Red - L",
       "syncedAt": "2026-11-26T06:28:03.968Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::M": {
       "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - M\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202m261126100navybluered\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
