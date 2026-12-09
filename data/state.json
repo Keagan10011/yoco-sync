@@ -23656,6 +23656,42 @@
       "name": "Miaozixi Palazzo Pants - Dusty Blue - 3XL",
       "syncedAt": "2026-12-09T12:36:16.789Z",
       "yocoStock": 1
+    },
+    "prod-c7c6f38f-52ec-41f0-9a9f-8971107178ac::Blue::One Size": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Y&P Beauty - Blue - One Size",
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('input[placeholder=\"Search products\"]').filter({ visible: true }).first() to be visible\n"
+    },
+    "prod-c7c6f38f-52ec-41f0-9a9f-8971107178ac::Grey::One Size": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Y&P Beauty - Grey - One Size",
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('input[placeholder=\"Search products\"]').filter({ visible: true }).first() to be visible\n"
+    },
+    "prod-c7c6f38f-52ec-41f0-9a9f-8971107178ac::Nude::One Size": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Y&P Beauty - Nude - One Size",
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('input[placeholder=\"Search products\"]').filter({ visible: true }).first() to be visible\n"
+    },
+    "prod-c7c6f38f-52ec-41f0-9a9f-8971107178ac::Black::One Size": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Y&P Beauty - Black - One Size",
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('input[placeholder=\"Search products\"]').filter({ visible: true }).first() to be visible\n"
+    },
+    "prod-c7c6f38f-52ec-41f0-9a9f-8971107178ac::Muted Tan::One Size": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Y&P Beauty - Muted Tan - One Size",
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('input[placeholder=\"Search products\"]').filter({ visible: true }).first() to be visible\n"
+    },
+    "prod-c7c6f38f-52ec-41f0-9a9f-8971107178ac::Rusty Brick Red::One Size": {
+      "hash": null,
+      "yocoUrl": null,
+      "name": "Y&P Beauty - Rusty Brick Red - One Size",
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('input[placeholder=\"Search products\"]').filter({ visible: true }).first() to be visible\n"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
