@@ -22802,10 +22802,10 @@
       "yocoStock": 2
     },
     "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Nude::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Nude - One Size\",\"description\":\"9cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8d751bc-74af-4f75-a25f-d2fa21e55d46.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Nude - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8d751bc-74af-4f75-a25f-d2fa21e55d46.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Nude - One Size",
-        "description": "9cm x 10cm Snake Skin Pettern Jewelry Boxes",
+        "description": "9.5cm x 10cm Snake Skin Pettern Jewelry Boxes",
         "price": 40,
         "barcode": "",
         "category": "Accessories",
@@ -22815,7 +22815,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806350383-782ea5b9-3508-4b9b-8b29-40f49a1dd880",
       "name": "Y&P Beauty - Nude - One Size",
-      "syncedAt": "2026-12-09T08:52:39.687Z",
+      "syncedAt": "2026-12-09T09:11:28.520Z",
       "yocoStock": 4
     },
     "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Sand::One Size": {
