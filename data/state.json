@@ -2161,10 +2161,20 @@
       "baseline": true
     },
     "prod-572e58fc-9bd1-4c08-83dd-deeb1eb6c8a4::Mint Green::S/M": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green - S/M\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0ca69aef-d041-4f52-9078-b1de9feb8ef8.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green - S/M\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Mint Green - S/M",
+        "description": "Mint Green Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8sm171126100mintgreen",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796802649943-a25b4c70-7694-43d6-8aed-4f611684019a",
       "name": "Danielle Spandex Pants - Mint Green - S/M",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:50:59.574Z"
     },
     "prod-1a54782b-94d7-47d7-b02b-3606bcba64dc::Maroon::": {
       "hash": "{\"name\":\"Danielle Spandex Pants - Maroon\",\"description\":\"Maroon Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/a2ba577c-1800-4a11-942c-f52ba3a5338f.webp\"}",
@@ -2234,28 +2244,54 @@
       "yocoStock": 1
     },
     "prod-7194ae89-324c-43fd-b3b3-9cb181748909::Blush Pink::": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Blush Pink\",\"description\":\"Blush Pink Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100blushpink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":11,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Blush Pink\",\"description\":\"Blush Pink Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100blushpink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Blush Pink",
+        "description": "Blush Pink Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8sm171126100blushpink",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796802377790-6a5788e0-14d8-4799-897d-96506f15e0a2",
       "name": "Danielle Spandex Pants - Blush Pink",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:46:26.036Z"
     },
     "prod-7194ae89-324c-43fd-b3b3-9cb181748909::Blush Pink::2XL/3XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Blush Pink - 2XL/3XL\",\"description\":\"Blush Pink Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100blushpink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Blush Pink - 2XL/3XL\",\"description\":\"Blush Pink Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100blushpink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Blush Pink - 2XL/3XL",
+        "description": "Blush Pink Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a82xl3xl171126100blushpink",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796802342171-e4b173e3-d606-48f5-b96b-af95c7143520",
       "name": "Danielle Spandex Pants - Blush Pink - 2XL/3XL",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:45:51.854Z",
+      "yocoStock": 3
     },
     "prod-7194ae89-324c-43fd-b3b3-9cb181748909::Blush Pink::L/XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Blush Pink - L/XL\",\"description\":\"Blush Pink Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100blushpink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Danielle Spandex Pants - Blush Pink - L/XL\",\"description\":\"Blush Pink Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100blushpink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp\"}",
+      "fields": {
+        "name": "Danielle Spandex Pants - Blush Pink - L/XL",
+        "description": "Blush Pink Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
+        "price": 100,
+        "barcode": "a8lxl171126100blushpink",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 5,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796802305018-c7074ee6-39a8-4d66-8b20-8a1affa49e41",
       "name": "Danielle Spandex Pants - Blush Pink - L/XL",
-      "baseline": true
-    },
-    "prod-7194ae89-324c-43fd-b3b3-9cb181748909::Blush Pink::S/M": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Blush Pink - S/M\",\"description\":\"Blush Pink Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100blushpink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d60bea8b-30db-4018-9e54-282722a214ce.webp\"}",
-      "yocoUrl": null,
-      "name": "Danielle Spandex Pants - Blush Pink - S/M",
-      "baseline": true
+      "syncedAt": "2026-12-09T07:45:14.930Z",
+      "yocoStock": 5
     },
     "prod-067e9fe6-5eb5-41ab-8620-3876fe08ddad::Light Blue::L": {
       "hash": "{\"name\":\"Lunah - Light Blue - L\",\"description\":\"Stylish top with a pattern on the back.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"620l201126150lightblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5dd750be-7d54-46a2-9404-8d9906ac2e3b.jpg\"}",
