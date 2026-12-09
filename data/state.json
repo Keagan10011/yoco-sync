@@ -18709,7 +18709,7 @@
       "yocoStock": 2
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::White::S": {
-      "hash": "{\"name\":\"Fashion - White - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125white\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg\"}",
+      "hash": "{\"name\":\"Fashion - White - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125white\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg\"}",
       "fields": {
         "name": "Fashion - White - S",
         "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
@@ -18717,13 +18717,13 @@
         "barcode": "22001s031226125white",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
-        "stock": 3,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2bd44aad-0f0a-47c4-b3dc-27c4c0dd6e9d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206197356-a9d2d3d7-792a-4252-8994-0c74c0dec1e1",
       "name": "Fashion - White - S",
-      "syncedAt": "2026-12-03T13:20:30.973Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-09T07:09:55.975Z",
+      "yocoStock": 1
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Olive Green::M": {
       "hash": "{\"name\":\"Fashion - Olive Green - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001m031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
@@ -18743,7 +18743,7 @@
       "yocoStock": 2
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Olive Green::S": {
-      "hash": "{\"name\":\"Fashion - Olive Green - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
+      "hash": "{\"name\":\"Fashion - Olive Green - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
       "fields": {
         "name": "Fashion - Olive Green - S",
         "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
@@ -18751,13 +18751,13 @@
         "barcode": "22001s031226125olivegreen",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206266092-1b8f7318-1ee0-486a-a09e-c7168379a424",
       "name": "Fashion - Olive Green - S",
-      "syncedAt": "2026-12-03T13:20:39.737Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-09T07:10:09.182Z",
+      "yocoStock": 2
     },
     "prod-70dfbbb9-8dcf-42bb-bb71-b0ed76d20bfd": {
       "hash": "{\"name\":\"Active Man\",\"description\":\"Men's Golf Shirt\",\"price\":180,\"barcode\":\"346#\",\"category\":\"Tops\",\"subcategory\":\"Men's Golf Shirts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b32781ff-1ecd-4ae8-b565-832b883ee17b.png\"}",
@@ -22578,6 +22578,23 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796797096580-070f1d2a-3606-445c-835e-62b77dae60be",
       "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - 2XL",
       "syncedAt": "2026-12-09T06:18:26.558Z",
+      "yocoStock": 1
+    },
+    "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Khaki::S": {
+      "hash": "{\"name\":\"Fashion - Khaki - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/91fe7801-3343-487a-b625-3c9db0c71049.jpg\"}",
+      "fields": {
+        "name": "Fashion - Khaki - S",
+        "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
+        "price": 125,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Men's T-Shirt",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/91fe7801-3343-487a-b625-3c9db0c71049.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796800171631-ea250bc3-6675-4772-8edc-f1266df348d7",
+      "name": "Fashion - Khaki - S",
+      "syncedAt": "2026-12-09T07:09:41.618Z",
       "yocoStock": 1
     }
   },
