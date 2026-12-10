@@ -11605,7 +11605,7 @@
       "yocoStock": 0
     },
     "prod-74694b6f-84be-42af-88bd-a50e05c93813": {
-      "hash": "{\"name\":\"Butter Squishy\",\"description\":\"Looks like butter feels like a squishy.\",\"price\":20,\"barcode\":\"Buttersquishy\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8c348f0b-4511-4f1b-a610-03266de6a485.jpg\"}",
+      "hash": "{\"name\":\"Butter Squishy\",\"description\":\"Looks like butter feels like a squishy.\",\"price\":20,\"barcode\":\"Buttersquishy\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8c348f0b-4511-4f1b-a610-03266de6a485.jpg\"}",
       "fields": {
         "name": "Butter Squishy",
         "description": "Looks like butter feels like a squishy.",
@@ -11613,13 +11613,13 @@
         "barcode": "Buttersquishy",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 5,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/8c348f0b-4511-4f1b-a610-03266de6a485.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795678389411-5d80f594-aea0-4ab6-b4ff-c6a88a71ac17",
       "name": "Butter Squishy",
-      "syncedAt": "2026-11-26T07:33:17.753Z",
-      "yocoStock": 5
+      "syncedAt": "2026-12-10T14:02:14.779Z",
+      "yocoStock": 3
     },
     "prod-6260a99a-8dfa-4229-b5b2-78d9f0544f6b::Pink::": {
       "hash": "{\"name\":\"Kid's Card Caddies - Pink\",\"description\":\"Unicorn Kids Card Caddies.\",\"price\":20,\"barcode\":\"gl6donesize27112620pink\",\"category\":\"Kids\",\"subcategory\":\"Wallets & Card Organizers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16fbfffb-8ce0-4b60-b174-ef14a614d501.jpg\"}",
@@ -11724,7 +11724,7 @@
       "yocoStock": 0
     },
     "prod-ed2d1345-e5ab-4ccf-9ee1-1ef3eb4205cb": {
-      "hash": "{\"name\":\"Bubble gun\",\"description\":\"Fun filled time for the kids with this bubble gun. Collect all 7 to have the complete set. 7 unique stickers that you can stick on each bubble gun.\",\"price\":60,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1825c01c-e3d3-4c45-815a-7869c9b8a1c5.jpg\"}",
+      "hash": "{\"name\":\"Bubble gun\",\"description\":\"Fun filled time for the kids with this bubble gun. Collect all 7 to have the complete set. 7 unique stickers that you can stick on each bubble gun.\",\"price\":60,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1825c01c-e3d3-4c45-815a-7869c9b8a1c5.jpg\"}",
       "fields": {
         "name": "Bubble gun",
         "description": "Fun filled time for the kids with this bubble gun. Collect all 7 to have the complete set. 7 unique stickers that you can stick on each bubble gun.",
@@ -11732,13 +11732,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 6,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1825c01c-e3d3-4c45-815a-7869c9b8a1c5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795680869955-0fdd35f0-a5d9-45ce-bd6f-76877b5ac1df",
       "name": "Bubble gun",
-      "syncedAt": "2026-11-26T09:10:40.668Z",
-      "yocoStock": 6
+      "syncedAt": "2026-12-10T14:04:37.054Z",
+      "yocoStock": 4
     },
     "prod-b408dc79-632f-4cb7-a17b-2637427f3e1e::Pink 500ml::": {
       "hash": "{\"name\":\"Bubbles - Pink 500ml\",\"description\":\"Colourful Bubbles\",\"price\":25,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df527aa7-f479-480d-ad9c-8f4635cc5fc1.jpg\"}",
@@ -11775,7 +11775,7 @@
       "yocoStock": 1
     },
     "prod-a0e15ee6-352a-4d01-94fe-57ba03f9a20c": {
-      "hash": "{\"name\":\"Magic Gummy Blocks\",\"description\":\"Have fun by building your house with these Magic Gummy Blocks.\\nSimply wash with gentle soap & water.\\nAges 3+\",\"price\":95,\"barcode\":\"G2628A\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/820729bb-3c86-4cba-86af-c58d9828e728.jpg\"}",
+      "hash": "{\"name\":\"Magic Gummy Blocks\",\"description\":\"Have fun by building your house with these Magic Gummy Blocks.\\nSimply wash with gentle soap & water.\\nAges 3+\",\"price\":95,\"barcode\":\"G2628A\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/820729bb-3c86-4cba-86af-c58d9828e728.jpg\"}",
       "fields": {
         "name": "Magic Gummy Blocks",
         "description": "Have fun by building your house with these Magic Gummy Blocks.\nSimply wash with gentle soap & water.\nAges 3+",
@@ -11783,13 +11783,13 @@
         "barcode": "G2628A",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/820729bb-3c86-4cba-86af-c58d9828e728.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795683101757-48934136-7454-4aea-abd7-b6eb424f4a5e",
       "name": "Magic Gummy Blocks",
-      "syncedAt": "2026-11-26T08:51:50.151Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-10T14:04:13.411Z",
+      "yocoStock": 2
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Red::One Size": {
       "hash": "{\"name\":\"Play Bike - Red - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625red\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24516a9f-65c0-4198-9343-a520806faf00.jpg\"}",
@@ -11877,7 +11877,7 @@
       "yocoStock": 2
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Lime Green::One Size": {
-      "hash": "{\"name\":\"Play Bike - Lime Green - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625limegreen\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf3375ee-fd46-4062-b75b-ed47a9f2aff5.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Lime Green - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625limegreen\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf3375ee-fd46-4062-b75b-ed47a9f2aff5.jpg\"}",
       "fields": {
         "name": "Play Bike - Lime Green - One Size",
         "description": "Transforming Bikes in various colours.",
@@ -11885,13 +11885,13 @@
         "barcode": "pbonesize27112625limegreen",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bf3375ee-fd46-4062-b75b-ed47a9f2aff5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685566770-8d589405-4a3b-47d7-8ddc-9897bdca2602",
       "name": "Play Bike - Lime Green - One Size",
-      "syncedAt": "2026-11-27T08:01:49.997Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-10T14:05:31.251Z",
+      "yocoStock": 1
     },
     "prod-2beae480-7437-49a1-9610-0f23c54b66bd": {
       "hash": "{\"name\":\"Worm Robot\",\"description\":\"Fun filled time to build this moving toy.\\nStep by step guide included.\",\"price\":40,\"barcode\":\"WR\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e806ae97-008b-4834-b1ee-7834b5ae4671.jpg\"}",
