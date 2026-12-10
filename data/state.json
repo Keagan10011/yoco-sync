@@ -3271,18 +3271,6 @@
       "name": "Bozz - White - 2XL",
       "baseline": true
     },
-    "prod-4849f505-ddf8-4772-816b-202f7dd84d40::White::3XL": {
-      "hash": "{\"name\":\"Bozz - White - 3XL\",\"description\":\"3/4 Spandex Everyday Fit Pants\",\"price\":220,\"barcode\":\"bz19683xl191126220white\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e78def8-b1d0-4978-8619-1eb112839def.jpg\"}",
-      "yocoUrl": null,
-      "name": "Bozz - White - 3XL",
-      "baseline": true
-    },
-    "prod-4849f505-ddf8-4772-816b-202f7dd84d40::Olive Green::4XL": {
-      "hash": "{\"name\":\"Bozz - Olive Green - 4XL\",\"description\":\"3/4 Spandex Everyday Fit Pants\",\"price\":220,\"barcode\":\"bz19684xl191126220olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f49dd7bb-be37-46fb-8e8b-ef59548b1c99.jpg\"}",
-      "yocoUrl": null,
-      "name": "Bozz - Olive Green - 4XL",
-      "baseline": true
-    },
     "prod-0b36b824-11ee-40a6-91c5-28d7bdbe4bf5::Red::L": {
       "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Red - L\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119l191126220red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d2559413-f30d-45fa-828d-059823f657ec.jpg\"}",
       "yocoUrl": null,
@@ -3465,24 +3453,6 @@
       "hash": "{\"name\":\"NFC Short Capri Pants - Khaki - M\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116m191126180khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c58d8a78-584e-4f1a-9317-d40f86910425.jpg\"}",
       "yocoUrl": null,
       "name": "NFC Short Capri Pants - Khaki - M",
-      "baseline": true
-    },
-    "prod-5d0d7bf3-a579-46e9-9c2e-9b4d62387b38::Sand::32": {
-      "hash": "{\"name\":\"New Fashion - Sand - 32\",\"description\":\"Comfy shorts with a loose flow fit\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8cdaaa62-1a3a-42eb-95e1-531c85b8364c.jpg\"}",
-      "yocoUrl": null,
-      "name": "New Fashion - Sand - 32",
-      "baseline": true
-    },
-    "prod-5d0d7bf3-a579-46e9-9c2e-9b4d62387b38::Sand::34": {
-      "hash": "{\"name\":\"New Fashion - Sand - 34\",\"description\":\"Comfy shorts with a loose flow fit\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8cdaaa62-1a3a-42eb-95e1-531c85b8364c.jpg\"}",
-      "yocoUrl": null,
-      "name": "New Fashion - Sand - 34",
-      "baseline": true
-    },
-    "prod-5d0d7bf3-a579-46e9-9c2e-9b4d62387b38::Olive Green::34": {
-      "hash": "{\"name\":\"New Fashion - Olive Green - 34\",\"description\":\"Comfy shorts with a loose flow fit\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2145827b-bbc1-4586-97f9-631b84a305c0.jpg\"}",
-      "yocoUrl": null,
-      "name": "New Fashion - Olive Green - 34",
       "baseline": true
     },
     "prod-829d8972-26d6-4c26-bae4-bf78cec09204::Pink 2::": {
@@ -24277,6 +24247,23 @@
       "name": "BonBon Pants - Pattern 2 - 2XL/3XL",
       "syncedAt": "2026-12-10T11:44:17.439Z",
       "yocoStock": 4
+    },
+    "prod-5d0d7bf3-a579-46e9-9c2e-9b4d62387b38": {
+      "hash": "{\"name\":\"New Fashion\",\"description\":\"Comfy shorts with a loose flow fit\",\"price\":100,\"barcode\":\"AP919\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/07cf60df-7292-4241-bd53-09639fcad5cf.png\"}",
+      "fields": {
+        "name": "New Fashion",
+        "description": "Comfy shorts with a loose flow fit",
+        "price": 100,
+        "barcode": "AP919",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/07cf60df-7292-4241-bd53-09639fcad5cf.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796904821600-e0cbb87b-de4c-47a5-b346-dc714291c0b7",
+      "name": "New Fashion",
+      "syncedAt": "2026-12-10T12:13:50.131Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
