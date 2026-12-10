@@ -118,22 +118,6 @@
       "syncedAt": "2026-12-07T11:43:42.674Z",
       "yocoStock": 1
     },
-    "prod-52e9e114-5774-412a-987a-712f2e5b8f14": {
-      "hash": "{\"name\":\"New Fashion Collection\",\"description\":\"Light Pink Denim Jacket\\n65% Cotton \\n35% Polyester\",\"price\":280,\"barcode\":\"1339m250926280lp\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5604b8f2-8cbd-4ca2-84d0-fb33040a2575.png\"}",
-      "fields": {
-        "name": "New Fashion Collection",
-        "description": "Light Pink Denim Jacket\n65% Cotton \n35% Polyester",
-        "price": 280,
-        "barcode": "1339m250926280lp",
-        "category": "Jackets",
-        "subcategory": "",
-        "stock": 5,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5604b8f2-8cbd-4ca2-84d0-fb33040a2575.png"
-      },
-      "yocoUrl": null,
-      "name": "New Fashion Collection",
-      "baseline": true
-    },
     "prod-7f083cce-81a7-4a0c-be78-ab26978e9084": {
       "hash": "{\"name\":\"New Fashion Collection\",\"description\":\"Light Mustard Yellow Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339m061026280y\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0e6a6ead-355e-45ab-8bc4-0a36ae6072e3.jpg\"}",
       "fields": {
@@ -1920,22 +1904,37 @@
       "baseline": true
     },
     "prod-74b69252-d9b0-4242-9c3c-4ce8aa7b4e93::White::M": {
-      "hash": "{\"name\":\"New Fashion Collection - White - M\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339m171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/004ca3b0-1b67-4310-9dfb-b33b9ff9c241.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - White - M\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339m171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ceb0a002-a7cc-4b85-9ff7-c357e76504c9.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - White - M",
+        "description": "White Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "1339m171126280white",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ceb0a002-a7cc-4b85-9ff7-c357e76504c9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907364738-07220f5e-ffa1-4638-910a-e17b89a27df2",
       "name": "New Fashion Collection - White - M",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:56:13.947Z"
     },
     "prod-74b69252-d9b0-4242-9c3c-4ce8aa7b4e93::White::L": {
-      "hash": "{\"name\":\"New Fashion Collection - White - L\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339l171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/004ca3b0-1b67-4310-9dfb-b33b9ff9c241.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - White - L\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339l171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ceb0a002-a7cc-4b85-9ff7-c357e76504c9.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - White - L",
+        "description": "White Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "1339l171126280white",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ceb0a002-a7cc-4b85-9ff7-c357e76504c9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907330913-250aba88-d6b9-468c-8866-83c8bd890f12",
       "name": "New Fashion Collection - White - L",
-      "baseline": true
-    },
-    "prod-74b69252-d9b0-4242-9c3c-4ce8aa7b4e93::White::XL": {
-      "hash": "{\"name\":\"New Fashion Collection - White - XL\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/004ca3b0-1b67-4310-9dfb-b33b9ff9c241.jpg\"}",
-      "yocoUrl": null,
-      "name": "New Fashion Collection - White - XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:55:39.935Z",
+      "yocoStock": 1
     },
     "prod-18169742-1451-45a0-9ef9-d11fb22a69a3::Butter Yellow::L": {
       "hash": "{\"name\":\"Teeni Fashion - Butter Yellow - L\",\"description\":\"Ladies T-Shirt\\n75% Polyester \\n25% Cotton\",\"price\":120,\"barcode\":\"a2620l181126120butteryellow\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/87520cf4-007b-4c86-9f98-25f76e080b31.png\"}",
@@ -2151,22 +2150,55 @@
       "yocoStock": 1
     },
     "prod-d0f0379c-cdda-4dfa-b85f-db20651150d2::Olive Green::XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Olive Green - XL\",\"description\":\"Olive Green Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280olivegreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1280bae1-0d9e-4fb6-8db9-a0c835fa675f.png\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Olive Green - XL\",\"description\":\"Olive Green Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280olivegreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d7f8e9ab-38f4-409f-8d67-b24b181e1f15.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Olive Green - XL",
+        "description": "Olive Green Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "1339xl171126280olivegreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d7f8e9ab-38f4-409f-8d67-b24b181e1f15.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906923702-6463f5d8-f1c3-4e3f-9d2f-ecc2753a0f84",
       "name": "New Fashion Collection - Olive Green - XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:48:52.208Z",
+      "yocoStock": 1
     },
     "prod-d0f0379c-cdda-4dfa-b85f-db20651150d2::Olive Green::L": {
-      "hash": "{\"name\":\"New Fashion Collection - Olive Green - L\",\"description\":\"Olive Green Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339l171126280olivegreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1280bae1-0d9e-4fb6-8db9-a0c835fa675f.png\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Olive Green - L\",\"description\":\"Olive Green Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339l171126280olivegreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d7f8e9ab-38f4-409f-8d67-b24b181e1f15.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Olive Green - L",
+        "description": "Olive Green Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "1339l171126280olivegreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d7f8e9ab-38f4-409f-8d67-b24b181e1f15.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906888394-701309be-372b-48cd-bafc-329176737e29",
       "name": "New Fashion Collection - Olive Green - L",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:48:17.382Z",
+      "yocoStock": 1
     },
     "prod-d0f0379c-cdda-4dfa-b85f-db20651150d2::Olive Green::2XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Olive Green - 2XL\",\"description\":\"Olive Green Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"13392xl171126280olivegreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1280bae1-0d9e-4fb6-8db9-a0c835fa675f.png\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Olive Green - 2XL\",\"description\":\"Olive Green Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"13392xl171126280olivegreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d7f8e9ab-38f4-409f-8d67-b24b181e1f15.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Olive Green - 2XL",
+        "description": "Olive Green Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "13392xl171126280olivegreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d7f8e9ab-38f4-409f-8d67-b24b181e1f15.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906958864-f9f3d0fa-d53e-4db0-a975-a2eda9e54fd3",
       "name": "New Fashion Collection - Olive Green - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:49:27.672Z",
+      "yocoStock": 1
     },
     "prod-572e58fc-9bd1-4c08-83dd-deeb1eb6c8a4::Mint Green::": {
       "hash": "{\"name\":\"Danielle Spandex Pants - Mint Green\",\"description\":\"Mint Green Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100mintgreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e12fe897-306f-4885-976e-54f2ba9d0b43.jpg\"}",
@@ -24406,6 +24438,30 @@
       "name": "New Fashion",
       "syncedAt": "2026-12-10T12:13:50.131Z",
       "yocoStock": 1
+    },
+    "prod-52e9e114-5774-412a-987a-712f2e5b8f14::Pink::M": {
+      "hash": "{\"name\":\"New Fashion Collection - Pink - M\",\"description\":\"Light Pink Denim Jacket\\n65% Cotton \\n35% Polyester\",\"price\":280,\"barcode\":\"1339m171126280pink\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df10b8ee-923d-4c66-8a57-f7a646babd1a.jpg\"}",
+      "yocoUrl": null,
+      "name": "New Fashion Collection - Pink - M",
+      "baseline": true
+    },
+    "prod-52e9e114-5774-412a-987a-712f2e5b8f14::Pink::XL": {
+      "hash": "{\"name\":\"New Fashion Collection - Pink - XL\",\"description\":\"Light Pink Denim Jacket\\n65% Cotton \\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280pink\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df10b8ee-923d-4c66-8a57-f7a646babd1a.jpg\"}",
+      "yocoUrl": null,
+      "name": "New Fashion Collection - Pink - XL",
+      "baseline": true
+    },
+    "prod-52e9e114-5774-412a-987a-712f2e5b8f14::Pink::2XL": {
+      "hash": "{\"name\":\"New Fashion Collection - Pink - 2XL\",\"description\":\"Light Pink Denim Jacket\\n65% Cotton \\n35% Polyester\",\"price\":280,\"barcode\":\"13392xl171126280pink\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df10b8ee-923d-4c66-8a57-f7a646babd1a.jpg\"}",
+      "yocoUrl": null,
+      "name": "New Fashion Collection - Pink - 2XL",
+      "baseline": true
+    },
+    "prod-52e9e114-5774-412a-987a-712f2e5b8f14::Pink::3XL": {
+      "hash": "{\"name\":\"New Fashion Collection - Pink - 3XL\",\"description\":\"Light Pink Denim Jacket\\n65% Cotton \\n35% Polyester\",\"price\":280,\"barcode\":\"13393xl171126280pink\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/df10b8ee-923d-4c66-8a57-f7a646babd1a.jpg\"}",
+      "yocoUrl": null,
+      "name": "New Fashion Collection - Pink - 3XL",
+      "baseline": true
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
