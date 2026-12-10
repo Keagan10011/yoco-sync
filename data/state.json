@@ -17,12 +17,12 @@
       "baseline": true
     },
     "prod-6ad7f9d4-9ef2-469b-b0ac-0abc18494754": {
-      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"drm01122695cream\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9b915836-6312-4cf0-835c-e93f99dcf8ec.png\"}",
+      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"DRMC\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9b915836-6312-4cf0-835c-e93f99dcf8ec.png\"}",
       "fields": {
         "name": "R&S",
         "description": "R&S DRESSES",
         "price": 95,
-        "barcode": "drm01122695cream",
+        "barcode": "DRMC",
         "category": "Dresses",
         "subcategory": "",
         "stock": 1,
@@ -30,16 +30,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131842760-5fcf4dea-82e8-494d-88b6-1cfb7c0e560b",
       "name": "R&S",
-      "syncedAt": "2026-12-01T13:30:50.828Z",
+      "syncedAt": "2026-12-10T11:42:29.487Z",
       "yocoStock": 1
     },
     "prod-2335d739-ef1d-4a61-b9ed-edc5509cdc2a": {
-      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"drm01122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c9a68b9c-6714-4271-a478-66df2f83ded5.png\"}",
+      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"DRM\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c9a68b9c-6714-4271-a478-66df2f83ded5.png\"}",
       "fields": {
         "name": "R&S",
         "description": "R&S DRESSES",
         "price": 95,
-        "barcode": "drm01122695black",
+        "barcode": "DRM",
         "category": "Dresses",
         "subcategory": "",
         "stock": 1,
@@ -47,7 +47,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131842760-5fcf4dea-82e8-494d-88b6-1cfb7c0e560b",
       "name": "R&S",
-      "syncedAt": "2026-12-01T13:30:57.434Z",
+      "syncedAt": "2026-12-10T11:38:22.615Z",
       "yocoStock": 1
     },
     "prod-b9fd4794-19a0-436f-bba2-ac7ef77c6262": {
@@ -1210,7 +1210,7 @@
       "yocoStock": 1
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::38": {
-      "hash": "{\"name\":\"Glow - Black - 38\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024263801122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "hash": "{\"name\":\"Glow - Black - 38\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024263801122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
       "fields": {
         "name": "Glow - Black - 38",
         "description": "Glow brand dresses",
@@ -1218,13 +1218,13 @@
         "barcode": "l024263801122695black",
         "category": "Dresses",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132581535-d2831dee-232d-4b28-aaaa-bcb23bd9c2e0",
       "name": "Glow - Black - 38",
-      "syncedAt": "2026-12-03T06:57:31.145Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-10T11:37:15.450Z",
+      "yocoStock": 1
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::42": {
       "hash": "{\"name\":\"Glow - Black - 42\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024264201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
@@ -22981,23 +22981,6 @@
       "syncedAt": "2026-12-10T09:46:25.498Z",
       "yocoStock": 3
     },
-    "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016xl2xl101226100pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
-      "fields": {
-        "name": "BonBon Pants - Pattern 1 - XL/2XL",
-        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
-        "price": 100,
-        "barcode": "wz9016xl2xl101226100pattern1",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 4,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816992780-40e53d93-08d6-4f48-ab8e-d479c731329e",
-      "name": "BonBon Pants - Pattern 1 - XL/2XL",
-      "syncedAt": "2026-12-10T09:46:33.150Z",
-      "yocoStock": 4
-    },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::S/M": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016sm101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
@@ -23030,23 +23013,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817061980-0d7f731e-e012-4674-8de0-39834cc1823d",
       "name": "BonBon Pants - Pattern 2 - L/XL",
       "syncedAt": "2026-12-10T09:46:48.241Z",
-      "yocoStock": 4
-    },
-    "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016xl2xl101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
-      "fields": {
-        "name": "BonBon Pants - Pattern 2 - XL/2XL",
-        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
-        "price": 100,
-        "barcode": "wz9016xl2xl101226100pattern2",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 4,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817094612-a5088820-104e-41ec-9d9b-7c0c3b507749",
-      "name": "BonBon Pants - Pattern 2 - XL/2XL",
-      "syncedAt": "2026-12-10T09:46:58.530Z",
       "yocoStock": 4
     },
     "prod-ac3b9bcd-9c2c-4e2e-92d5-9dd2e8e5b0cd::Pattern 1::One Size": {
@@ -24241,12 +24207,12 @@
       "yocoStock": 1
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 1::2XL/3XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 1 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 1 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz90112xl3xl101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 1 - 2XL/3XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz90112xl3xl101226120pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -24254,16 +24220,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796900101141-5add6248-bdb8-4d0a-a5e0-b2fb21867e82",
       "name": "BonBon Pante - Pattern 1 - 2XL/3XL",
-      "syncedAt": "2026-12-10T10:55:09.849Z",
+      "syncedAt": "2026-12-10T11:40:29.438Z",
       "yocoStock": 2
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 2::2XL/3XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 2 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 2 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz90112xl3xl101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 2 - 2XL/3XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz90112xl3xl101226120pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 4,
@@ -24271,16 +24237,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796900135291-700d9bf2-f3da-4730-844a-2d416434098d",
       "name": "BonBon Pante - Pattern 2 - 2XL/3XL",
-      "syncedAt": "2026-12-10T10:55:44.510Z",
+      "syncedAt": "2026-12-10T11:40:38.593Z",
       "yocoStock": 4
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 3::2XL/3XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 3 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 3 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz90112xl3xl101226120pattern3\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 3 - 2XL/3XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz90112xl3xl101226120pattern3",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -24288,7 +24254,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796900171358-398b98f7-db7d-4197-a735-f62465e20c09",
       "name": "BonBon Pante - Pattern 3 - 2XL/3XL",
-      "syncedAt": "2026-12-10T10:56:20.092Z",
+      "syncedAt": "2026-12-10T11:40:45.810Z",
       "yocoStock": 2
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Black::2XL": {
@@ -24324,6 +24290,40 @@
       "name": "Blue Bird",
       "syncedAt": "2026-12-10T11:24:52.360Z",
       "yocoStock": 1
+    },
+    "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::2XL/3XL": {
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - 2XL/3XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz90162xl3xl101226100pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
+      "fields": {
+        "name": "BonBon Pants - Pattern 1 - 2XL/3XL",
+        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
+        "price": 100,
+        "barcode": "wz90162xl3xl101226100pattern1",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796902772553-bb2ea3fc-0af1-44ac-b4b6-d44dd2e04f30",
+      "name": "BonBon Pants - Pattern 1 - 2XL/3XL",
+      "syncedAt": "2026-12-10T11:44:06.673Z",
+      "yocoStock": 4
+    },
+    "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::2XL/3XL": {
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - 2XL/3XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz90162xl3xl101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "fields": {
+        "name": "BonBon Pants - Pattern 2 - 2XL/3XL",
+        "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
+        "price": 100,
+        "barcode": "wz90162xl3xl101226100pattern2",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796902806936-26c644d1-c93b-434a-b3f7-512ea7251f58",
+      "name": "BonBon Pants - Pattern 2 - 2XL/3XL",
+      "syncedAt": "2026-12-10T11:44:17.439Z",
+      "yocoStock": 4
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
