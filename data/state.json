@@ -2642,12 +2642,12 @@
       "baseline": true
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::30": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 30\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"9510330201126180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Blue - 30\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510330101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
         "name": "Blue Sky - Blue - 30",
         "description": "Ladies Denim Shorts",
         "price": 180,
-        "barcode": "9510330201126180blue",
+        "barcode": "ry9510330101226180blue",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 2,
@@ -2655,16 +2655,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796893746548-974ce3c5-6558-46a6-8713-2df27b6f8516",
       "name": "Blue Sky - Blue - 30",
-      "syncedAt": "2026-12-10T09:09:15.116Z",
+      "syncedAt": "2026-12-10T11:51:00.583Z",
       "yocoStock": 2
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::34": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 34\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"9510334201126180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Blue - 34\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510334101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
         "name": "Blue Sky - Blue - 34",
         "description": "Ladies Denim Shorts",
         "price": 180,
-        "barcode": "9510334201126180blue",
+        "barcode": "ry9510334101226180blue",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 5,
@@ -2672,7 +2672,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796893812688-77099d29-9f1b-4e5b-ad49-5a29e28e9127",
       "name": "Blue Sky - Blue - 34",
-      "syncedAt": "2026-12-10T09:10:21.026Z",
+      "syncedAt": "2026-12-10T11:51:18.716Z",
       "yocoStock": 5
     },
     "prod-ba15b840-aa9f-4cf3-9e1f-001a03dd6da0::Black::L": {
@@ -23951,12 +23951,12 @@
       "yocoStock": 1
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::32": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 32\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Blue - 32\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510332101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
         "name": "Blue Sky - Blue - 32",
         "description": "Ladies Denim Shorts",
         "price": 180,
-        "barcode": "",
+        "barcode": "ry9510332101226180blue",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 3,
@@ -23964,16 +23964,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796893777802-5801e767-ddab-4dbd-a7b8-90218b5358df",
       "name": "Blue Sky - Blue - 32",
-      "syncedAt": "2026-12-10T09:09:48.345Z",
+      "syncedAt": "2026-12-10T11:51:10.684Z",
       "yocoStock": 3
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::36": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 36\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Blue - 36\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510336101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
         "name": "Blue Sky - Blue - 36",
         "description": "Ladies Denim Shorts",
         "price": 180,
-        "barcode": "",
+        "barcode": "ry9510336101226180blue",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 2,
@@ -23981,16 +23981,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796893844226-20c32e5f-6bda-4a48-b4aa-95c8b7056115",
       "name": "Blue Sky - Blue - 36",
-      "syncedAt": "2026-12-10T09:10:52.808Z",
+      "syncedAt": "2026-12-10T11:51:28.749Z",
       "yocoStock": 2
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::38": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 38\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Blue - 38\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510338101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
         "name": "Blue Sky - Blue - 38",
         "description": "Ladies Denim Shorts",
         "price": 180,
-        "barcode": "",
+        "barcode": "ry9510338101226180blue",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
@@ -23998,7 +23998,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796893875864-858b7884-f6d4-4e20-a9c8-1aca55e8e635",
       "name": "Blue Sky - Blue - 38",
-      "syncedAt": "2026-12-10T09:11:24.116Z",
+      "syncedAt": "2026-12-10T11:51:35.865Z",
       "yocoStock": 1,
       "saleCount": 1
     },
@@ -24275,7 +24275,7 @@
       "yocoStock": 1
     },
     "prod-bb0b720d-7342-464e-a3aa-a7accccdb119": {
-      "hash": "{\"name\":\"Blue Bird\",\"description\":\"Comfort fit light summer dress. Indian style Fit up to 2XL\",\"price\":250,\"barcode\":\"004\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/06435172-dbe3-45a0-b518-83ce661f3b13.jpg\"}",
+      "hash": "{\"name\":\"Blue Bird\",\"description\":\"Comfort fit light summer dress. Indian style Fit up to 2XL\",\"price\":250,\"barcode\":\"004\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2994585f-b1be-46f7-a9ab-31f00d5204b8.png\"}",
       "fields": {
         "name": "Blue Bird",
         "description": "Comfort fit light summer dress. Indian style Fit up to 2XL",
@@ -24284,11 +24284,11 @@
         "category": "Dresses",
         "subcategory": "",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/06435172-dbe3-45a0-b518-83ce661f3b13.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2994585f-b1be-46f7-a9ab-31f00d5204b8.png"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901883504-f15e4f17-3700-4daf-aaa2-825455314110",
       "name": "Blue Bird",
-      "syncedAt": "2026-12-10T11:24:52.360Z",
+      "syncedAt": "2026-12-10T11:53:36.285Z",
       "yocoStock": 1
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::2XL/3XL": {
