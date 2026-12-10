@@ -19634,7 +19634,7 @@
       "yocoStock": 1
     },
     "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::30": {
-      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899130031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
+      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899130031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
       "fields": {
         "name": "QXL Fashion - Tan/Brown Camo - 30",
         "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
@@ -19642,13 +19642,13 @@
         "barcode": "899130031226175tanbrowncamo",
         "category": "Pants",
         "subcategory": "Men's",
-        "stock": 6,
+        "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219923396-5a2fc273-6f4e-4e30-b056-8f8e30a4516b",
       "name": "QXL Fashion - Tan/Brown Camo - 30",
-      "syncedAt": "2026-12-03T12:18:57.530Z",
-      "yocoStock": 6
+      "syncedAt": "2026-12-10T10:01:48.543Z",
+      "yocoStock": 5
     },
     "prod-c183a2d3-5c69-4813-9077-346a75abdbd0::Dark Green Camo::30": {
       "hash": "{\"name\":\"JIU Design - Dark Green Camo - 30\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"k02030031226240darkgreencamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
@@ -24407,7 +24407,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894627579-9989a3be-db35-49eb-8dde-acdfca3bae73",
       "name": "Blue Sky - Denim - 32",
-      "syncedAt": "2026-12-10T09:49:43.770Z"
+      "syncedAt": "2026-12-10T09:49:43.770Z",
+      "yocoStock": 1
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::34": {
       "hash": "{\"name\":\"Blue Sky - Denim - 34\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
@@ -24423,7 +24424,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894655254-4e6b2ac5-05f1-40c8-b479-bdac96195af2",
       "name": "Blue Sky - Denim - 34",
-      "syncedAt": "2026-12-10T09:49:49.636Z"
+      "syncedAt": "2026-12-10T09:49:49.636Z",
+      "yocoStock": 2
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::36": {
       "hash": "{\"name\":\"Blue Sky - Denim - 36\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
@@ -24439,7 +24441,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894686386-44482e11-ee46-47c0-8abe-22ec790d0b82",
       "name": "Blue Sky - Denim - 36",
-      "syncedAt": "2026-12-10T09:49:55.169Z"
+      "syncedAt": "2026-12-10T09:49:55.169Z",
+      "yocoStock": 1
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::38": {
       "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
@@ -24455,7 +24458,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894717277-5d70c2a5-2d53-42a5-a79f-b88adc2f63da",
       "name": "Blue Sky - Denim - 38",
-      "syncedAt": "2026-12-10T09:50:01.246Z"
+      "syncedAt": "2026-12-10T09:50:01.246Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
