@@ -135,7 +135,7 @@
       "baseline": true
     },
     "prod-7f083cce-81a7-4a0c-be78-ab26978e9084": {
-      "hash": "{\"name\":\"New Fashion Collection\",\"description\":\"Light Mustard Yellow Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339m061026280y\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/46189fd2-5478-4142-90b7-4998bf892ff7.png\"}",
+      "hash": "{\"name\":\"New Fashion Collection\",\"description\":\"Light Mustard Yellow Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339m061026280y\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0e6a6ead-355e-45ab-8bc4-0a36ae6072e3.jpg\"}",
       "fields": {
         "name": "New Fashion Collection",
         "description": "Light Mustard Yellow Denim Jacket\n65% Cotton\n35% Polyester",
@@ -143,12 +143,13 @@
         "barcode": "1339m061026280y",
         "category": "Jackets",
         "subcategory": "",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/46189fd2-5478-4142-90b7-4998bf892ff7.png"
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0e6a6ead-355e-45ab-8bc4-0a36ae6072e3.jpg"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906330773-bc93c5a4-edff-4740-8031-5bf88a2cecfd",
       "name": "New Fashion Collection",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:39:52.441Z",
+      "yocoStock": 1
     },
     "prod-481c1266-6e22-41bd-b350-f28f9ff9aa9f": {
       "hash": "{\"name\":\"Lunah\",\"description\":\"Comfortable fashion\",\"price\":120,\"barcode\":\"615\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bb55d973-4a95-49f5-a12d-a77894faf1f2.png\"}",
@@ -1999,58 +2000,155 @@
       "yocoStock": 4
     },
     "prod-3c8aa4b3-48a9-48a6-a5cc-f01500a1139f::Black::": {
-      "hash": "{\"name\":\"New Fashion Collection - Black\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"13392xl171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/11e23984-aeb5-4c06-856b-f4fbeacbdb53.png\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Black\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"13392xl171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8d63226-a724-4b87-9d51-26a7db8394a6.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Black",
+        "description": "Black Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "13392xl171126280black",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8d63226-a724-4b87-9d51-26a7db8394a6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906746811-5876e669-96ed-4da4-9762-b222a4272769",
       "name": "New Fashion Collection - Black",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:45:54.981Z"
     },
     "prod-3c8aa4b3-48a9-48a6-a5cc-f01500a1139f::Black::XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Black - XL\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/11e23984-aeb5-4c06-856b-f4fbeacbdb53.png\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Black - XL\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8d63226-a724-4b87-9d51-26a7db8394a6.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Black - XL",
+        "description": "Black Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "1339xl171126280black",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8d63226-a724-4b87-9d51-26a7db8394a6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906678417-48b9fb6c-4ebf-4ff7-9bfc-5482892ab5f0",
       "name": "New Fashion Collection - Black - XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:44:47.161Z",
+      "yocoStock": 1
     },
     "prod-3c8aa4b3-48a9-48a6-a5cc-f01500a1139f::Black::L": {
-      "hash": "{\"name\":\"New Fashion Collection - Black - L\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339l171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/11e23984-aeb5-4c06-856b-f4fbeacbdb53.png\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Black - L\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339l171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8d63226-a724-4b87-9d51-26a7db8394a6.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Black - L",
+        "description": "Black Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "1339l171126280black",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8d63226-a724-4b87-9d51-26a7db8394a6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906644076-3c5436d8-764f-450f-abf5-19611c6524bc",
       "name": "New Fashion Collection - Black - L",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:44:12.490Z",
+      "yocoStock": 1
     },
     "prod-3c8aa4b3-48a9-48a6-a5cc-f01500a1139f::Black::2XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Black - 2XL\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"13392xl171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/11e23984-aeb5-4c06-856b-f4fbeacbdb53.png\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Black - 2XL\",\"description\":\"Black Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"13392xl171126280black\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8d63226-a724-4b87-9d51-26a7db8394a6.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Black - 2XL",
+        "description": "Black Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "13392xl171126280black",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8d63226-a724-4b87-9d51-26a7db8394a6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906714116-d8fda8d5-4721-4ef9-8efe-839ee8970de9",
       "name": "New Fashion Collection - Black - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:45:22.462Z",
+      "yocoStock": 1
     },
     "prod-d747066c-d2b9-4a5c-ad67-14f2a3930866::Denim::": {
-      "hash": "{\"name\":\"New Fashion Collection - Denim\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8183xl171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0a49fdda-6660-42df-9ae1-02cb14a284ea.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Denim\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8183xl171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Denim",
+        "description": "Denim shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx8183xl171126300denim",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906362859-48022646-250f-48c3-8806-c8e4a90130cd",
       "name": "New Fashion Collection - Denim",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:39:30.627Z"
     },
     "prod-d747066c-d2b9-4a5c-ad67-14f2a3930866::Denim::L": {
-      "hash": "{\"name\":\"New Fashion Collection - Denim - L\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx818l171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0a49fdda-6660-42df-9ae1-02cb14a284ea.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Denim - L\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx818l171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Denim - L",
+        "description": "Denim shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx818l171126300denim",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906178170-10d1ae30-b6a3-4e6b-b87c-9c6e10a87a82",
       "name": "New Fashion Collection - Denim - L",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:36:27.939Z",
+      "yocoStock": 1
     },
     "prod-d747066c-d2b9-4a5c-ad67-14f2a3930866::Denim::XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Denim - XL\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx818xl171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0a49fdda-6660-42df-9ae1-02cb14a284ea.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Denim - XL\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx818xl171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Denim - XL",
+        "description": "Denim shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx818xl171126300denim",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906219863-9e12bbf5-5a28-4e42-82d7-f2a4ed054706",
       "name": "New Fashion Collection - Denim - XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:37:08.771Z",
+      "yocoStock": 1
     },
     "prod-d747066c-d2b9-4a5c-ad67-14f2a3930866::Denim::2XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Denim - 2XL\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8182xl171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0a49fdda-6660-42df-9ae1-02cb14a284ea.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Denim - 2XL\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8182xl171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Denim - 2XL",
+        "description": "Denim shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx8182xl171126300denim",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906255972-15ee2d90-e4d9-458b-8f18-56f210ca0ca7",
       "name": "New Fashion Collection - Denim - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:37:44.940Z",
+      "yocoStock": 1
     },
     "prod-d747066c-d2b9-4a5c-ad67-14f2a3930866::Denim::3XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Denim - 3XL\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8183xl171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0a49fdda-6660-42df-9ae1-02cb14a284ea.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Denim - 3XL\",\"description\":\"Denim shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8183xl171126300denim\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Denim - 3XL",
+        "description": "Denim shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx8183xl171126300denim",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6ba92563-58b5-46a2-9d7b-c57f12786fd8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796906291203-e39e480f-753c-4728-9dee-5bb625772145",
       "name": "New Fashion Collection - Denim - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:38:20.622Z",
+      "yocoStock": 1
     },
     "prod-d0f0379c-cdda-4dfa-b85f-db20651150d2::Olive Green::XL": {
       "hash": "{\"name\":\"New Fashion Collection - Olive Green - XL\",\"description\":\"Olive Green Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280olivegreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1280bae1-0d9e-4fb6-8db9-a0c835fa675f.png\"}",
@@ -3779,7 +3877,7 @@
       "yocoStock": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Khaki::4": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Khaki - 4",
         "description": "Espadril Wedges",
@@ -3787,13 +3885,14 @@
         "barcode": "m1004011226200khaki",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121508381-181f7d11-cefd-4e82-a5e1-fc7c2d6e7696",
       "name": "MOC MOC Wedges - Khaki - 4",
       "syncedAt": "2026-12-01T10:38:37.977Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Khaki::5": {
       "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
@@ -3847,7 +3946,7 @@
       "yocoStock": 2
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::4": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - White - 4",
         "description": "Espadril Wedges",
@@ -3855,16 +3954,17 @@
         "barcode": "m1004011226200white",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121628669-4dacdbc7-9da7-4e25-a920-9aee14a44719",
       "name": "MOC MOC Wedges - White - 4",
       "syncedAt": "2026-12-07T11:42:34.436Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::5": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - White - 5",
         "description": "Espadril Wedges",
@@ -3872,13 +3972,14 @@
         "barcode": "m1005011226200white",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122412250-ea564dd5-c04c-45ad-8afd-cfe742ea54b3",
       "name": "MOC MOC Wedges - White - 5",
       "syncedAt": "2026-12-07T11:42:46.760Z",
-      "yocoStock": 5
+      "yocoStock": 4,
+      "saleCount": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::6": {
       "hash": "{\"name\":\"MOC MOC Wedges - White - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
