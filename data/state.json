@@ -1566,18 +1566,6 @@
       "name": "Blue Sky - Blue - 32",
       "baseline": true
     },
-    "prod-a76d4715-318f-4f19-840e-aa2a7a9f410e::Blue::34": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 34\",\"description\":\"3/4 Denim\\nPlease note that this style runs one size larger than standard sizing.\\nWe recommend ordering ONE SIZE SMALLER than your usual size to ensure the best fit.\",\"price\":230,\"barcode\":\"926434201126230blue\",\"category\":\"Denims\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4671ee5a-705d-4511-847c-35a17c0549f2.jpg\"}",
-      "yocoUrl": null,
-      "name": "Blue Sky - Blue - 34",
-      "baseline": true
-    },
-    "prod-a76d4715-318f-4f19-840e-aa2a7a9f410e::Blue::36": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 36\",\"description\":\"3/4 Denim\\nPlease note that this style runs one size larger than standard sizing.\\nWe recommend ordering ONE SIZE SMALLER than your usual size to ensure the best fit.\",\"price\":230,\"barcode\":\"926436201126230blue\",\"category\":\"Denims\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4671ee5a-705d-4511-847c-35a17c0549f2.jpg\"}",
-      "yocoUrl": null,
-      "name": "Blue Sky - Blue - 36",
-      "baseline": true
-    },
     "prod-78036c5d-2acd-45ab-a6ee-5df36a19c35f::Grey::L": {
       "hash": "{\"name\":\"Jenny's Women's Wear - Grey - L\",\"description\":\"Jenny's Tops Loose Fit\",\"price\":150,\"barcode\":\"2603l011226150grey\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a1148302-b497-4dc2-a50c-fad5b2c42a45.jpg\"}",
       "fields": {
@@ -3769,12 +3757,6 @@
       "hash": "{\"name\":\"H.Twenty One Fashion - Denim - 26\",\"description\":\"Comfy Denim Shorts\",\"price\":170,\"barcode\":\"oy33026201126170denim\",\"category\":\"Denims\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/977b83ba-65be-4b93-8f47-f4ebd1d8d076.jpg\"}",
       "yocoUrl": null,
       "name": "H.Twenty One Fashion - Denim - 26",
-      "baseline": true
-    },
-    "prod-5278ac6f-6697-427e-8d8f-902c25f23f18::Denim::32": {
-      "hash": "{\"name\":\"H.Twenty One Fashion - Denim - 32\",\"description\":\"Comfy Denim Shorts\",\"price\":170,\"barcode\":\"oy33032201126170denim\",\"category\":\"Denims\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/977b83ba-65be-4b93-8f47-f4ebd1d8d076.jpg\"}",
-      "yocoUrl": null,
-      "name": "H.Twenty One Fashion - Denim - 32",
       "baseline": true
     },
     "prod-5278ac6f-6697-427e-8d8f-902c25f23f18::Denim::34": {
@@ -24337,7 +24319,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796900171358-398b98f7-db7d-4197-a735-f62465e20c09",
       "name": "BonBon Pante - Pattern 3 - 2XL/3XL",
-      "syncedAt": "2026-12-10T10:56:20.092Z"
+      "syncedAt": "2026-12-10T10:56:20.092Z",
+      "yocoStock": 2
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
