@@ -3033,18 +3033,6 @@
       "syncedAt": "2026-12-07T14:09:24.888Z",
       "yocoStock": 1
     },
-    "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern 2::S": {
-      "hash": "{\"name\":\"Future Star - Pattern 2 - S\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110s231126180pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg\"}",
-      "yocoUrl": null,
-      "name": "Future Star - Pattern 2 - S",
-      "baseline": true
-    },
-    "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern::S": {
-      "hash": "{\"name\":\"Future Star - Pattern - S\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110s231126180pattern\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b715ff62-34a5-4024-a64d-ace59c8034fa.jpg\"}",
-      "yocoUrl": null,
-      "name": "Future Star - Pattern - S",
-      "baseline": true
-    },
     "prod-083190b3-8516-4326-8677-b575df238331::Army Green::L": {
       "hash": "{\"name\":\"New Fashion - Army Green - L\",\"description\":\"Stretchy Cargo Pants\",\"price\":200,\"barcode\":\"yz920l201126200armygreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6799a1e3-8a8c-4924-a409-703361ef71e9.jpg\"}",
       "yocoUrl": null,
@@ -3188,23 +3176,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132639732-b16d59be-83a6-41bb-a40a-a8b2e02cd3b2",
       "name": "R&S - Black - 34",
       "syncedAt": "2026-12-03T06:56:08.005Z",
-      "yocoStock": 1
-    },
-    "prod-63a43227-5dc7-45b6-936a-5fc0193ee70e::Black::36": {
-      "hash": "{\"name\":\"R&S - Black - 36\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"dr3601122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
-      "fields": {
-        "name": "R&S - Black - 36",
-        "description": "R&S DRESSES",
-        "price": 95,
-        "barcode": "dr3601122695black",
-        "category": "Dresses",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132669113-80cb58d4-82ae-4412-b1ca-ec8780783000",
-      "name": "R&S - Black - 36",
-      "syncedAt": "2026-12-03T06:56:15.445Z",
       "yocoStock": 1
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::6": {
@@ -5205,34 +5176,10 @@
       "syncedAt": "2026-12-01T11:08:19.646Z",
       "yocoStock": 2
     },
-    "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern::One Size": {
-      "hash": "{\"name\":\"BonBon Dresses - Pattern - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3e130b6-4ee8-49a8-9fd1-bf4c11567f77.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Dresses - Pattern - One Size",
-      "baseline": true
-    },
-    "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern 2::One Size": {
-      "hash": "{\"name\":\"BonBon Dresses - Pattern 2 - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/21a7d8bc-7a1a-4177-8e79-11e00c0c3694.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Dresses - Pattern 2 - One Size",
-      "baseline": true
-    },
     "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern 4::One Size": {
       "hash": "{\"name\":\"BonBon Dresses - Pattern 4 - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern4\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2143c30c-4e05-46f6-85dc-7324f306ec38.jpg\"}",
       "yocoUrl": null,
       "name": "BonBon Dresses - Pattern 4 - One Size",
-      "baseline": true
-    },
-    "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern 5::One Size": {
-      "hash": "{\"name\":\"BonBon Dresses - Pattern 5 - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern5\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e1fd588-e44d-4e75-a6f5-628f147b3f00.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Dresses - Pattern 5 - One Size",
-      "baseline": true
-    },
-    "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern 6::One Size": {
-      "hash": "{\"name\":\"BonBon Dresses - Pattern 6 - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern6\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c8f2604-1fda-4ebd-a915-4122a8c2e87f.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Dresses - Pattern 6 - One Size",
       "baseline": true
     },
     "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern 7::One Size": {
@@ -5251,12 +5198,6 @@
       "hash": "{\"name\":\"BonBon Dresses - Pattern 9 - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern9\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0cd4e8c6-4ae9-4011-b761-c2ed50c10893.jpg\"}",
       "yocoUrl": null,
       "name": "BonBon Dresses - Pattern 9 - One Size",
-      "baseline": true
-    },
-    "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern 3::One Size": {
-      "hash": "{\"name\":\"BonBon Dresses - Pattern 3 - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern3\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5a6dc443-369a-4f1b-be85-863e333e1009.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Dresses - Pattern 3 - One Size",
       "baseline": true
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Tan::3": {
@@ -5779,7 +5720,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901994431-635782a5-3a1c-4ed7-886b-3daa82add4fb",
       "name": "Lunah - Green/Yellow - XL",
-      "syncedAt": "2026-12-10T11:26:42.697Z"
+      "syncedAt": "2026-12-10T11:26:42.697Z",
+      "yocoStock": 1
     },
     "prod-6269bcf0-17d3-49d0-9d8d-d5d7c931a3b0::Green/Yellow::3XL": {
       "hash": "{\"name\":\"Lunah - Green/Yellow - 3XL\",\"description\":\"Summer Fun Dresses.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"62893xl231126170greenyellow\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d0dd3dad-c01c-4072-827b-f27626e878c5.jpg\"}",
