@@ -23046,12 +23046,12 @@
       "yocoStock": 3
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 1::S/M": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 1 - S/M\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 1 - S/M\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011sm101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 1 - S/M",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011sm101226120pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -23059,16 +23059,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816629266-1bf981d7-10d1-4d26-a839-34b135055f86",
       "name": "BonBon Pante - Pattern 1 - S/M",
-      "syncedAt": "2026-12-09T11:43:57.282Z",
+      "syncedAt": "2026-12-10T08:26:07.957Z",
       "yocoStock": 2
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 1::L/XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 1 - L/XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 1 - L/XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011lxl101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 1 - L/XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011lxl101226120pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -23076,16 +23076,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816660676-b398e837-79d3-4ed3-b285-a138b544a158",
       "name": "BonBon Pante - Pattern 1 - L/XL",
-      "syncedAt": "2026-12-09T11:44:29.080Z",
+      "syncedAt": "2026-12-10T08:26:16.929Z",
       "yocoStock": 2
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 1::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 1 - XL/2XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 1 - XL/2XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011xl2xl101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 1 - XL/2XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011xl2xl101226120pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -23093,16 +23093,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816693252-5152df00-a99a-4604-8fec-bcc014027e33",
       "name": "BonBon Pante - Pattern 1 - XL/2XL",
-      "syncedAt": "2026-12-09T11:45:01.877Z",
+      "syncedAt": "2026-12-10T08:26:26.092Z",
       "yocoStock": 2
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 2::S/M": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 2 - S/M\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 2 - S/M\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011sm101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 2 - S/M",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011sm101226120pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 5,
@@ -23110,16 +23110,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816728116-e926ae3a-053a-45f3-bf04-6e5af6a04dfe",
       "name": "BonBon Pante - Pattern 2 - S/M",
-      "syncedAt": "2026-12-09T11:45:35.765Z",
+      "syncedAt": "2026-12-10T08:26:37.606Z",
       "yocoStock": 5
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 2::L/XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 2 - L/XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 2 - L/XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011lxl101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 2 - L/XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011lxl101226120pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 3,
@@ -23127,16 +23127,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816759906-aa7da8b2-88af-4233-9215-4e366224cf3b",
       "name": "BonBon Pante - Pattern 2 - L/XL",
-      "syncedAt": "2026-12-09T11:46:08.821Z",
+      "syncedAt": "2026-12-10T08:26:45.624Z",
       "yocoStock": 3
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 2::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 2 - XL/2XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 2 - XL/2XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011xl2xl101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 2 - XL/2XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011xl2xl101226120pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 4,
@@ -23144,16 +23144,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816793372-c398aa06-bfae-4d77-986a-76ff62af0835",
       "name": "BonBon Pante - Pattern 2 - XL/2XL",
-      "syncedAt": "2026-12-09T11:46:41.645Z",
+      "syncedAt": "2026-12-10T08:26:53.498Z",
       "yocoStock": 4
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 3::S/M": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 3 - S/M\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 3 - S/M\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011sm101226120pattern3\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 3 - S/M",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011sm101226120pattern3",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -23161,16 +23161,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816826574-d07799ae-4b36-41ee-bb34-c3c3a9b470ed",
       "name": "BonBon Pante - Pattern 3 - S/M",
-      "syncedAt": "2026-12-09T11:47:15.211Z",
+      "syncedAt": "2026-12-10T08:27:01.381Z",
       "yocoStock": 2
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 3::L/XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 3 - L/XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 3 - L/XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011lxl101226120pattern3\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 3 - L/XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011lxl101226120pattern3",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -23178,16 +23178,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816860351-aca906da-df3e-4f47-bb09-56e0825ead27",
       "name": "BonBon Pante - Pattern 3 - L/XL",
-      "syncedAt": "2026-12-09T11:47:48.481Z",
+      "syncedAt": "2026-12-10T08:27:11.979Z",
       "yocoStock": 2
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 3::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pante - Pattern 3 - XL/2XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pante - Pattern 3 - XL/2XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011xl2xl101226120pattern3\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
       "fields": {
         "name": "BonBon Pante - Pattern 3 - XL/2XL",
         "description": "Various Pattened BonBon Pants",
         "price": 120,
-        "barcode": "",
+        "barcode": "wz9011xl2xl101226120pattern3",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -23195,7 +23195,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816893970-2e4695f3-f1d6-4bca-b7f2-aad60fbc2fd8",
       "name": "BonBon Pante - Pattern 3 - XL/2XL",
-      "syncedAt": "2026-12-09T11:48:22.135Z",
+      "syncedAt": "2026-12-10T08:27:19.757Z",
       "yocoStock": 2
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::S/M": {
