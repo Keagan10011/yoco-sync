@@ -200,37 +200,22 @@
       "syncedAt": "2026-12-09T06:47:29.480Z",
       "yocoStock": 1
     },
-    "prod-6514b9fd-f620-4309-a04c-ef0b69c0b204": {
-      "hash": "{\"name\":\"Cargo\",\"description\":\"Sand color Cargo Pants\",\"price\":250,\"barcode\":\"l370228231126250sand\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/08ccad0b-cbd7-498e-b242-7a988de36889.jpg\"}",
-      "fields": {
-        "name": "Cargo",
-        "description": "Sand color Cargo Pants",
-        "price": 250,
-        "barcode": "",
-        "category": "Pants",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/08ccad0b-cbd7-498e-b242-7a988de36889.jpg"
-      },
-      "yocoUrl": null,
-      "name": "Cargo",
-      "baseline": true
-    },
     "prod-49e4f90c-1ba6-4c8c-b0d9-532486ffb340": {
-      "hash": "{\"name\":\"Buloss\",\"description\":\"Stylish Spandex Pants\\n85% Polyamide\\n15% Spandex\",\"price\":80,\"barcode\":\"tr03lxl23112680goldensand\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b28257d4-17d9-4714-9b60-3a821584471b.jpg\"}",
+      "hash": "{\"name\":\"Buloss\",\"description\":\"Stylish Spandex Pants\\n85% Polyamide\\n15% Spandex\",\"price\":80,\"barcode\":\"TR03\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b28257d4-17d9-4714-9b60-3a821584471b.jpg\"}",
       "fields": {
         "name": "Buloss",
         "description": "Stylish Spandex Pants\n85% Polyamide\n15% Spandex",
         "price": 80,
-        "barcode": "",
+        "barcode": "TR03",
         "category": "Pants",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b28257d4-17d9-4714-9b60-3a821584471b.jpg"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796905922188-f5070c06-c658-4676-9c19-a24d4f6a8a35",
       "name": "Buloss",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:32:10.262Z",
+      "yocoStock": 1
     },
     "prod-61e47a6c-7358-4e64-ae9a-b63a2ad7faf6": {
       "hash": "{\"name\":\"New Fashion\",\"description\":\"Colourful light see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"HM1532\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c4746b29-d1ab-43d5-ad4d-8c629cfcd93c.png\"}",
@@ -3206,10 +3191,21 @@
       "baseline": true
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Black::L/XL": {
-      "hash": "{\"name\":\"Buloss - Black - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140black\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":14,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a8d871f-55c6-4c4e-83eb-175a31a3db3a.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Buloss - Black - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140black\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":8,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a8d871f-55c6-4c4e-83eb-175a31a3db3a.jpg\"}",
+      "fields": {
+        "name": "Buloss - Black - L/XL",
+        "description": "Various Coloured Cargo Pants\nSmall Fit\n92% Polyester\n8% Spandex",
+        "price": 140,
+        "barcode": "tr53lxl231126140black",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 8,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a8d871f-55c6-4c4e-83eb-175a31a3db3a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796905720305-cdf8e516-00b8-41f4-979c-3a7525567fb4",
       "name": "Buloss - Black - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:28:49.694Z",
+      "yocoStock": 8
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Khaki::S/M": {
       "hash": "{\"name\":\"Buloss - Khaki - S/M\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53sm231126140khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cdfe6406-038c-4f42-96e1-a606e82dfde9.jpg\"}",
@@ -3218,10 +3214,21 @@
       "baseline": true
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Khaki::L/XL": {
-      "hash": "{\"name\":\"Buloss - Khaki - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cdfe6406-038c-4f42-96e1-a606e82dfde9.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Buloss - Khaki - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cdfe6406-038c-4f42-96e1-a606e82dfde9.jpg\"}",
+      "fields": {
+        "name": "Buloss - Khaki - L/XL",
+        "description": "Various Coloured Cargo Pants\nSmall Fit\n92% Polyester\n8% Spandex",
+        "price": 140,
+        "barcode": "tr53lxl231126140khaki",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cdfe6406-038c-4f42-96e1-a606e82dfde9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796905756887-9668477f-e99e-4350-a4ce-c60465b2573e",
       "name": "Buloss - Khaki - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:29:25.781Z",
+      "yocoStock": 1
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Navy Blue::S/M": {
       "hash": "{\"name\":\"Buloss - Navy Blue - S/M\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53sm231126140navyblue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9faf4cfb-71e0-4c97-836b-31a67fb85661.jpg\"}",
@@ -3230,22 +3237,54 @@
       "baseline": true
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Navy Blue::L/XL": {
-      "hash": "{\"name\":\"Buloss - Navy Blue - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140navyblue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9faf4cfb-71e0-4c97-836b-31a67fb85661.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Buloss - Navy Blue - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140navyblue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9faf4cfb-71e0-4c97-836b-31a67fb85661.jpg\"}",
+      "fields": {
+        "name": "Buloss - Navy Blue - L/XL",
+        "description": "Various Coloured Cargo Pants\nSmall Fit\n92% Polyester\n8% Spandex",
+        "price": 140,
+        "barcode": "tr53lxl231126140navyblue",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9faf4cfb-71e0-4c97-836b-31a67fb85661.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796905792481-87d20dce-f228-4eb6-aa92-0fc42cf542f3",
       "name": "Buloss - Navy Blue - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:30:02.505Z",
+      "yocoStock": 1
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Olive Green::S/M": {
-      "hash": "{\"name\":\"Buloss - Olive Green - S/M\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53sm231126140olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Buloss - Olive Green - S/M\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53sm231126140olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg\"}",
+      "fields": {
+        "name": "Buloss - Olive Green - S/M",
+        "description": "Various Coloured Cargo Pants\nSmall Fit\n92% Polyester\n8% Spandex",
+        "price": 140,
+        "barcode": "tr53sm231126140olivegreen",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796905838930-b8e4ebc2-57de-4734-8461-84f9eae794fc",
       "name": "Buloss - Olive Green - S/M",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:30:47.684Z",
+      "yocoStock": 4
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Olive Green::L/XL": {
-      "hash": "{\"name\":\"Buloss - Olive Green - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Buloss - Olive Green - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg\"}",
+      "fields": {
+        "name": "Buloss - Olive Green - L/XL",
+        "description": "Various Coloured Cargo Pants\nSmall Fit\n92% Polyester\n8% Spandex",
+        "price": 140,
+        "barcode": "tr53lxl231126140olivegreen",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796905873851-b7f0fcec-675a-407a-b546-8f1c0b10ada5",
       "name": "Buloss - Olive Green - L/XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:31:23.216Z"
     },
     "prod-fbe61c61-5576-4deb-a2c1-7dfc2d3c4125::Red::4XL": {
       "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Red - 4XL\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"51194xl191126220red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/108dd7e3-2179-4beb-8196-800d03bdd54c.jpg\"}",
@@ -10093,7 +10132,7 @@
       "yocoStock": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Mint::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Mint - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Mint - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Mint - L",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -10101,13 +10140,14 @@
         "barcode": "f191l261126130mint",
         "category": "Tops",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795612145838-d818fc3b-5efb-45c2-a96c-8426d3f09cf8",
       "name": "Linda's Fashion - Mint - L",
       "syncedAt": "2026-12-08T12:43:02.014Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Mint::M": {
       "hash": "{\"name\":\"Linda's Fashion - Mint - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130mint\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ca9ca05d-51d4-4448-b9c9-11a6a58122b7.jpg\"}",
@@ -11167,7 +11207,7 @@
       "yocoStock": 0
     },
     "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202l261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202l261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Black - L",
         "description": "Loose Ladies Swim Shorts",
@@ -11175,13 +11215,14 @@
         "barcode": "t202l261126100black",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615279367-b2f1ce13-c4ee-4afb-a553-6aa8eb4801a3",
       "name": "Linda's Fashion - Black - L",
       "syncedAt": "2026-11-26T06:16:13.636Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::M": {
       "hash": "{\"name\":\"Linda's Fashion - Black - M\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202m261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
@@ -11320,7 +11361,7 @@
       "yocoStock": 5
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Rumi::": {
-      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Rumi\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"kpopdemononesize27112640rumi\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eae3a6bc-0317-4373-989a-63abe0bfe05d.jpg\"}",
+      "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Rumi\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"kpopdemononesize27112640rumi\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eae3a6bc-0317-4373-989a-63abe0bfe05d.jpg\"}",
       "fields": {
         "name": "K-Pop Demon Hunter Bracelets - Rumi",
         "description": "Inside diameter 17cm but stretches to 19cm.",
@@ -11328,14 +11369,14 @@
         "barcode": "kpopdemononesize27112640rumi",
         "category": "Kids",
         "subcategory": "Bracelets",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eae3a6bc-0317-4373-989a-63abe0bfe05d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795677664418-9876104c-ed12-42c0-8b15-6106f8461ace",
       "name": "K-Pop Demon Hunter Bracelets - Rumi",
       "syncedAt": "2026-12-09T06:12:00.187Z",
-      "yocoStock": 3,
-      "saleCount": 1
+      "yocoStock": 2,
+      "saleCount": 2
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Zoey::": {
       "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Zoey\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"kpopdemononesize27112640zoey\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1ffdc807-53da-4040-97fc-3f4b0b07b1d2.jpg\"}",
@@ -23483,12 +23524,12 @@
       "yocoStock": 4
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Red::One Size": {
-      "hash": "{\"name\":\"Pressure Rotating Ball - Red - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/853ece81-d5ad-4401-b805-cc06b6cefa59.jpg\"}",
+      "hash": "{\"name\":\"Pressure Rotating Ball - Red - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620red\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/853ece81-d5ad-4401-b805-cc06b6cefa59.jpg\"}",
       "fields": {
         "name": "Pressure Rotating Ball - Red - One Size",
         "description": "Have some fun with this Pressure Rotating Ball",
         "price": 20,
-        "barcode": "",
+        "barcode": "kl1808onesize10122620red",
         "category": "Kids",
         "subcategory": "Toys",
         "stock": 6,
@@ -23496,7 +23537,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796884265807-5bd57770-10a4-4246-b035-3e9328684879",
       "name": "Pressure Rotating Ball - Red - One Size",
-      "syncedAt": "2026-12-10T06:31:15.628Z",
+      "syncedAt": "2026-12-10T12:26:51.376Z",
       "yocoStock": 6
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Blue::One Size": {
