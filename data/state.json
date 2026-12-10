@@ -3687,30 +3687,6 @@
       "name": "H.Twenty One - Beige - 38",
       "baseline": true
     },
-    "prod-bb0b720d-7342-464e-a3aa-a7accccdb119::Pink::One Size": {
-      "hash": "{\"name\":\"Blue Bird - Pink - One Size\",\"description\":\"Comfort fit light summer dress. Indian style Fit up to 2XL\",\"price\":250,\"barcode\":\"004onesize231126250pink\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1d2d05f0-573c-4b24-8c3e-6d7e9166cb15.jpg\"}",
-      "yocoUrl": null,
-      "name": "Blue Bird - Pink - One Size",
-      "baseline": true
-    },
-    "prod-bb0b720d-7342-464e-a3aa-a7accccdb119::Black::One Size": {
-      "hash": "{\"name\":\"Blue Bird - Black - One Size\",\"description\":\"Comfort fit light summer dress. Indian style Fit up to 2XL\",\"price\":250,\"barcode\":\"004onesize231126250black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b19a9a70-f08e-4438-8c39-e4e62b661aaf.jpg\"}",
-      "yocoUrl": null,
-      "name": "Blue Bird - Black - One Size",
-      "baseline": true
-    },
-    "prod-bb0b720d-7342-464e-a3aa-a7accccdb119::Green::One Size": {
-      "hash": "{\"name\":\"Blue Bird - Green - One Size\",\"description\":\"Comfort fit light summer dress. Indian style Fit up to 2XL\",\"price\":250,\"barcode\":\"004onesize231126250green\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0fb00f34-5a6d-4136-8a7f-5b67d960fd88.jpg\"}",
-      "yocoUrl": null,
-      "name": "Blue Bird - Green - One Size",
-      "baseline": true
-    },
-    "prod-bb0b720d-7342-464e-a3aa-a7accccdb119::Navy Blue::One Size": {
-      "hash": "{\"name\":\"Blue Bird - Navy Blue - One Size\",\"description\":\"Comfort fit light summer dress. Indian style Fit up to 2XL\",\"price\":250,\"barcode\":\"004onesize231126250navyblue\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4940d093-d9c8-4354-9ee4-89d4ac8b34ff.jpg\"}",
-      "yocoUrl": null,
-      "name": "Blue Bird - Navy Blue - One Size",
-      "baseline": true
-    },
     "prod-40bde1b8-5de4-440c-b1d7-22dfeca4ae6e::Khaki::L": {
       "hash": "{\"name\":\"NFC Knee Length Capri Pants - Khaki - L\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118l191126200khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70704c4a-ae12-46a4-8583-03df99829466.jpg\"}",
       "yocoUrl": null,
@@ -4739,10 +4715,20 @@
       "baseline": true
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Black::L": {
-      "hash": "{\"name\":\"Lunah - Black - L\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuitl231126230black\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4fe286e8-111d-4088-a603-6463748cfb3e.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Black - L\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuitl231126230black\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4fe286e8-111d-4088-a603-6463748cfb3e.jpg\"}",
+      "fields": {
+        "name": "Lunah - Black - L",
+        "description": "100% Polyester",
+        "price": 230,
+        "barcode": "a2903jumpsuitl231126230black",
+        "category": "Jumpsuit",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4fe286e8-111d-4088-a603-6463748cfb3e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901944800-4596d02f-b872-4f9e-9860-bb13605246c5",
       "name": "Lunah - Black - L",
-      "baseline": true
+      "syncedAt": "2026-12-10T11:25:53.378Z"
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Orange::L": {
       "hash": "{\"name\":\"Lunah - Orange - L\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuitl231126230orange\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/617b10f6-c7f8-4334-8301-e12df7310c2f.jpg\"}",
@@ -4751,10 +4737,20 @@
       "baseline": true
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Orange::XL": {
-      "hash": "{\"name\":\"Lunah - Orange - XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuitxl231126230orange\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/617b10f6-c7f8-4334-8301-e12df7310c2f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Orange - XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuitxl231126230orange\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/617b10f6-c7f8-4334-8301-e12df7310c2f.jpg\"}",
+      "fields": {
+        "name": "Lunah - Orange - XL",
+        "description": "100% Polyester",
+        "price": 230,
+        "barcode": "a2903jumpsuitxl231126230orange",
+        "category": "Jumpsuit",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/617b10f6-c7f8-4334-8301-e12df7310c2f.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901914824-f3c2a9d5-c378-478c-bf93-7c0d02ba3c7c",
       "name": "Lunah - Orange - XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T11:25:22.922Z"
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Orange::2XL": {
       "hash": "{\"name\":\"Lunah - Orange - 2XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuit2xl231126230orange\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/617b10f6-c7f8-4334-8301-e12df7310c2f.jpg\"}",
@@ -4769,10 +4765,20 @@
       "baseline": true
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Turquoise::2XL": {
-      "hash": "{\"name\":\"Lunah - Turquoise - 2XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuit2xl231126230turquoise\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ed0ef87-54c2-4da9-bb40-13bcb4a6ef3b.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Turquoise - 2XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuit2xl231126230turquoise\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ed0ef87-54c2-4da9-bb40-13bcb4a6ef3b.jpg\"}",
+      "fields": {
+        "name": "Lunah - Turquoise - 2XL",
+        "description": "100% Polyester",
+        "price": 230,
+        "barcode": "a2903jumpsuit2xl231126230turquoise",
+        "category": "Jumpsuit",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ed0ef87-54c2-4da9-bb40-13bcb4a6ef3b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901816278-743b41b7-506d-45a6-8c0c-02ced78e3c29",
       "name": "Lunah - Turquoise - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T11:23:44.756Z"
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Turquoise::3XL": {
       "hash": "{\"name\":\"Lunah - Turquoise - 3XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuit3xl231126230turquoise\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ed0ef87-54c2-4da9-bb40-13bcb4a6ef3b.jpg\"}",
@@ -4787,10 +4793,20 @@
       "baseline": true
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Mustard Yellow::XL": {
-      "hash": "{\"name\":\"Lunah - Mustard Yellow - XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuitxl231126230mustardyellow\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/609895b0-621a-4aa0-af6a-ede0592bcf81.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Mustard Yellow - XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuitxl231126230mustardyellow\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/609895b0-621a-4aa0-af6a-ede0592bcf81.jpg\"}",
+      "fields": {
+        "name": "Lunah - Mustard Yellow - XL",
+        "description": "100% Polyester",
+        "price": 230,
+        "barcode": "a2903jumpsuitxl231126230mustardyellow",
+        "category": "Jumpsuit",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/609895b0-621a-4aa0-af6a-ede0592bcf81.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901848635-39b1bcf0-58e3-4df3-b882-19a0e64f445b",
       "name": "Lunah - Mustard Yellow - XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T11:24:16.997Z"
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Mustard Yellow::3XL": {
       "hash": "{\"name\":\"Lunah - Mustard Yellow - 3XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuit3xl231126230mustardyellow\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/609895b0-621a-4aa0-af6a-ede0592bcf81.jpg\"}",
@@ -5750,10 +5766,20 @@
       "baseline": true
     },
     "prod-6269bcf0-17d3-49d0-9d8d-d5d7c931a3b0::Green/Yellow::XL": {
-      "hash": "{\"name\":\"Lunah - Green/Yellow - XL\",\"description\":\"Summer Fun Dresses.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"6289xl231126170greenyellow\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d0dd3dad-c01c-4072-827b-f27626e878c5.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Green/Yellow - XL\",\"description\":\"Summer Fun Dresses.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"6289xl231126170greenyellow\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d0dd3dad-c01c-4072-827b-f27626e878c5.jpg\"}",
+      "fields": {
+        "name": "Lunah - Green/Yellow - XL",
+        "description": "Summer Fun Dresses.\n65% Cotton \n35% Polyester",
+        "price": 170,
+        "barcode": "6289xl231126170greenyellow",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d0dd3dad-c01c-4072-827b-f27626e878c5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901994431-635782a5-3a1c-4ed7-886b-3daa82add4fb",
       "name": "Lunah - Green/Yellow - XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T11:26:42.697Z"
     },
     "prod-6269bcf0-17d3-49d0-9d8d-d5d7c931a3b0::Green/Yellow::3XL": {
       "hash": "{\"name\":\"Lunah - Green/Yellow - 3XL\",\"description\":\"Summer Fun Dresses.\\n65% Cotton \\n35% Polyester\",\"price\":170,\"barcode\":\"62893xl231126170greenyellow\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d0dd3dad-c01c-4072-827b-f27626e878c5.jpg\"}",
@@ -24322,6 +24348,40 @@
       "name": "BonBon Pante - Pattern 3 - 2XL/3XL",
       "syncedAt": "2026-12-10T10:56:20.092Z",
       "yocoStock": 2
+    },
+    "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Black::2XL": {
+      "hash": "{\"name\":\"Lunah - Black - 2XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4fe286e8-111d-4088-a603-6463748cfb3e.jpg\"}",
+      "fields": {
+        "name": "Lunah - Black - 2XL",
+        "description": "100% Polyester",
+        "price": 230,
+        "barcode": "",
+        "category": "Jumpsuit",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4fe286e8-111d-4088-a603-6463748cfb3e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901783409-8071da98-5c36-4f24-b651-c938f1c5ef9e",
+      "name": "Lunah - Black - 2XL",
+      "syncedAt": "2026-12-10T11:23:12.963Z",
+      "yocoStock": 1
+    },
+    "prod-bb0b720d-7342-464e-a3aa-a7accccdb119": {
+      "hash": "{\"name\":\"Blue Bird\",\"description\":\"Comfort fit light summer dress. Indian style Fit up to 2XL\",\"price\":250,\"barcode\":\"004\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/06435172-dbe3-45a0-b518-83ce661f3b13.jpg\"}",
+      "fields": {
+        "name": "Blue Bird",
+        "description": "Comfort fit light summer dress. Indian style Fit up to 2XL",
+        "price": 250,
+        "barcode": "004",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/06435172-dbe3-45a0-b518-83ce661f3b13.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796901883504-f15e4f17-3700-4daf-aaa2-825455314110",
+      "name": "Blue Bird",
+      "syncedAt": "2026-12-10T11:24:52.360Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
