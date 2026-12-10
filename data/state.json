@@ -23884,125 +23884,6 @@
       "syncedAt": "2026-12-10T09:19:41.156Z",
       "yocoStock": 1
     },
-    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Grey::One Size": {
-      "hash": "{\"name\":\"Buloss - Grey - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100grey\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/41d8aeb8-a626-484d-9018-19537a77f06f.jpg\"}",
-      "fields": {
-        "name": "Buloss - Grey - One Size",
-        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
-        "price": 100,
-        "barcode": "tr58onesize101226100grey",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/41d8aeb8-a626-484d-9018-19537a77f06f.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890520333-d42f91a1-9666-4933-bb0f-91891b3a7e8e",
-      "name": "Buloss - Grey - One Size",
-      "syncedAt": "2026-12-10T09:11:34.065Z",
-      "yocoStock": 2
-    },
-    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Mint::One Size": {
-      "hash": "{\"name\":\"Buloss - Mint - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100mint\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8639c31-2140-4415-a174-cdf3b7faaa72.jpg\"}",
-      "fields": {
-        "name": "Buloss - Mint - One Size",
-        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
-        "price": 100,
-        "barcode": "tr58onesize101226100mint",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a8639c31-2140-4415-a174-cdf3b7faaa72.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796892799938-91c51950-4f52-472f-9290-ac6253da9124",
-      "name": "Buloss - Mint - One Size",
-      "syncedAt": "2026-12-10T09:11:41.949Z",
-      "yocoStock": 1
-    },
-    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Pink::One Size": {
-      "hash": "{\"name\":\"Buloss - Pink - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100pink\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0a02e9c-a364-4195-a04a-01ba87aa983f.jpg\"}",
-      "fields": {
-        "name": "Buloss - Pink - One Size",
-        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
-        "price": 100,
-        "barcode": "tr58onesize101226100pink",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0a02e9c-a364-4195-a04a-01ba87aa983f.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890559055-fac2b0c9-0572-415f-bd2c-9affff4d1654",
-      "name": "Buloss - Pink - One Size",
-      "syncedAt": "2026-12-10T09:11:50.293Z",
-      "yocoStock": 2
-    },
-    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Beige::One Size": {
-      "hash": "{\"name\":\"Buloss - Beige - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100beige\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/daabfdf4-6875-473c-b578-30de245ea489.jpg\"}",
-      "fields": {
-        "name": "Buloss - Beige - One Size",
-        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
-        "price": 100,
-        "barcode": "tr58onesize101226100beige",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/daabfdf4-6875-473c-b578-30de245ea489.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886656574-9d00e1d5-e476-487e-9319-0d19995fdfea",
-      "name": "Buloss - Beige - One Size",
-      "syncedAt": "2026-12-10T09:11:58.012Z",
-      "yocoStock": 2
-    },
-    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Black::One Size": {
-      "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100black\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6a7dd189-12bf-4f53-a92b-88a5bd3d1eff.jpg\"}",
-      "fields": {
-        "name": "Buloss - Black - One Size",
-        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
-        "price": 100,
-        "barcode": "tr58onesize101226100black",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 3,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6a7dd189-12bf-4f53-a92b-88a5bd3d1eff.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886692322-efee3504-be08-46c1-a338-0d0b2daaf70a",
-      "name": "Buloss - Black - One Size",
-      "syncedAt": "2026-12-10T09:12:08.879Z",
-      "yocoStock": 1
-    },
-    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Brown::One Size": {
-      "hash": "{\"name\":\"Buloss - Brown - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100brown\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0d5eedc8-57bb-4371-9d2e-8a900b50089f.jpg\"}",
-      "fields": {
-        "name": "Buloss - Brown - One Size",
-        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
-        "price": 100,
-        "barcode": "tr58onesize101226100brown",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0d5eedc8-57bb-4371-9d2e-8a900b50089f.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886728967-1d72b0b5-882c-4601-881d-79205e6856e3",
-      "name": "Buloss - Brown - One Size",
-      "syncedAt": "2026-12-10T09:12:16.661Z",
-      "yocoStock": 2
-    },
-    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Army Green::One Size": {
-      "hash": "{\"name\":\"Buloss - Army Green - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100armygreen\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dfb7313b-3685-4fa2-b4a5-ad499cc56a79.jpg\"}",
-      "fields": {
-        "name": "Buloss - Army Green - One Size",
-        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
-        "price": 100,
-        "barcode": "tr58onesize101226100armygreen",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dfb7313b-3685-4fa2-b4a5-ad499cc56a79.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796892860192-eba27077-09ce-4147-9494-86c7a63eca01",
-      "name": "Buloss - Army Green - One Size",
-      "syncedAt": "2026-12-10T09:12:24.963Z",
-      "yocoStock": 1
-    },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::32": {
       "hash": "{\"name\":\"Blue Sky - Blue - 32\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510332101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
@@ -24452,6 +24333,40 @@
       "name": "Sunrise",
       "syncedAt": "2026-12-10T13:05:52.088Z",
       "yocoStock": 4
+    },
+    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Black::One Size": {
+      "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100black\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/52fe7bc5-fe71-4075-aef2-2b33deb12902.jpg\"}",
+      "fields": {
+        "name": "Buloss - Black - One Size",
+        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
+        "price": 100,
+        "barcode": "tr58onesize101226100black",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/52fe7bc5-fe71-4075-aef2-2b33deb12902.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796909645243-71ef1d5a-2401-4c85-b384-55092ba3ec94",
+      "name": "Buloss - Black - One Size",
+      "syncedAt": "2026-12-10T13:34:56.265Z",
+      "yocoStock": 3
+    },
+    "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Pink::One Size": {
+      "hash": "{\"name\":\"Buloss - Pink - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100pink\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/52fe7bc5-fe71-4075-aef2-2b33deb12902.jpg\"}",
+      "fields": {
+        "name": "Buloss - Pink - One Size",
+        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
+        "price": 100,
+        "barcode": "tr58onesize101226100pink",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/52fe7bc5-fe71-4075-aef2-2b33deb12902.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890559055-fac2b0c9-0572-415f-bd2c-9affff4d1654",
+      "name": "Buloss - Pink - One Size",
+      "syncedAt": "2026-12-10T13:34:46.216Z",
+      "yocoStock": 2
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
