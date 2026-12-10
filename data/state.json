@@ -14964,7 +14964,7 @@
       "yocoStock": 1
     },
     "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::3": {
-      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 3\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
+      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 3\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
       "fields": {
         "name": "Slip-on Shoes - Navy Blue - 3",
         "description": "Easy Slip-on Shoes",
@@ -14972,13 +14972,13 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Slip-on Shoes",
-        "stock": 3,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795783956545-e279712c-d84b-4482-93ce-ca9ce4d5f108",
       "name": "Slip-on Shoes - Navy Blue - 3",
-      "syncedAt": "2026-12-03T13:20:15.135Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-10T13:22:46.288Z",
+      "yocoStock": 4
     },
     "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::4": {
       "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 4\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
@@ -20553,7 +20553,7 @@
       "yocoStock": 1
     },
     "prod-f8e19438-19a8-48ce-892a-162d539da51c::Black::6": {
-      "hash": "{\"name\":\"Slip-on Shoes - Black - 6\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08fb2fe0-cd6c-4653-9e56-29ad58008330.jpg\"}",
+      "hash": "{\"name\":\"Slip-on Shoes - Black - 6\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08fb2fe0-cd6c-4653-9e56-29ad58008330.jpg\"}",
       "fields": {
         "name": "Slip-on Shoes - Black - 6",
         "description": "Easy Slip-on Shoes",
@@ -20561,52 +20561,18 @@
         "barcode": "",
         "category": "Shoes",
         "subcategory": "Slip-on Shoes",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08fb2fe0-cd6c-4653-9e56-29ad58008330.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303878989-beba732d-c8ac-4963-9883-cce82bc144ff",
       "name": "Slip-on Shoes - Black - 6",
-      "syncedAt": "2026-12-03T13:18:07.589Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-10T13:22:22.335Z",
+      "yocoStock": 2
     },
     "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::2": {
-      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 2\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
+      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 2\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
       "fields": {
         "name": "Slip-on Shoes - Navy Blue - 2",
-        "description": "Easy Slip-on Shoes",
-        "price": 150,
-        "barcode": "",
-        "category": "Shoes",
-        "subcategory": "Slip-on Shoes",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303910271-2baf0392-5ed8-4360-8664-f0d84748662f",
-      "name": "Slip-on Shoes - Navy Blue - 2",
-      "syncedAt": "2026-12-03T13:18:38.312Z",
-      "yocoStock": 1
-    },
-    "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::5": {
-      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 5\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
-      "fields": {
-        "name": "Slip-on Shoes - Navy Blue - 5",
-        "description": "Easy Slip-on Shoes",
-        "price": 150,
-        "barcode": "",
-        "category": "Shoes",
-        "subcategory": "Slip-on Shoes",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303939464-a429a40a-2613-4f12-8ec1-1d178a8042b8",
-      "name": "Slip-on Shoes - Navy Blue - 5",
-      "syncedAt": "2026-12-03T13:19:08.014Z",
-      "yocoStock": 1
-    },
-    "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::6": {
-      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 6\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
-      "fields": {
-        "name": "Slip-on Shoes - Navy Blue - 6",
         "description": "Easy Slip-on Shoes",
         "price": 150,
         "barcode": "",
@@ -20615,10 +20581,44 @@
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
       },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303910271-2baf0392-5ed8-4360-8664-f0d84748662f",
+      "name": "Slip-on Shoes - Navy Blue - 2",
+      "syncedAt": "2026-12-10T13:22:34.455Z",
+      "yocoStock": 2
+    },
+    "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::5": {
+      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 5\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
+      "fields": {
+        "name": "Slip-on Shoes - Navy Blue - 5",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303939464-a429a40a-2613-4f12-8ec1-1d178a8042b8",
+      "name": "Slip-on Shoes - Navy Blue - 5",
+      "syncedAt": "2026-12-10T13:22:57.475Z",
+      "yocoStock": 2
+    },
+    "prod-f8e19438-19a8-48ce-892a-162d539da51c::Navy Blue::6": {
+      "hash": "{\"name\":\"Slip-on Shoes - Navy Blue - 6\",\"description\":\"Easy Slip-on Shoes\",\"price\":150,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Slip-on Shoes\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg\"}",
+      "fields": {
+        "name": "Slip-on Shoes - Navy Blue - 6",
+        "description": "Easy Slip-on Shoes",
+        "price": 150,
+        "barcode": "",
+        "category": "Shoes",
+        "subcategory": "Slip-on Shoes",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7e8f6865-7bf4-4c7f-8673-7d97ba2e1449.jpg"
+      },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303968911-fb3e38c1-a469-4dbf-8aae-61cdf398c2b2",
       "name": "Slip-on Shoes - Navy Blue - 6",
-      "syncedAt": "2026-12-03T13:19:38.289Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-10T13:23:08.036Z",
+      "yocoStock": 4
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Navy Blue::8": {
       "hash": "{\"name\":\"Infant Slip-on Shoes - Navy Blue - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a2702362-1f7c-4989-909f-ba2874846809.jpg\"}",
