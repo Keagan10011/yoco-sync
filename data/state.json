@@ -932,40 +932,105 @@
       "yocoStock": 2
     },
     "prod-05866185-d700-4f7c-a4e2-1b2d1fa7a01e::Mint Green::": {
-      "hash": "{\"name\":\"New Fashion Collection - Mint Green\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8173xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d14fe7b2-d796-4321-a8db-cc08d8d9e983.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Mint Green\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8173xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Mint Green",
+        "description": "Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx8173xl171126300mintgreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907762855-6a0a649c-677e-43c1-bb02-d5c1ff16f584",
       "name": "New Fashion Collection - Mint Green",
-      "baseline": true
+      "syncedAt": "2026-12-10T13:02:51.510Z"
     },
     "prod-05866185-d700-4f7c-a4e2-1b2d1fa7a01e::Mint Green::M": {
-      "hash": "{\"name\":\"New Fashion Collection - Mint Green - M\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx817m171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d14fe7b2-d796-4321-a8db-cc08d8d9e983.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Mint Green - M\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx817m171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Mint Green - M",
+        "description": "Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx817m171126300mintgreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907593742-98f6fe4d-7ead-4ff6-9877-c78b4ab675de",
       "name": "New Fashion Collection - Mint Green - M",
-      "baseline": true
+      "syncedAt": "2026-12-10T13:00:02.292Z",
+      "yocoStock": 1
     },
     "prod-05866185-d700-4f7c-a4e2-1b2d1fa7a01e::Mint Green::L": {
-      "hash": "{\"name\":\"New Fashion Collection - Mint Green - L\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx817l171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d14fe7b2-d796-4321-a8db-cc08d8d9e983.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Mint Green - L\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx817l171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Mint Green - L",
+        "description": "Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx817l171126300mintgreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907560060-afdd88cd-2365-4526-a580-d281f8174b3d",
       "name": "New Fashion Collection - Mint Green - L",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:59:29.255Z",
+      "yocoStock": 1
     },
     "prod-05866185-d700-4f7c-a4e2-1b2d1fa7a01e::Mint Green::XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Mint Green - XL\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx817xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d14fe7b2-d796-4321-a8db-cc08d8d9e983.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Mint Green - XL\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx817xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Mint Green - XL",
+        "description": "Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx817xl171126300mintgreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907627506-32daea4f-3b11-4803-ac73-616a841f5279",
       "name": "New Fashion Collection - Mint Green - XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T13:00:36.789Z",
+      "yocoStock": 1
     },
     "prod-05866185-d700-4f7c-a4e2-1b2d1fa7a01e::Mint Green::2XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Mint Green - 2XL\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8172xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d14fe7b2-d796-4321-a8db-cc08d8d9e983.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Mint Green - 2XL\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8172xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Mint Green - 2XL",
+        "description": "Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx8172xl171126300mintgreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907661589-656c51b2-8f2e-47aa-be50-030ee09526ea",
       "name": "New Fashion Collection - Mint Green - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T13:01:10.781Z",
+      "yocoStock": 1
     },
     "prod-05866185-d700-4f7c-a4e2-1b2d1fa7a01e::Mint Green::3XL": {
-      "hash": "{\"name\":\"New Fashion Collection - Mint Green - 3XL\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8173xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/d14fe7b2-d796-4321-a8db-cc08d8d9e983.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - Mint Green - 3XL\",\"description\":\"Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\\n65% Cotton\\n35% Polyester\",\"price\":300,\"barcode\":\"cx8173xl171126300mintgreen\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - Mint Green - 3XL",
+        "description": "Mint Green long sleeve shirt/jacket with Bedazzled diamonds.\n65% Cotton\n35% Polyester",
+        "price": 300,
+        "barcode": "cx8173xl171126300mintgreen",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0a3abad3-77d4-4265-96fd-6232f6aaf0a1.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907695914-4da878d5-abc7-4378-a6ea-723dbd1a523f",
       "name": "New Fashion Collection - Mint Green - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T13:01:44.737Z",
+      "yocoStock": 1
     },
     "prod-36e5f4ba-d2f7-43af-96da-631d499d6eff::Blue::28": {
       "hash": "{\"name\":\"H.Twenty One - Blue - 28\",\"description\":\"A 3/4 Hipster Denim\",\"price\":170,\"barcode\":\"byt01428201126170blue\",\"category\":\"Denims\",\"subcategory\":\"3/4\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a61730aa-3d08-4e25-8334-16c77f080d92.jpg\"}",
@@ -1898,10 +1963,20 @@
       "yocoStock": 1
     },
     "prod-74b69252-d9b0-4242-9c3c-4ce8aa7b4e93::White::": {
-      "hash": "{\"name\":\"New Fashion Collection - White\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/004ca3b0-1b67-4310-9dfb-b33b9ff9c241.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion Collection - White\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339xl171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ceb0a002-a7cc-4b85-9ff7-c357e76504c9.jpg\"}",
+      "fields": {
+        "name": "New Fashion Collection - White",
+        "description": "White Denim Jacket\n65% Cotton\n35% Polyester",
+        "price": 280,
+        "barcode": "1339xl171126280white",
+        "category": "Jackets",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ceb0a002-a7cc-4b85-9ff7-c357e76504c9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907399293-187e58b8-7748-4213-bc74-49d0bfe51a58",
       "name": "New Fashion Collection - White",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:56:47.044Z"
     },
     "prod-74b69252-d9b0-4242-9c3c-4ce8aa7b4e93::White::M": {
       "hash": "{\"name\":\"New Fashion Collection - White - M\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339m171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ceb0a002-a7cc-4b85-9ff7-c357e76504c9.jpg\"}",
@@ -1917,7 +1992,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907364738-07220f5e-ffa1-4638-910a-e17b89a27df2",
       "name": "New Fashion Collection - White - M",
-      "syncedAt": "2026-12-10T12:56:13.947Z"
+      "syncedAt": "2026-12-10T12:56:13.947Z",
+      "yocoStock": 1
     },
     "prod-74b69252-d9b0-4242-9c3c-4ce8aa7b4e93::White::L": {
       "hash": "{\"name\":\"New Fashion Collection - White - L\",\"description\":\"White Denim Jacket\\n65% Cotton\\n35% Polyester\",\"price\":280,\"barcode\":\"1339l171126280white\",\"category\":\"Jackets\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ceb0a002-a7cc-4b85-9ff7-c357e76504c9.jpg\"}",
@@ -12056,57 +12132,6 @@
       "syncedAt": "2026-11-26T11:51:59.385Z",
       "yocoStock": 12
     },
-    "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 1::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"mbyh01onesize27112630pattern1\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8c40e2c-917c-4c42-b7dc-b702d45fde79.jpg\"}",
-      "fields": {
-        "name": "Sunrise - Pattern 1 - One Size",
-        "description": "Have a relaxing time by painting in by numbers.",
-        "price": 30,
-        "barcode": "mbyh01onesize27112630pattern1",
-        "category": "Other",
-        "subcategory": "",
-        "stock": 4,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8c40e2c-917c-4c42-b7dc-b702d45fde79.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694532609-8d7c93dd-1ac8-4d54-a00a-df5aafe5363c",
-      "name": "Sunrise - Pattern 1 - One Size",
-      "syncedAt": "2026-11-27T07:30:30.703Z",
-      "yocoStock": 4
-    },
-    "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 2::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 2 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"mbyh01onesize27112630pattern2\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cec81002-75fc-4bbb-a6db-e613ff6f1fa9.jpg\"}",
-      "fields": {
-        "name": "Sunrise - Pattern 2 - One Size",
-        "description": "Have a relaxing time by painting in by numbers.",
-        "price": 30,
-        "barcode": "mbyh01onesize27112630pattern2",
-        "category": "Other",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cec81002-75fc-4bbb-a6db-e613ff6f1fa9.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694561887-b63e42a3-b064-4d87-908a-07da862e65d2",
-      "name": "Sunrise - Pattern 2 - One Size",
-      "syncedAt": "2026-11-27T07:30:38.895Z",
-      "yocoStock": 0
-    },
-    "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f::Pattern 3::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"mbyh01onesize27112630pattern3\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126bdc29-ab57-4857-99a6-74b56df48f22.jpg\"}",
-      "fields": {
-        "name": "Sunrise - Pattern 3 - One Size",
-        "description": "Have a relaxing time by painting in by numbers.",
-        "price": 30,
-        "barcode": "mbyh01onesize27112630pattern3",
-        "category": "Other",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/126bdc29-ab57-4857-99a6-74b56df48f22.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795694975799-f80547b8-67c2-4ee9-bbde-d6595f5bb244",
-      "name": "Sunrise - Pattern 3 - One Size",
-      "syncedAt": "2026-11-27T07:30:46.491Z",
-      "yocoStock": 0
-    },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 1::One Size": {
       "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern1\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8a92e966-1326-40cd-a905-bbac250cfd07.jpg\"}",
       "fields": {
@@ -12192,40 +12217,6 @@
       "name": "Sunrise - Pattern 5 - One Size",
       "syncedAt": "2026-11-27T07:28:58.199Z",
       "yocoStock": 2
-    },
-    "prod-e5cc13af-5d13-4ebf-92ca-d2ec53685fd6::Red::One Size": {
-      "hash": "{\"name\":\"Fabricolor - Red - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"n298221onesize27112645red\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/42a30a88-fb77-4778-b4a0-5b84b03c7393.jpg\"}",
-      "fields": {
-        "name": "Fabricolor - Red - One Size",
-        "description": "Fun fabric color for the family holiday.\nFabric scented marker set.",
-        "price": 45,
-        "barcode": "n298221onesize27112645red",
-        "category": "Other",
-        "subcategory": "Christmas",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/42a30a88-fb77-4778-b4a0-5b84b03c7393.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795696251590-8e30aee0-5c1d-4a0b-89d2-970e408d5362",
-      "name": "Fabricolor - Red - One Size",
-      "syncedAt": "2026-11-27T06:30:27.372Z",
-      "yocoStock": 0
-    },
-    "prod-e5cc13af-5d13-4ebf-92ca-d2ec53685fd6::Green::One Size": {
-      "hash": "{\"name\":\"Fabricolor - Green - One Size\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"n298221onesize27112645green\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a4a53ea-0197-4025-982d-c4dc890970a8.jpg\"}",
-      "fields": {
-        "name": "Fabricolor - Green - One Size",
-        "description": "Fun fabric color for the family holiday.\nFabric scented marker set.",
-        "price": 45,
-        "barcode": "n298221onesize27112645green",
-        "category": "Other",
-        "subcategory": "Christmas",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7a4a53ea-0197-4025-982d-c4dc890970a8.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795696279184-60f2bc92-d916-4242-9b37-7a64574c626d",
-      "name": "Fabricolor - Green - One Size",
-      "syncedAt": "2026-11-27T06:30:34.657Z",
-      "yocoStock": 1
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Lion::One Size": {
       "hash": "{\"name\":\"Amazcolor - Lion - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650lion\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/848f799a-a658-4ef6-8c8c-1475610c3688.jpg\"}",
@@ -24462,6 +24453,40 @@
       "yocoUrl": null,
       "name": "New Fashion Collection - Pink - 3XL",
       "baseline": true
+    },
+    "prod-e5cc13af-5d13-4ebf-92ca-d2ec53685fd6": {
+      "hash": "{\"name\":\"Fabricolor\",\"description\":\"Fun fabric color for the family holiday.\\nFabric scented marker set.\",\"price\":45,\"barcode\":\"N298221\",\"category\":\"Other\",\"subcategory\":\"Christmas\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/dbcd0b88-27de-4de2-8894-2d581de55f9c.jpg\"}",
+      "fields": {
+        "name": "Fabricolor",
+        "description": "Fun fabric color for the family holiday.\nFabric scented marker set.",
+        "price": 45,
+        "barcode": "N298221",
+        "category": "Other",
+        "subcategory": "Christmas",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/dbcd0b88-27de-4de2-8894-2d581de55f9c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907729927-c06d85a6-4cf7-4bc4-bd27-ffcd472c624e",
+      "name": "Fabricolor",
+      "syncedAt": "2026-12-10T13:02:18.161Z",
+      "yocoStock": 1
+    },
+    "prod-3d9b60ef-a77b-479d-a215-b7fcf252619f": {
+      "hash": "{\"name\":\"Sunrise\",\"description\":\"Have a relaxing time by painting in by numbers.\",\"price\":30,\"barcode\":\"mbyh-01\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1c713a85-451f-4fe4-8596-44b16445a5c9.jpg\"}",
+      "fields": {
+        "name": "Sunrise",
+        "description": "Have a relaxing time by painting in by numbers.",
+        "price": 30,
+        "barcode": "mbyh-01",
+        "category": "Other",
+        "subcategory": "",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1c713a85-451f-4fe4-8596-44b16445a5c9.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796907944201-e94a3fa4-9fc4-4444-82f0-4a1b87faab39",
+      "name": "Sunrise",
+      "syncedAt": "2026-12-10T13:05:52.088Z",
+      "yocoStock": 4
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
