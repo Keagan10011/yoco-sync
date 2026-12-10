@@ -13924,7 +13924,7 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795776291328-3c224537-a2bc-4d41-8948-216507f5fd54",
       "name": "Chun Sen - Silver - 6",
       "syncedAt": "2026-11-27T11:24:21.066Z",
-      "yocoStock": 2,
+      "yocoStock": 3,
       "saleCount": 1
     },
     "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Silver::7": {
@@ -24313,12 +24313,12 @@
       "saleCount": 1
     },
     "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::30": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 30\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 30\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114630101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 30",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114630101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
@@ -24326,16 +24326,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894598030-7d9c906f-fd7a-42c2-ac22-9682a16fa78a",
       "name": "Blue Sky - Denim - 30",
-      "syncedAt": "2026-12-10T09:23:26.948Z",
+      "syncedAt": "2026-12-10T10:29:43.061Z",
       "yocoStock": 1
     },
     "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::32": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 32\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 32\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114632101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 32",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114632101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
@@ -24343,16 +24343,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894627579-9989a3be-db35-49eb-8dde-acdfca3bae73",
       "name": "Blue Sky - Denim - 32",
-      "syncedAt": "2026-12-10T09:23:56.747Z",
+      "syncedAt": "2026-12-10T10:29:53.644Z",
       "yocoStock": 1
     },
     "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::34": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 34\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 34\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114634101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 34",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114634101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 2,
@@ -24360,16 +24360,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894655254-4e6b2ac5-05f1-40c8-b479-bdac96195af2",
       "name": "Blue Sky - Denim - 34",
-      "syncedAt": "2026-12-10T09:24:24.264Z",
+      "syncedAt": "2026-12-10T10:30:01.627Z",
       "yocoStock": 2
     },
     "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::36": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 36\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 36\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114636101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 36",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114636101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
@@ -24377,16 +24377,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894686386-44482e11-ee46-47c0-8abe-22ec790d0b82",
       "name": "Blue Sky - Denim - 36",
-      "syncedAt": "2026-12-10T09:24:55.393Z",
+      "syncedAt": "2026-12-10T10:30:09.606Z",
       "yocoStock": 1
     },
     "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::38": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114638101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 38",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114638101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
@@ -24394,16 +24394,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894717277-5d70c2a5-2d53-42a5-a79f-b88adc2f63da",
       "name": "Blue Sky - Denim - 38",
-      "syncedAt": "2026-12-10T09:25:25.424Z",
+      "syncedAt": "2026-12-10T10:30:16.911Z",
       "yocoStock": 1
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::32": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 32\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 32\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114132101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 32",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114132101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
@@ -24411,16 +24411,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894627579-9989a3be-db35-49eb-8dde-acdfca3bae73",
       "name": "Blue Sky - Denim - 32",
-      "syncedAt": "2026-12-10T09:49:43.770Z",
+      "syncedAt": "2026-12-10T10:27:56.398Z",
       "yocoStock": 1
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::34": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 34\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 34\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114134101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 34",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114134101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 2,
@@ -24428,16 +24428,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894655254-4e6b2ac5-05f1-40c8-b479-bdac96195af2",
       "name": "Blue Sky - Denim - 34",
-      "syncedAt": "2026-12-10T09:49:49.636Z",
+      "syncedAt": "2026-12-10T10:28:09.180Z",
       "yocoStock": 2
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::36": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 36\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 36\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114136101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 36",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114136101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
@@ -24445,16 +24445,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894686386-44482e11-ee46-47c0-8abe-22ec790d0b82",
       "name": "Blue Sky - Denim - 36",
-      "syncedAt": "2026-12-10T09:49:55.169Z",
+      "syncedAt": "2026-12-10T10:28:16.721Z",
       "yocoStock": 1
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::38": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114138101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 38",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
         "price": 200,
-        "barcode": "",
+        "barcode": "95114138101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
@@ -24462,7 +24462,24 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894717277-5d70c2a5-2d53-42a5-a79f-b88adc2f63da",
       "name": "Blue Sky - Denim - 38",
-      "syncedAt": "2026-12-10T09:50:01.246Z",
+      "syncedAt": "2026-12-10T10:28:23.607Z",
+      "yocoStock": 1
+    },
+    "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::30": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 30\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114130101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 30",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "95114130101226200denim",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894598030-7d9c906f-fd7a-42c2-ac22-9682a16fa78a",
+      "name": "Blue Sky - Denim - 30",
+      "syncedAt": "2026-12-10T10:34:50.764Z",
       "yocoStock": 1
     }
   },
