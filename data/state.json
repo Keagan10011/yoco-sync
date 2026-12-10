@@ -50,22 +50,6 @@
       "syncedAt": "2026-12-10T11:38:22.615Z",
       "yocoStock": 1
     },
-    "prod-b9fd4794-19a0-436f-bba2-ac7ef77c6262": {
-      "hash": "{\"name\":\"Miaozixin\",\"description\":\"Wide-Leg Pallazo Pants\",\"price\":150,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5249aa80-56e5-4028-9dca-38420ac29d8c.png\"}",
-      "fields": {
-        "name": "Miaozixin",
-        "description": "Wide-Leg Pallazo Pants",
-        "price": 150,
-        "barcode": "",
-        "category": "Pants",
-        "subcategory": "Ladies",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/5249aa80-56e5-4028-9dca-38420ac29d8c.png"
-      },
-      "yocoUrl": null,
-      "name": "Miaozixin",
-      "baseline": true
-    },
     "prod-b17830f1-a431-4b60-bb6d-34343cf82a05": {
       "hash": "{\"name\":\"NFC Knee Capri Pants\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118m260926200K\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e0ad813e-ca68-414b-b46c-d151e474c708.jpg\"}",
       "fields": {
@@ -799,36 +783,6 @@
       "name": "KY KY - Black - 7",
       "syncedAt": "2026-12-07T11:05:58.049Z",
       "yocoStock": 1
-    },
-    "prod-af90eaf0-614f-49fc-bb40-a41adaa982f8::Patch Pants 1::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch Pants 1 - One Size\",\"description\":\"Various Patch Pants\",\"price\":150,\"barcode\":\"patchpantsonesize231126150patchpants1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bd1c0a5a-f1b0-4678-aec1-c2fff5e655a5.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch Pants 1 - One Size",
-      "baseline": true
-    },
-    "prod-af90eaf0-614f-49fc-bb40-a41adaa982f8::Patch Pants 2::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch Pants 2 - One Size\",\"description\":\"Various Patch Pants\",\"price\":150,\"barcode\":\"patchpantsonesize231126150patchpants2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04232358-1242-4c22-a379-bd1176edf86b.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch Pants 2 - One Size",
-      "baseline": true
-    },
-    "prod-af90eaf0-614f-49fc-bb40-a41adaa982f8::Patch Pants 3::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch Pants 3 - One Size\",\"description\":\"Various Patch Pants\",\"price\":150,\"barcode\":\"patchpantsonesize231126150patchpants3\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7aa8137d-dfe2-4ea2-9c0f-41288da1af6f.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch Pants 3 - One Size",
-      "baseline": true
-    },
-    "prod-af90eaf0-614f-49fc-bb40-a41adaa982f8::Patch Pants 4::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch Pants 4 - One Size\",\"description\":\"Various Patch Pants\",\"price\":150,\"barcode\":\"patchpantsonesize231126150patchpants4\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/41f804f5-deeb-489f-9f4a-fa3cf8954a16.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch Pants 4 - One Size",
-      "baseline": true
-    },
-    "prod-af90eaf0-614f-49fc-bb40-a41adaa982f8::Patch Pants 5::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch Pants 5 - One Size\",\"description\":\"Various Patch Pants\",\"price\":150,\"barcode\":\"patchpantsonesize231126150patchpants5\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a776c8bd-ceb9-403f-87c4-28c774369077.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch Pants 5 - One Size",
-      "baseline": true
     },
     "prod-b6bd8df7-f946-45d4-960a-a68b49c4fab3::Red::3XL": {
       "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Red - 3XL\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"51193xl191126220red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e46d4b5f-b2c1-403f-a2a9-d2aaafefc2a3.jpg\"}",
@@ -2962,10 +2916,21 @@
       "baseline": true
     },
     "prod-2c03c515-444c-4cde-ba45-7aba59d7e197::Pink::3XL": {
-      "hash": "{\"name\":\"Bozz - Pink - 3XL\",\"description\":\"3/4 Spandex Pants Regular Leg Fit\",\"price\":220,\"barcode\":\"bz1143xl191126220pink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1fc92f4b-86da-4aae-b26b-137c73d898e6.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Bozz - Pink - 3XL\",\"description\":\"3/4 Spandex Pants Regular Leg Fit\",\"price\":220,\"barcode\":\"bz1143xl191126220pink\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1fc92f4b-86da-4aae-b26b-137c73d898e6.jpg\"}",
+      "fields": {
+        "name": "Bozz - Pink - 3XL",
+        "description": "3/4 Spandex Pants Regular Leg Fit",
+        "price": 220,
+        "barcode": "bz1143xl191126220pink",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1fc92f4b-86da-4aae-b26b-137c73d898e6.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796904014877-6fd401ce-1c1e-46b8-ab35-5fcf7af930ad",
       "name": "Bozz - Pink - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-10T12:00:23.536Z",
+      "yocoStock": 1
     },
     "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern::": {
       "hash": "{\"name\":\"Future Star - Pattern\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110s231126180pattern\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b715ff62-34a5-4024-a64d-ace59c8034fa.jpg\"}",
@@ -3131,18 +3096,6 @@
       "name": "New Fashion - Cream/Green - XL",
       "syncedAt": "2026-12-01T07:19:07.582Z",
       "yocoStock": 1
-    },
-    "prod-59221d7e-1bc5-4260-9c5a-260bd57f7e11::Dark Blue::M": {
-      "hash": "{\"name\":\"Bozz - Dark Blue - M\",\"description\":\"3/4 Spandex Everyday Wear Pants.\",\"price\":220,\"barcode\":\"bz177m191126220darkblue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3b5ac298-a7bf-47a6-a0f7-87eb684663c5.jpg\"}",
-      "yocoUrl": null,
-      "name": "Bozz - Dark Blue - M",
-      "baseline": true
-    },
-    "prod-59221d7e-1bc5-4260-9c5a-260bd57f7e11::Dark Blue::2XL": {
-      "hash": "{\"name\":\"Bozz - Dark Blue - 2XL\",\"description\":\"3/4 Spandex Everyday Wear Pants.\",\"price\":220,\"barcode\":\"bz1772xl191126220darkblue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3b5ac298-a7bf-47a6-a0f7-87eb684663c5.jpg\"}",
-      "yocoUrl": null,
-      "name": "Bozz - Dark Blue - 2XL",
-      "baseline": true
     },
     "prod-63a43227-5dc7-45b6-936a-5fc0193ee70e::Black::32": {
       "hash": "{\"name\":\"R&S - Black - 32\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"dr3201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ad8d8f6c-7d1f-4624-b3b7-bfbb1b28d224.jpg\"}",
