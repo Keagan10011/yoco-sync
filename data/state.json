@@ -7404,7 +7404,7 @@
       "yocoStock": 0
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::8": {
-      "hash": "{\"name\":\"Fliegen - White - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
       "fields": {
         "name": "Fliegen - White - 8",
         "description": "Multi Colour Men's Sneakers",
@@ -7412,13 +7412,14 @@
         "barcode": "m21058011226130white",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111247678-26e826c0-8505-4cfe-9031-4353b8da2783",
       "name": "Fliegen - White - 8",
       "syncedAt": "2026-12-01T07:47:35.934Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::9": {
       "hash": "{\"name\":\"Fliegen - White - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
@@ -13909,7 +13910,7 @@
       "yocoStock": 1
     },
     "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Silver::6": {
-      "hash": "{\"name\":\"Chun Sen - Silver - 6\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"g93111686271126280silver\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg\"}",
+      "hash": "{\"name\":\"Chun Sen - Silver - 6\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"g93111686271126280silver\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg\"}",
       "fields": {
         "name": "Chun Sen - Silver - 6",
         "description": "Beautiful Comfortable High Wedges",
@@ -13917,13 +13918,14 @@
         "barcode": "g93111686271126280silver",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795776291328-3c224537-a2bc-4d41-8948-216507f5fd54",
       "name": "Chun Sen - Silver - 6",
       "syncedAt": "2026-11-27T11:24:21.066Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-53eb4ba4-53b3-4937-8008-1cfa8c5d4035::Silver::7": {
       "hash": "{\"name\":\"Chun Sen - Silver - 7\",\"description\":\"Beautiful Comfortable High Wedges\",\"price\":280,\"barcode\":\"g93111687271126280silver\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/74b22790-d53e-42cf-a176-a8bf7db0e0fe.jpg\"}",
@@ -24293,7 +24295,7 @@
       "yocoStock": 2
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::38": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 38\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Blue - 38\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
         "name": "Blue Sky - Blue - 38",
         "description": "Ladies Denim Shorts",
@@ -24301,13 +24303,14 @@
         "barcode": "",
         "category": "Denims",
         "subcategory": "Shorts",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796893875864-858b7884-f6d4-4e20-a9c8-1aca55e8e635",
       "name": "Blue Sky - Blue - 38",
       "syncedAt": "2026-12-10T09:11:24.116Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::30": {
       "hash": "{\"name\":\"Blue Sky - Denim - 30\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
