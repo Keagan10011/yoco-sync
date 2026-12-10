@@ -24037,12 +24037,12 @@
       "yocoStock": 2
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Grey::One Size": {
-      "hash": "{\"name\":\"Buloss - Grey - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/108a2264-cd0f-440b-9297-0ac01f10b424.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Grey - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100grey\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/108a2264-cd0f-440b-9297-0ac01f10b424.jpg\"}",
       "fields": {
         "name": "Buloss - Grey - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
         "price": 100,
-        "barcode": "",
+        "barcode": "tr13onesize101226100grey",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -24050,16 +24050,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890520333-d42f91a1-9666-4933-bb0f-91891b3a7e8e",
       "name": "Buloss - Grey - One Size",
-      "syncedAt": "2026-12-10T08:15:30.732Z",
+      "syncedAt": "2026-12-10T09:18:58.160Z",
       "yocoStock": 2
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Pink::One Size": {
-      "hash": "{\"name\":\"Buloss - Pink - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c092102-10b9-4388-84d8-704707ba772e.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Pink - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100pink\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c092102-10b9-4388-84d8-704707ba772e.jpg\"}",
       "fields": {
         "name": "Buloss - Pink - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
         "price": 100,
-        "barcode": "",
+        "barcode": "tr13onesize101226100pink",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -24067,16 +24067,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890559055-fac2b0c9-0572-415f-bd2c-9affff4d1654",
       "name": "Buloss - Pink - One Size",
-      "syncedAt": "2026-12-10T08:16:08.165Z",
+      "syncedAt": "2026-12-10T09:19:07.315Z",
       "yocoStock": 2
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Beige::One Size": {
-      "hash": "{\"name\":\"Buloss - Beige - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62248f6-39f9-42e9-a511-d93dbb7718dd.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Beige - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100beige\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62248f6-39f9-42e9-a511-d93dbb7718dd.jpg\"}",
       "fields": {
         "name": "Buloss - Beige - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
         "price": 100,
-        "barcode": "",
+        "barcode": "tr13onesize101226100beige",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -24084,16 +24084,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886656574-9d00e1d5-e476-487e-9319-0d19995fdfea",
       "name": "Buloss - Beige - One Size",
-      "syncedAt": "2026-12-10T08:16:22.270Z",
+      "syncedAt": "2026-12-10T09:19:14.605Z",
       "yocoStock": 2
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Black::One Size": {
-      "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/241d43b3-aad2-4d8c-b496-67c42ef9f1d5.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100black\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/241d43b3-aad2-4d8c-b496-67c42ef9f1d5.jpg\"}",
       "fields": {
         "name": "Buloss - Black - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
         "price": 100,
-        "barcode": "",
+        "barcode": "tr13onesize101226100black",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 3,
@@ -24101,16 +24101,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886692322-efee3504-be08-46c1-a338-0d0b2daaf70a",
       "name": "Buloss - Black - One Size",
-      "syncedAt": "2026-12-10T08:16:29.675Z",
+      "syncedAt": "2026-12-10T09:19:26.084Z",
       "yocoStock": 1
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::White::One Size": {
-      "hash": "{\"name\":\"Buloss - White - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b72a5a09-8a1a-4a0e-9a95-e1b754d28d58.jpg\"}",
+      "hash": "{\"name\":\"Buloss - White - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b72a5a09-8a1a-4a0e-9a95-e1b754d28d58.jpg\"}",
       "fields": {
         "name": "Buloss - White - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
         "price": 100,
-        "barcode": "",
+        "barcode": "tr13onesize101226100white",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -24118,16 +24118,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890612933-1368a6fb-5928-4043-aef9-8ac2800d48f2",
       "name": "Buloss - White - One Size",
-      "syncedAt": "2026-12-10T08:17:02.268Z",
+      "syncedAt": "2026-12-10T09:19:33.815Z",
       "yocoStock": 2
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Purple::One Size": {
-      "hash": "{\"name\":\"Buloss - Purple - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62a4315a-d335-4af0-a556-8d46f61219eb.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Purple - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62a4315a-d335-4af0-a556-8d46f61219eb.jpg\"}",
       "fields": {
         "name": "Buloss - Purple - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
         "price": 100,
-        "barcode": "",
+        "barcode": "tr13onesize101226100purple",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -24135,7 +24135,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890648371-c1ec0328-aad7-4867-9600-6609e5ac4fcf",
       "name": "Buloss - Purple - One Size",
-      "syncedAt": "2026-12-10T08:17:37.243Z",
+      "syncedAt": "2026-12-10T09:19:41.156Z",
       "yocoStock": 1
     },
     "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Grey::One Size": {
@@ -24307,6 +24307,91 @@
       "name": "Blue Sky - Blue - 38",
       "syncedAt": "2026-12-10T09:11:24.116Z",
       "yocoStock": 2
+    },
+    "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::30": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 30\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 30",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894598030-7d9c906f-fd7a-42c2-ac22-9682a16fa78a",
+      "name": "Blue Sky - Denim - 30",
+      "syncedAt": "2026-12-10T09:23:26.948Z",
+      "yocoStock": 1
+    },
+    "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::32": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 32\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 32",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894627579-9989a3be-db35-49eb-8dde-acdfca3bae73",
+      "name": "Blue Sky - Denim - 32",
+      "syncedAt": "2026-12-10T09:23:56.747Z",
+      "yocoStock": 1
+    },
+    "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::34": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 34\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 34",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894655254-4e6b2ac5-05f1-40c8-b479-bdac96195af2",
+      "name": "Blue Sky - Denim - 34",
+      "syncedAt": "2026-12-10T09:24:24.264Z",
+      "yocoStock": 2
+    },
+    "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::36": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 36\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 36",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894686386-44482e11-ee46-47c0-8abe-22ec790d0b82",
+      "name": "Blue Sky - Denim - 36",
+      "syncedAt": "2026-12-10T09:24:55.393Z",
+      "yocoStock": 1
+    },
+    "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::38": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 38",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894717277-5d70c2a5-2d53-42a5-a79f-b88adc2f63da",
+      "name": "Blue Sky - Denim - 38",
+      "syncedAt": "2026-12-10T09:25:25.424Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
