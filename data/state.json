@@ -23221,12 +23221,12 @@
       "yocoStock": 2
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016sm101226100pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - S/M",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
-        "barcode": "",
+        "barcode": "wz9016sm101226100pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 5,
@@ -23234,16 +23234,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816927403-486b97e4-d6a8-48e1-8113-b482327d98d1",
       "name": "BonBon Pants - Pattern 1 - S/M",
-      "syncedAt": "2026-12-09T12:10:21.490Z",
+      "syncedAt": "2026-12-10T09:46:13.175Z",
       "yocoStock": 5
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016lxl101226100pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - L/XL",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
-        "barcode": "",
+        "barcode": "wz9016lxl101226100pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 3,
@@ -23251,16 +23251,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816960225-bb58802c-6a49-4549-8b49-ea1f2433d78c",
       "name": "BonBon Pants - Pattern 1 - L/XL",
-      "syncedAt": "2026-12-09T12:10:28.098Z",
+      "syncedAt": "2026-12-10T09:46:25.498Z",
       "yocoStock": 3
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016xl2xl101226100pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - XL/2XL",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
-        "barcode": "",
+        "barcode": "wz9016xl2xl101226100pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 4,
@@ -23268,16 +23268,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816992780-40e53d93-08d6-4f48-ab8e-d479c731329e",
       "name": "BonBon Pants - Pattern 1 - XL/2XL",
-      "syncedAt": "2026-12-09T12:10:37.387Z",
+      "syncedAt": "2026-12-10T09:46:33.150Z",
       "yocoStock": 4
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016sm101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - S/M",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
-        "barcode": "",
+        "barcode": "wz9016sm101226100pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 4,
@@ -23285,16 +23285,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817030007-53cf01d1-16a4-4559-9ccc-101e301e59c7",
       "name": "BonBon Pants - Pattern 2 - S/M",
-      "syncedAt": "2026-12-09T12:10:44.152Z",
+      "syncedAt": "2026-12-10T09:46:40.798Z",
       "yocoStock": 4
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016lxl101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - L/XL",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
-        "barcode": "",
+        "barcode": "wz9016lxl101226100pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 4,
@@ -23302,16 +23302,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817061980-0d7f731e-e012-4674-8de0-39834cc1823d",
       "name": "BonBon Pants - Pattern 2 - L/XL",
-      "syncedAt": "2026-12-09T12:10:50.857Z",
+      "syncedAt": "2026-12-10T09:46:48.241Z",
       "yocoStock": 4
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::XL/2XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - XL/2XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016xl2xl101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - XL/2XL",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
         "price": 100,
-        "barcode": "",
+        "barcode": "wz9016xl2xl101226100pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 4,
@@ -23319,7 +23319,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817094612-a5088820-104e-41ec-9d9b-7c0c3b507749",
       "name": "BonBon Pants - Pattern 2 - XL/2XL",
-      "syncedAt": "2026-12-09T12:10:58.745Z",
+      "syncedAt": "2026-12-10T09:46:58.530Z",
       "yocoStock": 4
     },
     "prod-ac3b9bcd-9c2c-4e2e-92d5-9dd2e8e5b0cd::Pattern 1::One Size": {
@@ -24392,6 +24392,70 @@
       "name": "Blue Sky - Denim - 38",
       "syncedAt": "2026-12-10T09:25:25.424Z",
       "yocoStock": 1
+    },
+    "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::32": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 32\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 32",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894627579-9989a3be-db35-49eb-8dde-acdfca3bae73",
+      "name": "Blue Sky - Denim - 32",
+      "syncedAt": "2026-12-10T09:49:43.770Z"
+    },
+    "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::34": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 34\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 34",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894655254-4e6b2ac5-05f1-40c8-b479-bdac96195af2",
+      "name": "Blue Sky - Denim - 34",
+      "syncedAt": "2026-12-10T09:49:49.636Z"
+    },
+    "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::36": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 36\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 36",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894686386-44482e11-ee46-47c0-8abe-22ec790d0b82",
+      "name": "Blue Sky - Denim - 36",
+      "syncedAt": "2026-12-10T09:49:55.169Z"
+    },
+    "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::38": {
+      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "fields": {
+        "name": "Blue Sky - Denim - 38",
+        "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
+        "price": 200,
+        "barcode": "",
+        "category": "Denims",
+        "subcategory": "Shorts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894717277-5d70c2a5-2d53-42a5-a79f-b88adc2f63da",
+      "name": "Blue Sky - Denim - 38",
+      "syncedAt": "2026-12-10T09:50:01.246Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
