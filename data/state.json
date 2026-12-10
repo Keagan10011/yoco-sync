@@ -23335,12 +23335,12 @@
       "yocoStock": 10
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::L": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Blue - L",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026l101226160blue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23348,16 +23348,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819162705-ab64ac5d-1d44-475a-b636-8e51f81f56f2",
       "name": "Miaozixi Palazzo Pants - Blue - L",
-      "syncedAt": "2026-12-09T12:26:11.412Z",
+      "syncedAt": "2026-12-10T08:17:47.788Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::M": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026m101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Blue - M",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026m101226160blue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23365,16 +23365,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819196682-336f628e-93dd-42f0-b89e-cc7b81bb7c63",
       "name": "Miaozixi Palazzo Pants - Blue - M",
-      "syncedAt": "2026-12-09T12:26:45.961Z",
+      "syncedAt": "2026-12-10T08:17:55.680Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026xl101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Blue - XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026xl101226160blue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23382,16 +23382,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819230222-7658ff38-9613-4ebb-8d56-e1bb7bc336cc",
       "name": "Miaozixi Palazzo Pants - Blue - XL",
-      "syncedAt": "2026-12-09T12:27:19.131Z",
+      "syncedAt": "2026-12-10T08:18:03.285Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::2XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10262xl101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Blue - 2XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "10262xl101226160blue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23399,16 +23399,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819262932-23dfe567-685a-4c0a-be1e-b9a52c8d0f3e",
       "name": "Miaozixi Palazzo Pants - Blue - 2XL",
-      "syncedAt": "2026-12-09T12:27:51.971Z",
+      "syncedAt": "2026-12-10T08:18:11.557Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::3XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10263xl101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Blue - 3XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "10263xl101226160blue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23416,16 +23416,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819296912-96adb9cc-995a-453c-bb22-fa0d4db0988d",
       "name": "Miaozixi Palazzo Pants - Blue - 3XL",
-      "syncedAt": "2026-12-09T12:28:25.367Z",
+      "syncedAt": "2026-12-10T08:18:22.506Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::L": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Green - L",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026l101226160green",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23433,16 +23433,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819331434-e251f133-0ec0-4d7c-a24c-70c11b30a85f",
       "name": "Miaozixi Palazzo Pants - Green - L",
-      "syncedAt": "2026-12-09T12:29:00.301Z",
+      "syncedAt": "2026-12-10T08:18:29.986Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::M": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026m101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Green - M",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026m101226160green",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23450,16 +23450,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819365450-5bf0cfba-3fca-457a-92bb-20c579c2cb50",
       "name": "Miaozixi Palazzo Pants - Green - M",
-      "syncedAt": "2026-12-09T12:29:33.301Z",
+      "syncedAt": "2026-12-10T08:18:37.775Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Green - XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026xl101226160green",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23467,16 +23467,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819398827-005176c3-7b31-4d75-b97d-085758c24563",
       "name": "Miaozixi Palazzo Pants - Green - XL",
-      "syncedAt": "2026-12-09T12:30:07.251Z",
+      "syncedAt": "2026-12-10T08:18:45.543Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::2XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10262xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Green - 2XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "10262xl101226160green",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23484,16 +23484,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819434017-8f549273-2525-46bd-9cdc-811fc918923f",
       "name": "Miaozixi Palazzo Pants - Green - 2XL",
-      "syncedAt": "2026-12-09T12:30:42.609Z",
+      "syncedAt": "2026-12-10T08:18:56.719Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::3XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10263xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Green - 3XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "10263xl101226160green",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23501,16 +23501,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819466775-1eac8202-60ba-4895-8dfc-c9b634077bd4",
       "name": "Miaozixi Palazzo Pants - Green - 3XL",
-      "syncedAt": "2026-12-09T12:31:15.790Z",
+      "syncedAt": "2026-12-10T08:19:04.074Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Purple::L": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Purple - L",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026l101226160purple",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23518,16 +23518,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819500808-c048b2cc-5514-4304-9343-3e54ab5bcd38",
       "name": "Miaozixi Palazzo Pants - Purple - L",
-      "syncedAt": "2026-12-09T12:31:49.103Z",
+      "syncedAt": "2026-12-10T08:19:11.796Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Purple::M": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026m101226160purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Purple - M",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026m101226160purple",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23535,16 +23535,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819533925-794df994-84c1-4fe9-96b2-0102dfc458d0",
       "name": "Miaozixi Palazzo Pants - Purple - M",
-      "syncedAt": "2026-12-09T12:32:22.450Z",
+      "syncedAt": "2026-12-10T08:19:19.469Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Purple::XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026xl101226160purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Purple - XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026xl101226160purple",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23552,16 +23552,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819566651-e79105fd-e53a-478c-8f5f-ace712559943",
       "name": "Miaozixi Palazzo Pants - Purple - XL",
-      "syncedAt": "2026-12-09T12:32:54.927Z",
+      "syncedAt": "2026-12-10T08:19:29.173Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Purple::2XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10262xl101226160purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Purple - 2XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "10262xl101226160purple",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23569,16 +23569,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819600520-76476cdf-0e9f-4e39-be6d-46a0af724933",
       "name": "Miaozixi Palazzo Pants - Purple - 2XL",
-      "syncedAt": "2026-12-09T12:33:28.472Z",
+      "syncedAt": "2026-12-10T08:19:36.798Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Purple::3XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10263xl101226160purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Purple - 3XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "10263xl101226160purple",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23586,16 +23586,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819633879-59c654eb-1254-4aba-afe5-df2cf959df41",
       "name": "Miaozixi Palazzo Pants - Purple - 3XL",
-      "syncedAt": "2026-12-09T12:34:02.274Z",
+      "syncedAt": "2026-12-10T08:19:44.305Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Dusty Blue::L": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Dusty Blue - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53a0d2df-b18f-4634-8db9-cbd50ba4dc57.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Dusty Blue - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160dustyblue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53a0d2df-b18f-4634-8db9-cbd50ba4dc57.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Dusty Blue - L",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026l101226160dustyblue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23603,16 +23603,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819666711-594a8b85-ef09-41b5-9233-0f6e3dc3b472",
       "name": "Miaozixi Palazzo Pants - Dusty Blue - L",
-      "syncedAt": "2026-12-09T12:34:35.721Z",
+      "syncedAt": "2026-12-10T08:19:52.194Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Dusty Blue::M": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Dusty Blue - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53a0d2df-b18f-4634-8db9-cbd50ba4dc57.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Dusty Blue - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026m101226160dustyblue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53a0d2df-b18f-4634-8db9-cbd50ba4dc57.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Dusty Blue - M",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026m101226160dustyblue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 2,
@@ -23620,16 +23620,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819699472-8883b1be-91ce-4d48-a22d-11554cb3546d",
       "name": "Miaozixi Palazzo Pants - Dusty Blue - M",
-      "syncedAt": "2026-12-09T12:35:08.556Z",
+      "syncedAt": "2026-12-10T08:20:02.915Z",
       "yocoStock": 2
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Dusty Blue::XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Dusty Blue - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53a0d2df-b18f-4634-8db9-cbd50ba4dc57.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Dusty Blue - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026xl101226160dustyblue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53a0d2df-b18f-4634-8db9-cbd50ba4dc57.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Dusty Blue - XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "1026xl101226160dustyblue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23637,16 +23637,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819733949-9856ba19-196f-4480-a7ce-560b39541740",
       "name": "Miaozixi Palazzo Pants - Dusty Blue - XL",
-      "syncedAt": "2026-12-09T12:35:42.558Z",
+      "syncedAt": "2026-12-10T08:20:10.928Z",
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Dusty Blue::3XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Dusty Blue - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53a0d2df-b18f-4634-8db9-cbd50ba4dc57.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Dusty Blue - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10263xl101226160dustyblue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53a0d2df-b18f-4634-8db9-cbd50ba4dc57.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Dusty Blue - 3XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
         "price": 160,
-        "barcode": "",
+        "barcode": "10263xl101226160dustyblue",
         "category": "Pants",
         "subcategory": "Ladies",
         "stock": 1,
@@ -23654,7 +23654,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819768337-2796a858-7ecc-44dc-b5cc-3e52fae388e0",
       "name": "Miaozixi Palazzo Pants - Dusty Blue - 3XL",
-      "syncedAt": "2026-12-09T12:36:16.789Z",
+      "syncedAt": "2026-12-10T08:20:18.370Z",
       "yocoStock": 1
     },
     "prod-c7c6f38f-52ec-41f0-9a9f-8971107178ac::Blue::One Size": {
@@ -24028,7 +24028,93 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890520333-d42f91a1-9666-4933-bb0f-91891b3a7e8e",
       "name": "Buloss - Grey - One Size",
-      "syncedAt": "2026-12-10T08:15:30.732Z"
+      "syncedAt": "2026-12-10T08:15:30.732Z",
+      "yocoStock": 2
+    },
+    "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Pink::One Size": {
+      "hash": "{\"name\":\"Buloss - Pink - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c092102-10b9-4388-84d8-704707ba772e.jpg\"}",
+      "fields": {
+        "name": "Buloss - Pink - One Size",
+        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
+        "price": 100,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c092102-10b9-4388-84d8-704707ba772e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890559055-fac2b0c9-0572-415f-bd2c-9affff4d1654",
+      "name": "Buloss - Pink - One Size",
+      "syncedAt": "2026-12-10T08:16:08.165Z",
+      "yocoStock": 2
+    },
+    "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Beige::One Size": {
+      "hash": "{\"name\":\"Buloss - Beige - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62248f6-39f9-42e9-a511-d93dbb7718dd.jpg\"}",
+      "fields": {
+        "name": "Buloss - Beige - One Size",
+        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
+        "price": 100,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62248f6-39f9-42e9-a511-d93dbb7718dd.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886656574-9d00e1d5-e476-487e-9319-0d19995fdfea",
+      "name": "Buloss - Beige - One Size",
+      "syncedAt": "2026-12-10T08:16:22.270Z",
+      "yocoStock": 2
+    },
+    "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Black::One Size": {
+      "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/241d43b3-aad2-4d8c-b496-67c42ef9f1d5.jpg\"}",
+      "fields": {
+        "name": "Buloss - Black - One Size",
+        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
+        "price": 100,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/241d43b3-aad2-4d8c-b496-67c42ef9f1d5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886692322-efee3504-be08-46c1-a338-0d0b2daaf70a",
+      "name": "Buloss - Black - One Size",
+      "syncedAt": "2026-12-10T08:16:29.675Z",
+      "yocoStock": 1
+    },
+    "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::White::One Size": {
+      "hash": "{\"name\":\"Buloss - White - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b72a5a09-8a1a-4a0e-9a95-e1b754d28d58.jpg\"}",
+      "fields": {
+        "name": "Buloss - White - One Size",
+        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
+        "price": 100,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b72a5a09-8a1a-4a0e-9a95-e1b754d28d58.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890612933-1368a6fb-5928-4043-aef9-8ac2800d48f2",
+      "name": "Buloss - White - One Size",
+      "syncedAt": "2026-12-10T08:17:02.268Z",
+      "yocoStock": 2
+    },
+    "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Purple::One Size": {
+      "hash": "{\"name\":\"Buloss - Purple - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62a4315a-d335-4af0-a556-8d46f61219eb.jpg\"}",
+      "fields": {
+        "name": "Buloss - Purple - One Size",
+        "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
+        "price": 100,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "Ladies",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62a4315a-d335-4af0-a556-8d46f61219eb.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890648371-c1ec0328-aad7-4867-9600-6609e5ac4fcf",
+      "name": "Buloss - Purple - One Size",
+      "syncedAt": "2026-12-10T08:17:37.243Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
