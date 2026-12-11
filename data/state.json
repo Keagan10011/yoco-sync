@@ -15256,23 +15256,6 @@
       "syncedAt": "2026-11-30T08:17:48.672Z",
       "yocoStock": 1
     },
-    "prod-576c8e9e-f39c-40c8-8f14-06ff309b8371::Turquoise::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Turquoise - One Size\",\"description\":\"Beautiful Necklace that is not at all heavy.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5764b72a-8434-4581-8bd8-d01358b03eb8.jpg\"}",
-      "fields": {
-        "name": "Fashion Jewelry - Turquoise - One Size",
-        "description": "Beautiful Necklace that is not at all heavy.",
-        "price": 50,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Necklace",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5764b72a-8434-4581-8bd8-d01358b03eb8.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795788411379-e4d25a1e-c38d-47fd-8bb2-833648c035ef",
-      "name": "Fashion Jewelry - Turquoise - One Size",
-      "syncedAt": "2026-11-30T08:17:56.779Z",
-      "yocoStock": 1
-    },
     "prod-576c8e9e-f39c-40c8-8f14-06ff309b8371::Light Brown::One Size": {
       "hash": "{\"name\":\"Fashion Jewelry - Light Brown - One Size\",\"description\":\"Beautiful Necklace that is not at all heavy.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c11dc02-d0a7-48b6-890e-3624cb4999d9.jpg\"}",
       "fields": {
@@ -16090,7 +16073,7 @@
       "yocoStock": 2
     },
     "prod-c0636044-43ff-4ce1-aa80-d55fc7b79561::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish sunflower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79be8116-754d-43f8-bcb2-3b39db98fd66.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish sunflower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79be8116-754d-43f8-bcb2-3b39db98fd66.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Stylish sunflower earrings",
@@ -16098,13 +16081,13 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/79be8116-754d-43f8-bcb2-3b39db98fd66.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
-      "syncedAt": "2026-11-30T08:06:40.814Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-11T14:10:29.539Z",
+      "yocoStock": 2
     },
     "prod-c0636044-43ff-4ce1-aa80-d55fc7b79561::Sunflower Yellow::One Size": {
       "hash": "{\"name\":\"Shining Girl - Sunflower Yellow - One Size\",\"description\":\"Stylish sunflower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/825ab3c3-3e8a-4b20-921c-33d3a30dd8c0.jpg\"}",
@@ -16124,156 +16107,156 @@
       "yocoStock": 2
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::Blue::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Blue - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3a7f6ee5-af0e-426b-8412-dd7d58da1a88.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - Blue - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3a7f6ee5-af0e-426b-8412-dd7d58da1a88.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - Blue - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3a7f6ee5-af0e-426b-8412-dd7d58da1a88.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795788276888-eae0fbc9-d7a3-40ab-9df3-439db40887e1",
       "name": "Fashion Jewelry - Blue - One Size",
-      "syncedAt": "2026-11-30T08:28:20.806Z",
+      "syncedAt": "2026-12-11T14:06:36.534Z",
       "yocoStock": 1
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::Grey::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Grey - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f8f22133-7237-4928-ab5e-2a14393df3c1.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - Grey - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f8f22133-7237-4928-ab5e-2a14393df3c1.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - Grey - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f8f22133-7237-4928-ab5e-2a14393df3c1.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796027325913-6e19bec3-3651-4a1e-90e9-46ebb59c7b2f",
       "name": "Fashion Jewelry - Grey - One Size",
-      "syncedAt": "2026-11-30T08:28:55.335Z",
+      "syncedAt": "2026-12-11T14:06:43.857Z",
       "yocoStock": 2
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::Pink::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Pink - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3465fcb0-047d-4995-ab43-41a0867b5be8.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - Pink - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3465fcb0-047d-4995-ab43-41a0867b5be8.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - Pink - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3465fcb0-047d-4995-ab43-41a0867b5be8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795788310992-5d4835fd-6b56-4c65-ab40-02bab61d546b",
       "name": "Fashion Jewelry - Pink - One Size",
-      "syncedAt": "2026-11-30T08:29:01.647Z",
+      "syncedAt": "2026-12-11T14:06:53.085Z",
       "yocoStock": 2
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::White::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - White - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef6f9b9-02b4-4fec-8729-a66fbd11a565.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - White - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef6f9b9-02b4-4fec-8729-a66fbd11a565.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - White - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5ef6f9b9-02b4-4fec-8729-a66fbd11a565.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796027364282-77481c19-3dc8-4a40-8b21-3cc0de219abc",
       "name": "Fashion Jewelry - White - One Size",
-      "syncedAt": "2026-11-30T08:29:33.172Z",
+      "syncedAt": "2026-12-11T14:07:00.392Z",
       "yocoStock": 1
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::Orange::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Orange - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0448074c-4472-4d29-8d42-6fedb18852f3.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - Orange - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0448074c-4472-4d29-8d42-6fedb18852f3.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - Orange - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0448074c-4472-4d29-8d42-6fedb18852f3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795788377676-02440433-50f2-4acb-af88-2bd17870ecb1",
       "name": "Fashion Jewelry - Orange - One Size",
-      "syncedAt": "2026-11-30T08:29:38.864Z",
+      "syncedAt": "2026-12-11T14:07:07.001Z",
       "yocoStock": 1
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::Turquoise::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Turquoise - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c79a528-d923-4fe1-bde2-e02d150bc61b.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - Turquoise - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c79a528-d923-4fe1-bde2-e02d150bc61b.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - Turquoise - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c79a528-d923-4fe1-bde2-e02d150bc61b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795788411379-e4d25a1e-c38d-47fd-8bb2-833648c035ef",
       "name": "Fashion Jewelry - Turquoise - One Size",
-      "syncedAt": "2026-11-30T08:29:44.867Z",
+      "syncedAt": "2026-12-11T14:07:14.123Z",
       "yocoStock": 1
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::Light Pink::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Light Pink - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/350c22d5-2730-49cb-915a-17fef93f21d3.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - Light Pink - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/350c22d5-2730-49cb-915a-17fef93f21d3.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - Light Pink - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/350c22d5-2730-49cb-915a-17fef93f21d3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796027408163-ba314199-1987-47f7-bf53-c951368f3331",
       "name": "Fashion Jewelry - Light Pink - One Size",
-      "syncedAt": "2026-11-30T08:30:18.244Z",
+      "syncedAt": "2026-12-11T14:07:23.952Z",
       "yocoStock": 1
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::Brown/Beige::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Brown/Beige - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bea484d-16db-4db9-8309-0985cb60dd4d.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - Brown/Beige - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bea484d-16db-4db9-8309-0985cb60dd4d.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - Brown/Beige - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bea484d-16db-4db9-8309-0985cb60dd4d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796027442352-972ac15a-cd49-4c1c-8f24-97487d669ece",
       "name": "Fashion Jewelry - Brown/Beige - One Size",
-      "syncedAt": "2026-11-30T08:30:51.977Z",
+      "syncedAt": "2026-12-11T14:07:30.848Z",
       "yocoStock": 1
     },
     "prod-b7124cc7-80ea-4d54-8770-74d1b7bf7227::Turquoise/Yellow::One Size": {
-      "hash": "{\"name\":\"Fashion Jewelry - Turquoise/Yellow - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a161439f-ae87-4c2c-99b0-223cb9c533b8.jpg\"}",
+      "hash": "{\"name\":\"Fashion Jewelry - Turquoise/Yellow - One Size\",\"description\":\"Stylish necklaces\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a161439f-ae87-4c2c-99b0-223cb9c533b8.jpg\"}",
       "fields": {
         "name": "Fashion Jewelry - Turquoise/Yellow - One Size",
         "description": "Stylish necklaces",
         "price": 50,
         "barcode": "",
         "category": "Accessories",
-        "subcategory": "Earrings",
+        "subcategory": "Necklace",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a161439f-ae87-4c2c-99b0-223cb9c533b8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796027476284-348636a0-9588-4311-b0b5-3eb954a156b6",
       "name": "Fashion Jewelry - Turquoise/Yellow - One Size",
-      "syncedAt": "2026-11-30T08:31:25.366Z",
+      "syncedAt": "2026-12-11T14:07:37.789Z",
       "yocoStock": 2
     },
     "prod-c0722915-d064-4562-b37f-c2767fdac0f0::Grey::One Size": {
@@ -16805,7 +16788,7 @@
       "yocoStock": 6
     },
     "prod-d82cc48a-fc4b-4a35-ad90-fd71c5b1f058::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Colorful butterfly earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59110dbe-4aaa-4c8d-bb16-502819cf25de.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Colorful butterfly earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59110dbe-4aaa-4c8d-bb16-502819cf25de.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Colorful butterfly earrings",
@@ -16813,13 +16796,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59110dbe-4aaa-4c8d-bb16-502819cf25de.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-11-30T11:19:19.335Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-d82cc48a-fc4b-4a35-ad90-fd71c5b1f058::Blue::One Size": {
       "hash": "{\"name\":\"Shining Girl - Blue - One Size\",\"description\":\"Colorful butterfly earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b00d2c76-9d1d-4f44-b286-dff0d80aa424.jpg\"}",
@@ -17451,7 +17435,7 @@
       "yocoStock": 2
     },
     "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381ce569-25dd-414a-a871-f91ef589f186.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381ce569-25dd-414a-a871-f91ef589f186.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "5.5cm long shell earrings.",
@@ -17459,16 +17443,17 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381ce569-25dd-414a-a871-f91ef589f186.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-12-01T07:10:35.763Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66962c86-6e35-4a9a-895f-0e92309c4731.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66962c86-6e35-4a9a-895f-0e92309c4731.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Stylish Earings",
@@ -17476,16 +17461,17 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/66962c86-6e35-4a9a-895f-0e92309c4731.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-12-01T07:22:05.123Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-b121752c-531a-4ab1-8497-913ad1580276::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Star Fish stylish earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1bba0577-4f9b-4d72-8d3b-0359ac8ea454.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Star Fish stylish earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1bba0577-4f9b-4d72-8d3b-0359ac8ea454.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Star Fish stylish earrings",
@@ -17493,16 +17479,17 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1bba0577-4f9b-4d72-8d3b-0359ac8ea454.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-12-01T07:26:56.932Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-c20d5137-5eb4-48f4-9352-9ff744a6c43e::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish J Hook earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c092d2ba-eb5b-4e35-afe0-85b3a3d1dc39.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish J Hook earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c092d2ba-eb5b-4e35-afe0-85b3a3d1dc39.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Stylish J Hook earrings",
@@ -17510,16 +17497,17 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c092d2ba-eb5b-4e35-afe0-85b3a3d1dc39.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-12-01T07:27:35.209Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-607401b9-c357-494d-ae5d-9ef30e5cc055::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish Leaf earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7c315bc-3ade-4fca-940b-6bd9aa6cac1c.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish Leaf earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7c315bc-3ade-4fca-940b-6bd9aa6cac1c.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Stylish Leaf earrings",
@@ -17527,13 +17515,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b7c315bc-3ade-4fca-940b-6bd9aa6cac1c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-12-01T07:30:35.664Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Grey::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for R90.\\n45% Cotton, 40% Nylon, 15% Spandex.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f75ca2f-1f3c-4bc9-a96f-d440f955a41f.jpg\"}",
@@ -17553,7 +17542,7 @@
       "yocoStock": 2
     },
     "prod-505d4168-411e-4933-827c-3ba47044e0a6::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/49cfdc9a-1a0e-4527-a327-0bed8786aa4e.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish diamond flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/49cfdc9a-1a0e-4527-a327-0bed8786aa4e.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Stylish diamond flower earrings",
@@ -17561,16 +17550,17 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/49cfdc9a-1a0e-4527-a327-0bed8786aa4e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-12-01T07:56:28.024Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-1abcd4ba-e87b-402f-b6f2-40b262486f49::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish small Shell earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf3e8e57-cab8-4c78-a76e-7e7380a919d0.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish small Shell earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf3e8e57-cab8-4c78-a76e-7e7380a919d0.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Stylish small Shell earrings",
@@ -17578,16 +17568,17 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf3e8e57-cab8-4c78-a76e-7e7380a919d0.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-12-01T07:56:33.825Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Red::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec91505c-0857-499f-9389-ada2b576b624.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Red - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec91505c-0857-499f-9389-ada2b576b624.jpg\"}",
       "fields": {
         "name": "Shining Girl - Red - One Size",
         "description": "Stylish horse shoe earrings",
@@ -17595,13 +17586,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec91505c-0857-499f-9389-ada2b576b624.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796025991191-733fea23-d9c8-4dc9-8163-63805c79d3af",
       "name": "Shining Girl - Red - One Size",
       "syncedAt": "2026-12-01T07:56:39.721Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-c7f91b73-0b6e-42f5-819a-07944241e7f2::Black::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"Ladies secret socks.\\nBuy 5 for R90.\\n45% Cotton, 40% Nylon, 15% Spandex.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Socks\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1a4f9fcf-7d99-4e0a-82b1-b73d64880e1b.jpg\"}",
