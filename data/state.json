@@ -3855,10 +3855,21 @@
       "yocoStock": 1
     },
     "prod-79b21386-ffac-4aa9-b60c-46029c2c66f5::Red::L": {
-      "hash": "{\"name\":\"NFC Short Capri Pants - Red - L\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116l191126180red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6560d948-eab7-4899-b9c3-a2e2d113dd72.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"NFC Short Capri Pants - Red - L\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116l191126180red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6560d948-eab7-4899-b9c3-a2e2d113dd72.jpg\"}",
+      "fields": {
+        "name": "NFC Short Capri Pants - Red - L",
+        "description": "Fashionable Short Capri Spandex Pants",
+        "price": 180,
+        "barcode": "5116l191126180red",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6560d948-eab7-4899-b9c3-a2e2d113dd72.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796981981570-420ac5db-3161-4c58-87be-de37ba0b586b",
       "name": "NFC Short Capri Pants - Red - L",
-      "baseline": true
+      "syncedAt": "2026-12-11T09:39:51.027Z",
+      "yocoStock": 1
     },
     "prod-79b21386-ffac-4aa9-b60c-46029c2c66f5::Khaki::L": {
       "hash": "{\"name\":\"NFC Short Capri Pants - Khaki - L\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116l191126180khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9d08781b-73ac-4d6a-b19d-a3bb65758f4d.jpg\"}",
@@ -3929,12 +3940,6 @@
       "name": "NFC Short Capri Pants - Red - XL",
       "baseline": true
     },
-    "prod-f3f08f52-7624-4622-82de-a684ae57f664::Grey::XL": {
-      "hash": "{\"name\":\"NFC Short Capri Pants - Grey - XL\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116xl191126180grey\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ddd5a675-74a5-409a-a2cb-5f963d99ad08.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC Short Capri Pants - Grey - XL",
-      "baseline": true
-    },
     "prod-f3f08f52-7624-4622-82de-a684ae57f664::Khaki::XL": {
       "hash": "{\"name\":\"NFC Short Capri Pants - Khaki - XL\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116xl191126180khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6468a6f8-d6f4-43cd-9490-bca1656c1fa9.jpg\"}",
       "yocoUrl": null,
@@ -3945,12 +3950,6 @@
       "hash": "{\"name\":\"NFC Short Capri Pants - White - XL\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116xl191126180white\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/466cefb9-1aab-4c64-9677-7ed1b1447792.jpg\"}",
       "yocoUrl": null,
       "name": "NFC Short Capri Pants - White - XL",
-      "baseline": true
-    },
-    "prod-f3f08f52-7624-4622-82de-a684ae57f664::Black::XL": {
-      "hash": "{\"name\":\"NFC Short Capri Pants - Black - XL\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116xl191126180black\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/86d05b95-e892-4a6e-98dd-8dd59b2b8a22.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC Short Capri Pants - Black - XL",
       "baseline": true
     },
     "prod-86e871cc-d87e-4bb7-b02d-9d2ec11818d5::Dark Floral::L": {
@@ -4050,12 +4049,6 @@
       "hash": "{\"name\":\"NFC Short Capri Pants - Khaki - 2XL\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"51162xl191126180khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/418a5525-eed3-45fc-bce5-ec7e46d43599.jpg\"}",
       "yocoUrl": null,
       "name": "NFC Short Capri Pants - Khaki - 2XL",
-      "baseline": true
-    },
-    "prod-3e30de3a-360c-43c9-9ed9-a85847e03223::White::2XL": {
-      "hash": "{\"name\":\"NFC Short Capri Pants - White - 2XL\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"51162xl191126180white\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/42d3aeb6-8056-4e5b-af5b-3f1207d1f5d7.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC Short Capri Pants - White - 2XL",
       "baseline": true
     },
     "prod-5278ac6f-6697-427e-8d8f-902c25f23f18::Denim::26": {
@@ -24914,6 +24907,23 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796977891376-e79f0dd7-d96b-4518-8b9f-600ecf8cd23d",
       "name": "Angel Heat - White - 2XL",
       "syncedAt": "2026-12-11T08:31:41.548Z",
+      "yocoStock": 1
+    },
+    "prod-79b21386-ffac-4aa9-b60c-46029c2c66f5::Grey::L": {
+      "hash": "{\"name\":\"NFC Short Capri Pants - Grey - L\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/da0d0f34-687b-484a-9588-8a5a030c0f2b.jpg\"}",
+      "fields": {
+        "name": "NFC Short Capri Pants - Grey - L",
+        "description": "Fashionable Short Capri Spandex Pants",
+        "price": 180,
+        "barcode": "",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/da0d0f34-687b-484a-9588-8a5a030c0f2b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796982017750-7eae677a-4dd8-4ef7-9795-667e141c68ec",
+      "name": "NFC Short Capri Pants - Grey - L",
+      "syncedAt": "2026-12-11T09:40:26.154Z",
       "yocoStock": 1
     }
   },
