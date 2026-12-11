@@ -19755,7 +19755,7 @@
       "yocoStock": 2
     },
     "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Pink::One Size": {
-      "hash": "{\"name\":\"Girls Underwear - Pink - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d80db014-bb9c-4e2d-9805-ad77673df32a.jpg\"}",
+      "hash": "{\"name\":\"Girls Underwear - Pink - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d80db014-bb9c-4e2d-9805-ad77673df32a.jpg\"}",
       "fields": {
         "name": "Girls Underwear - Pink - One Size",
         "description": "One size girls Underwear.\nStretchy material.",
@@ -19763,16 +19763,16 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d80db014-bb9c-4e2d-9805-ad77673df32a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796283764580-443fae9c-a7be-4ad8-aeb7-33d0ca971b9d",
       "name": "Girls Underwear - Pink - One Size",
-      "syncedAt": "2026-12-03T07:42:53.587Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:28:16.283Z",
+      "yocoStock": 2
     },
     "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Peach::One Size": {
-      "hash": "{\"name\":\"Girls Underwear - Peach - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c3dbd652-9fd8-4900-9be1-e015e1a3ccd3.jpg\"}",
+      "hash": "{\"name\":\"Girls Underwear - Peach - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c3dbd652-9fd8-4900-9be1-e015e1a3ccd3.jpg\"}",
       "fields": {
         "name": "Girls Underwear - Peach - One Size",
         "description": "One size girls Underwear.\nStretchy material.",
@@ -19780,13 +19780,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c3dbd652-9fd8-4900-9be1-e015e1a3ccd3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796283796100-fb777ead-9208-443e-85b6-ce2b78d21c58",
       "name": "Girls Underwear - Peach - One Size",
-      "syncedAt": "2026-12-03T07:43:25.410Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:28:27.095Z",
+      "yocoStock": 2
     },
     "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Hot Pink::One Size": {
       "hash": "{\"name\":\"Girls Underwear - Hot Pink - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cc849dcd-d4c5-4c79-8ddb-608e2972a1ce.jpg\"}",
@@ -19806,7 +19806,7 @@
       "yocoStock": 1
     },
     "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Coral Pink::One Size": {
-      "hash": "{\"name\":\"Girls Underwear - Coral Pink - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/114ac8a5-705b-48e8-9fc6-42700aa1c43a.jpg\"}",
+      "hash": "{\"name\":\"Girls Underwear - Coral Pink - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/114ac8a5-705b-48e8-9fc6-42700aa1c43a.jpg\"}",
       "fields": {
         "name": "Girls Underwear - Coral Pink - One Size",
         "description": "One size girls Underwear.\nStretchy material.",
@@ -19814,16 +19814,16 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 1,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/114ac8a5-705b-48e8-9fc6-42700aa1c43a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796283864287-e21ce580-a788-43b9-9d36-a0e328f6e410",
       "name": "Girls Underwear - Coral Pink - One Size",
-      "syncedAt": "2026-12-03T07:44:33.929Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:28:40.524Z",
+      "yocoStock": 3
     },
     "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Light Pink::One Size": {
-      "hash": "{\"name\":\"Girls Underwear - Light Pink - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3d38e87-e4d3-4572-b9d1-36a7c8ac843e.jpg\"}",
+      "hash": "{\"name\":\"Girls Underwear - Light Pink - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3d38e87-e4d3-4572-b9d1-36a7c8ac843e.jpg\"}",
       "fields": {
         "name": "Girls Underwear - Light Pink - One Size",
         "description": "One size girls Underwear.\nStretchy material.",
@@ -19831,13 +19831,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b3d38e87-e4d3-4572-b9d1-36a7c8ac843e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796283897786-4ec04d7b-dc55-4060-8a58-37a93a07449e",
       "name": "Girls Underwear - Light Pink - One Size",
-      "syncedAt": "2026-12-03T07:45:08.226Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:28:51.505Z",
+      "yocoStock": 2
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Blue::4-6": {
       "hash": "{\"name\":\"Buloss - Blue - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg\"}",
@@ -19874,7 +19874,7 @@
       "yocoStock": 1
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Blue::8-10": {
-      "hash": "{\"name\":\"Buloss - Blue - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Blue - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg\"}",
       "fields": {
         "name": "Buloss - Blue - 8-10",
         "description": "Girls Underwear\n95% Cotton \n5% Spandex",
@@ -19882,13 +19882,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/659ccfe6-e8a5-401c-8f41-50be3c9ac5a3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288127236-9b033897-a1b8-418c-a7b4-aa224194d68c",
       "name": "Buloss - Blue - 8-10",
-      "syncedAt": "2026-12-03T08:55:35.316Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-11T07:29:04.266Z",
+      "yocoStock": 2
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Pink::6-8": {
       "hash": "{\"name\":\"Buloss - Pink - 6-8\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381bbe8f-9dfd-42ed-9574-133c0b7ad1d6.jpg\"}",
@@ -19908,7 +19908,7 @@
       "yocoStock": 4
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Pink::8-10": {
-      "hash": "{\"name\":\"Buloss - Pink - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381bbe8f-9dfd-42ed-9574-133c0b7ad1d6.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Pink - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381bbe8f-9dfd-42ed-9574-133c0b7ad1d6.jpg\"}",
       "fields": {
         "name": "Buloss - Pink - 8-10",
         "description": "Girls Underwear\n95% Cotton \n5% Spandex",
@@ -19916,13 +19916,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/381bbe8f-9dfd-42ed-9574-133c0b7ad1d6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288190271-e9c69d19-8d3b-4711-a148-81410c770349",
       "name": "Buloss - Pink - 8-10",
-      "syncedAt": "2026-12-03T08:56:38.513Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-11T07:29:14.548Z",
+      "yocoStock": 2
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Beige::4-6": {
       "hash": "{\"name\":\"Buloss - Beige - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cf7f240e-43f3-4126-93db-a77133536c9c.jpg\"}",
@@ -19993,7 +19993,7 @@
       "yocoStock": 1
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Turquoise::4-6": {
-      "hash": "{\"name\":\"Buloss - Turquoise - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8d7466f3-8766-41a0-aeb3-361507cbcd3d.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Turquoise - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8d7466f3-8766-41a0-aeb3-361507cbcd3d.jpg\"}",
       "fields": {
         "name": "Buloss - Turquoise - 4-6",
         "description": "Girls Underwear\n95% Cotton \n5% Spandex",
@@ -20001,13 +20001,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8d7466f3-8766-41a0-aeb3-361507cbcd3d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288350407-59d049af-f136-484b-b50b-68f1026da790",
       "name": "Buloss - Turquoise - 4-6",
-      "syncedAt": "2026-12-03T08:59:19.331Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:29:25.967Z",
+      "yocoStock": 0
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Turquoise::8-10": {
       "hash": "{\"name\":\"Buloss - Turquoise - 8-10\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8d7466f3-8766-41a0-aeb3-361507cbcd3d.jpg\"}",
@@ -20027,7 +20027,7 @@
       "yocoStock": 2
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Light Pink::4-6": {
-      "hash": "{\"name\":\"Buloss - Light Pink - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Light Pink - 4-6\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg\"}",
       "fields": {
         "name": "Buloss - Light Pink - 4-6",
         "description": "Girls Underwear\n95% Cotton \n5% Spandex",
@@ -20035,13 +20035,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796288415749-9d3ae13f-3b02-4a17-a4b6-3900f3be8177",
       "name": "Buloss - Light Pink - 4-6",
-      "syncedAt": "2026-12-03T09:00:25.092Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:29:36.988Z",
+      "yocoStock": 0
     },
     "prod-fe0f5e98-25c0-4284-b2f0-01cf219bac4d::Light Pink::6-8": {
       "hash": "{\"name\":\"Buloss - Light Pink - 6-8\",\"description\":\"Girls Underwear\\n95% Cotton \\n5% Spandex\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0ab8689-ea05-411c-8a27-9c965d4c2b39.jpg\"}",
@@ -20095,7 +20095,7 @@
       "yocoStock": 1
     },
     "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Yellow/Peach/Pink::10-12": {
-      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 10-12\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 10-12\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
       "fields": {
         "name": "Buloss - Yellow/Peach/Pink - 10-12",
         "description": "3 Piece Girls Underwear.\nCombo 1- Yellow, Peach & Pink\nCombo 2- Hot Pink, Purple & Turquoise",
@@ -20103,13 +20103,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796292983318-5ae180ac-e785-4ee1-b91a-cc80a5e7d396",
       "name": "Buloss - Yellow/Peach/Pink - 10-12",
-      "syncedAt": "2026-12-03T10:16:32.556Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-11T07:29:59.758Z",
+      "yocoStock": 2
     },
     "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Hot P/Turquoise/Purple::8-10": {
       "hash": "{\"name\":\"Buloss - Hot P/Turquoise/Purple - 8-10\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1846984-0a9e-40e3-acd4-d7868b9749ae.jpg\"}",
@@ -24473,6 +24473,108 @@
       "name": "Kids Crocs - Black - 13",
       "syncedAt": "2026-12-11T07:11:49.678Z",
       "yocoStock": 2
+    },
+    "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Red::One Size": {
+      "hash": "{\"name\":\"Girls Underwear - Red - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b924ba3c-c635-4cf1-bcf2-b22ea8f2cf7a.jpg\"}",
+      "fields": {
+        "name": "Girls Underwear - Red - One Size",
+        "description": "One size girls Underwear.\nStretchy material.",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b924ba3c-c635-4cf1-bcf2-b22ea8f2cf7a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796973903658-3a9ecf1e-9cc6-4ed3-99a5-1a15f5b11e6f",
+      "name": "Girls Underwear - Red - One Size",
+      "syncedAt": "2026-12-11T07:25:12.979Z",
+      "yocoStock": 1
+    },
+    "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Grey::One Size": {
+      "hash": "{\"name\":\"Girls Underwear - Grey - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4977ff08-4ccd-42ed-9c5b-128336e8b00b.jpg\"}",
+      "fields": {
+        "name": "Girls Underwear - Grey - One Size",
+        "description": "One size girls Underwear.\nStretchy material.",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4977ff08-4ccd-42ed-9c5b-128336e8b00b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796973938716-c7464c7b-27aa-493a-838d-2a22251ee2ca",
+      "name": "Girls Underwear - Grey - One Size",
+      "syncedAt": "2026-12-11T07:25:47.054Z",
+      "yocoStock": 2
+    },
+    "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Turquoise::One Size": {
+      "hash": "{\"name\":\"Girls Underwear - Turquoise - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9a5d0d2-f1cb-4715-8657-593e135a0719.jpg\"}",
+      "fields": {
+        "name": "Girls Underwear - Turquoise - One Size",
+        "description": "One size girls Underwear.\nStretchy material.",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9a5d0d2-f1cb-4715-8657-593e135a0719.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796973971802-c4a0b1cc-be83-49b8-b1a6-8d6873293260",
+      "name": "Girls Underwear - Turquoise - One Size",
+      "syncedAt": "2026-12-11T07:26:20.271Z",
+      "yocoStock": 1
+    },
+    "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Dusty Pink::One Size": {
+      "hash": "{\"name\":\"Girls Underwear - Dusty Pink - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5003faaf-7bdd-44d2-a6fe-bc029cee9b82.jpg\"}",
+      "fields": {
+        "name": "Girls Underwear - Dusty Pink - One Size",
+        "description": "One size girls Underwear.\nStretchy material.",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5003faaf-7bdd-44d2-a6fe-bc029cee9b82.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796974005734-eaf4be9d-5a37-4a5f-be7c-6205d9932c63",
+      "name": "Girls Underwear - Dusty Pink - One Size",
+      "syncedAt": "2026-12-11T07:26:54.387Z",
+      "yocoStock": 2
+    },
+    "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Dusty Mauve::One Size": {
+      "hash": "{\"name\":\"Girls Underwear - Dusty Mauve - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3fcb2619-42a7-4337-9635-bf2aeb89ebae.jpg\"}",
+      "fields": {
+        "name": "Girls Underwear - Dusty Mauve - One Size",
+        "description": "One size girls Underwear.\nStretchy material.",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3fcb2619-42a7-4337-9635-bf2aeb89ebae.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796974040533-643954fa-bbe7-48ab-9aa7-cf9a41b30cbb",
+      "name": "Girls Underwear - Dusty Mauve - One Size",
+      "syncedAt": "2026-12-11T07:27:29.199Z",
+      "yocoStock": 2
+    },
+    "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Mint Sage Green::One Size": {
+      "hash": "{\"name\":\"Girls Underwear - Mint Sage Green - One Size\",\"description\":\"One size girls Underwear.\\nStretchy material.\",\"price\":15,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c74235-7af2-41b4-9f5f-5bc90947e22c.jpg\"}",
+      "fields": {
+        "name": "Girls Underwear - Mint Sage Green - One Size",
+        "description": "One size girls Underwear.\nStretchy material.",
+        "price": 15,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Underwear",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b0c74235-7af2-41b4-9f5f-5bc90947e22c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796974074873-15bf9680-0d68-42c5-ab01-7069a7bb9463",
+      "name": "Girls Underwear - Mint Sage Green - One Size",
+      "syncedAt": "2026-12-11T07:28:04.203Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
