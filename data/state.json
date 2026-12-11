@@ -1048,22 +1048,54 @@
       "baseline": true
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Pink::L": {
-      "hash": "{\"name\":\"New Fashion - Pink - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Pink - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Pink - L",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814l201126150pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979080337-e514523c-2576-46f8-9f3e-e5ccfdfe93c2",
       "name": "New Fashion - Pink - L",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:51:29.686Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Pink::M": {
-      "hash": "{\"name\":\"New Fashion - Pink - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Pink - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Pink - M",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814m201126150pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979115297-7dd9be1e-2070-4707-8630-67edbb4f935e",
       "name": "New Fashion - Pink - M",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:52:03.745Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Pink::XL": {
-      "hash": "{\"name\":\"New Fashion - Pink - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Pink - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Pink - XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814xl201126150pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979148362-3aa15875-178f-421c-8bb2-3562f148c482",
       "name": "New Fashion - Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:52:36.807Z"
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Pink::2XL": {
       "hash": "{\"name\":\"New Fashion - Pink - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
@@ -23220,7 +23252,7 @@
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::L": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Green - L",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
@@ -23228,13 +23260,14 @@
         "barcode": "1026l101226160green",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819331434-e251f133-0ec0-4d7c-a24c-70c11b30a85f",
       "name": "Miaozixi Palazzo Pants - Green - L",
       "syncedAt": "2026-12-10T08:18:29.986Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::M": {
       "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026m101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
