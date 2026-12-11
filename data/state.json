@@ -18688,23 +18688,6 @@
       "syncedAt": "2026-12-11T12:19:25.148Z",
       "yocoStock": 1
     },
-    "prod-aadc9c9c-bcb2-46be-9c97-4356ff682abc": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet\",\"description\":\"Stainless Steel smooth, polished bangle.\\n22cm/8.66 INCH\\n1.2cm Width\",\"price\":80,\"barcode\":\"SSD1270\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/890fc944-dd06-4096-b3d9-b56d0010a271.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet",
-        "description": "Stainless Steel smooth, polished bangle.\n22cm/8.66 INCH\n1.2cm Width",
-        "price": 80,
-        "barcode": "SSD1270",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/890fc944-dd06-4096-b3d9-b56d0010a271.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796197868126-11c97648-a3e3-4fe8-b43d-a6fda90e04da",
-      "name": "Stainless Steel Bracelet",
-      "syncedAt": "2026-12-02T07:51:16.549Z",
-      "yocoStock": 1
-    },
     "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Black::30": {
       "hash": "{\"name\":\"QXL Fashion - Black - 30\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"897730031226190black\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6f945518-31f9-4e11-831d-41ebc4a1ff14.jpg\"}",
       "fields": {
@@ -23724,7 +23707,7 @@
       "saleCount": 1
     },
     "prod-ea71c89b-5cc1-4921-b8e5-f9b280fd2d59::Beige::One Size": {
-      "hash": "{\"name\":\"Buloss - Beige - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr57onesize101226100beige\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f04cefc8-a6e3-473c-a13f-72641fd22b48.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Beige - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr57onesize101226100beige\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f04cefc8-a6e3-473c-a13f-72641fd22b48.jpg\"}",
       "fields": {
         "name": "Buloss - Beige - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
@@ -23732,13 +23715,14 @@
         "barcode": "tr57onesize101226100beige",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f04cefc8-a6e3-473c-a13f-72641fd22b48.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886656574-9d00e1d5-e476-487e-9319-0d19995fdfea",
       "name": "Buloss - Beige - One Size",
       "syncedAt": "2026-12-10T09:26:49.579Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-ea71c89b-5cc1-4921-b8e5-f9b280fd2d59::Black::One Size": {
       "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr57onesize101226100black\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4c0a676-982a-4887-b8ee-d3ba14ef53bb.jpg\"}",
@@ -23860,7 +23844,7 @@
       "yocoStock": 2
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Beige::One Size": {
-      "hash": "{\"name\":\"Buloss - Beige - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100beige\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62248f6-39f9-42e9-a511-d93dbb7718dd.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Beige - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100beige\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62248f6-39f9-42e9-a511-d93dbb7718dd.jpg\"}",
       "fields": {
         "name": "Buloss - Beige - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
@@ -23868,13 +23852,14 @@
         "barcode": "tr13onesize101226100beige",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e62248f6-39f9-42e9-a511-d93dbb7718dd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796886656574-9d00e1d5-e476-487e-9319-0d19995fdfea",
       "name": "Buloss - Beige - One Size",
       "syncedAt": "2026-12-10T09:19:14.605Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Black::One Size": {
       "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100black\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/241d43b3-aad2-4d8c-b496-67c42ef9f1d5.jpg\"}",
@@ -25021,20 +25006,20 @@
       "syncedAt": "2026-12-11T12:59:32.301Z"
     },
     "prod-5ac5b32f-35ec-4c50-abc3-04df42839050::Silver::": {
-      "hash": null,
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":75,\"barcode\":\"ssd87023cm905inch11122675silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/54ce7dd7-972e-43e3-98e8-e134dd11857c.jpg\"}",
       "fields": {
-        "name": "Stainless Steel Bracelet",
-        "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n0.8cm Width",
+        "name": "Stainless Steel Bracelet - Silver",
+        "description": "Stainless Steel smooth, polished bangle.",
         "price": 75,
-        "barcode": "SSB875",
+        "barcode": "ssd87023cm905inch11122675silver",
         "category": "Accessories",
         "subcategory": "Bracelets",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0687311a-559d-4679-ac3a-0e068c912c18.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/54ce7dd7-972e-43e3-98e8-e134dd11857c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1745414154896-f500379d-380c-42bf-ad4e-a95410f869fc",
-      "name": "Stainless Steel Bracelet",
-      "syncedAt": "2026-12-07T11:29:11.722Z",
+      "name": "Stainless Steel Bracelet - Silver",
+      "syncedAt": "2026-12-11T13:02:26.929Z",
       "yocoStock": 1
     },
     "prod-5ac5b32f-35ec-4c50-abc3-04df42839050::Silver::23cm/9.05 INCH": {
@@ -25052,6 +25037,39 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796994122720-9372f7f3-af24-405e-9edf-12969c9094ea",
       "name": "Stainless Steel Bracelet - Silver - 23cm/9.05 INCH",
       "syncedAt": "2026-12-11T13:02:11.347Z"
+    },
+    "prod-aadc9c9c-bcb2-46be-9c97-4356ff682abc::Silver::": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd127022cm866inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver",
+        "description": "Stainless Steel smooth, polished bangle.",
+        "price": 80,
+        "barcode": "ssd127022cm866inch11122680silver",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796197868126-11c97648-a3e3-4fe8-b43d-a6fda90e04da",
+      "name": "Stainless Steel Bracelet - Silver",
+      "syncedAt": "2026-12-11T13:04:48.552Z",
+      "yocoStock": 1
+    },
+    "prod-aadc9c9c-bcb2-46be-9c97-4356ff682abc::Silver::22cm/8.66 INCH": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 22cm/8.66 INCH\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd127022cm866inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver - 22cm/8.66 INCH",
+        "description": "Stainless Steel smooth, polished bangle.",
+        "price": 80,
+        "barcode": "ssd127022cm866inch11122680silver",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993815145-bc9b4f13-9669-4e85-a428-92c74a968b97",
+      "name": "Stainless Steel Bracelet - Silver - 22cm/8.66 INCH",
+      "syncedAt": "2026-12-11T13:04:38.123Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
