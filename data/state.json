@@ -9708,7 +9708,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Black::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120black\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aad9d363-513d-49de-9113-5445de5fd8cc.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Black - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120black\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aad9d363-513d-49de-9113-5445de5fd8cc.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Black - XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9716,13 +9716,14 @@
         "barcode": "f1186xl261126120black",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aad9d363-513d-49de-9113-5445de5fd8cc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609087500-bff72243-8ced-4e19-8eab-1307d3ec291d",
       "name": "Linda's Fashion - Black - XL",
       "syncedAt": "2026-11-26T06:59:45.946Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::L": {
       "hash": "{\"name\":\"Linda's Fashion - Coral - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
@@ -11925,7 +11926,7 @@
       "yocoStock": 1
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Cyan::One Size": {
-      "hash": "{\"name\":\"Play Bike - Cyan - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625cyan\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Cyan - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625cyan\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg\"}",
       "fields": {
         "name": "Play Bike - Cyan - One Size",
         "description": "Transforming Bikes in various colours.",
@@ -11933,13 +11934,13 @@
         "barcode": "pbonesize27112625cyan",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685450374-f7ad0809-00b8-4ef4-b972-d1862ed1de8e",
       "name": "Play Bike - Cyan - One Size",
-      "syncedAt": "2026-11-27T08:00:36.914Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-11T11:55:50.989Z",
+      "yocoStock": 1
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Teal::One Size": {
       "hash": "{\"name\":\"Play Bike - Teal - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625teal\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/057335c6-7a91-491a-9e53-34519c8020a9.jpg\"}",
@@ -23753,7 +23754,7 @@
       "saleCount": 1
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Blue::One Size": {
-      "hash": "{\"name\":\"Pressure Rotating Ball - Blue - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620blue\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/65c27098-f5b4-44e6-9092-0808a3293d6f.jpg\"}",
+      "hash": "{\"name\":\"Pressure Rotating Ball - Blue - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620blue\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/65c27098-f5b4-44e6-9092-0808a3293d6f.jpg\"}",
       "fields": {
         "name": "Pressure Rotating Ball - Blue - One Size",
         "description": "Have some fun with this Pressure Rotating Ball",
@@ -23761,13 +23762,13 @@
         "barcode": "kl1808onesize10122620blue",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/65c27098-f5b4-44e6-9092-0808a3293d6f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796884298626-415ef799-3bfc-4d46-ac50-6862de6a4fdf",
       "name": "Pressure Rotating Ball - Blue - One Size",
-      "syncedAt": "2026-12-10T09:30:16.644Z",
-      "yocoStock": 4,
+      "syncedAt": "2026-12-11T11:55:37.480Z",
+      "yocoStock": 3,
       "saleCount": 1
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Green::One Size": {
