@@ -33,23 +33,6 @@
       "syncedAt": "2026-12-10T11:42:29.487Z",
       "yocoStock": 1
     },
-    "prod-2335d739-ef1d-4a61-b9ed-edc5509cdc2a": {
-      "hash": "{\"name\":\"R&S\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"DRM\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c9a68b9c-6714-4271-a478-66df2f83ded5.png\"}",
-      "fields": {
-        "name": "R&S",
-        "description": "R&S DRESSES",
-        "price": 95,
-        "barcode": "DRM",
-        "category": "Dresses",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c9a68b9c-6714-4271-a478-66df2f83ded5.png"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131842760-5fcf4dea-82e8-494d-88b6-1cfb7c0e560b",
-      "name": "R&S",
-      "syncedAt": "2026-12-10T11:38:22.615Z",
-      "yocoStock": 1
-    },
     "prod-b17830f1-a431-4b60-bb6d-34343cf82a05": {
       "hash": "{\"name\":\"NFC Knee Capri Pants\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118m260926200K\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e0ad813e-ca68-414b-b46c-d151e474c708.jpg\"}",
       "fields": {
@@ -2804,39 +2787,6 @@
       "syncedAt": "2026-12-10T11:51:18.716Z",
       "yocoStock": 5
     },
-    "prod-ba15b840-aa9f-4cf3-9e1f-001a03dd6da0::Black::L": {
-      "hash": "{\"name\":\"VIVI - Black - L\",\"description\":\"Comfortable fashion\",\"price\":160,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg\"}",
-      "fields": {
-        "name": "VIVI - Black - L",
-        "description": "Comfortable fashion",
-        "price": 160,
-        "barcode": "",
-        "category": "Blouses",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976543106-a509c02c-d7bf-4a11-983e-1d6190373710",
-      "name": "VIVI - Black - L",
-      "syncedAt": "2026-12-11T08:09:11.525Z",
-      "yocoStock": 1
-    },
-    "prod-ba15b840-aa9f-4cf3-9e1f-001a03dd6da0::Black::S": {
-      "hash": "{\"name\":\"VIVI - Black - S\",\"description\":\"Comfortable fashion\",\"price\":160,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg\"}",
-      "fields": {
-        "name": "VIVI - Black - S",
-        "description": "Comfortable fashion",
-        "price": 160,
-        "barcode": "",
-        "category": "Blouses",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976714550-305cfad7-122f-4236-8b28-fc727f67e904",
-      "name": "VIVI - Black - S",
-      "syncedAt": "2026-12-11T08:12:03.445Z"
-    },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Black::L": {
       "hash": "{\"name\":\"New Fashion - Black - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
       "fields": {
@@ -2940,20 +2890,20 @@
       "yocoStock": 1
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::XL": {
-      "hash": "{\"name\":\"New Fashion - Navy Blue - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Navy Blue - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
       "fields": {
         "name": "New Fashion - Navy Blue - XL",
         "description": "Cold-Shoulder Cutout Top",
         "price": 150,
         "barcode": "1814xl201126150navyblue",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796797219055-e1e56b42-474a-4ad5-a157-eebfbbcf094f",
       "name": "New Fashion - Navy Blue - XL",
-      "syncedAt": "2026-12-09T06:20:28.246Z"
+      "syncedAt": "2026-12-11T08:12:15.858Z"
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::2XL": {
       "hash": "{\"name\":\"New Fashion - Navy Blue - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
@@ -24721,6 +24671,57 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796975762208-72d13536-c512-4f25-b823-eb208dac235d",
       "name": "Belts - Army Green 2 - One Size",
       "syncedAt": "2026-12-11T07:56:11.960Z",
+      "yocoStock": 1
+    },
+    "prod-ba15b840-aa9f-4cf3-9e1f-001a03dd6da0": {
+      "hash": "{\"name\":\"VIVI\",\"description\":\"Comfortable fashion\",\"price\":160,\"barcode\":\"2657\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b077adad-3118-4aed-98eb-cbdfe01df29f.png\"}",
+      "fields": {
+        "name": "VIVI",
+        "description": "Comfortable fashion",
+        "price": 160,
+        "barcode": "2657",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b077adad-3118-4aed-98eb-cbdfe01df29f.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976785601-8d5b262a-62f1-44d6-a3b7-9efeee98653c",
+      "name": "VIVI",
+      "syncedAt": "2026-12-11T08:13:13.863Z",
+      "yocoStock": 2
+    },
+    "prod-2335d739-ef1d-4a61-b9ed-edc5509cdc2a::Black::32": {
+      "hash": "{\"name\":\"R&S - Black - 32\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c22fe843-f274-4621-abc8-d5da7b0a9ced.jpg\"}",
+      "fields": {
+        "name": "R&S - Black - 32",
+        "description": "R&S DRESSES",
+        "price": 95,
+        "barcode": "",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c22fe843-f274-4621-abc8-d5da7b0a9ced.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131842760-5fcf4dea-82e8-494d-88b6-1cfb7c0e560b",
+      "name": "R&S - Black - 32",
+      "syncedAt": "2026-12-11T08:18:48.479Z",
+      "yocoStock": 2
+    },
+    "prod-2335d739-ef1d-4a61-b9ed-edc5509cdc2a::Black::34": {
+      "hash": "{\"name\":\"R&S - Black - 34\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c22fe843-f274-4621-abc8-d5da7b0a9ced.jpg\"}",
+      "fields": {
+        "name": "R&S - Black - 34",
+        "description": "R&S DRESSES",
+        "price": 95,
+        "barcode": "",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c22fe843-f274-4621-abc8-d5da7b0a9ced.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132639732-b16d59be-83a6-41bb-a40a-a8b2e02cd3b2",
+      "name": "R&S - Black - 34",
+      "syncedAt": "2026-12-11T08:18:32.913Z",
       "yocoStock": 1
     }
   },
