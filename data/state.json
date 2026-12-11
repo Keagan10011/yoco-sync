@@ -8094,7 +8094,7 @@
       "yocoStock": 2
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Yellow::4": {
-      "hash": "{\"name\":\"Fliegen - Yellow - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21044271126130yellow\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Yellow - 4\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21044271126130yellow\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg\"}",
       "fields": {
         "name": "Fliegen - Yellow - 4",
         "description": "Various Colourful Sneakers",
@@ -8102,13 +8102,14 @@
         "barcode": "w21044271126130yellow",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584857454-55aca92f-b89b-4534-a191-a09e3bb1e6d9",
       "name": "Fliegen - Yellow - 4",
       "syncedAt": "2026-11-27T11:48:53.451Z",
-      "yocoStock": 5
+      "yocoStock": 4,
+      "saleCount": 1
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Yellow::5": {
       "hash": "{\"name\":\"Fliegen - Yellow - 5\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21045271126130yellow\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":9,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d4eb8ac3-d54f-4f08-b481-412156af98b2.jpg\"}",
@@ -23052,7 +23053,7 @@
       "yocoStock": 4
     },
     "prod-ac3b9bcd-9c2c-4e2e-92d5-9dd2e8e5b0cd::Pattern 1::One Size": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - One Size\",\"description\":\"Comfortable, Thin, Breathable material.\",\"price\":120,\"barcode\":\"gb18401onesize101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":10,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f108d217-7a90-491b-b68f-56bef3e89a51.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - One Size\",\"description\":\"Comfortable, Thin, Breathable material.\",\"price\":120,\"barcode\":\"gb18401onesize101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":9,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f108d217-7a90-491b-b68f-56bef3e89a51.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - One Size",
         "description": "Comfortable, Thin, Breathable material.",
@@ -23060,16 +23061,17 @@
         "barcode": "gb18401onesize101226120pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 10,
+        "stock": 9,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f108d217-7a90-491b-b68f-56bef3e89a51.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817204311-4f37645b-d388-48ec-b6d2-8aae79bf2ea7",
       "name": "BonBon Pants - Pattern 1 - One Size",
       "syncedAt": "2026-12-10T09:41:44.908Z",
-      "yocoStock": 10
+      "yocoStock": 9,
+      "saleCount": 1
     },
     "prod-ac3b9bcd-9c2c-4e2e-92d5-9dd2e8e5b0cd::Pattern 2::One Size": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - One Size\",\"description\":\"Comfortable, Thin, Breathable material.\",\"price\":120,\"barcode\":\"gb18401onesize101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":10,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea6ee5b3-bf87-444b-9882-9457cee35484.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - One Size\",\"description\":\"Comfortable, Thin, Breathable material.\",\"price\":120,\"barcode\":\"gb18401onesize101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":9,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea6ee5b3-bf87-444b-9882-9457cee35484.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - One Size",
         "description": "Comfortable, Thin, Breathable material.",
@@ -23077,13 +23079,14 @@
         "barcode": "gb18401onesize101226120pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 10,
+        "stock": 9,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea6ee5b3-bf87-444b-9882-9457cee35484.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817238490-12106f3a-b0d1-4145-8f02-cea7846e78ed",
       "name": "BonBon Pants - Pattern 2 - One Size",
       "syncedAt": "2026-12-10T09:41:52.809Z",
-      "yocoStock": 10
+      "yocoStock": 9,
+      "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::L": {
       "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
@@ -24318,7 +24321,7 @@
       "yocoStock": 4
     },
     "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Black::One Size": {
-      "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100black\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/52fe7bc5-fe71-4075-aef2-2b33deb12902.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Black - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100black\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/52fe7bc5-fe71-4075-aef2-2b33deb12902.jpg\"}",
       "fields": {
         "name": "Buloss - Black - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
@@ -24326,13 +24329,14 @@
         "barcode": "tr58onesize101226100black",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/52fe7bc5-fe71-4075-aef2-2b33deb12902.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796909645243-71ef1d5a-2401-4c85-b384-55092ba3ec94",
       "name": "Buloss - Black - One Size",
       "syncedAt": "2026-12-10T13:34:56.265Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-a434eef0-a6b2-4bf3-a0fa-d8bd5df24123::Pink::One Size": {
       "hash": "{\"name\":\"Buloss - Pink - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr58onesize101226100pink\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/52fe7bc5-fe71-4075-aef2-2b33deb12902.jpg\"}",
