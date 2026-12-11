@@ -20928,7 +20928,7 @@
       "yocoStock": 2
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Pink::4": {
-      "hash": "{\"name\":\"Goodie - Pink - 4\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Pink - 4\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg\"}",
       "fields": {
         "name": "Goodie - Pink - 4",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
@@ -20936,16 +20936,16 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796370742418-2ee8c449-aa44-4191-afc5-6c5f504c54f4",
       "name": "Goodie - Pink - 4",
-      "syncedAt": "2026-12-04T07:52:30.238Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:13:55.603Z",
+      "yocoStock": 0
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Pink::6": {
-      "hash": "{\"name\":\"Goodie - Pink - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Pink - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg\"}",
       "fields": {
         "name": "Goodie - Pink - 6",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
@@ -20953,16 +20953,16 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ee1126cb-74a6-4f81-b6cb-5bfa78aa4e9f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371281128-7af45079-2c62-46c3-884a-49e72b56e2f2",
       "name": "Goodie - Pink - 6",
-      "syncedAt": "2026-12-04T08:01:29.431Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:14:07.096Z",
+      "yocoStock": 0
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::5": {
-      "hash": "{\"name\":\"Goodie - Black - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Black - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
       "fields": {
         "name": "Goodie - Black - 5",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
@@ -20970,16 +20970,16 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371309792-4374fb00-cd5e-4f62-b056-67724999db8b",
       "name": "Goodie - Black - 5",
-      "syncedAt": "2026-12-04T08:01:57.750Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:14:18.263Z",
+      "yocoStock": 0
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::6": {
-      "hash": "{\"name\":\"Goodie - Black - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Black - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
       "fields": {
         "name": "Goodie - Black - 6",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
@@ -20987,13 +20987,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371337267-2c25af87-c2ba-4727-a89a-72034d133b66",
       "name": "Goodie - Black - 6",
-      "syncedAt": "2026-12-04T08:02:25.196Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:14:29.729Z",
+      "yocoStock": 0
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::7": {
       "hash": "{\"name\":\"Goodie - Black - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
@@ -21047,7 +21047,7 @@
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::5": {
-      "hash": "{\"name\":\"Goodie - Cream - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Cream - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
       "fields": {
         "name": "Goodie - Cream - 5",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
@@ -21055,13 +21055,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371444039-dc2de595-e5fb-49dc-a1b4-bba46dbadb59",
       "name": "Goodie - Cream - 5",
-      "syncedAt": "2026-12-04T08:04:12.006Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-11T07:13:33.314Z",
+      "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::6": {
       "hash": "{\"name\":\"Goodie - Cream - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
@@ -21081,7 +21081,7 @@
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::7": {
-      "hash": "{\"name\":\"Goodie - Cream - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Cream - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
       "fields": {
         "name": "Goodie - Cream - 7",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
@@ -21089,13 +21089,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371497397-486a59df-4aa1-434f-9116-a6a7eafb9b89",
       "name": "Goodie - Cream - 7",
-      "syncedAt": "2026-12-04T08:05:05.642Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-11T07:13:44.693Z",
+      "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::8": {
       "hash": "{\"name\":\"Goodie - Cream - 8\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
@@ -21183,26 +21183,9 @@
       "yocoStock": 2
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Blue::11": {
-      "hash": "{\"name\":\"Kids Crocs - Blue - 11\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944db338-52ef-4605-9ac6-0d40d01b8b8d.jpg\"}",
+      "hash": "{\"name\":\"Kids Crocs - Blue - 11\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944db338-52ef-4605-9ac6-0d40d01b8b8d.jpg\"}",
       "fields": {
         "name": "Kids Crocs - Blue - 11",
-        "description": "Comfy Kids Crocs with detachable Jibbitz.",
-        "price": 50,
-        "barcode": "",
-        "category": "Kids",
-        "subcategory": "Crocs",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944db338-52ef-4605-9ac6-0d40d01b8b8d.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377267231-23999cfe-8575-41cd-8cb6-5b45368b216a",
-      "name": "Kids Crocs - Blue - 11",
-      "syncedAt": "2026-12-04T09:41:16.726Z",
-      "yocoStock": 2
-    },
-    "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Blue::12": {
-      "hash": "{\"name\":\"Kids Crocs - Blue - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944db338-52ef-4605-9ac6-0d40d01b8b8d.jpg\"}",
-      "fields": {
-        "name": "Kids Crocs - Blue - 12",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
         "barcode": "",
@@ -21211,10 +21194,27 @@
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944db338-52ef-4605-9ac6-0d40d01b8b8d.jpg"
       },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377267231-23999cfe-8575-41cd-8cb6-5b45368b216a",
+      "name": "Kids Crocs - Blue - 11",
+      "syncedAt": "2026-12-11T07:12:04.601Z",
+      "yocoStock": 1
+    },
+    "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Blue::12": {
+      "hash": "{\"name\":\"Kids Crocs - Blue - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944db338-52ef-4605-9ac6-0d40d01b8b8d.jpg\"}",
+      "fields": {
+        "name": "Kids Crocs - Blue - 12",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944db338-52ef-4605-9ac6-0d40d01b8b8d.jpg"
+      },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377297041-b5974b9e-2d62-4ce9-afab-04e2d8c03290",
       "name": "Kids Crocs - Blue - 12",
-      "syncedAt": "2026-12-04T09:41:46.795Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:13:01.018Z",
+      "yocoStock": 0
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Pink::2": {
       "hash": "{\"name\":\"Kids Crocs - Pink - 2\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984dc0e4-d67d-4ae2-a449-281f9ca35d78.jpg\"}",
@@ -21251,9 +21251,26 @@
       "yocoStock": 1
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Pink::11": {
-      "hash": "{\"name\":\"Kids Crocs - Pink - 11\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984dc0e4-d67d-4ae2-a449-281f9ca35d78.jpg\"}",
+      "hash": "{\"name\":\"Kids Crocs - Pink - 11\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984dc0e4-d67d-4ae2-a449-281f9ca35d78.jpg\"}",
       "fields": {
         "name": "Kids Crocs - Pink - 11",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984dc0e4-d67d-4ae2-a449-281f9ca35d78.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377389140-e89d2b5b-44af-484c-8e0c-b59baad7eea4",
+      "name": "Kids Crocs - Pink - 11",
+      "syncedAt": "2026-12-11T07:12:16.276Z",
+      "yocoStock": 1
+    },
+    "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Pink::12": {
+      "hash": "{\"name\":\"Kids Crocs - Pink - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984dc0e4-d67d-4ae2-a449-281f9ca35d78.jpg\"}",
+      "fields": {
+        "name": "Kids Crocs - Pink - 12",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
         "barcode": "",
@@ -21262,27 +21279,10 @@
         "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984dc0e4-d67d-4ae2-a449-281f9ca35d78.jpg"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377389140-e89d2b5b-44af-484c-8e0c-b59baad7eea4",
-      "name": "Kids Crocs - Pink - 11",
-      "syncedAt": "2026-12-04T09:43:19.198Z",
-      "yocoStock": 3
-    },
-    "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Pink::12": {
-      "hash": "{\"name\":\"Kids Crocs - Pink - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984dc0e4-d67d-4ae2-a449-281f9ca35d78.jpg\"}",
-      "fields": {
-        "name": "Kids Crocs - Pink - 12",
-        "description": "Comfy Kids Crocs with detachable Jibbitz.",
-        "price": 50,
-        "barcode": "",
-        "category": "Kids",
-        "subcategory": "Crocs",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984dc0e4-d67d-4ae2-a449-281f9ca35d78.jpg"
-      },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377419843-287eee73-21e5-4e32-a2e7-b73102270b6b",
       "name": "Kids Crocs - Pink - 12",
-      "syncedAt": "2026-12-04T09:43:49.666Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-11T07:12:27.771Z",
+      "yocoStock": 3
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Black::1": {
       "hash": "{\"name\":\"Kids Crocs - Black - 1\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73025198-66b5-4418-90c6-6e5aa04deafb.jpg\"}",
@@ -21319,9 +21319,26 @@
       "yocoStock": 4
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Black::11": {
-      "hash": "{\"name\":\"Kids Crocs - Black - 11\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73025198-66b5-4418-90c6-6e5aa04deafb.jpg\"}",
+      "hash": "{\"name\":\"Kids Crocs - Black - 11\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73025198-66b5-4418-90c6-6e5aa04deafb.jpg\"}",
       "fields": {
         "name": "Kids Crocs - Black - 11",
+        "description": "Comfy Kids Crocs with detachable Jibbitz.",
+        "price": 50,
+        "barcode": "",
+        "category": "Kids",
+        "subcategory": "Crocs",
+        "stock": 4,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73025198-66b5-4418-90c6-6e5aa04deafb.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377513587-0cf59417-d793-496d-944f-5afbf8027a0d",
+      "name": "Kids Crocs - Black - 11",
+      "syncedAt": "2026-12-11T07:12:38.972Z",
+      "yocoStock": 4
+    },
+    "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Black::12": {
+      "hash": "{\"name\":\"Kids Crocs - Black - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73025198-66b5-4418-90c6-6e5aa04deafb.jpg\"}",
+      "fields": {
+        "name": "Kids Crocs - Black - 12",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
         "barcode": "",
@@ -21330,30 +21347,13 @@
         "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73025198-66b5-4418-90c6-6e5aa04deafb.jpg"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377513587-0cf59417-d793-496d-944f-5afbf8027a0d",
-      "name": "Kids Crocs - Black - 11",
-      "syncedAt": "2026-12-04T09:45:24.097Z",
-      "yocoStock": 3
-    },
-    "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Black::12": {
-      "hash": "{\"name\":\"Kids Crocs - Black - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73025198-66b5-4418-90c6-6e5aa04deafb.jpg\"}",
-      "fields": {
-        "name": "Kids Crocs - Black - 12",
-        "description": "Comfy Kids Crocs with detachable Jibbitz.",
-        "price": 50,
-        "barcode": "",
-        "category": "Kids",
-        "subcategory": "Crocs",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/73025198-66b5-4418-90c6-6e5aa04deafb.jpg"
-      },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377545148-56861848-85d9-4dfa-b742-4452b113ad37",
       "name": "Kids Crocs - Black - 12",
-      "syncedAt": "2026-12-04T09:45:54.662Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:12:49.490Z",
+      "yocoStock": 3
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Cream::1": {
-      "hash": "{\"name\":\"Kids Crocs - Cream - 1\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
+      "hash": "{\"name\":\"Kids Crocs - Cream - 1\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
       "fields": {
         "name": "Kids Crocs - Cream - 1",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
@@ -21361,13 +21361,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377576802-e3c61b6f-f9eb-4da0-90a3-d767edc0b044",
       "name": "Kids Crocs - Cream - 1",
-      "syncedAt": "2026-12-04T09:46:26.653Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:13:11.754Z",
+      "yocoStock": 0
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Cream::10": {
       "hash": "{\"name\":\"Kids Crocs - Cream - 10\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
@@ -21404,7 +21404,7 @@
       "yocoStock": 1
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Cream::12": {
-      "hash": "{\"name\":\"Kids Crocs - Cream - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
+      "hash": "{\"name\":\"Kids Crocs - Cream - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
       "fields": {
         "name": "Kids Crocs - Cream - 12",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
@@ -21412,13 +21412,13 @@
         "barcode": "",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 2,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377670422-a30d9be9-facf-491e-adf3-1eb614029d50",
       "name": "Kids Crocs - Cream - 12",
-      "syncedAt": "2026-12-04T09:47:59.684Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-11T07:13:22.294Z",
+      "yocoStock": 0
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Cream::13": {
       "hash": "{\"name\":\"Kids Crocs - Cream - 13\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
@@ -24471,7 +24471,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796973101093-f9b1d3a3-a205-4b57-a776-641f0ef6e0e7",
       "name": "Kids Crocs - Black - 13",
-      "syncedAt": "2026-12-11T07:11:49.678Z"
+      "syncedAt": "2026-12-11T07:11:49.678Z",
+      "yocoStock": 2
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
