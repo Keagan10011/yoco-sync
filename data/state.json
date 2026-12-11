@@ -9744,7 +9744,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Coral - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Coral - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Coral - M",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9752,13 +9752,14 @@
         "barcode": "f1186m261126120coral",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609151287-14de3562-7e1b-48ba-b958-36d9b0091e6b",
       "name": "Linda's Fashion - Coral - M",
       "syncedAt": "2026-11-26T06:59:59.835Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::S": {
       "hash": "{\"name\":\"Linda's Fashion - Coral - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
@@ -10255,7 +10256,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Army Green::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Army Green - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120armygreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Army Green - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120armygreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Army Green - S",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -10263,13 +10264,14 @@
         "barcode": "f1186s261126120armygreen",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610107401-0ab0b982-2c35-4613-998b-311bc379db48",
       "name": "Linda's Fashion - Army Green - S",
       "syncedAt": "2026-11-26T07:03:30.441Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Army Green::XL": {
       "hash": "{\"name\":\"Linda's Fashion - Army Green - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120armygreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
@@ -18297,23 +18299,6 @@
       "syncedAt": "2026-12-01T13:27:22.728Z",
       "yocoStock": 6
     },
-    "prod-429e5b65-e7a4-4145-9b61-b27c9c1d1666": {
-      "hash": "{\"name\":\"Shining Girl\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"4720-A-6\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65e7288c-6755-438c-a659-4100966be81a.jpg\"}",
-      "fields": {
-        "name": "Shining Girl",
-        "description": "Shining Girl Earrings",
-        "price": 20,
-        "barcode": "4720-A-6",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65e7288c-6755-438c-a659-4100966be81a.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
-      "name": "Shining Girl",
-      "syncedAt": "2026-12-01T13:19:20.490Z",
-      "yocoStock": 6
-    },
     "prod-92be4596-0fe8-4923-9ba7-d8a065ef9ef7::Purple::One Size": {
       "hash": "{\"name\":\"Earrings - Purple - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e657cecb-d239-4dbd-b90f-5948df7143fa.jpg\"}",
       "fields": {
@@ -25070,6 +25055,39 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993815145-bc9b4f13-9669-4e85-a428-92c74a968b97",
       "name": "Stainless Steel Bracelet - Silver - 22cm/8.66 INCH",
       "syncedAt": "2026-12-11T13:04:38.123Z"
+    },
+    "prod-429e5b65-e7a4-4145-9b61-b27c9c1d1666::Pink::One Size": {
+      "hash": null,
+      "fields": {
+        "name": "Shining Girl",
+        "description": "Shining Girl Earrings",
+        "price": 20,
+        "barcode": "4720-A-6",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65e7288c-6755-438c-a659-4100966be81a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
+      "name": "Shining Girl",
+      "syncedAt": "2026-12-01T13:19:20.490Z",
+      "yocoStock": 6
+    },
+    "prod-429e5b65-e7a4-4145-9b61-b27c9c1d1666::Orange::One Size": {
+      "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b87fa804-302c-447b-b4cb-30e74e6199d8.jpg\"}",
+      "fields": {
+        "name": "Shining Girl - Orange - One Size",
+        "description": "Shining Girl Earrings",
+        "price": 20,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Earrings",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b87fa804-302c-447b-b4cb-30e74e6199d8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
+      "name": "Shining Girl - Orange - One Size",
+      "syncedAt": "2026-12-11T13:32:21.286Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
