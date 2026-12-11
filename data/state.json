@@ -24367,6 +24367,23 @@
       "name": "Bubbles - Pink 500ml - One Size",
       "syncedAt": "2026-12-10T14:10:56.276Z",
       "yocoStock": 2
+    },
+    "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Army Green::2XL": {
+      "hash": "{\"name\":\"Linda's Fashion - Army Green - 2XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
+      "fields": {
+        "name": "Linda's Fashion - Army Green - 2XL",
+        "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
+        "price": 120,
+        "barcode": "",
+        "category": "Tops",
+        "subcategory": "Ladies Tank Tops",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796969538933-492eca29-c1ee-4fa3-a594-9297087fae78",
+      "name": "Linda's Fashion - Army Green - 2XL",
+      "syncedAt": "2026-12-11T06:12:27.705Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
