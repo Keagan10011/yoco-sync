@@ -22977,12 +22977,12 @@
       "yocoStock": 2
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Grey::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d6658fe0-1346-4d71-b8b6-a1db7b13a4a7.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645grey\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d6658fe0-1346-4d71-b8b6-a1db7b13a4a7.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Grey - One Size",
         "description": "Foldable Hiar Drying Towels",
         "price": 45,
-        "barcode": "",
+        "barcode": "7208onesize11122645grey",
         "category": "Accessories",
         "subcategory": "Hair",
         "stock": 2,
@@ -22990,16 +22990,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796809348320-4103d9a2-8251-4ba7-a9fd-ccf7577de1f4",
       "name": "Y&P Beauty - Grey - One Size",
-      "syncedAt": "2026-12-09T09:42:37.615Z",
+      "syncedAt": "2026-12-11T10:22:07.809Z",
       "yocoStock": 2
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Pink::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Pink - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0e06128a-8731-4fff-a23f-d1108fa07347.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Pink - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645pink\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0e06128a-8731-4fff-a23f-d1108fa07347.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Pink - One Size",
         "description": "Foldable Hiar Drying Towels",
         "price": 45,
-        "barcode": "",
+        "barcode": "7208onesize11122645pink",
         "category": "Accessories",
         "subcategory": "Hair",
         "stock": 3,
@@ -23007,16 +23007,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796809383673-9a559d83-e299-4274-a764-aca9597c8613",
       "name": "Y&P Beauty - Pink - One Size",
-      "syncedAt": "2026-12-09T09:43:12.759Z",
+      "syncedAt": "2026-12-11T10:22:15.791Z",
       "yocoStock": 3
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Beige::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Beige - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/051d12dd-191e-496d-92a6-f944a56e7ddc.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Beige - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645beige\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/051d12dd-191e-496d-92a6-f944a56e7ddc.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Beige - One Size",
         "description": "Foldable Hiar Drying Towels",
         "price": 45,
-        "barcode": "",
+        "barcode": "7208onesize11122645beige",
         "category": "Accessories",
         "subcategory": "Hair",
         "stock": 3,
@@ -23024,16 +23024,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796809421043-1135577d-a17a-46b4-af45-07d7db43a61c",
       "name": "Y&P Beauty - Beige - One Size",
-      "syncedAt": "2026-12-09T09:43:49.959Z",
+      "syncedAt": "2026-12-11T10:22:35.088Z",
       "yocoStock": 3
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Green::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Green - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96571462-e8c2-42b1-833c-360fa9d38cae.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Green - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645green\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96571462-e8c2-42b1-833c-360fa9d38cae.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Green - One Size",
         "description": "Foldable Hiar Drying Towels",
         "price": 45,
-        "barcode": "",
+        "barcode": "7208onesize11122645green",
         "category": "Accessories",
         "subcategory": "Hair",
         "stock": 3,
@@ -23041,7 +23041,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796809455801-17aabc00-60e4-498f-90e2-dfe38a71a7b5",
       "name": "Y&P Beauty - Green - One Size",
-      "syncedAt": "2026-12-09T09:44:24.189Z",
+      "syncedAt": "2026-12-11T10:22:42.208Z",
       "yocoStock": 3
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 1::S/M": {
