@@ -7230,38 +7230,37 @@
       "baseline": true
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 2::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern2\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d1b2b3b-89ca-4e43-ade6-c470f01dac5b.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Pants - Pattern 2 - S/M",
-      "baseline": true
-    },
-    "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 3::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 3 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern3\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f5f4ab0c-260c-46fa-9963-7ff319460ce1.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Pants - Pattern 3 - S/M",
-      "baseline": true
-    },
-    "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 4::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 4 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern4\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/43672a2b-eedc-48cb-9955-8929e4418b6e.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Pants - Pattern 4 - S/M",
-      "baseline": true
-    },
-    "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 5::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 5 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern5\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b927c6f-ee29-4c7f-8f1b-82c9c426b74d.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern2\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d1b2b3b-89ca-4e43-ade6-c470f01dac5b.jpg\"}",
       "fields": {
-        "name": "BonBon Pants - Pattern 5 - S/M",
+        "name": "BonBon Pants - Pattern 2 - S/M",
         "description": "Various BomBon pattern pants\n100% Viscose",
         "price": 120,
-        "barcode": "bonbonpantssm181126120pattern5",
+        "barcode": "bonbonpantssm181126120pattern2",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d1b2b3b-89ca-4e43-ade6-c470f01dac5b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816728116-e926ae3a-053a-45f3-bf04-6e5af6a04dfe",
+      "name": "BonBon Pants - Pattern 2 - S/M",
+      "syncedAt": "2026-12-11T11:01:50.554Z",
+      "yocoStock": 5
+    },
+    "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 4::S/M": {
+      "hash": "{\"name\":\"BonBon Pants - Pattern 4 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern4\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/43672a2b-eedc-48cb-9955-8929e4418b6e.jpg\"}",
+      "fields": {
+        "name": "BonBon Pants - Pattern 4 - S/M",
+        "description": "Various BomBon pattern pants\n100% Viscose",
+        "price": 120,
+        "barcode": "bonbonpantssm181126120pattern4",
         "category": "Pants",
         "subcategory": "",
         "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b927c6f-ee29-4c7f-8f1b-82c9c426b74d.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/43672a2b-eedc-48cb-9955-8929e4418b6e.jpg"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796798607035-3b4c7108-8530-405f-977c-d2ccb6625a50",
-      "name": "BonBon Pants - Pattern 5 - S/M",
-      "syncedAt": "2026-12-09T06:43:40.854Z",
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796986935099-2ec266b8-b762-49b2-b83f-d1bf31995097",
+      "name": "BonBon Pants - Pattern 4 - S/M",
+      "syncedAt": "2026-12-11T11:02:24.730Z",
       "yocoStock": 2
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 6::S/M": {
@@ -7277,33 +7276,42 @@
       "baseline": true
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 8::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 8 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern8\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"BonBon Pants - Pattern 8 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern8\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg\"}",
+      "fields": {
+        "name": "BonBon Pants - Pattern 8 - S/M",
+        "description": "Various BomBon pattern pants\n100% Viscose",
+        "price": 120,
+        "barcode": "bonbonpantssm181126120pattern8",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796986971040-103e7865-8319-49a1-85d1-5de76edc63cf",
       "name": "BonBon Pants - Pattern 8 - S/M",
-      "baseline": true
+      "syncedAt": "2026-12-11T11:03:00.487Z",
+      "yocoStock": 2
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 9::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 9 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern9\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc3be44f-ccb9-4bd2-bc62-02666d9e5656.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"BonBon Pants - Pattern 9 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern9\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc3be44f-ccb9-4bd2-bc62-02666d9e5656.jpg\"}",
+      "fields": {
+        "name": "BonBon Pants - Pattern 9 - S/M",
+        "description": "Various BomBon pattern pants\n100% Viscose",
+        "price": 120,
+        "barcode": "bonbonpantssm181126120pattern9",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc3be44f-ccb9-4bd2-bc62-02666d9e5656.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796987006765-0a697c1e-c77d-4ed7-a306-d440a5366898",
       "name": "BonBon Pants - Pattern 9 - S/M",
-      "baseline": true
+      "syncedAt": "2026-12-11T11:03:35.152Z"
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 10::S/M": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 10 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern10\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/604668ba-2c04-4189-997a-ae6262bf5e48.jpg\"}",
       "yocoUrl": null,
       "name": "BonBon Pants - Pattern 10 - S/M",
-      "baseline": true
-    },
-    "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 11::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 11 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern11\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5c575896-b9e8-4bfc-afeb-b7a5e669fa4a.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Pants - Pattern 11 - S/M",
-      "baseline": true
-    },
-    "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 12::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 12 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern12\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/acfa9d88-f878-4bd5-8976-749ba498f7d4.jpg\"}",
-      "yocoUrl": null,
-      "name": "BonBon Pants - Pattern 12 - S/M",
       "baseline": true
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 13::S/M": {
