@@ -716,18 +716,6 @@
       "name": "NFC 3 Quarter Capri Pants - Pink - 3XL",
       "baseline": true
     },
-    "prod-b6bd8df7-f946-45d4-960a-a68b49c4fab3::Maroon::3XL": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Maroon - 3XL\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"51193xl191126220maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a5dab699-a614-4949-af67-427ffcf82fb7.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC 3 Quarter Capri Pants - Maroon - 3XL",
-      "baseline": true
-    },
-    "prod-b6bd8df7-f946-45d4-960a-a68b49c4fab3::Olive Green::3XL": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Olive Green - 3XL\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"51193xl191126220olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d61c4d6a-433a-4282-b6b5-d2d493168504.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC 3 Quarter Capri Pants - Olive Green - 3XL",
-      "baseline": true
-    },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::White::L": {
       "hash": "{\"name\":\"Bozz - White - L\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200whitel011226200white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
       "fields": {
@@ -3403,30 +3391,6 @@
       "name": "New Fashion - Army Green - 2XL",
       "baseline": true
     },
-    "prod-b74e8511-b5b8-406f-b148-000dd0a1d0eb::Red::XL": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Red - XL\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119xl191126220red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a311e461-c050-4fe4-991f-e1a70e8f8b59.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC 3 Quarter Capri Pants - Red - XL",
-      "baseline": true
-    },
-    "prod-b74e8511-b5b8-406f-b148-000dd0a1d0eb::Olive Green::XL": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Olive Green - XL\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119xl191126220olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/96f0e9b7-007a-44ed-8c0f-2b402e742eb2.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC 3 Quarter Capri Pants - Olive Green - XL",
-      "baseline": true
-    },
-    "prod-b496c7e9-219f-49ec-a0ff-c4b17a11b421::Red::2XL": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Red - 2XL\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"51192xl191126220red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/db4d3b6e-1599-40cb-9a16-9be07ead3f80.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC 3 Quarter Capri Pants - Red - 2XL",
-      "baseline": true
-    },
-    "prod-b496c7e9-219f-49ec-a0ff-c4b17a11b421::Denim::2XL": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Denim - 2XL\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"51192xl191126220denim\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/83bc3f9c-9827-44e9-8cf7-c1ed490ea67a.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC 3 Quarter Capri Pants - Denim - 2XL",
-      "baseline": true
-    },
     "prod-afae4343-9493-4702-b6b9-ca29472be510::Cream/Green::L": {
       "hash": "{\"name\":\"New Fashion - Cream/Green - L\",\"description\":\"Colourful light see through blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"h163l011226250creamgreen\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d3744a09-9e2d-433d-9316-b12cbd5c43a7.jpg\"}",
       "fields": {
@@ -3704,18 +3668,6 @@
       "hash": "{\"name\":\"Bozz - White - 2XL\",\"description\":\"3/4 Spandex Everyday Fit Pants\",\"price\":220,\"barcode\":\"bz19682xl191126220white\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8e78def8-b1d0-4978-8619-1eb112839def.jpg\"}",
       "yocoUrl": null,
       "name": "Bozz - White - 2XL",
-      "baseline": true
-    },
-    "prod-0b36b824-11ee-40a6-91c5-28d7bdbe4bf5::Red::L": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Red - L\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119l191126220red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d2559413-f30d-45fa-828d-059823f657ec.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC 3 Quarter Capri Pants - Red - L",
-      "baseline": true
-    },
-    "prod-0b36b824-11ee-40a6-91c5-28d7bdbe4bf5::Maroon::L": {
-      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants - Maroon - L\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119l191126220maroon\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0903f575-8177-48de-a3a9-e7f50fdd0174.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC 3 Quarter Capri Pants - Maroon - L",
       "baseline": true
     },
     "prod-f7be8184-55a0-4e24-a59a-e08fd66caa17::Green::L": {
@@ -24924,6 +24876,57 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796982017750-7eae677a-4dd8-4ef7-9795-667e141c68ec",
       "name": "NFC Short Capri Pants - Grey - L",
       "syncedAt": "2026-12-11T09:40:26.154Z",
+      "yocoStock": 1
+    },
+    "prod-b496c7e9-219f-49ec-a0ff-c4b17a11b421": {
+      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"51192xl160926220D\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/56c91561-9fb0-45ee-b018-f3ade7c0d600.jpg\"}",
+      "fields": {
+        "name": "NFC 3 Quarter Capri Pants",
+        "description": "Fashionable 3 Quarter Capri Spandex Pants",
+        "price": 220,
+        "barcode": "51192xl160926220D",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/56c91561-9fb0-45ee-b018-f3ade7c0d600.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220545271-78e199ca-2c13-4acb-a1b5-9367d3163790",
+      "name": "NFC 3 Quarter Capri Pants",
+      "syncedAt": "2026-12-11T10:25:11.794Z",
+      "yocoStock": 1
+    },
+    "prod-b74e8511-b5b8-406f-b148-000dd0a1d0eb": {
+      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119xl160926220o\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/6cef6c8d-a6e0-42b1-b73c-98c5d231c00e.jpg\"}",
+      "fields": {
+        "name": "NFC 3 Quarter Capri Pants",
+        "description": "Fashionable 3 Quarter Capri Spandex Pants",
+        "price": 220,
+        "barcode": "5119xl160926220o",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/6cef6c8d-a6e0-42b1-b73c-98c5d231c00e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220545271-78e199ca-2c13-4acb-a1b5-9367d3163790",
+      "name": "NFC 3 Quarter Capri Pants",
+      "syncedAt": "2026-12-11T10:25:28.977Z",
+      "yocoStock": 1
+    },
+    "prod-0b36b824-11ee-40a6-91c5-28d7bdbe4bf5": {
+      "hash": "{\"name\":\"NFC 3 Quarter Capri Pants\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119L160926220r\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/dab903ba-a69d-4c1f-8894-d10ca41d5bf3.jpg\"}",
+      "fields": {
+        "name": "NFC 3 Quarter Capri Pants",
+        "description": "Fashionable 3 Quarter Capri Spandex Pants",
+        "price": 220,
+        "barcode": "5119L160926220r",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/dab903ba-a69d-4c1f-8894-d10ca41d5bf3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220545271-78e199ca-2c13-4acb-a1b5-9367d3163790",
+      "name": "NFC 3 Quarter Capri Pants",
+      "syncedAt": "2026-12-11T10:25:48.593Z",
       "yocoStock": 1
     }
   },
