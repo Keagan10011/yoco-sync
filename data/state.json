@@ -11503,7 +11503,7 @@
       "yocoStock": 0
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::": {
-      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Mint\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
       "fields": {
         "name": "Nail Kit - Mint",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
@@ -11511,13 +11511,13 @@
         "barcode": "nailkidonesize27112650mint",
         "category": "Beauty",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643047048-41510db6-330f-4c55-b682-7f3f40eb69a7",
       "name": "Nail Kit - Mint",
-      "syncedAt": "2026-12-09T09:37:57.410Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T07:56:55.695Z",
+      "yocoStock": 0
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::": {
       "hash": "{\"name\":\"Nail Kit - Peach\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
@@ -11537,7 +11537,7 @@
       "yocoStock": -2
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::": {
-      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Purple\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
       "fields": {
         "name": "Nail Kit - Purple",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
@@ -11545,12 +11545,12 @@
         "barcode": "nailkidonesize27112650purple",
         "category": "Beauty",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643112227-7dad6883-2047-447c-9f1a-a17fd59dcca0",
       "name": "Nail Kit - Purple",
-      "syncedAt": "2026-12-09T09:38:12.268Z",
+      "syncedAt": "2026-12-11T07:57:06.745Z",
       "yocoStock": 0
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Mira::": {
@@ -13035,7 +13035,7 @@
       "yocoStock": 2
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Purple::One Size": {
-      "hash": "{\"name\":\"Nail Kit - Purple - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Purple - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650purple\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg\"}",
       "fields": {
         "name": "Nail Kit - Purple - One Size",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
@@ -13043,15 +13043,16 @@
         "barcode": "nailkidonesize27112650purple",
         "category": "Beauty",
         "subcategory": "",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fb876202-c858-4486-8204-450215958d01.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795766943310-96b23d4e-a946-49d1-a808-be61df1bc6e5",
       "name": "Nail Kit - Purple - One Size",
-      "syncedAt": "2026-12-09T09:37:24.185Z"
+      "syncedAt": "2026-12-11T07:56:43.989Z",
+      "yocoStock": 1
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Mint::One Size": {
-      "hash": "{\"name\":\"Nail Kit - Mint - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Mint - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650mint\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg\"}",
       "fields": {
         "name": "Nail Kit - Mint - One Size",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
@@ -13059,15 +13060,16 @@
         "barcode": "nailkidonesize27112650mint",
         "category": "Beauty",
         "subcategory": "",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5731fc63-aba9-44cd-a04b-5379ad745a09.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795766976210-7e738cbd-c558-4e06-9e92-79c593107f9a",
       "name": "Nail Kit - Mint - One Size",
-      "syncedAt": "2026-12-09T09:37:32.073Z"
+      "syncedAt": "2026-12-11T07:56:33.280Z",
+      "yocoStock": 1
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Blue::One Size": {
-      "hash": "{\"name\":\"Nail Kit - Blue - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
+      "hash": "{\"name\":\"Nail Kit - Blue - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650blue\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg\"}",
       "fields": {
         "name": "Nail Kit - Blue - One Size",
         "description": "16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.",
@@ -13075,12 +13077,13 @@
         "barcode": "nailkidonesize27112650blue",
         "category": "Beauty",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a16875ba-d8cc-407c-84c7-2bc681e0e76a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795767007011-d60f282a-c9e7-4016-bcc1-d22e32abb71c",
       "name": "Nail Kit - Blue - One Size",
-      "syncedAt": "2026-12-09T09:37:13.458Z"
+      "syncedAt": "2026-12-11T07:56:23.182Z",
+      "yocoStock": 1
     },
     "prod-37921d91-9878-46e3-9caa-e902465922ba::Peach::One Size": {
       "hash": "{\"name\":\"Nail Kit - Peach - One Size\",\"description\":\"16-piece mint green folding manicure and pedicure grooming set containing nail clippers, scissors, cuticle tools, and nail files.\",\"price\":50,\"barcode\":\"nailkidonesize27112650peach\",\"category\":\"Beauty\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/942ce5c4-5b7f-4a5e-971e-28bd84d25882.jpg\"}",
@@ -24574,6 +24577,57 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796974074873-15bf9680-0d68-42c5-ab01-7069a7bb9463",
       "name": "Girls Underwear - Mint Sage Green - One Size",
       "syncedAt": "2026-12-11T07:28:04.203Z",
+      "yocoStock": 1
+    },
+    "prod-8075cdcd-be6c-4c7e-9e6f-767edc95e2ce::Grey::One Size": {
+      "hash": "{\"name\":\"Belts - Grey - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8abc4350-519e-4cf4-ba98-0b2c3c31ea13.jpg\"}",
+      "fields": {
+        "name": "Belts - Grey - One Size",
+        "description": "Men's Belts\nLength 126.5cm Buckle included",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Belts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8abc4350-519e-4cf4-ba98-0b2c3c31ea13.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796975691715-9d777a1e-c7ac-4a74-a1f2-85581f38096d",
+      "name": "Belts - Grey - One Size",
+      "syncedAt": "2026-12-11T07:55:00.880Z",
+      "yocoStock": 1
+    },
+    "prod-8075cdcd-be6c-4c7e-9e6f-767edc95e2ce::Army Green 1::One Size": {
+      "hash": "{\"name\":\"Belts - Army Green 1 - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/51e120de-7ce2-4ea3-852f-afc78809c1f0.jpg\"}",
+      "fields": {
+        "name": "Belts - Army Green 1 - One Size",
+        "description": "Men's Belts\nLength 126.5cm Buckle included",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Belts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/51e120de-7ce2-4ea3-852f-afc78809c1f0.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796975726903-f31cd9be-d2ec-4273-af96-46bd640da96e",
+      "name": "Belts - Army Green 1 - One Size",
+      "syncedAt": "2026-12-11T07:55:36.187Z",
+      "yocoStock": 1
+    },
+    "prod-8075cdcd-be6c-4c7e-9e6f-767edc95e2ce::Army Green 2::One Size": {
+      "hash": "{\"name\":\"Belts - Army Green 2 - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/05997c6f-b980-41c0-87b9-60a7064d52c7.jpg\"}",
+      "fields": {
+        "name": "Belts - Army Green 2 - One Size",
+        "description": "Men's Belts\nLength 126.5cm Buckle included",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Belts",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/05997c6f-b980-41c0-87b9-60a7064d52c7.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796975762208-72d13536-c512-4f25-b823-eb208dac235d",
+      "name": "Belts - Army Green 2 - One Size",
+      "syncedAt": "2026-12-11T07:56:11.960Z",
       "yocoStock": 1
     }
   },
