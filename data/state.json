@@ -24856,12 +24856,12 @@
       "yocoStock": 2
     },
     "prod-2335d739-ef1d-4a61-b9ed-edc5509cdc2a::Black::32": {
-      "hash": "{\"name\":\"R&S - Black - 32\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c22fe843-f274-4621-abc8-d5da7b0a9ced.jpg\"}",
+      "hash": "{\"name\":\"R&S - Black - 32\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"ld24263211122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c22fe843-f274-4621-abc8-d5da7b0a9ced.jpg\"}",
       "fields": {
         "name": "R&S - Black - 32",
         "description": "R&S DRESSES",
         "price": 95,
-        "barcode": "",
+        "barcode": "ld24263211122695black",
         "category": "Dresses",
         "subcategory": "",
         "stock": 2,
@@ -24869,16 +24869,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131842760-5fcf4dea-82e8-494d-88b6-1cfb7c0e560b",
       "name": "R&S - Black - 32",
-      "syncedAt": "2026-12-11T08:18:48.479Z",
+      "syncedAt": "2026-12-11T09:11:55.955Z",
       "yocoStock": 2
     },
     "prod-2335d739-ef1d-4a61-b9ed-edc5509cdc2a::Black::34": {
-      "hash": "{\"name\":\"R&S - Black - 34\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c22fe843-f274-4621-abc8-d5da7b0a9ced.jpg\"}",
+      "hash": "{\"name\":\"R&S - Black - 34\",\"description\":\"R&S DRESSES\",\"price\":95,\"barcode\":\"ld24263411122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c22fe843-f274-4621-abc8-d5da7b0a9ced.jpg\"}",
       "fields": {
         "name": "R&S - Black - 34",
         "description": "R&S DRESSES",
         "price": 95,
-        "barcode": "",
+        "barcode": "ld24263411122695black",
         "category": "Dresses",
         "subcategory": "",
         "stock": 1,
@@ -24886,7 +24886,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132639732-b16d59be-83a6-41bb-a40a-a8b2e02cd3b2",
       "name": "R&S - Black - 34",
-      "syncedAt": "2026-12-11T08:18:32.913Z",
+      "syncedAt": "2026-12-11T09:12:07.637Z",
       "yocoStock": 1
     },
     "prod-1cb636d6-f993-427f-b17d-cc94ee978311": {
