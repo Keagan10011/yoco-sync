@@ -31,7 +31,7 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131842760-5fcf4dea-82e8-494d-88b6-1cfb7c0e560b",
       "name": "R&S",
       "syncedAt": "2026-12-10T11:42:29.487Z",
-      "yocoStock": 1
+      "yocoStock": 2
     },
     "prod-b17830f1-a431-4b60-bb6d-34343cf82a05": {
       "hash": "{\"name\":\"NFC Knee Capri Pants\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118m260926200K\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e0ad813e-ca68-414b-b46c-d151e474c708.jpg\"}",
@@ -24722,6 +24722,74 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132639732-b16d59be-83a6-41bb-a40a-a8b2e02cd3b2",
       "name": "R&S - Black - 34",
       "syncedAt": "2026-12-11T08:18:32.913Z",
+      "yocoStock": 1
+    },
+    "prod-1cb636d6-f993-427f-b17d-cc94ee978311": {
+      "hash": "{\"name\":\"R&S\",\"description\":\"Short flowy dress. Breathable material.\",\"price\":95,\"barcode\":\"LD2292\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/eb26e52d-1713-4cf2-81a9-94ebe0ba2097.png\"}",
+      "fields": {
+        "name": "R&S",
+        "description": "Short flowy dress. Breathable material.",
+        "price": 95,
+        "barcode": "LD2292",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/eb26e52d-1713-4cf2-81a9-94ebe0ba2097.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796977427143-8e6ce36e-dd53-400e-85bc-bb30c6c9c124",
+      "name": "R&S",
+      "syncedAt": "2026-12-11T08:23:56.025Z",
+      "yocoStock": 1
+    },
+    "prod-1f8eb350-0ae5-4124-9edf-1f7fcd764b44": {
+      "hash": "{\"name\":\"R&S\",\"description\":\"Comfy Short Dress\",\"price\":60,\"barcode\":\"LD2333\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bdfb9bf5-9502-46ed-a773-973708ef78c3.png\"}",
+      "fields": {
+        "name": "R&S",
+        "description": "Comfy Short Dress",
+        "price": 60,
+        "barcode": "LD2333",
+        "category": "Dresses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bdfb9bf5-9502-46ed-a773-973708ef78c3.png"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796977601921-5b698ca1-b4cd-4b1c-9b8e-6b8984b4f7b5",
+      "name": "R&S",
+      "syncedAt": "2026-12-11T08:26:50.959Z",
+      "yocoStock": 1
+    },
+    "prod-9acfc1c4-f5f6-4578-a046-85353ba2fc50::White::L": {
+      "hash": "{\"name\":\"Angel Heat - White - L\",\"description\":\"Colorful Ladies Blous3\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56cd5028-e249-4e52-882f-1c82f5c05863.jpg\"}",
+      "fields": {
+        "name": "Angel Heat - White - L",
+        "description": "Colorful Ladies Blous3",
+        "price": 200,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56cd5028-e249-4e52-882f-1c82f5c05863.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796977855964-dea7cc98-3fa3-4f13-892e-c9bdeb0f9957",
+      "name": "Angel Heat - White - L",
+      "syncedAt": "2026-12-11T08:31:05.162Z",
+      "yocoStock": 1
+    },
+    "prod-9acfc1c4-f5f6-4578-a046-85353ba2fc50::White::2XL": {
+      "hash": "{\"name\":\"Angel Heat - White - 2XL\",\"description\":\"Colorful Ladies Blous3\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56cd5028-e249-4e52-882f-1c82f5c05863.jpg\"}",
+      "fields": {
+        "name": "Angel Heat - White - 2XL",
+        "description": "Colorful Ladies Blous3",
+        "price": 200,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56cd5028-e249-4e52-882f-1c82f5c05863.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796977891376-e79f0dd7-d96b-4518-8b9f-600ecf8cd23d",
+      "name": "Angel Heat - White - 2XL",
+      "syncedAt": "2026-12-11T08:31:41.548Z",
       "yocoStock": 1
     }
   },
