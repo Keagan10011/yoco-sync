@@ -18773,23 +18773,6 @@
       "syncedAt": "2026-12-02T08:05:36.573Z",
       "yocoStock": 1
     },
-    "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n0.5cm Width\",\"price\":50,\"barcode\":\"SSB575\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ca409b70-fd66-44bd-bc26-388ca1398a9b.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet",
-        "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n0.5cm Width",
-        "price": 50,
-        "barcode": "SSB575",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ca409b70-fd66-44bd-bc26-388ca1398a9b.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1745413033486-2b9b5def-026d-4af2-a797-327d3153e5c6",
-      "name": "Stainless Steel Bracelet",
-      "syncedAt": "2026-12-07T11:28:15.852Z",
-      "yocoStock": 1
-    },
     "prod-0c3ce093-db02-462a-864c-1b22a6b0957c::Black::30": {
       "hash": "{\"name\":\"QXL Fashion - Black - 30\",\"description\":\"Men's Shorts\\n98% Cotton\\n2% Sandex\",\"price\":190,\"barcode\":\"897730031226190black\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6f945518-31f9-4e11-831d-41ebc4a1ff14.jpg\"}",
       "fields": {
@@ -24954,6 +24937,40 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220545271-78e199ca-2c13-4acb-a1b5-9367d3163790",
       "name": "NFC 3 Quarter Capri Pants",
       "syncedAt": "2026-12-11T10:25:48.593Z",
+      "yocoStock": 1
+    },
+    "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e::Silver::": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n0.5cm Width\",\"price\":50,\"barcode\":\"ssb57523cm905inch11122650silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver",
+        "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n0.5cm Width",
+        "price": 50,
+        "barcode": "ssb57523cm905inch11122650silver",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1745413033486-2b9b5def-026d-4af2-a797-327d3153e5c6",
+      "name": "Stainless Steel Bracelet - Silver",
+      "syncedAt": "2026-12-11T12:49:06.615Z",
+      "yocoStock": 0
+    },
+    "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e::Silver::7cm": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 7cm\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n0.5cm Width\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver - 7cm",
+        "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n0.5cm Width",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993326409-b5b7205b-3f8c-4183-b395-bcbad0b24aca",
+      "name": "Stainless Steel Bracelet - Silver - 7cm",
+      "syncedAt": "2026-12-11T12:48:55.065Z",
       "yocoStock": 1
     }
   },
