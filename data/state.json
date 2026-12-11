@@ -20843,7 +20843,7 @@
       "yocoStock": 3
     },
     "prod-39182b87-152f-4e62-94d9-e48abc6cce10": {
-      "hash": "{\"name\":\"Collagen Face Mask\",\"description\":\"Pamper yourself with this affordable Collagen Face Mask\",\"price\":10,\"barcode\":\"Face Mask\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":56,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg\"}",
+      "hash": "{\"name\":\"Collagen Face Mask\",\"description\":\"Pamper yourself with this affordable Collagen Face Mask\",\"price\":10,\"barcode\":\"Face Mask\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":60,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg\"}",
       "fields": {
         "name": "Collagen Face Mask",
         "description": "Pamper yourself with this affordable Collagen Face Mask",
@@ -20851,16 +20851,16 @@
         "barcode": "Face Mask",
         "category": "Beauty",
         "subcategory": "Facial",
-        "stock": 56,
+        "stock": 60,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366631922-de2dd33b-11e9-44df-9c1c-2e1543159b38",
       "name": "Collagen Face Mask",
-      "syncedAt": "2026-12-09T09:36:01.347Z",
-      "yocoStock": 56
+      "syncedAt": "2026-12-11T07:34:21.666Z",
+      "yocoStock": 60
     },
     "prod-9a689d1f-82cd-4334-97c5-e831546a3c6f": {
-      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":33,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
+      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":38,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
       "fields": {
         "name": "Eye Gel Patches",
         "description": "Spoil yourself with this affordable Eye Gel Patches.",
@@ -20868,13 +20868,13 @@
         "barcode": "Eye Patches",
         "category": "Beauty",
         "subcategory": "Facial",
-        "stock": 33,
+        "stock": 38,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366665260-88e1a151-39bd-4463-8141-4951781e3d01",
       "name": "Eye Gel Patches",
-      "syncedAt": "2026-12-09T09:36:13.234Z",
-      "yocoStock": 33
+      "syncedAt": "2026-12-11T07:35:29.752Z",
+      "yocoStock": 38
     },
     "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 2::One Size": {
       "hash": "{\"name\":\"Hair Clips - Hair Clip 2 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg\"}",
