@@ -135,22 +135,6 @@
       "syncedAt": "2026-12-10T12:39:52.441Z",
       "yocoStock": 1
     },
-    "prod-481c1266-6e22-41bd-b350-f28f9ff9aa9f": {
-      "hash": "{\"name\":\"Lunah\",\"description\":\"Comfortable fashion\",\"price\":120,\"barcode\":\"615\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bb55d973-4a95-49f5-a12d-a77894faf1f2.png\"}",
-      "fields": {
-        "name": "Lunah",
-        "description": "Comfortable fashion",
-        "price": 120,
-        "barcode": "615",
-        "category": "Tops",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bb55d973-4a95-49f5-a12d-a77894faf1f2.png"
-      },
-      "yocoUrl": null,
-      "name": "Lunah",
-      "baseline": true
-    },
     "prod-50a818f6-f197-40ab-bb27-0a4658c0f602": {
       "hash": "{\"name\":\"Anna\",\"description\":\"Anna Ladies Slip-On Vellies\\nStock Code: 9015-C\",\"price\":370,\"barcode\":\"9015\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1fea9ed1-001d-4cc4-83a1-2261de72c704.jpg\"}",
       "fields": {
@@ -2564,139 +2548,139 @@
       "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::M": {
-      "hash": "{\"name\":\"Future Stars - Red - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Red - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
       "fields": {
         "name": "Future Stars - Red - M",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
         "price": 120,
         "barcode": "sh008m011226120red",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111397597-637951e9-4029-4335-b6b3-88a03fd98177",
       "name": "Future Stars - Red - M",
-      "syncedAt": "2026-12-08T13:03:36.021Z",
+      "syncedAt": "2026-12-11T08:05:07.392Z",
       "yocoStock": 0
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::S": {
-      "hash": "{\"name\":\"Future Stars - Red - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008s011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Red - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008s011226120red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
       "fields": {
         "name": "Future Stars - Red - S",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
         "price": 120,
         "barcode": "sh008s011226120red",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111429944-4a34a6e6-61d9-4c31-9cd6-d7ee49dab4e7",
       "name": "Future Stars - Red - S",
-      "syncedAt": "2026-12-01T07:50:38.137Z",
+      "syncedAt": "2026-12-11T08:04:08.895Z",
       "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::2XL": {
-      "hash": "{\"name\":\"Future Stars - Red - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120red\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Red - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
       "fields": {
         "name": "Future Stars - Red - 2XL",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
         "price": 120,
         "barcode": "sh0082xl011226120red",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111461420-6ac23824-4ecc-4bbe-a61c-1a69067d0cbb",
       "name": "Future Stars - Red - 2XL",
-      "syncedAt": "2026-12-01T07:51:10.130Z",
+      "syncedAt": "2026-12-11T08:04:18.611Z",
       "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Pink::2XL": {
-      "hash": "{\"name\":\"Future Stars - Pink - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bb100159-f436-497d-a2e3-d0e360f21acd.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Pink - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bb100159-f436-497d-a2e3-d0e360f21acd.jpg\"}",
       "fields": {
         "name": "Future Stars - Pink - 2XL",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
         "price": 120,
         "barcode": "sh0082xl011226120pink",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bb100159-f436-497d-a2e3-d0e360f21acd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111493094-ab8d4e11-76c0-46ec-b3fd-97dc961d5602",
       "name": "Future Stars - Pink - 2XL",
-      "syncedAt": "2026-12-01T07:51:41.886Z",
+      "syncedAt": "2026-12-11T08:04:25.634Z",
       "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Black::L": {
-      "hash": "{\"name\":\"Future Stars - Black - L\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008l011226120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Black - L\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008l011226120black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
       "fields": {
         "name": "Future Stars - Black - L",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
         "price": 120,
         "barcode": "sh008l011226120black",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111525546-134c5e34-23b4-4b66-be16-08289f1f0bd8",
       "name": "Future Stars - Black - L",
-      "syncedAt": "2026-12-01T07:52:14.053Z",
+      "syncedAt": "2026-12-11T08:04:33.997Z",
       "yocoStock": 1
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Black::M": {
-      "hash": "{\"name\":\"Future Stars - Black - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Black - M\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008m011226120black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
       "fields": {
         "name": "Future Stars - Black - M",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
         "price": 120,
         "barcode": "sh008m011226120black",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111556847-a4c47b1a-5e80-4834-91dc-59e0590928fc",
       "name": "Future Stars - Black - M",
-      "syncedAt": "2026-12-01T07:52:45.244Z",
+      "syncedAt": "2026-12-11T08:04:42.022Z",
       "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Black::S": {
-      "hash": "{\"name\":\"Future Stars - Black - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008s011226120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Black - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008s011226120black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
       "fields": {
         "name": "Future Stars - Black - S",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
         "price": 120,
         "barcode": "sh008s011226120black",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111587571-7da4e66b-8cec-4208-8c17-c7f50f95b802",
       "name": "Future Stars - Black - S",
-      "syncedAt": "2026-12-01T07:53:16.895Z",
+      "syncedAt": "2026-12-11T08:04:52.427Z",
       "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Black::XL": {
-      "hash": "{\"name\":\"Future Stars - Black - XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008xl011226120black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Black - XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008xl011226120black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg\"}",
       "fields": {
         "name": "Future Stars - Black - XL",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
         "price": 120,
         "barcode": "sh008xl011226120black",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6536e48c-c354-4e78-9430-ec0bcebb48d6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111619670-c29950ec-fd32-414e-b7b0-d38ca9e537c6",
       "name": "Future Stars - Black - XL",
-      "syncedAt": "2026-12-01T07:53:48.099Z",
+      "syncedAt": "2026-12-11T08:04:59.923Z",
       "yocoStock": 1
     },
     "prod-cc1c11a2-9157-42ef-9c7d-f5472c63a45b::Light Blue::L": {
@@ -2724,54 +2708,54 @@
       "baseline": true
     },
     "prod-e7020e78-35de-4999-bf60-8a625918cc97::Mustard Yellow::XL": {
-      "hash": "{\"name\":\"NFC Cold-Shoulder Cutout Top - Mustard Yellow - XL\",\"description\":\"Cold-Shoulder Cutout\",\"price\":150,\"barcode\":\"1814xl201126150mustardyellow\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg\"}",
+      "hash": "{\"name\":\"NFC Cold-Shoulder Cutout Top - Mustard Yellow - XL\",\"description\":\"Cold-Shoulder Cutout\",\"price\":150,\"barcode\":\"1814xl201126150mustardyellow\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg\"}",
       "fields": {
         "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - XL",
         "description": "Cold-Shoulder Cutout",
         "price": 150,
         "barcode": "1814xl201126150mustardyellow",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796797060558-37a71f9b-0fe4-428f-bbc4-6af0117ffb53",
       "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - XL",
-      "syncedAt": "2026-12-09T06:17:50.491Z",
+      "syncedAt": "2026-12-11T08:05:32.814Z",
       "yocoStock": 1
     },
     "prod-e7020e78-35de-4999-bf60-8a625918cc97::Mustard Yellow::M": {
-      "hash": "{\"name\":\"NFC Cold-Shoulder Cutout Top - Mustard Yellow - M\",\"description\":\"Cold-Shoulder Cutout\",\"price\":150,\"barcode\":\"1814m201126150mustardyellow\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg\"}",
+      "hash": "{\"name\":\"NFC Cold-Shoulder Cutout Top - Mustard Yellow - M\",\"description\":\"Cold-Shoulder Cutout\",\"price\":150,\"barcode\":\"1814m201126150mustardyellow\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg\"}",
       "fields": {
         "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - M",
         "description": "Cold-Shoulder Cutout",
         "price": 150,
         "barcode": "1814m201126150mustardyellow",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796797023112-c06d5cae-037f-45d3-a51a-f8c584ae87a9",
       "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - M",
-      "syncedAt": "2026-12-09T06:17:13.334Z",
+      "syncedAt": "2026-12-11T08:05:25.337Z",
       "yocoStock": 1
     },
     "prod-e7020e78-35de-4999-bf60-8a625918cc97::Mustard Yellow::L": {
-      "hash": "{\"name\":\"NFC Cold-Shoulder Cutout Top - Mustard Yellow - L\",\"description\":\"Cold-Shoulder Cutout\",\"price\":150,\"barcode\":\"1814l201126150mustardyellow\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg\"}",
+      "hash": "{\"name\":\"NFC Cold-Shoulder Cutout Top - Mustard Yellow - L\",\"description\":\"Cold-Shoulder Cutout\",\"price\":150,\"barcode\":\"1814l201126150mustardyellow\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg\"}",
       "fields": {
         "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - L",
         "description": "Cold-Shoulder Cutout",
         "price": 150,
         "barcode": "1814l201126150mustardyellow",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796796985994-09cf8f41-e8f4-4d5a-9931-02958828ac37",
       "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - L",
-      "syncedAt": "2026-12-09T06:16:35.834Z",
+      "syncedAt": "2026-12-11T08:05:14.939Z",
       "yocoStock": 1
     },
     "prod-77b98742-378f-4e5e-980e-f22a574d75f6::Blue::34": {
@@ -2821,52 +2805,139 @@
       "yocoStock": 5
     },
     "prod-ba15b840-aa9f-4cf3-9e1f-001a03dd6da0::Black::L": {
-      "hash": "{\"name\":\"VIVI - Black - L\",\"description\":\"Comfortable fashion\",\"price\":160,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"VIVI - Black - L\",\"description\":\"Comfortable fashion\",\"price\":160,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg\"}",
+      "fields": {
+        "name": "VIVI - Black - L",
+        "description": "Comfortable fashion",
+        "price": 160,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976543106-a509c02c-d7bf-4a11-983e-1d6190373710",
       "name": "VIVI - Black - L",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:09:11.525Z",
+      "yocoStock": 1
     },
     "prod-ba15b840-aa9f-4cf3-9e1f-001a03dd6da0::Black::S": {
-      "hash": "{\"name\":\"VIVI - Black - S\",\"description\":\"Comfortable fashion\",\"price\":160,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"VIVI - Black - S\",\"description\":\"Comfortable fashion\",\"price\":160,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg\"}",
+      "fields": {
+        "name": "VIVI - Black - S",
+        "description": "Comfortable fashion",
+        "price": 160,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2363b1b-c4af-4c38-8c18-ab3d9360c78d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976714550-305cfad7-122f-4236-8b28-fc727f67e904",
       "name": "VIVI - Black - S",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:12:03.445Z"
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Black::L": {
-      "hash": "{\"name\":\"New Fashion - Black - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Black - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Black - L",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814l201126150black",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976372112-7c98aa13-c126-43f3-af85-55c638fcd913",
       "name": "New Fashion - Black - L",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:06:21.091Z",
+      "yocoStock": 1
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Black::M": {
-      "hash": "{\"name\":\"New Fashion - Black - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Black - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Black - M",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814m201126150black",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976406470-c8260586-59f5-4d15-8288-5379211601b5",
       "name": "New Fashion - Black - M",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:06:55.292Z",
+      "yocoStock": 1
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Black::XL": {
-      "hash": "{\"name\":\"New Fashion - Black - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Black - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Black - XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814xl201126150black",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976440258-8780a3f1-204b-4676-bd3b-940e67ec274c",
       "name": "New Fashion - Black - XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:07:28.923Z",
+      "yocoStock": 1
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Black::3XL": {
-      "hash": "{\"name\":\"New Fashion - Black - 3XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18143xl201126150black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Black - 3XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18143xl201126150black\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Black - 3XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "18143xl201126150black",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bde08bea-303a-4420-b892-5e3cae774d19.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976474311-be43563e-8b4b-4af2-bd3f-d9e6817f9461",
       "name": "New Fashion - Black - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:08:02.722Z",
+      "yocoStock": 1
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::L": {
-      "hash": "{\"name\":\"New Fashion - Navy Blue - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Navy Blue - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Navy Blue - L",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814l201126150navyblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976508999-55ede8f9-8c58-4d89-ad7e-fefa5c313219",
       "name": "New Fashion - Navy Blue - L",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:08:37.178Z",
+      "yocoStock": 1
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::M": {
-      "hash": "{\"name\":\"New Fashion - Navy Blue - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Navy Blue - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Navy Blue - M",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814m201126150navyblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976612659-e0fbe843-b244-4ad7-8936-302fbe43adf6",
       "name": "New Fashion - Navy Blue - M",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:10:21.163Z",
+      "yocoStock": 1
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::XL": {
       "hash": "{\"name\":\"New Fashion - Navy Blue - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
@@ -2885,16 +2956,38 @@
       "syncedAt": "2026-12-09T06:20:28.246Z"
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::2XL": {
-      "hash": "{\"name\":\"New Fashion - Navy Blue - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Navy Blue - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Navy Blue - 2XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "18142xl201126150navyblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976646603-9879f737-f9c7-4569-91f5-bc0ce41882a1",
       "name": "New Fashion - Navy Blue - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:10:55.440Z",
+      "yocoStock": 1
     },
     "prod-1486bab4-3c77-4c4c-ab34-7eda931aefc2::Navy Blue::3XL": {
-      "hash": "{\"name\":\"New Fashion - Navy Blue - 3XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18143xl201126150navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Navy Blue - 3XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18143xl201126150navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Navy Blue - 3XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "18143xl201126150navyblue",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0348d4f3-3076-499d-863a-3cd30ca43900.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796976680836-d2a1a8ba-31fb-4c6f-a345-34a100e80751",
       "name": "New Fashion - Navy Blue - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:11:29.626Z",
+      "yocoStock": 1
     },
     "prod-d2bbcff9-911d-43cb-b47b-485fcd3e0cde::White/Blue::M": {
       "hash": "{\"name\":\"New Fashion - White/Blue - M\",\"description\":\"Colourful light see through blouse. \\n65% Cotton \\n35% Polyester\",\"price\":250,\"barcode\":\"hm163m011226250whiteblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4dd6a7d9-40ea-47e0-8681-a37c14e7632b.jpg\"}",
@@ -22597,20 +22690,20 @@
       "yocoStock": 1
     },
     "prod-e7020e78-35de-4999-bf60-8a625918cc97::Mustard Yellow::2XL": {
-      "hash": "{\"name\":\"NFC Cold-Shoulder Cutout Top - Mustard Yellow - 2XL\",\"description\":\"Cold-Shoulder Cutout\",\"price\":150,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg\"}",
+      "hash": "{\"name\":\"NFC Cold-Shoulder Cutout Top - Mustard Yellow - 2XL\",\"description\":\"Cold-Shoulder Cutout\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg\"}",
       "fields": {
         "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - 2XL",
         "description": "Cold-Shoulder Cutout",
         "price": 150,
         "barcode": "",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6b78a1de-d2b6-4efa-ab2a-44144873616f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796797096580-070f1d2a-3606-445c-835e-62b77dae60be",
       "name": "NFC Cold-Shoulder Cutout Top - Mustard Yellow - 2XL",
-      "syncedAt": "2026-12-09T06:18:26.558Z",
+      "syncedAt": "2026-12-11T08:05:39.681Z",
       "yocoStock": 1
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Khaki::S": {
