@@ -24906,12 +24906,12 @@
       "saleCount": 1
     },
     "prod-429e5b65-e7a4-4145-9b61-b27c9c1d1666::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1d3ee4da-e3fb-4936-92d4-2dbe4016ffd5.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"4720a6onesize11122620pink\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1d3ee4da-e3fb-4936-92d4-2dbe4016ffd5.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Shining Girl Earrings",
         "price": 20,
-        "barcode": "",
+        "barcode": "4720a6onesize11122620pink",
         "category": "Accessories",
         "subcategory": "Earrings",
         "stock": 1,
@@ -24919,16 +24919,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
       "name": "Shining Girl - Pink - One Size",
-      "syncedAt": "2026-12-11T13:32:36.331Z",
+      "syncedAt": "2026-12-11T14:23:22.254Z",
       "yocoStock": 6
     },
     "prod-429e5b65-e7a4-4145-9b61-b27c9c1d1666::Orange::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b87fa804-302c-447b-b4cb-30e74e6199d8.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"4720a6onesize11122620orange\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b87fa804-302c-447b-b4cb-30e74e6199d8.jpg\"}",
       "fields": {
         "name": "Shining Girl - Orange - One Size",
         "description": "Shining Girl Earrings",
         "price": 20,
-        "barcode": "",
+        "barcode": "4720a6onesize11122620orange",
         "category": "Accessories",
         "subcategory": "Earrings",
         "stock": 2,
@@ -24936,7 +24936,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
       "name": "Shining Girl - Orange - One Size",
-      "syncedAt": "2026-12-11T13:32:21.286Z",
+      "syncedAt": "2026-12-11T14:23:29.148Z",
       "yocoStock": 2
     },
     "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e::Silver::One Size": {
