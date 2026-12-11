@@ -18553,12 +18553,12 @@
       "yocoStock": 1
     },
     "prod-e89bcc6c-08f0-4d5e-a679-b7a58409562b::Black/Silver::One Size": {
-      "hash": "{\"name\":\"Bracelet Accessories - Black/Silver - One Size\",\"description\":\"Bracelet Accessories\",\"price\":12,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2db12f1a-2de1-494f-ab6a-a57e5e5f1102.jpg\"}",
+      "hash": "{\"name\":\"Bracelet Accessories - Black/Silver - One Size\",\"description\":\"Bracelet Accessories\",\"price\":12,\"barcode\":\"baonesize11122612blacksilver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2db12f1a-2de1-494f-ab6a-a57e5e5f1102.jpg\"}",
       "fields": {
         "name": "Bracelet Accessories - Black/Silver - One Size",
         "description": "Bracelet Accessories",
         "price": 12,
-        "barcode": "",
+        "barcode": "baonesize11122612blacksilver",
         "category": "Accessories",
         "subcategory": "Bracelets",
         "stock": 2,
@@ -18566,7 +18566,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796193750814-59d623ef-a83f-4c26-8c83-98fc21cd8a36",
       "name": "Bracelet Accessories - Black/Silver - One Size",
-      "syncedAt": "2026-12-02T06:42:39.299Z",
+      "syncedAt": "2026-12-11T12:20:44.010Z",
       "yocoStock": 2
     },
     "prod-a5a074a4-2e7f-4491-ab54-185c9c79fe11::Black/White::One Size": {
@@ -18587,12 +18587,12 @@
       "yocoStock": 1
     },
     "prod-e89bcc6c-08f0-4d5e-a679-b7a58409562b::Brown/Silver::One Size": {
-      "hash": "{\"name\":\"Bracelet Accessories - Brown/Silver - One Size\",\"description\":\"Bracelet Accessories\",\"price\":12,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944a906e-5557-427b-8b25-e72f3e434c58.jpg\"}",
+      "hash": "{\"name\":\"Bracelet Accessories - Brown/Silver - One Size\",\"description\":\"Bracelet Accessories\",\"price\":12,\"barcode\":\"baonesize11122612brownsilver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/944a906e-5557-427b-8b25-e72f3e434c58.jpg\"}",
       "fields": {
         "name": "Bracelet Accessories - Brown/Silver - One Size",
         "description": "Bracelet Accessories",
         "price": 12,
-        "barcode": "",
+        "barcode": "baonesize11122612brownsilver",
         "category": "Accessories",
         "subcategory": "Bracelets",
         "stock": 2,
@@ -18600,16 +18600,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796194151859-130fab3c-a5c4-4982-9fe0-ce74b61280a5",
       "name": "Bracelet Accessories - Brown/Silver - One Size",
-      "syncedAt": "2026-12-02T06:49:20.233Z",
+      "syncedAt": "2026-12-11T12:20:54.544Z",
       "yocoStock": 2
     },
     "prod-e89bcc6c-08f0-4d5e-a679-b7a58409562b::White/Silver::One Size": {
-      "hash": "{\"name\":\"Bracelet Accessories - White/Silver - One Size\",\"description\":\"Bracelet Accessories\",\"price\":12,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/85e0f933-5c6e-4d12-9a25-1b7f35ea9ba9.jpg\"}",
+      "hash": "{\"name\":\"Bracelet Accessories - White/Silver - One Size\",\"description\":\"Bracelet Accessories\",\"price\":12,\"barcode\":\"baonesize11122612whitesilver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/85e0f933-5c6e-4d12-9a25-1b7f35ea9ba9.jpg\"}",
       "fields": {
         "name": "Bracelet Accessories - White/Silver - One Size",
         "description": "Bracelet Accessories",
         "price": 12,
-        "barcode": "",
+        "barcode": "baonesize11122612whitesilver",
         "category": "Accessories",
         "subcategory": "Bracelets",
         "stock": 2,
@@ -18617,16 +18617,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796194181961-5a5d8833-ef44-446e-b37c-67889cbeca22",
       "name": "Bracelet Accessories - White/Silver - One Size",
-      "syncedAt": "2026-12-02T06:49:50.277Z",
+      "syncedAt": "2026-12-11T12:21:01.202Z",
       "yocoStock": 2
     },
     "prod-cca2ac71-e6fd-4f2f-957c-aa4b42f45848::Silver::40cm/15.75 inch": {
-      "hash": "{\"name\":\"Silver Necklace - Silver - 40cm/15.75 inch\",\"description\":\"Flat Silver Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/820b4d56-b1bf-4024-9b41-3512d9aa06fa.jpg\"}",
+      "hash": "{\"name\":\"Silver Necklace - Silver - 40cm/15.75 inch\",\"description\":\"Flat Silver Necklace\",\"price\":80,\"barcode\":\"sn40cm1575inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/820b4d56-b1bf-4024-9b41-3512d9aa06fa.jpg\"}",
       "fields": {
         "name": "Silver Necklace - Silver - 40cm/15.75 inch",
         "description": "Flat Silver Necklace",
         "price": 80,
-        "barcode": "",
+        "barcode": "sn40cm1575inch11122680silver",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 1,
@@ -18634,16 +18634,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796195102835-f1898de9-daa6-4f50-a180-8dc9a56638b9",
       "name": "Silver Necklace - Silver - 40cm/15.75 inch",
-      "syncedAt": "2026-12-02T07:05:12.410Z",
+      "syncedAt": "2026-12-11T12:19:01.409Z",
       "yocoStock": 1
     },
     "prod-cca2ac71-e6fd-4f2f-957c-aa4b42f45848::Silver::45cm/17.72 inch": {
-      "hash": "{\"name\":\"Silver Necklace - Silver - 45cm/17.72 inch\",\"description\":\"Flat Silver Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/820b4d56-b1bf-4024-9b41-3512d9aa06fa.jpg\"}",
+      "hash": "{\"name\":\"Silver Necklace - Silver - 45cm/17.72 inch\",\"description\":\"Flat Silver Necklace\",\"price\":80,\"barcode\":\"sn45cm1772inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/820b4d56-b1bf-4024-9b41-3512d9aa06fa.jpg\"}",
       "fields": {
         "name": "Silver Necklace - Silver - 45cm/17.72 inch",
         "description": "Flat Silver Necklace",
         "price": 80,
-        "barcode": "",
+        "barcode": "sn45cm1772inch11122680silver",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 2,
@@ -18651,16 +18651,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796195655399-ff2e9601-29de-471f-9381-369d22d84222",
       "name": "Silver Necklace - Silver - 45cm/17.72 inch",
-      "syncedAt": "2026-12-02T07:14:24.738Z",
+      "syncedAt": "2026-12-11T12:19:11.283Z",
       "yocoStock": 2
     },
     "prod-cca2ac71-e6fd-4f2f-957c-aa4b42f45848::Silver::50cm/19.69 inch": {
-      "hash": "{\"name\":\"Silver Necklace - Silver - 50cm/19.69 inch\",\"description\":\"Flat Silver Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/820b4d56-b1bf-4024-9b41-3512d9aa06fa.jpg\"}",
+      "hash": "{\"name\":\"Silver Necklace - Silver - 50cm/19.69 inch\",\"description\":\"Flat Silver Necklace\",\"price\":80,\"barcode\":\"sn50cm1969inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/820b4d56-b1bf-4024-9b41-3512d9aa06fa.jpg\"}",
       "fields": {
         "name": "Silver Necklace - Silver - 50cm/19.69 inch",
         "description": "Flat Silver Necklace",
         "price": 80,
-        "barcode": "",
+        "barcode": "sn50cm1969inch11122680silver",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 1,
@@ -18668,16 +18668,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796195687442-78f75b3f-58d4-40aa-b3a2-8ed533263cb2",
       "name": "Silver Necklace - Silver - 50cm/19.69 inch",
-      "syncedAt": "2026-12-02T07:14:56.273Z",
+      "syncedAt": "2026-12-11T12:19:18.311Z",
       "yocoStock": 1
     },
     "prod-cca2ac71-e6fd-4f2f-957c-aa4b42f45848::Silver::55cm/21.65 inch": {
-      "hash": "{\"name\":\"Silver Necklace - Silver - 55cm/21.65 inch\",\"description\":\"Flat Silver Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/820b4d56-b1bf-4024-9b41-3512d9aa06fa.jpg\"}",
+      "hash": "{\"name\":\"Silver Necklace - Silver - 55cm/21.65 inch\",\"description\":\"Flat Silver Necklace\",\"price\":80,\"barcode\":\"sn55cm2165inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/820b4d56-b1bf-4024-9b41-3512d9aa06fa.jpg\"}",
       "fields": {
         "name": "Silver Necklace - Silver - 55cm/21.65 inch",
         "description": "Flat Silver Necklace",
         "price": 80,
-        "barcode": "",
+        "barcode": "sn55cm2165inch11122680silver",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 1,
@@ -18685,7 +18685,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796195719474-ee3155a1-710e-40f9-8c3d-fbbe6cbec3fe",
       "name": "Silver Necklace - Silver - 55cm/21.65 inch",
-      "syncedAt": "2026-12-02T07:15:29.204Z",
+      "syncedAt": "2026-12-11T12:19:25.148Z",
       "yocoStock": 1
     },
     "prod-848d65f8-b9d7-4496-be19-4e705a779d02": {
