@@ -18294,12 +18294,12 @@
       "saleCount": 1
     },
     "prod-92be4596-0fe8-4923-9ba7-d8a065ef9ef7::Purple::One Size": {
-      "hash": "{\"name\":\"Earrings - Purple - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e657cecb-d239-4dbd-b90f-5948df7143fa.jpg\"}",
+      "hash": "{\"name\":\"Earrings - Purple - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"t4829onesize11122620purple\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e657cecb-d239-4dbd-b90f-5948df7143fa.jpg\"}",
       "fields": {
         "name": "Earrings - Purple - One Size",
         "description": "Heart Earrings",
         "price": 20,
-        "barcode": "",
+        "barcode": "t4829onesize11122620purple",
         "category": "Accessories",
         "subcategory": "Earrings",
         "stock": 1,
@@ -18307,7 +18307,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131534666-4b8ecc49-c0c5-4b96-a506-ed8669dd295e",
       "name": "Earrings - Purple - One Size",
-      "syncedAt": "2026-12-01T13:25:44.050Z",
+      "syncedAt": "2026-12-11T14:22:08.080Z",
       "yocoStock": 1
     },
     "prod-9fb44691-2663-407c-94b0-4d0a9de1c6ae::Pink::One Size": {
@@ -18328,12 +18328,12 @@
       "yocoStock": 2
     },
     "prod-92be4596-0fe8-4923-9ba7-d8a065ef9ef7::Yellow::One Size": {
-      "hash": "{\"name\":\"Earrings - Yellow - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c021102-8e39-4415-8b2a-be2167d29265.jpg\"}",
+      "hash": "{\"name\":\"Earrings - Yellow - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"t4829onesize11122620yellow\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c021102-8e39-4415-8b2a-be2167d29265.jpg\"}",
       "fields": {
         "name": "Earrings - Yellow - One Size",
         "description": "Heart Earrings",
         "price": 20,
-        "barcode": "",
+        "barcode": "t4829onesize11122620yellow",
         "category": "Accessories",
         "subcategory": "Earrings",
         "stock": 1,
@@ -18341,16 +18341,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796131573493-ee5ddf7a-c75a-4175-84ba-571c5f898327",
       "name": "Earrings - Yellow - One Size",
-      "syncedAt": "2026-12-01T13:26:23.192Z",
+      "syncedAt": "2026-12-11T14:22:18.734Z",
       "yocoStock": 1
     },
     "prod-51adef65-3bee-43eb-aa63-c39dbcab191c::Blue::One Size": {
-      "hash": "{\"name\":\"Stainless Steel - Blue - One Size\",\"description\":\"Stainless Steel Flower Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f7293f05-fba7-4dd5-9e73-448c2d75e7f6.jpg\"}",
+      "hash": "{\"name\":\"Stainless Steel - Blue - One Size\",\"description\":\"Stainless Steel Flower Necklace\",\"price\":80,\"barcode\":\"2407182137520onesize11122680blue\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f7293f05-fba7-4dd5-9e73-448c2d75e7f6.jpg\"}",
       "fields": {
         "name": "Stainless Steel - Blue - One Size",
         "description": "Stainless Steel Flower Necklace",
         "price": 80,
-        "barcode": "",
+        "barcode": "2407182137520onesize11122680blue",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 2,
@@ -18358,7 +18358,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132283780-0b37098a-a2a2-4ec9-bf22-9b98e7a35fd3",
       "name": "Stainless Steel - Blue - One Size",
-      "syncedAt": "2026-12-01T13:38:12.777Z",
+      "syncedAt": "2026-12-11T14:19:45.322Z",
       "yocoStock": 2
     },
     "prod-f94e3e25-2701-4b65-ac68-7f18c24931ea": {
@@ -18379,12 +18379,12 @@
       "yocoStock": 2
     },
     "prod-51adef65-3bee-43eb-aa63-c39dbcab191c::Pink::One Size": {
-      "hash": "{\"name\":\"Stainless Steel - Pink - One Size\",\"description\":\"Stainless Steel Flower Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b33710a4-01ca-45b7-981d-a666e3f8246b.jpg\"}",
+      "hash": "{\"name\":\"Stainless Steel - Pink - One Size\",\"description\":\"Stainless Steel Flower Necklace\",\"price\":80,\"barcode\":\"2407182137520onesize11122680pink\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b33710a4-01ca-45b7-981d-a666e3f8246b.jpg\"}",
       "fields": {
         "name": "Stainless Steel - Pink - One Size",
         "description": "Stainless Steel Flower Necklace",
         "price": 80,
-        "barcode": "",
+        "barcode": "2407182137520onesize11122680pink",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 1,
@@ -18392,16 +18392,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132799485-31e5df6e-e8e8-4d7f-9c4f-a5a663eb705b",
       "name": "Stainless Steel - Pink - One Size",
-      "syncedAt": "2026-12-01T13:46:49.006Z",
+      "syncedAt": "2026-12-11T14:19:52.381Z",
       "yocoStock": 1
     },
     "prod-ca7b8611-0660-4a3c-b3dd-b4e3731238c1::Dark Blue::One Size": {
-      "hash": "{\"name\":\"Necklace - Dark Blue - One Size\",\"description\":\"Eye Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6238da0-47d4-48d5-b679-e591987c75a0.jpg\"}",
+      "hash": "{\"name\":\"Necklace - Dark Blue - One Size\",\"description\":\"Eye Necklace\",\"price\":80,\"barcode\":\"ssnonesize11122680darkblue\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6238da0-47d4-48d5-b679-e591987c75a0.jpg\"}",
       "fields": {
         "name": "Necklace - Dark Blue - One Size",
         "description": "Eye Necklace",
         "price": 80,
-        "barcode": "",
+        "barcode": "ssnonesize11122680darkblue",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 2,
@@ -18409,7 +18409,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796133073678-1e7960fa-e785-44da-9c50-bdb0e8fc51d7",
       "name": "Necklace - Dark Blue - One Size",
-      "syncedAt": "2026-12-01T13:51:22.431Z",
+      "syncedAt": "2026-12-11T14:15:30.649Z",
       "yocoStock": 2
     },
     "prod-9174bdf3-56cd-4e85-a0da-92a40f3003fc": {
@@ -18430,12 +18430,12 @@
       "yocoStock": 2
     },
     "prod-ca7b8611-0660-4a3c-b3dd-b4e3731238c1::Light Blue::One Size": {
-      "hash": "{\"name\":\"Necklace - Light Blue - One Size\",\"description\":\"Eye Necklace\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6196baa8-4305-4f9e-9395-8c7c0797d3c1.jpg\"}",
+      "hash": "{\"name\":\"Necklace - Light Blue - One Size\",\"description\":\"Eye Necklace\",\"price\":80,\"barcode\":\"ssnonesize11122680lightblue\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6196baa8-4305-4f9e-9395-8c7c0797d3c1.jpg\"}",
       "fields": {
         "name": "Necklace - Light Blue - One Size",
         "description": "Eye Necklace",
         "price": 80,
-        "barcode": "",
+        "barcode": "ssnonesize11122680lightblue",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 1,
@@ -18443,7 +18443,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796133658697-426f4ace-231c-496a-8ba7-c35a11a67b29",
       "name": "Necklace - Light Blue - One Size",
-      "syncedAt": "2026-12-01T14:01:08.259Z",
+      "syncedAt": "2026-12-11T14:15:37.346Z",
       "yocoStock": 1
     },
     "prod-91416feb-f2f1-4bf0-b279-75ed10eb9fd2": {
@@ -25056,6 +25056,23 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796997054298-b47e7313-74e4-4fe1-95bf-3b62300eee2b",
       "name": "Stainless Steel Bracelet - Silver - One Size",
       "syncedAt": "2026-12-11T13:51:02.928Z"
+    },
+    "prod-576c8e9e-f39c-40c8-8f14-06ff309b8371::Turquoise::One Size": {
+      "hash": "{\"name\":\"Fashion Jewelry - Turquoise - One Size\",\"description\":\"Beautiful Necklace that is not at all heavy.\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b17a2e56-63df-4020-b781-52f6ae91a9c8.jpg\"}",
+      "fields": {
+        "name": "Fashion Jewelry - Turquoise - One Size",
+        "description": "Beautiful Necklace that is not at all heavy.",
+        "price": 50,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Necklace",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b17a2e56-63df-4020-b781-52f6ae91a9c8.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795788411379-e4d25a1e-c38d-47fd-8bb2-833648c035ef",
+      "name": "Fashion Jewelry - Turquoise - One Size",
+      "syncedAt": "2026-12-11T14:15:54.930Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
