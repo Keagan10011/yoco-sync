@@ -33,23 +33,6 @@
       "syncedAt": "2026-12-10T11:42:29.487Z",
       "yocoStock": 2
     },
-    "prod-b17830f1-a431-4b60-bb6d-34343cf82a05": {
-      "hash": "{\"name\":\"NFC Knee Capri Pants\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118m260926200K\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e0ad813e-ca68-414b-b46c-d151e474c708.jpg\"}",
-      "fields": {
-        "name": "NFC Knee Capri Pants",
-        "description": "Fashionable Knee Length Capri Spandex Pants",
-        "price": 200,
-        "barcode": "5118m260926200K",
-        "category": "Pants",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/e0ad813e-ca68-414b-b46c-d151e474c708.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796221461919-8745ac7c-c272-49ae-98a1-391d863a6296",
-      "name": "NFC Knee Capri Pants",
-      "syncedAt": "2026-12-02T14:24:31.845Z",
-      "yocoStock": 1
-    },
     "prod-7fa93cfb-2246-46b2-99a6-23d6b01a9e1e": {
       "hash": "{\"name\":\"NFC 3 Quarter Capri Pants\",\"description\":\"Fashionable 3 Quarter Capri Spandex Pants\",\"price\":220,\"barcode\":\"5119m181126220pattern\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3f2e3565-6591-47c7-8fce-a43ff013010f.jpg\"}",
       "fields": {
@@ -4087,12 +4070,6 @@
       "name": "H.Twenty One Fashion - Denim - 34",
       "baseline": true
     },
-    "prod-4ebcc3cc-0ba5-4262-8607-8f0366235da3::Grey::XL": {
-      "hash": "{\"name\":\"NFC Knee Length Capri Pants - Grey - XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118xl191126200grey\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c0eb1d4-2b42-4f60-b714-c389c2ed272f.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC Knee Length Capri Pants - Grey - XL",
-      "baseline": true
-    },
     "prod-4ebcc3cc-0ba5-4262-8607-8f0366235da3::Khaki::XL": {
       "hash": "{\"name\":\"NFC Knee Length Capri Pants - Khaki - XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"5118xl191126200khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/53fdb15a-6b53-4a57-b93e-8af15ab43fa8.jpg\"}",
       "yocoUrl": null,
@@ -4628,34 +4605,16 @@
       "name": "NFC Knee Length Capri Pants - Olive Green - 2XL",
       "baseline": true
     },
-    "prod-437741f6-91fa-4945-bd31-8d1035634ae9::Red::3XL": {
-      "hash": "{\"name\":\"NFC Knee Length Capri Pants - Red - 3XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"51183xl191126200red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cb8b221d-e4fc-4417-be2e-aa89e1b7efcc.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC Knee Length Capri Pants - Red - 3XL",
-      "baseline": true
-    },
     "prod-437741f6-91fa-4945-bd31-8d1035634ae9::Grey::3XL": {
       "hash": "{\"name\":\"NFC Knee Length Capri Pants - Grey - 3XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"51183xl191126200grey\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c0cce002-6529-4b65-a6e5-643a9e459994.jpg\"}",
       "yocoUrl": null,
       "name": "NFC Knee Length Capri Pants - Grey - 3XL",
       "baseline": true
     },
-    "prod-437741f6-91fa-4945-bd31-8d1035634ae9::Khaki::3XL": {
-      "hash": "{\"name\":\"NFC Knee Length Capri Pants - Khaki - 3XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"51183xl191126200khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e51eb88c-f6ac-4159-b81e-14ecc8d26695.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC Knee Length Capri Pants - Khaki - 3XL",
-      "baseline": true
-    },
     "prod-437741f6-91fa-4945-bd31-8d1035634ae9::White::3XL": {
       "hash": "{\"name\":\"NFC Knee Length Capri Pants - White - 3XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"51183xl191126200white\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2423d386-2868-4ba1-bc44-7ab44295ef2f.jpg\"}",
       "yocoUrl": null,
       "name": "NFC Knee Length Capri Pants - White - 3XL",
-      "baseline": true
-    },
-    "prod-437741f6-91fa-4945-bd31-8d1035634ae9::Olive Green::3XL": {
-      "hash": "{\"name\":\"NFC Knee Length Capri Pants - Olive Green - 3XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"51183xl191126200olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cfe420ee-e783-4e69-a31b-d4323461a765.jpg\"}",
-      "yocoUrl": null,
-      "name": "NFC Knee Length Capri Pants - Olive Green - 3XL",
       "baseline": true
     },
     "prod-92a5db89-7cc0-422e-b104-7eed8b2fe41b::Blue::M": {
@@ -22940,12 +22899,12 @@
       "yocoStock": 2
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Black::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c5786f40-fe4d-40b8-8df9-0a76a194819f.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640black\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c5786f40-fe4d-40b8-8df9-0a76a194819f.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Black - One Size",
         "description": "9.5cm x 10cm Diamond Pettern Jewelry Boxes",
         "price": 40,
-        "barcode": "",
+        "barcode": "wyp267003onesize11122640black",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
         "stock": 2,
@@ -22953,16 +22912,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806460218-e7d69b41-8409-4191-900f-9ed9edc6e69d",
       "name": "Y&P Beauty - Black - One Size",
-      "syncedAt": "2026-12-09T09:17:58.240Z",
+      "syncedAt": "2026-12-11T09:14:19.234Z",
       "yocoStock": 2
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Bronze::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Bronze - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70f26d91-3b04-4091-b36d-f27e3e6aa1a2.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Bronze - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640bronze\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70f26d91-3b04-4091-b36d-f27e3e6aa1a2.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Bronze - One Size",
         "description": "9.5cm x 10cm Diamond Pettern Jewelry Boxes",
         "price": 40,
-        "barcode": "",
+        "barcode": "wyp267003onesize11122640bronze",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
         "stock": 2,
@@ -22970,16 +22929,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796807902918-23625c6a-2a53-4f18-a8f2-1329d2c6d33d",
       "name": "Y&P Beauty - Bronze - One Size",
-      "syncedAt": "2026-12-09T09:18:32.588Z",
+      "syncedAt": "2026-12-11T09:14:27.395Z",
       "yocoStock": 2
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Silver::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Silver - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6c055b6-1292-4473-85b1-0f00a20421a4.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Silver - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640silver\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6c055b6-1292-4473-85b1-0f00a20421a4.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Silver - One Size",
         "description": "9.5cm x 10cm Diamond Pettern Jewelry Boxes",
         "price": 40,
-        "barcode": "",
+        "barcode": "wyp267003onesize11122640silver",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
         "stock": 4,
@@ -22987,16 +22946,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796807938623-ec73221d-6d33-43d9-96ba-911cb54a710c",
       "name": "Y&P Beauty - Silver - One Size",
-      "syncedAt": "2026-12-09T09:19:07.874Z",
+      "syncedAt": "2026-12-11T09:14:34.902Z",
       "yocoStock": 4
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Light Pink::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Light Pink - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92ca5b5d-e7df-4b3f-ac4f-13ae13f4eb3e.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Light Pink - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640lightpink\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92ca5b5d-e7df-4b3f-ac4f-13ae13f4eb3e.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Light Pink - One Size",
         "description": "9.5cm x 10cm Diamond Pettern Jewelry Boxes",
         "price": 40,
-        "barcode": "",
+        "barcode": "wyp267003onesize11122640lightpink",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
         "stock": 2,
@@ -23004,16 +22963,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796807975891-3ea80b3c-8794-42d0-8914-fe08aa92bbaf",
       "name": "Y&P Beauty - Light Pink - One Size",
-      "syncedAt": "2026-12-09T09:19:45.647Z",
+      "syncedAt": "2026-12-11T09:14:42.292Z",
       "yocoStock": 2
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Light Purple::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Light Purple - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a318e430-2a7e-45c8-8c31-f0170f5d8bf2.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Light Purple - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640lightpurple\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a318e430-2a7e-45c8-8c31-f0170f5d8bf2.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Light Purple - One Size",
         "description": "9.5cm x 10cm Diamond Pettern Jewelry Boxes",
         "price": 40,
-        "barcode": "",
+        "barcode": "wyp267003onesize11122640lightpurple",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
         "stock": 2,
@@ -23021,7 +22980,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796808013719-49415b44-62ce-43a5-a965-fd0914980bf9",
       "name": "Y&P Beauty - Light Purple - One Size",
-      "syncedAt": "2026-12-09T09:20:23.143Z",
+      "syncedAt": "2026-12-11T09:14:52.613Z",
       "yocoStock": 2
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Grey::One Size": {
