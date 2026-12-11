@@ -18536,12 +18536,12 @@
       "yocoStock": 1
     },
     "prod-a5a074a4-2e7f-4491-ab54-185c9c79fe11::Silver::One Size": {
-      "hash": "{\"name\":\"Stainless Steel - Silver - One Size\",\"description\":\"Necklace Accessories\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4fe09dbc-4b8b-4d2d-810e-61258eeaabdd.jpg\"}",
+      "hash": "{\"name\":\"Stainless Steel - Silver - One Size\",\"description\":\"Necklace Accessories\",\"price\":50,\"barcode\":\"naonesize11122650silver\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4fe09dbc-4b8b-4d2d-810e-61258eeaabdd.jpg\"}",
       "fields": {
         "name": "Stainless Steel - Silver - One Size",
         "description": "Necklace Accessories",
         "price": 50,
-        "barcode": "",
+        "barcode": "naonesize11122650silver",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 1,
@@ -18549,7 +18549,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796193544178-8f852bfd-d7b8-4e8a-9ef6-92044c46a959",
       "name": "Stainless Steel - Silver - One Size",
-      "syncedAt": "2026-12-02T06:39:12.039Z",
+      "syncedAt": "2026-12-11T12:34:46.395Z",
       "yocoStock": 1
     },
     "prod-e89bcc6c-08f0-4d5e-a679-b7a58409562b::Black/Silver::One Size": {
@@ -18570,12 +18570,12 @@
       "yocoStock": 2
     },
     "prod-a5a074a4-2e7f-4491-ab54-185c9c79fe11::Black/White::One Size": {
-      "hash": "{\"name\":\"Stainless Steel - Black/White - One Size\",\"description\":\"Necklace Accessories\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8acdb4a0-59eb-49c8-bffd-fd7f56890dda.jpg\"}",
+      "hash": "{\"name\":\"Stainless Steel - Black/White - One Size\",\"description\":\"Necklace Accessories\",\"price\":50,\"barcode\":\"naonesize11122650blackwhite\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8acdb4a0-59eb-49c8-bffd-fd7f56890dda.jpg\"}",
       "fields": {
         "name": "Stainless Steel - Black/White - One Size",
         "description": "Necklace Accessories",
         "price": 50,
-        "barcode": "",
+        "barcode": "naonesize11122650blackwhite",
         "category": "Accessories",
         "subcategory": "Necklace",
         "stock": 1,
@@ -18583,7 +18583,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796194121249-986e8063-66ba-41e4-99cb-15701c4cc906",
       "name": "Stainless Steel - Black/White - One Size",
-      "syncedAt": "2026-12-02T06:48:50.017Z",
+      "syncedAt": "2026-12-11T12:34:53.103Z",
       "yocoStock": 1
     },
     "prod-e89bcc6c-08f0-4d5e-a679-b7a58409562b::Brown/Silver::One Size": {
