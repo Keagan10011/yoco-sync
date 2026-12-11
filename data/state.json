@@ -1095,73 +1095,195 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979148362-3aa15875-178f-421c-8bb2-3562f148c482",
       "name": "New Fashion - Pink - XL",
-      "syncedAt": "2026-12-11T08:52:36.807Z"
+      "syncedAt": "2026-12-11T08:52:36.807Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Pink::2XL": {
-      "hash": "{\"name\":\"New Fashion - Pink - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Pink - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Pink - 2XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "18142xl201126150pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979183076-e3204bc3-2c92-4e95-8b0d-62da54b46352",
       "name": "New Fashion - Pink - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:53:11.746Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Pink::3XL": {
-      "hash": "{\"name\":\"New Fashion - Pink - 3XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18143xl201126150pink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Pink - 3XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18143xl201126150pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Pink - 3XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "18143xl201126150pink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979216937-cdad0456-cdee-4d00-8e06-f0c76a81727c",
       "name": "New Fashion - Pink - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:53:45.661Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Turquoise::L": {
-      "hash": "{\"name\":\"New Fashion - Turquoise - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150turquoise\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Turquoise - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150turquoise\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Turquoise - L",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814l201126150turquoise",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979251274-90a68eb6-b4d9-4a97-9bd7-48ebcd95f65e",
       "name": "New Fashion - Turquoise - L",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:54:19.666Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Turquoise::M": {
-      "hash": "{\"name\":\"New Fashion - Turquoise - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150turquoise\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Turquoise - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150turquoise\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Turquoise - M",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814m201126150turquoise",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979284261-66cf4a9c-d1dc-458c-9f89-b98e13247fb1",
       "name": "New Fashion - Turquoise - M",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:54:53.023Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Turquoise::S": {
-      "hash": "{\"name\":\"New Fashion - Turquoise - S\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814s201126150turquoise\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Turquoise - S\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814s201126150turquoise\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Turquoise - S",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814s201126150turquoise",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979317794-563b17b5-2bca-4c16-a1e4-62d6e683ce28",
       "name": "New Fashion - Turquoise - S",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:55:31.009Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Turquoise::XL": {
-      "hash": "{\"name\":\"New Fashion - Turquoise - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150turquoise\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Turquoise - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150turquoise\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Turquoise - XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814xl201126150turquoise",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47657504-2e20-4dc1-8d71-7e05d597812d.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979356301-35c8fff4-f3e0-4e46-9638-624fa6eaae43",
       "name": "New Fashion - Turquoise - XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:56:05.246Z",
+      "yocoStock": 2
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Light Pink::L": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - L\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814l201126150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - L",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814l201126150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979392207-bae1017f-c28b-4c36-a1f3-92c410c61262",
       "name": "New Fashion - Light Pink - L",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:56:41.061Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Light Pink::M": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - M\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814m201126150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - M",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814m201126150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979426138-ba36cdae-57e0-4957-9feb-5ec3572e7e43",
       "name": "New Fashion - Light Pink - M",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:57:15.004Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Light Pink::XL": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"1814xl201126150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "1814xl201126150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979462218-26c990ba-58e4-419e-a00b-f23a855c0e83",
       "name": "New Fashion - Light Pink - XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:57:53.011Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Light Pink::2XL": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - 2XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18142xl201126150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - 2XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "18142xl201126150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979497613-a624cc8e-3221-49fa-acd4-7fb0fcd642f7",
       "name": "New Fashion - Light Pink - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:58:26.121Z",
+      "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Light Pink::3XL": {
-      "hash": "{\"name\":\"New Fashion - Light Pink - 3XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18143xl201126150lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"New Fashion - Light Pink - 3XL\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"18143xl201126150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg\"}",
+      "fields": {
+        "name": "New Fashion - Light Pink - 3XL",
+        "description": "Cold-Shoulder Cutout Top",
+        "price": 150,
+        "barcode": "18143xl201126150lightpink",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92c81641-1da3-4eb5-b5bf-e01ac70a0386.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979531455-e9163cc9-4a1a-4440-bd40-d69043c4a566",
       "name": "New Fashion - Light Pink - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:59:00.500Z",
+      "yocoStock": 1
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::32": {
       "hash": "{\"name\":\"Glow - Black - 32\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024263201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
@@ -1812,16 +1934,38 @@
       "yocoStock": 1
     },
     "prod-a367c815-4a4b-43c4-be01-b04f62f1d34c::Blue::XL": {
-      "hash": "{\"name\":\"Lunah - Blue - XL\",\"description\":\"Fashioned and comfortable top\",\"price\":170,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea4d0753-25de-405a-8a0d-e3b11b300a48.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Blue - XL\",\"description\":\"Fashioned and comfortable top\",\"price\":170,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea4d0753-25de-405a-8a0d-e3b11b300a48.jpg\"}",
+      "fields": {
+        "name": "Lunah - Blue - XL",
+        "description": "Fashioned and comfortable top",
+        "price": 170,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea4d0753-25de-405a-8a0d-e3b11b300a48.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979566363-db57ffc4-6459-4ba2-b347-120ddfd7cc22",
       "name": "Lunah - Blue - XL",
-      "baseline": true
+      "syncedAt": "2026-12-11T08:59:34.848Z",
+      "yocoStock": 1
     },
     "prod-a367c815-4a4b-43c4-be01-b04f62f1d34c::Pink::M": {
-      "hash": "{\"name\":\"Lunah - Pink - M\",\"description\":\"Fashioned and comfortable top\",\"price\":170,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/60adbaeb-3213-416a-aa2b-c7c9e7b625bb.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Pink - M\",\"description\":\"Fashioned and comfortable top\",\"price\":170,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/60adbaeb-3213-416a-aa2b-c7c9e7b625bb.jpg\"}",
+      "fields": {
+        "name": "Lunah - Pink - M",
+        "description": "Fashioned and comfortable top",
+        "price": 170,
+        "barcode": "",
+        "category": "Blouses",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/60adbaeb-3213-416a-aa2b-c7c9e7b625bb.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796979600680-e2730fea-5059-4cc1-bff6-e36bee073519",
       "name": "Lunah - Pink - M",
-      "baseline": true
+      "syncedAt": "2026-12-11T09:00:09.827Z",
+      "yocoStock": 1
     },
     "prod-9423b35b-1a03-430f-9871-8fc702f9e4c9::Navy Blue::L": {
       "hash": "{\"name\":\"Lunah - Navy Blue - L\",\"description\":\"Stylish Light Pink Blouse with Floral Lace Sleeves.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"621l201126150navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56fe762a-5f8a-43bb-9e9a-edd0cf5f57c6.jpg\"}",
@@ -2010,18 +2154,6 @@
       "name": "New Fashion Collection - White - L",
       "syncedAt": "2026-12-10T12:55:39.935Z",
       "yocoStock": 1
-    },
-    "prod-18169742-1451-45a0-9ef9-d11fb22a69a3::Butter Yellow::L": {
-      "hash": "{\"name\":\"Teeni Fashion - Butter Yellow - L\",\"description\":\"Ladies T-Shirt\\n75% Polyester \\n25% Cotton\",\"price\":120,\"barcode\":\"a2620l181126120butteryellow\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/87520cf4-007b-4c86-9f98-25f76e080b31.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Butter Yellow - L",
-      "baseline": true
-    },
-    "prod-18169742-1451-45a0-9ef9-d11fb22a69a3::Butter Yellow::XL": {
-      "hash": "{\"name\":\"Teeni Fashion - Butter Yellow - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester \\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl181126120butteryellow\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/87520cf4-007b-4c86-9f98-25f76e080b31.png\"}",
-      "yocoUrl": null,
-      "name": "Teeni Fashion - Butter Yellow - XL",
-      "baseline": true
     },
     "prod-86899910-b6e7-40ef-8899-20375443c83b::Blue::": {
       "hash": "{\"name\":\"Danielle Spandex Pants - Blue\",\"description\":\"Blue Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100blue\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/367d8f16-8180-4d26-aca9-09d6436b6282.webp\"}",
@@ -2496,12 +2628,12 @@
       "baseline": true
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a72xl3xl111226100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
       "fields": {
         "name": "Danielle Spandex Pants - Red",
         "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
         "price": 100,
-        "barcode": "a8sm171126100red",
+        "barcode": "a72xl3xl111226100red",
         "category": "Pants",
         "subcategory": "",
         "stock": 0,
@@ -2509,15 +2641,15 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801664594-8a72c1f7-8915-4932-9387-42a384fddddd",
       "name": "Danielle Spandex Pants - Red",
-      "syncedAt": "2026-12-09T07:34:34.176Z"
+      "syncedAt": "2026-12-11T09:00:43.149Z"
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::2XL/3XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red - 2XL/3XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a82xl3xl171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red - 2XL/3XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a72xl3xl111226100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
       "fields": {
         "name": "Danielle Spandex Pants - Red - 2XL/3XL",
         "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
         "price": 100,
-        "barcode": "a82xl3xl171126100red",
+        "barcode": "a72xl3xl111226100red",
         "category": "Pants",
         "subcategory": "",
         "stock": 3,
@@ -2525,16 +2657,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801630446-e431fd69-8f0b-4fb4-bebd-1dae9c5e6c8b",
       "name": "Danielle Spandex Pants - Red - 2XL/3XL",
-      "syncedAt": "2026-12-09T07:33:59.057Z",
+      "syncedAt": "2026-12-11T09:00:34.389Z",
       "yocoStock": 3
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::L/XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red - L/XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8lxl171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red - L/XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a7lxl111226100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
       "fields": {
         "name": "Danielle Spandex Pants - Red - L/XL",
         "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
         "price": 100,
-        "barcode": "a8lxl171126100red",
+        "barcode": "a7lxl111226100red",
         "category": "Pants",
         "subcategory": "",
         "stock": 4,
@@ -2542,16 +2674,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801594519-4cf3328f-e96e-45ef-8cfa-b330310e699c",
       "name": "Danielle Spandex Pants - Red - L/XL",
-      "syncedAt": "2026-12-09T07:33:24.010Z",
+      "syncedAt": "2026-12-11T09:00:26.607Z",
       "yocoStock": 4
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::S/M": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red - S/M\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a8sm171126100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red - S/M\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a7sm111226100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
       "fields": {
         "name": "Danielle Spandex Pants - Red - S/M",
         "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
         "price": 100,
-        "barcode": "a8sm171126100red",
+        "barcode": "a7sm111226100red",
         "category": "Pants",
         "subcategory": "",
         "stock": 2,
@@ -2559,7 +2691,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801558681-24d45de9-ec46-4ceb-a380-cc52f02b2a63",
       "name": "Danielle Spandex Pants - Red - S/M",
-      "syncedAt": "2026-12-09T07:32:48.272Z",
+      "syncedAt": "2026-12-11T09:00:18.792Z",
       "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::M": {
@@ -22655,20 +22787,20 @@
       "yocoStock": 1
     },
     "prod-fdf97f2f-4b4a-43a8-94b6-6695a670ea3a::Pink::S": {
-      "hash": "{\"name\":\"New Fashion - Pink - S\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Pink - S\",\"description\":\"Cold-Shoulder Cutout Top\",\"price\":150,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg\"}",
       "fields": {
         "name": "New Fashion - Pink - S",
         "description": "Cold-Shoulder Cutout Top",
         "price": 150,
         "barcode": "",
-        "category": "Tops",
+        "category": "Blouses",
         "subcategory": "",
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/040ed8e5-5c3d-4864-8541-71d2ef05f30d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796796910873-1d016b08-1173-47a1-af54-011952ec8409",
       "name": "New Fashion - Pink - S",
-      "syncedAt": "2026-12-09T06:15:20.081Z",
+      "syncedAt": "2026-12-11T09:00:53.828Z",
       "yocoStock": 1
     },
     "prod-e7020e78-35de-4999-bf60-8a625918cc97::Mustard Yellow::2XL": {
