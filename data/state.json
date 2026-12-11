@@ -9744,7 +9744,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Coral - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Coral - M\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186m261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Coral - M",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9752,17 +9752,17 @@
         "barcode": "f1186m261126120coral",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609151287-14de3562-7e1b-48ba-b958-36d9b0091e6b",
       "name": "Linda's Fashion - Coral - M",
-      "syncedAt": "2026-11-26T06:59:59.835Z",
-      "yocoStock": 0,
+      "syncedAt": "2026-12-11T13:33:15.514Z",
+      "yocoStock": 1,
       "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Coral - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Coral - S\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186s261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Coral - S",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -9770,13 +9770,13 @@
         "barcode": "f1186s261126120coral",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609182328-517d71dd-b717-4552-937c-fe59183e7629",
       "name": "Linda's Fashion - Coral - S",
-      "syncedAt": "2026-11-26T07:00:06.628Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-11T13:33:26.664Z",
+      "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Coral::XL": {
       "hash": "{\"name\":\"Linda's Fashion - Coral - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120coral\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4b70be81-64e2-4eb0-b7d3-7d6b9d00f59c.jpg\"}",
@@ -16753,7 +16753,7 @@
       "yocoStock": 1
     },
     "prod-fbb9bcd2-0fe5-45c3-99a7-aaece3d9b993": {
-      "hash": "{\"name\":\"Shining Girl\",\"description\":\"Shining gold and silver counted earrings\",\"price\":20,\"barcode\":\"4562-14\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ff3b9c39-4b84-4ac0-8e68-0f558a09dc47.webp\"}",
+      "hash": "{\"name\":\"Shining Girl\",\"description\":\"Shining gold and silver counted earrings\",\"price\":20,\"barcode\":\"4562-14\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ff3b9c39-4b84-4ac0-8e68-0f558a09dc47.webp\"}",
       "fields": {
         "name": "Shining Girl",
         "description": "Shining gold and silver counted earrings",
@@ -16761,13 +16761,14 @@
         "barcode": "4562-14",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 6,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/ff3b9c39-4b84-4ac0-8e68-0f558a09dc47.webp"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
       "name": "Shining Girl",
       "syncedAt": "2026-11-30T10:50:51.948Z",
-      "yocoStock": 6
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-a0b79721-c456-4a0a-9981-1513f41ec6b0::Gold::One Size": {
       "hash": "{\"name\":\"Shining Girl - Gold - One Size\",\"description\":\"Gold and Silver coated earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f3f959fd-c7a0-4ab0-9b6b-6c44f5c6efb7.jpg\"}",
@@ -18296,8 +18297,9 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
       "name": "Shining Girl - Blue - One Size",
-      "syncedAt": "2026-12-01T13:27:22.728Z",
-      "yocoStock": 6
+      "syncedAt": "2026-12-11T13:35:23.664Z",
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-92be4596-0fe8-4923-9ba7-d8a065ef9ef7::Purple::One Size": {
       "hash": "{\"name\":\"Earrings - Purple - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e657cecb-d239-4dbd-b90f-5948df7143fa.jpg\"}",
@@ -18451,23 +18453,6 @@
       "name": "Necklace - Light Blue - One Size",
       "syncedAt": "2026-12-01T14:01:08.259Z",
       "yocoStock": 1
-    },
-    "prod-9fb44691-2663-407c-94b0-4d0a9de1c6ae::White::One Size": {
-      "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52c4e49b-ff8c-4935-8db3-9d442a09c53c.jpg\"}",
-      "fields": {
-        "name": "Shining Girl - White - One Size",
-        "description": "Shining Girl Earrings",
-        "price": 20,
-        "barcode": "",
-        "category": "Accessories",
-        "subcategory": "Earrings",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52c4e49b-ff8c-4935-8db3-9d442a09c53c.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789155808-502a622d-34de-4f89-9344-45276da2c286",
-      "name": "Shining Girl - White - One Size",
-      "syncedAt": "2026-12-01T14:01:39.326Z",
-      "yocoStock": 2
     },
     "prod-91416feb-f2f1-4bf0-b279-75ed10eb9fd2": {
       "hash": "{\"name\":\"Stainless Steel\",\"description\":\"Stainless Steel Bracelet that has a message for ones daughter.\",\"price\":55,\"barcode\":\"SS7\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fc22bd01-6bb9-473c-8dc1-5b2f27d19da0.jpg\"}",
@@ -24842,37 +24827,20 @@
       "yocoStock": 1
     },
     "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e::Silver::": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n0.5cm Width\",\"price\":50,\"barcode\":\"ssb57523cm905inch11122650silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg\"}",
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n0.5cm Width\",\"price\":50,\"barcode\":\"ssb575onesize11122650silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg\"}",
       "fields": {
         "name": "Stainless Steel Bracelet - Silver",
         "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n0.5cm Width",
         "price": 50,
-        "barcode": "ssb57523cm905inch11122650silver",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1745413033486-2b9b5def-026d-4af2-a797-327d3153e5c6",
-      "name": "Stainless Steel Bracelet - Silver",
-      "syncedAt": "2026-12-11T12:59:43.219Z",
-      "yocoStock": 1
-    },
-    "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e::Silver::7cm": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 7cm\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n0.5cm Width\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet - Silver - 7cm",
-        "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n0.5cm Width",
-        "price": 50,
-        "barcode": "",
+        "barcode": "ssb575onesize11122650silver",
         "category": "Accessories",
         "subcategory": "Bracelets",
         "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993326409-b5b7205b-3f8c-4183-b395-bcbad0b24aca",
-      "name": "Stainless Steel Bracelet - Silver - 7cm",
-      "syncedAt": "2026-12-11T12:59:53.657Z",
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1745413033486-2b9b5def-026d-4af2-a797-327d3153e5c6",
+      "name": "Stainless Steel Bracelet - Silver",
+      "syncedAt": "2026-12-11T13:41:55.363Z",
       "yocoStock": 0
     },
     "prod-848d65f8-b9d7-4496-be19-4e705a779d02::Silver::": {
@@ -24892,24 +24860,8 @@
       "syncedAt": "2026-12-11T12:55:10.031Z",
       "yocoStock": 2
     },
-    "prod-848d65f8-b9d7-4496-be19-4e705a779d02::Silver::20cm/7.87 INCH": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 20cm/7.87 INCH\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":55,\"barcode\":\"ssb86520cm787inch11122655silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4f81db1c-7dd9-4e9d-9c34-d29e1f3b2b10.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet - Silver - 20cm/7.87 INCH",
-        "description": "Stainless Steel smooth, polished bangle.",
-        "price": 55,
-        "barcode": "ssb86520cm787inch11122655silver",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4f81db1c-7dd9-4e9d-9c34-d29e1f3b2b10.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993689084-be099259-c99f-4a1f-aff3-819ec1ea5467",
-      "name": "Stainless Steel Bracelet - Silver - 20cm/7.87 INCH",
-      "syncedAt": "2026-12-11T12:54:58.071Z"
-    },
     "prod-10b56de9-4c3d-4ae2-a264-175c6d8fe4d2::Silver::": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd87022cm866inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f1e7047-09f7-4b4c-8ddf-834a6c984bd5.jpg\"}",
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd87022cm866inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f1e7047-09f7-4b4c-8ddf-834a6c984bd5.jpg\"}",
       "fields": {
         "name": "Stainless Steel Bracelet - Silver",
         "description": "Stainless Steel smooth, polished bangle.",
@@ -24917,32 +24869,16 @@
         "barcode": "ssd87022cm866inch11122680silver",
         "category": "Accessories",
         "subcategory": "Bracelets",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f1e7047-09f7-4b4c-8ddf-834a6c984bd5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796197868126-11c97648-a3e3-4fe8-b43d-a6fda90e04da",
       "name": "Stainless Steel Bracelet - Silver",
-      "syncedAt": "2026-12-11T13:01:13.664Z",
-      "yocoStock": 1
-    },
-    "prod-10b56de9-4c3d-4ae2-a264-175c6d8fe4d2::Silver::22cm/8.66 INCH": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 22cm/8.66 INCH\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd87022cm866inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f1e7047-09f7-4b4c-8ddf-834a6c984bd5.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet - Silver - 22cm/8.66 INCH",
-        "description": "Stainless Steel smooth, polished bangle.",
-        "price": 80,
-        "barcode": "ssd87022cm866inch11122680silver",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f1e7047-09f7-4b4c-8ddf-834a6c984bd5.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993815145-bc9b4f13-9669-4e85-a428-92c74a968b97",
-      "name": "Stainless Steel Bracelet - Silver - 22cm/8.66 INCH",
-      "syncedAt": "2026-12-11T13:01:20.403Z"
+      "syncedAt": "2026-12-11T13:41:13.250Z",
+      "yocoStock": 0
     },
     "prod-bd940fad-0a95-4bc0-a0ce-e0e50b79f35e::Silver::": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssb127523cm905inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecf0dd38-aea7-4dc0-8e61-aacaf91a0164.jpg\"}",
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssb127523cm905inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecf0dd38-aea7-4dc0-8e61-aacaf91a0164.jpg\"}",
       "fields": {
         "name": "Stainless Steel Bracelet - Silver",
         "description": "Stainless Steel smooth, polished bangle.",
@@ -24950,81 +24886,17 @@
         "barcode": "ssb127523cm905inch11122680silver",
         "category": "Accessories",
         "subcategory": "Bracelets",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecf0dd38-aea7-4dc0-8e61-aacaf91a0164.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796197868126-11c97648-a3e3-4fe8-b43d-a6fda90e04da",
       "name": "Stainless Steel Bracelet - Silver",
       "syncedAt": "2026-12-11T12:59:01.156Z",
-      "yocoStock": 1
-    },
-    "prod-bd940fad-0a95-4bc0-a0ce-e0e50b79f35e::Silver::23cm/9.05 INCH": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 23cm/9.05 INCH\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssb127523cm905inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecf0dd38-aea7-4dc0-8e61-aacaf91a0164.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet - Silver - 23cm/9.05 INCH",
-        "description": "Stainless Steel smooth, polished bangle.",
-        "price": 80,
-        "barcode": "ssb127523cm905inch11122680silver",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecf0dd38-aea7-4dc0-8e61-aacaf91a0164.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993920092-47dea84b-042b-4730-aa15-22487794270b",
-      "name": "Stainless Steel Bracelet - Silver - 23cm/9.05 INCH",
-      "syncedAt": "2026-12-11T12:58:48.146Z"
-    },
-    "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e::Silver::23cm/9.05 INCH": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 23cm/9.05 INCH\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n0.5cm Width\",\"price\":50,\"barcode\":\"ssb57523cm905inch11122650silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet - Silver - 23cm/9.05 INCH",
-        "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n0.5cm Width",
-        "price": 50,
-        "barcode": "ssb57523cm905inch11122650silver",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993210006-dd258b98-2a94-486c-ba3c-7d82caf73d1d",
-      "name": "Stainless Steel Bracelet - Silver - 23cm/9.05 INCH",
-      "syncedAt": "2026-12-11T12:59:32.301Z"
-    },
-    "prod-5ac5b32f-35ec-4c50-abc3-04df42839050::Silver::": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":75,\"barcode\":\"ssd87023cm905inch11122675silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/54ce7dd7-972e-43e3-98e8-e134dd11857c.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet - Silver",
-        "description": "Stainless Steel smooth, polished bangle.",
-        "price": 75,
-        "barcode": "ssd87023cm905inch11122675silver",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/54ce7dd7-972e-43e3-98e8-e134dd11857c.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1745414154896-f500379d-380c-42bf-ad4e-a95410f869fc",
-      "name": "Stainless Steel Bracelet - Silver",
-      "syncedAt": "2026-12-11T13:02:26.929Z",
-      "yocoStock": 1
-    },
-    "prod-5ac5b32f-35ec-4c50-abc3-04df42839050::Silver::23cm/9.05 INCH": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 23cm/9.05 INCH\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":75,\"barcode\":\"ssd87023cm905inch11122675silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/54ce7dd7-972e-43e3-98e8-e134dd11857c.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet - Silver - 23cm/9.05 INCH",
-        "description": "Stainless Steel smooth, polished bangle.",
-        "price": 75,
-        "barcode": "ssd87023cm905inch11122675silver",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/54ce7dd7-972e-43e3-98e8-e134dd11857c.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796994122720-9372f7f3-af24-405e-9edf-12969c9094ea",
-      "name": "Stainless Steel Bracelet - Silver - 23cm/9.05 INCH",
-      "syncedAt": "2026-12-11T13:02:11.347Z"
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-aadc9c9c-bcb2-46be-9c97-4356ff682abc::Silver::": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd127022cm866inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg\"}",
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd127022cm866inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg\"}",
       "fields": {
         "name": "Stainless Steel Bracelet - Silver",
         "description": "Stainless Steel smooth, polished bangle.",
@@ -25032,46 +24904,31 @@
         "barcode": "ssd127022cm866inch11122680silver",
         "category": "Accessories",
         "subcategory": "Bracelets",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796197868126-11c97648-a3e3-4fe8-b43d-a6fda90e04da",
       "name": "Stainless Steel Bracelet - Silver",
       "syncedAt": "2026-12-11T13:04:48.552Z",
-      "yocoStock": 1
-    },
-    "prod-aadc9c9c-bcb2-46be-9c97-4356ff682abc::Silver::22cm/8.66 INCH": {
-      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - 22cm/8.66 INCH\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd127022cm866inch11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel Bracelet - Silver - 22cm/8.66 INCH",
-        "description": "Stainless Steel smooth, polished bangle.",
-        "price": 80,
-        "barcode": "ssd127022cm866inch11122680silver",
-        "category": "Accessories",
-        "subcategory": "Bracelets",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796993815145-bc9b4f13-9669-4e85-a428-92c74a968b97",
-      "name": "Stainless Steel Bracelet - Silver - 22cm/8.66 INCH",
-      "syncedAt": "2026-12-11T13:04:38.123Z"
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-429e5b65-e7a4-4145-9b61-b27c9c1d1666::Pink::One Size": {
-      "hash": null,
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1d3ee4da-e3fb-4936-92d4-2dbe4016ffd5.jpg\"}",
       "fields": {
-        "name": "Shining Girl",
+        "name": "Shining Girl - Pink - One Size",
         "description": "Shining Girl Earrings",
         "price": 20,
-        "barcode": "4720-A-6",
+        "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/65e7288c-6755-438c-a659-4100966be81a.jpg"
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1d3ee4da-e3fb-4936-92d4-2dbe4016ffd5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035842751-44c44512-2913-4e92-94b2-82ea644f49e0",
-      "name": "Shining Girl",
-      "syncedAt": "2026-12-01T13:19:20.490Z",
-      "yocoStock": 6
+      "name": "Shining Girl - Pink - One Size",
+      "syncedAt": "2026-12-11T13:32:36.331Z",
+      "yocoStock": 1
     },
     "prod-429e5b65-e7a4-4145-9b61-b27c9c1d1666::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b87fa804-302c-447b-b4cb-30e74e6199d8.jpg\"}",
@@ -25087,7 +24944,108 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789223990-997962cf-9e8f-4e2e-9565-9229867c8fe7",
       "name": "Shining Girl - Orange - One Size",
-      "syncedAt": "2026-12-11T13:32:21.286Z"
+      "syncedAt": "2026-12-11T13:32:21.286Z",
+      "yocoStock": 2
+    },
+    "prod-4b28df78-2f80-4e8a-9cdc-0aae49675b0e::Silver::One Size": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - One Size\",\"description\":\"Stainless Steel smooth, polished bangle.\\n23cm/9.05 INCH\\n0.5cm Width\",\"price\":50,\"barcode\":\"ssb575onesize11122650silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver - One Size",
+        "description": "Stainless Steel smooth, polished bangle.\n23cm/9.05 INCH\n0.5cm Width",
+        "price": 50,
+        "barcode": "ssb575onesize11122650silver",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7ec7c6a7-96d6-44a4-8edd-288fff67c1f4.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796996399082-de52c456-dd66-446f-9c0f-58e3732009ba",
+      "name": "Stainless Steel Bracelet - Silver - One Size",
+      "syncedAt": "2026-12-11T13:41:48.752Z",
+      "yocoStock": 2
+    },
+    "prod-10b56de9-4c3d-4ae2-a264-175c6d8fe4d2::Silver::One Size": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - One Size\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f1e7047-09f7-4b4c-8ddf-834a6c984bd5.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver - One Size",
+        "description": "Stainless Steel smooth, polished bangle.",
+        "price": 80,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f1e7047-09f7-4b4c-8ddf-834a6c984bd5.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796996443940-dd3598db-a975-4b96-8231-946bb5e3da75",
+      "name": "Stainless Steel Bracelet - Silver - One Size",
+      "syncedAt": "2026-12-11T13:40:52.367Z",
+      "yocoStock": 1
+    },
+    "prod-aadc9c9c-bcb2-46be-9c97-4356ff682abc::Silver::One Size": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - One Size\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver - One Size",
+        "description": "Stainless Steel smooth, polished bangle.",
+        "price": 80,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8916ceea-afd9-4a6d-9e2a-29fe0de0b63a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796996443940-dd3598db-a975-4b96-8231-946bb5e3da75",
+      "name": "Stainless Steel Bracelet - Silver - One Size",
+      "syncedAt": "2026-12-11T13:41:02.497Z",
+      "yocoStock": 1
+    },
+    "prod-5ac5b32f-35ec-4c50-abc3-04df42839050": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":75,\"barcode\":\"SSB875\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0687311a-559d-4679-ac3a-0e068c912c18.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet",
+        "description": "Stainless Steel smooth, polished bangle.",
+        "price": 75,
+        "barcode": "SSB875",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/0687311a-559d-4679-ac3a-0e068c912c18.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1745414154896-f500379d-380c-42bf-ad4e-a95410f869fc",
+      "name": "Stainless Steel Bracelet",
+      "syncedAt": "2026-12-11T13:41:25.501Z",
+      "yocoStock": 1
+    },
+    "prod-bd940fad-0a95-4bc0-a0ce-e0e50b79f35e::Silver::One Size": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - One Size\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecf0dd38-aea7-4dc0-8e61-aacaf91a0164.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver - One Size",
+        "description": "Stainless Steel smooth, polished bangle.",
+        "price": 80,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ecf0dd38-aea7-4dc0-8e61-aacaf91a0164.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796996443940-dd3598db-a975-4b96-8231-946bb5e3da75",
+      "name": "Stainless Steel Bracelet - Silver - One Size",
+      "syncedAt": "2026-12-11T13:41:42.069Z"
+    },
+    "prod-848d65f8-b9d7-4496-be19-4e705a779d02::Silver::One Size": {
+      "hash": "{\"name\":\"Stainless Steel Bracelet - Silver - One Size\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":55,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4f81db1c-7dd9-4e9d-9c34-d29e1f3b2b10.jpg\"}",
+      "fields": {
+        "name": "Stainless Steel Bracelet - Silver - One Size",
+        "description": "Stainless Steel smooth, polished bangle.",
+        "price": 55,
+        "barcode": "",
+        "category": "Accessories",
+        "subcategory": "Bracelets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4f81db1c-7dd9-4e9d-9c34-d29e1f3b2b10.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796996538979-97181dcb-daac-44e8-8737-585d2ae5391c",
+      "name": "Stainless Steel Bracelet - Silver - One Size",
+      "syncedAt": "2026-12-11T13:42:27.600Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
