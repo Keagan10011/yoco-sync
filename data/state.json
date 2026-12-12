@@ -1,12 +1,12 @@
 {
   "products": {
     "prod-3c10a0f5-ad9b-4054-8d8f-84cdd7562d1e": {
-      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Cotton Road bag\",\"price\":300,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/237233c2-7f9a-4ff4-bc5c-fc2e9feb208a.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Cotton Road bag\",\"price\":300,\"barcode\":\"B85146-2H31\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/237233c2-7f9a-4ff4-bc5c-fc2e9feb208a.jpg\"}",
       "fields": {
         "name": "Cotton Road",
         "description": "Cotton Road bag",
         "price": 300,
-        "barcode": "",
+        "barcode": "B85146-2H31",
         "category": "Cotton Road",
         "subcategory": "Handbags",
         "stock": 1,
@@ -14,7 +14,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796125285589-17e5c227-9763-473a-b885-6f99d213be79",
       "name": "Cotton Road",
-      "syncedAt": "2026-12-11T12:06:57.311Z",
+      "syncedAt": "2026-12-12T09:12:04.924Z",
       "yocoStock": 1
     },
     "prod-6ad7f9d4-9ef2-469b-b0ac-0abc18494754": {
@@ -4928,10 +4928,20 @@
       "baseline": true
     },
     "prod-38477b32-8bdc-4d9f-88a2-465c11336d9f::Blue/Green::2XL": {
-      "hash": "{\"name\":\"Lunah - Blue/Green - 2XL\",\"description\":\"Beautiful flowy Skirts\",\"price\":200,\"barcode\":\"\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7992789f-9a23-4b8e-a3f2-6269f9d5b785.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Blue/Green - 2XL\",\"description\":\"Beautiful flowy Skirts\",\"price\":200,\"barcode\":\"\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7992789f-9a23-4b8e-a3f2-6269f9d5b785.jpg\"}",
+      "fields": {
+        "name": "Lunah - Blue/Green - 2XL",
+        "description": "Beautiful flowy Skirts",
+        "price": 200,
+        "barcode": "",
+        "category": "Skirts",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7992789f-9a23-4b8e-a3f2-6269f9d5b785.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797066969797-b5a03d1f-72d1-4b09-9f42-9969956972e8",
       "name": "Lunah - Blue/Green - 2XL",
-      "baseline": true
+      "syncedAt": "2026-12-12T09:16:18.851Z"
     },
     "prod-38477b32-8bdc-4d9f-88a2-465c11336d9f::Blue/Green::3XL": {
       "hash": "{\"name\":\"Lunah - Blue/Green - 3XL\",\"description\":\"Beautiful flowy Skirts\",\"price\":200,\"barcode\":\"\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7992789f-9a23-4b8e-a3f2-6269f9d5b785.jpg\"}",
@@ -24912,6 +24922,23 @@
       "name": "Cotton Road",
       "syncedAt": "2026-12-12T08:18:02.568Z",
       "yocoStock": 3
+    },
+    "prod-38477b32-8bdc-4d9f-88a2-465c11336d9f::Blue/Green::M": {
+      "hash": "{\"name\":\"Lunah - Blue/Green - M\",\"description\":\"Beautiful flowy Skirts\",\"price\":200,\"barcode\":\"\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7992789f-9a23-4b8e-a3f2-6269f9d5b785.jpg\"}",
+      "fields": {
+        "name": "Lunah - Blue/Green - M",
+        "description": "Beautiful flowy Skirts",
+        "price": 200,
+        "barcode": "",
+        "category": "Skirts",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7992789f-9a23-4b8e-a3f2-6269f9d5b785.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797066939882-05bfaf22-3530-4b56-8571-e5bb613bc1e7",
+      "name": "Lunah - Blue/Green - M",
+      "syncedAt": "2026-12-12T09:15:48.305Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
