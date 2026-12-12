@@ -5652,43 +5652,9 @@
       "yocoStock": 1
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::4": {
-      "hash": "{\"name\":\"PAIER - Beige - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
+      "hash": "{\"name\":\"PAIER - Beige - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
       "fields": {
         "name": "PAIER - Beige - 4",
-        "description": "PAIER high heel flip-flip",
-        "price": 60,
-        "barcode": "",
-        "category": "Sale",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599806864-ee0b39d7-7f79-46d6-bfe3-45c2378b85c1",
-      "name": "PAIER - Beige - 4",
-      "syncedAt": "2026-11-25T09:43:35.891Z",
-      "yocoStock": 1
-    },
-    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::6": {
-      "hash": "{\"name\":\"PAIER - Beige - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
-      "fields": {
-        "name": "PAIER - Beige - 6",
-        "description": "PAIER high heel flip-flip",
-        "price": 60,
-        "barcode": "",
-        "category": "Sale",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601868945-464f08cb-9012-4460-9c15-4da75112348b",
-      "name": "PAIER - Beige - 6",
-      "syncedAt": "2026-11-25T10:17:57.560Z",
-      "yocoStock": 1
-    },
-    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::7": {
-      "hash": "{\"name\":\"PAIER - Beige - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
-      "fields": {
-        "name": "PAIER - Beige - 7",
         "description": "PAIER high heel flip-flip",
         "price": 60,
         "barcode": "",
@@ -5697,15 +5663,32 @@
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601896559-0cecc728-883d-4df4-b399-0889d5e069bd",
-      "name": "PAIER - Beige - 7",
-      "syncedAt": "2026-11-25T10:18:25.095Z",
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795599806864-ee0b39d7-7f79-46d6-bfe3-45c2378b85c1",
+      "name": "PAIER - Beige - 4",
+      "syncedAt": "2026-12-12T10:05:58.848Z",
       "yocoStock": 2
     },
-    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::8": {
-      "hash": "{\"name\":\"PAIER - Beige - 8\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
+    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::6": {
+      "hash": "{\"name\":\"PAIER - Beige - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
       "fields": {
-        "name": "PAIER - Beige - 8",
+        "name": "PAIER - Beige - 6",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601868945-464f08cb-9012-4460-9c15-4da75112348b",
+      "name": "PAIER - Beige - 6",
+      "syncedAt": "2026-12-12T10:06:12.014Z",
+      "yocoStock": 2
+    },
+    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::7": {
+      "hash": "{\"name\":\"PAIER - Beige - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
+      "fields": {
+        "name": "PAIER - Beige - 7",
         "description": "PAIER high heel flip-flip",
         "price": 60,
         "barcode": "",
@@ -5714,13 +5697,30 @@
         "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
       },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601924126-b9d6aaf9-d39e-4def-b50e-ac5a3863f51b",
-      "name": "PAIER - Beige - 8",
-      "syncedAt": "2026-11-25T10:18:52.361Z",
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601896559-0cecc728-883d-4df4-b399-0889d5e069bd",
+      "name": "PAIER - Beige - 7",
+      "syncedAt": "2026-12-12T10:06:25.156Z",
       "yocoStock": 1
     },
+    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Beige::8": {
+      "hash": "{\"name\":\"PAIER - Beige - 8\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg\"}",
+      "fields": {
+        "name": "PAIER - Beige - 8",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 3,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6433056c-542f-4867-9073-f9f425473278.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601924126-b9d6aaf9-d39e-4def-b50e-ac5a3863f51b",
+      "name": "PAIER - Beige - 8",
+      "syncedAt": "2026-12-12T10:06:36.148Z",
+      "yocoStock": 3
+    },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::4": {
-      "hash": "{\"name\":\"PAIER - Black - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
+      "hash": "{\"name\":\"PAIER - Black - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
       "fields": {
         "name": "PAIER - Black - 4",
         "description": "PAIER high heel flip-flip",
@@ -5728,13 +5728,13 @@
         "barcode": "",
         "category": "Sale",
         "subcategory": "",
-        "stock": 5,
+        "stock": 7,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601952126-7fc7c92b-7f66-4ef3-9f62-df7b7fb33062",
       "name": "PAIER - Black - 4",
-      "syncedAt": "2026-11-25T10:19:21.143Z",
-      "yocoStock": 5
+      "syncedAt": "2026-12-12T10:06:47.240Z",
+      "yocoStock": 7
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::6": {
       "hash": "{\"name\":\"PAIER - Black - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
@@ -5754,7 +5754,7 @@
       "yocoStock": 5
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::7": {
-      "hash": "{\"name\":\"PAIER - Black - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
+      "hash": "{\"name\":\"PAIER - Black - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
       "fields": {
         "name": "PAIER - Black - 7",
         "description": "PAIER high heel flip-flip",
@@ -5762,16 +5762,16 @@
         "barcode": "",
         "category": "Sale",
         "subcategory": "",
-        "stock": 5,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602007056-d3505520-8e42-4e7f-8859-6b3923fbeb60",
       "name": "PAIER - Black - 7",
-      "syncedAt": "2026-11-25T10:20:15.535Z",
-      "yocoStock": 5
+      "syncedAt": "2026-12-12T10:06:58.702Z",
+      "yocoStock": 3
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::8": {
-      "hash": "{\"name\":\"PAIER - Black - 8\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
+      "hash": "{\"name\":\"PAIER - Black - 8\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
       "fields": {
         "name": "PAIER - Black - 8",
         "description": "PAIER high heel flip-flip",
@@ -5779,16 +5779,16 @@
         "barcode": "",
         "category": "Sale",
         "subcategory": "",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602034504-62e40d0c-420e-432e-ab28-fc5e154ce101",
       "name": "PAIER - Black - 8",
-      "syncedAt": "2026-11-25T10:20:42.807Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-12T10:07:09.164Z",
+      "yocoStock": 3
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::4": {
-      "hash": "{\"name\":\"PAIER - White - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
+      "hash": "{\"name\":\"PAIER - White - 4\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
       "fields": {
         "name": "PAIER - White - 4",
         "description": "PAIER high heel flip-flip",
@@ -5796,13 +5796,13 @@
         "barcode": "",
         "category": "Sale",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602092013-e3bb65a7-e468-475f-a435-3af5e5d44b83",
       "name": "PAIER - White - 4",
-      "syncedAt": "2026-11-25T10:21:40.929Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-12T10:07:21.489Z",
+      "yocoStock": 2
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::5": {
       "hash": "{\"name\":\"PAIER - White - 5\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
@@ -5822,26 +5822,9 @@
       "yocoStock": 1
     },
     "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::6": {
-      "hash": "{\"name\":\"PAIER - White - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
+      "hash": "{\"name\":\"PAIER - White - 6\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
       "fields": {
         "name": "PAIER - White - 6",
-        "description": "PAIER high heel flip-flip",
-        "price": 60,
-        "barcode": "",
-        "category": "Sale",
-        "subcategory": "",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602149209-a1d89169-bc7e-4904-a755-cb0276e1dfb1",
-      "name": "PAIER - White - 6",
-      "syncedAt": "2026-11-25T10:22:38.089Z",
-      "yocoStock": 1
-    },
-    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::7": {
-      "hash": "{\"name\":\"PAIER - White - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
-      "fields": {
-        "name": "PAIER - White - 7",
         "description": "PAIER high heel flip-flip",
         "price": 60,
         "barcode": "",
@@ -5850,10 +5833,27 @@
         "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg"
       },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602149209-a1d89169-bc7e-4904-a755-cb0276e1dfb1",
+      "name": "PAIER - White - 6",
+      "syncedAt": "2026-12-12T10:07:33.722Z",
+      "yocoStock": 2
+    },
+    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::White::7": {
+      "hash": "{\"name\":\"PAIER - White - 7\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg\"}",
+      "fields": {
+        "name": "PAIER - White - 7",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b69b05e4-f2cb-4d72-b893-ffd5766a2bd4.jpg"
+      },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795602176875-8d8e667a-577c-45cd-8840-4c1e4986ec79",
       "name": "PAIER - White - 7",
-      "syncedAt": "2026-11-25T10:23:06.243Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-12T10:07:45.096Z",
+      "yocoStock": 0
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Gold::4": {
       "hash": "{\"name\":\"PAIER - Gold - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50401122670gold\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8f45e71-e9bb-4695-b5a0-6b93405dfd89.jpg\"}",
@@ -24873,6 +24873,23 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797066939882-05bfaf22-3530-4b56-8571-e5bb613bc1e7",
       "name": "Lunah - Blue/Green - M",
       "syncedAt": "2026-12-12T09:15:48.305Z",
+      "yocoStock": 1
+    },
+    "prod-5e350dc9-4a78-462c-a5af-6965055b267e::Black::5": {
+      "hash": "{\"name\":\"PAIER - Black - 5\",\"description\":\"PAIER high heel flip-flip\",\"price\":60,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg\"}",
+      "fields": {
+        "name": "PAIER - Black - 5",
+        "description": "PAIER high heel flip-flip",
+        "price": 60,
+        "barcode": "",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f22dfca0-7144-4652-914a-10b34cb3a9e2.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797069937023-47436109-aae2-4e8e-afa1-ca429c180490",
+      "name": "PAIER - Black - 5",
+      "syncedAt": "2026-12-12T10:05:46.401Z",
       "yocoStock": 1
     }
   },
