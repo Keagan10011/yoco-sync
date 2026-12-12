@@ -10292,7 +10292,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Army Green::3XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Army Green - 3XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11863xl261126120armygreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Army Green - 3XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11863xl261126120armygreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Army Green - 3XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -10300,13 +10300,14 @@
         "barcode": "f11863xl261126120armygreen",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f796ddd8-810b-4842-960e-1dbfdd39bdeb.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610171279-3c7d8b05-7066-438f-964d-70cf7bc2aeff",
       "name": "Linda's Fashion - Army Green - 3XL",
       "syncedAt": "2026-11-26T07:03:44.210Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Dusty Pink::L": {
       "hash": "{\"name\":\"Linda's Fashion - Dusty Pink - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120dustypink\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg\"}",
@@ -11059,7 +11060,7 @@
       "yocoStock": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Blue::3XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Blue - 3XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1913xl261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Blue - 3XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1913xl261126130lightblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Blue - 3XL",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -11067,13 +11068,14 @@
         "barcode": "f1913xl261126130lightblue",
         "category": "Tops",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/272c3a7c-4b1c-408c-be3e-07d92568c3d3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613185579-ac26c4b4-dd6c-4ee3-b772-0e74910e6aae",
       "name": "Linda's Fashion - Light Blue - 3XL",
       "syncedAt": "2026-12-08T12:47:06.316Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Pink::L": {
       "hash": "{\"name\":\"Linda's Fashion - Light Pink - L\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191l261126130lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg\"}",
@@ -22900,7 +22902,7 @@
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::2XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10262xl101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10262xl101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Blue - 2XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
@@ -22908,13 +22910,14 @@
         "barcode": "10262xl101226160blue",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819262932-23dfe567-685a-4c0a-be1e-b9a52c8d0f3e",
       "name": "Miaozixi Palazzo Pants - Blue - 2XL",
       "syncedAt": "2026-12-10T08:18:11.557Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::3XL": {
       "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10263xl101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
@@ -22987,7 +22990,7 @@
       "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::2XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10262xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10262xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Green - 2XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
@@ -22995,13 +22998,14 @@
         "barcode": "10262xl101226160green",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819434017-8f549273-2525-46bd-9cdc-811fc918923f",
       "name": "Miaozixi Palazzo Pants - Green - 2XL",
       "syncedAt": "2026-12-10T08:18:56.719Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::3XL": {
       "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10263xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
