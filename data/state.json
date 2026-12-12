@@ -4339,53 +4339,39 @@
       "syncedAt": "2026-12-01T10:58:58.655Z",
       "yocoStock": 1
     },
-    "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 1::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 1 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch1\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a200394e-abb5-4ca8-8572-93171c474175.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch 1 - One Size",
-      "baseline": true
-    },
-    "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 2::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 2 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch2\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1f854cb6-a341-4b76-b469-e925850d9e84.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch 2 - One Size",
-      "baseline": true
-    },
-    "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 3::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 3 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch3\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3224754a-63d5-4a98-94c0-f20c4adf321a.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch 3 - One Size",
-      "baseline": true
-    },
-    "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 4::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 4 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch4\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4036fe31-d668-457c-ba64-9b8f523fae49.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch 4 - One Size",
-      "baseline": true
-    },
-    "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 5::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 5 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch5\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/91340c9e-a7d4-4411-88d1-1d84c9a120d2.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch 5 - One Size",
-      "baseline": true
-    },
     "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 6::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 6 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch6\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcf6e84f-b597-49cf-aa85-b46d9cca005f.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fashion Original - Patch 6 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch6\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7bcd028e-c5fc-4680-a9a4-08492c20b042.jpg\"}",
+      "fields": {
+        "name": "Fashion Original - Patch 6 - One Size",
+        "description": "Various One Size Patch Skirts",
+        "price": 150,
+        "barcode": "patchskirtonesize231126150patch6",
+        "category": "Skirts",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7bcd028e-c5fc-4680-a9a4-08492c20b042.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797067742299-0c1117bb-70f4-49c4-908d-3e62ff3bff4b",
       "name": "Fashion Original - Patch 6 - One Size",
-      "baseline": true
-    },
-    "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 7::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 7 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch7\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c04a39e2-5d98-468e-9e5e-1bb052a7cf24.jpg\"}",
-      "yocoUrl": null,
-      "name": "Fashion Original - Patch 7 - One Size",
-      "baseline": true
+      "syncedAt": "2026-12-12T09:29:11.893Z",
+      "yocoStock": 1
     },
     "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 8::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 8 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch8\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e11b0df2-1ef7-4025-86d5-7d7505c82ea3.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Fashion Original - Patch 8 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch8\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ccf5c11-69ca-4794-a14e-ed00b9222106.jpg\"}",
+      "fields": {
+        "name": "Fashion Original - Patch 8 - One Size",
+        "description": "Various One Size Patch Skirts",
+        "price": 150,
+        "barcode": "patchskirtonesize231126150patch8",
+        "category": "Skirts",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ccf5c11-69ca-4794-a14e-ed00b9222106.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797067775898-94bda300-5874-47d7-8424-2219fb5e235b",
       "name": "Fashion Original - Patch 8 - One Size",
-      "baseline": true
+      "syncedAt": "2026-12-12T09:29:45.103Z",
+      "yocoStock": 1
     },
     "prod-1296887b-3548-434e-b0af-01eea46869ec::Light Pink::L": {
       "hash": "{\"name\":\"Lunah - Light Pink - L\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"619l011226150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
