@@ -12728,57 +12728,6 @@
       "syncedAt": "2026-11-26T14:28:23.279Z",
       "yocoStock": 1
     },
-    "prod-87f7e5e0-5b26-4721-bae8-ce06d374ecad::Brown::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"p19109onesize27112680brown\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98891d91-0979-421d-a67c-359fddeeef59.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Brown - One Size",
-        "description": "Beautiful Ladies Wallets",
-        "price": 80,
-        "barcode": "p19109onesize27112680brown",
-        "category": "Cotton Road",
-        "subcategory": "Ladies Wallets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98891d91-0979-421d-a67c-359fddeeef59.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795761663813-cc1e0389-bfe1-4081-a8ec-c2540068a616",
-      "name": "Cotton Road - Brown - One Size",
-      "syncedAt": "2026-11-27T06:52:04.439Z",
-      "yocoStock": 0
-    },
-    "prod-87f7e5e0-5b26-4721-bae8-ce06d374ecad::Maroon::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Maroon - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"p19109onesize27112680maroon\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/baed02d3-a82c-4725-bc62-fadd40e06d74.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Maroon - One Size",
-        "description": "Beautiful Ladies Wallets",
-        "price": 80,
-        "barcode": "p19109onesize27112680maroon",
-        "category": "Cotton Road",
-        "subcategory": "Ladies Wallets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/baed02d3-a82c-4725-bc62-fadd40e06d74.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795761693913-48dbf815-e54e-4930-9248-1f2551777c79",
-      "name": "Cotton Road - Maroon - One Size",
-      "syncedAt": "2026-11-27T06:52:12.023Z",
-      "yocoStock": -1
-    },
-    "prod-87f7e5e0-5b26-4721-bae8-ce06d374ecad::Light Pink::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Light Pink - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"p19109onesize27112680lightpink\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c2b5158-eea1-48d7-8a29-779c4715fb00.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Light Pink - One Size",
-        "description": "Beautiful Ladies Wallets",
-        "price": 80,
-        "barcode": "p19109onesize27112680lightpink",
-        "category": "Cotton Road",
-        "subcategory": "Ladies Wallets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c2b5158-eea1-48d7-8a29-779c4715fb00.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795761723602-aabc45ac-f3f5-4db6-a547-b1dad855d21a",
-      "name": "Cotton Road - Light Pink - One Size",
-      "syncedAt": "2026-11-27T06:52:18.893Z",
-      "yocoStock": 1
-    },
     "prod-c6790088-5c4d-4b1c-9f4b-652bc46b538e": {
       "hash": "{\"name\":\"Cotton Road\",\"description\":\"Beautiful Cotton Road Ladies Wallets\",\"price\":100,\"barcode\":\"PL1973\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bb2f6afe-b15f-4dc8-a427-283cefdc5608.jpg\"}",
       "fields": {
@@ -12795,40 +12744,6 @@
       "name": "Cotton Road",
       "syncedAt": "2026-11-27T06:57:47.301Z",
       "yocoStock": 3
-    },
-    "prod-5a4fc126-db08-45df-acd6-0f6025e35862::Black/Grey::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Black/Grey - One Size\",\"description\":\"Beautiful Cotton Road Ladies Wallet\",\"price\":180,\"barcode\":\"pl1945onesize271126180blackgrey\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd127e2f-2518-4a50-9ddb-8cde110b2a66.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Black/Grey - One Size",
-        "description": "Beautiful Cotton Road Ladies Wallet",
-        "price": 180,
-        "barcode": "pl1945onesize271126180blackgrey",
-        "category": "Cotton Road",
-        "subcategory": "Ladies Wallets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cd127e2f-2518-4a50-9ddb-8cde110b2a66.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795701467578-5c92d69c-b84a-40e0-96cc-5ce2344c3bc0",
-      "name": "Cotton Road - Black/Grey - One Size",
-      "syncedAt": "2026-11-27T07:06:33.724Z",
-      "yocoStock": 1
-    },
-    "prod-5a4fc126-db08-45df-acd6-0f6025e35862::Light Pink::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Light Pink - One Size\",\"description\":\"Beautiful Cotton Road Ladies Wallet\",\"price\":180,\"barcode\":\"pl1945onesize271126180lightpink\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae55ade6-a447-4ef6-830c-67f64a94ea3b.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Light Pink - One Size",
-        "description": "Beautiful Cotton Road Ladies Wallet",
-        "price": 180,
-        "barcode": "pl1945onesize271126180lightpink",
-        "category": "Cotton Road",
-        "subcategory": "Ladies Wallets",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae55ade6-a447-4ef6-830c-67f64a94ea3b.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795761723602-aabc45ac-f3f5-4db6-a547-b1dad855d21a",
-      "name": "Cotton Road - Light Pink - One Size",
-      "syncedAt": "2026-11-27T07:06:39.953Z",
-      "yocoStock": 1
     },
     "prod-50cde624-d850-4eec-b7cd-5da2f2ba125b::Peach::One Size": {
       "hash": "{\"name\":\"Willy Fashion - Peach - One Size\",\"description\":\"Beautiful Ladies Wallets\",\"price\":80,\"barcode\":\"y1046onesize27112680peach\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a804694-8656-4c91-9ca1-18405d6a9700.jpg\"}",
@@ -17952,57 +17867,6 @@
       "syncedAt": "2026-12-01T10:36:39.960Z",
       "yocoStock": 1
     },
-    "prod-4b2d4a37-24db-4683-a9e4-b1394ca6c8ba::Black::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Ladies shoulder strap handbag.\",\"price\":260,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78e97f88-a459-492f-8f43-4a6d219f5504.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Black - One Size",
-        "description": "Ladies shoulder strap handbag.",
-        "price": 260,
-        "barcode": "",
-        "category": "Cotton Road",
-        "subcategory": "Handbags",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78e97f88-a459-492f-8f43-4a6d219f5504.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796123941038-56c668fd-6cf3-4c4d-afa1-6d778d51c06c",
-      "name": "Cotton Road - Black - One Size",
-      "syncedAt": "2026-12-01T11:19:10.194Z",
-      "yocoStock": 2
-    },
-    "prod-4b2d4a37-24db-4683-a9e4-b1394ca6c8ba::Brown::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Ladies shoulder strap handbag.\",\"price\":260,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/23c1faef-6bb5-4dbd-8c4f-e4b82f4db8a9.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Brown - One Size",
-        "description": "Ladies shoulder strap handbag.",
-        "price": 260,
-        "barcode": "",
-        "category": "Cotton Road",
-        "subcategory": "Handbags",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/23c1faef-6bb5-4dbd-8c4f-e4b82f4db8a9.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796124142576-90d1a132-37ed-441c-8b08-159b68aa042a",
-      "name": "Cotton Road - Brown - One Size",
-      "syncedAt": "2026-12-01T11:22:31.355Z",
-      "yocoStock": 1
-    },
-    "prod-6f1c9c92-b1d5-482c-b930-8dd9cdc8c669::Black/Brown::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Black/Brown - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":260,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0861147c-fdb0-4fc8-8552-900e825e5976.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Black/Brown - One Size",
-        "description": "Ladies shoulder strap handbag",
-        "price": 260,
-        "barcode": "",
-        "category": "Cotton Road",
-        "subcategory": "Handbags",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0861147c-fdb0-4fc8-8552-900e825e5976.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796124540673-7600fdde-7be8-42d6-a2dd-47bef417b020",
-      "name": "Cotton Road - Black/Brown - One Size",
-      "syncedAt": "2026-12-01T11:29:09.479Z",
-      "yocoStock": 1
-    },
     "prod-54f2ef61-87e8-4715-9b12-81c7397241b2": {
       "hash": "{\"name\":\"Cotton Road\",\"description\":\"Ladies shoulder strap handbag.\",\"price\":300,\"barcode\":\"B85163\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/3ca9211e-48e5-4675-a606-20da669feab1.jpg\"}",
       "fields": {
@@ -18018,23 +17882,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796125285589-17e5c227-9763-473a-b885-6f99d213be79",
       "name": "Cotton Road",
       "syncedAt": "2026-12-01T11:41:35.824Z",
-      "yocoStock": 1
-    },
-    "prod-6f1c9c92-b1d5-482c-b930-8dd9cdc8c669::Brown/Black::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Brown/Black - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":260,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/06f11e42-d0be-477d-b103-4a6cc080c3c5.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Brown/Black - One Size",
-        "description": "Ladies shoulder strap handbag",
-        "price": 260,
-        "barcode": "",
-        "category": "Cotton Road",
-        "subcategory": "Handbags",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/06f11e42-d0be-477d-b103-4a6cc080c3c5.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796125491587-24924dc7-d76c-4999-b63f-b43acc6f199b",
-      "name": "Cotton Road - Brown/Black - One Size",
-      "syncedAt": "2026-12-01T11:45:01.026Z",
       "yocoStock": 1
     },
     "prod-97465e29-74af-44b3-a85f-836dc8b18345": {
@@ -25072,6 +24919,57 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795788411379-e4d25a1e-c38d-47fd-8bb2-833648c035ef",
       "name": "Fashion Jewelry - Turquoise - One Size",
       "syncedAt": "2026-12-11T14:15:54.930Z",
+      "yocoStock": 1
+    },
+    "prod-6f1c9c92-b1d5-482c-b930-8dd9cdc8c669": {
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Ladies shoulder strap handbag\",\"price\":260,\"barcode\":\"B85008-1H33\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bf941adf-a6fb-40cb-bb2d-540d07c61f67.jpg\"}",
+      "fields": {
+        "name": "Cotton Road",
+        "description": "Ladies shoulder strap handbag",
+        "price": 260,
+        "barcode": "B85008-1H33",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/bf941adf-a6fb-40cb-bb2d-540d07c61f67.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797062714522-acbeae85-6f99-491c-8192-9ca5164d421e",
+      "name": "Cotton Road",
+      "syncedAt": "2026-12-12T08:05:23.865Z",
+      "yocoStock": 1
+    },
+    "prod-4b2d4a37-24db-4683-a9e4-b1394ca6c8ba": {
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Ladies shoulder strap handbag.\",\"price\":260,\"barcode\":\"B8221-1J88\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9c0d1e71-b3e6-4d9c-a6ec-37666c767b2c.jpg\"}",
+      "fields": {
+        "name": "Cotton Road",
+        "description": "Ladies shoulder strap handbag.",
+        "price": 260,
+        "barcode": "B8221-1J88",
+        "category": "Cotton Road",
+        "subcategory": "Handbags",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9c0d1e71-b3e6-4d9c-a6ec-37666c767b2c.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797062714522-acbeae85-6f99-491c-8192-9ca5164d421e",
+      "name": "Cotton Road",
+      "syncedAt": "2026-12-12T08:07:32.121Z",
+      "yocoStock": 1
+    },
+    "prod-5a4fc126-db08-45df-acd6-0f6025e35862": {
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Beautiful Cotton Road Ladies Wallet\",\"price\":180,\"barcode\":\"PL1945\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b636982f-febf-407f-8f66-2fe5039f89ad.jpg\"}",
+      "fields": {
+        "name": "Cotton Road",
+        "description": "Beautiful Cotton Road Ladies Wallet",
+        "price": 180,
+        "barcode": "PL1945",
+        "category": "Cotton Road",
+        "subcategory": "Ladies Wallets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b636982f-febf-407f-8f66-2fe5039f89ad.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795701776785-1e52cc1e-b327-423f-8100-a7014ba371da",
+      "name": "Cotton Road",
+      "syncedAt": "2026-12-12T08:08:22.662Z",
       "yocoStock": 1
     }
   },
