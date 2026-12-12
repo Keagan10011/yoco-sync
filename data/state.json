@@ -10188,7 +10188,7 @@
       "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Navy Blue::2XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - 2XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11862xl261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - 2XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11862xl261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Navy Blue - 2XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -10196,13 +10196,14 @@
         "barcode": "f11862xl261126120navyblue",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609980300-bea46442-8123-4ec3-8828-1aa2b520eff7",
       "name": "Linda's Fashion - Navy Blue - 2XL",
       "syncedAt": "2026-11-26T07:03:02.104Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Navy Blue::3XL": {
       "hash": "{\"name\":\"Linda's Fashion - Navy Blue - 3XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11863xl261126120navyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d928102f-4373-4f7f-91be-725cba27de6e.jpg\"}",
@@ -22968,7 +22969,7 @@
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Green - XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
@@ -22976,13 +22977,14 @@
         "barcode": "1026xl101226160green",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819398827-005176c3-7b31-4d75-b97d-085758c24563",
       "name": "Miaozixi Palazzo Pants - Green - XL",
       "syncedAt": "2026-12-10T08:18:45.543Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::2XL": {
       "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - 2XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10262xl101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
