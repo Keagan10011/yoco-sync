@@ -4357,7 +4357,7 @@
       "yocoStock": 1
     },
     "prod-3e2b9a69-8e11-45ce-99aa-21e2049bc275::Patch 8::One Size": {
-      "hash": "{\"name\":\"Fashion Original - Patch 8 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch8\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ccf5c11-69ca-4794-a14e-ed00b9222106.jpg\"}",
+      "hash": "{\"name\":\"Fashion Original - Patch 8 - One Size\",\"description\":\"Various One Size Patch Skirts\",\"price\":150,\"barcode\":\"patchskirtonesize231126150patch8\",\"category\":\"Skirts\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ccf5c11-69ca-4794-a14e-ed00b9222106.jpg\"}",
       "fields": {
         "name": "Fashion Original - Patch 8 - One Size",
         "description": "Various One Size Patch Skirts",
@@ -4365,13 +4365,14 @@
         "barcode": "patchskirtonesize231126150patch8",
         "category": "Skirts",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ccf5c11-69ca-4794-a14e-ed00b9222106.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797067775898-94bda300-5874-47d7-8424-2219fb5e235b",
       "name": "Fashion Original - Patch 8 - One Size",
       "syncedAt": "2026-12-12T09:29:45.103Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-1296887b-3548-434e-b0af-01eea46869ec::Light Pink::L": {
       "hash": "{\"name\":\"Lunah - Light Pink - L\",\"description\":\"Beautiful stylish loose fit blouse.\\n95% Cotton\\n5% Spandex\",\"price\":150,\"barcode\":\"619l011226150lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/080c05a4-10f9-4180-9b10-cc4b27750e74.jpg\"}",
@@ -18191,23 +18192,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796134512599-460da345-f1fd-4289-b790-39e2e385358d",
       "name": "Acero & S.Steel",
       "syncedAt": "2026-12-01T14:15:20.913Z",
-      "yocoStock": 1
-    },
-    "prod-668440f7-8799-47f2-9672-7398f6981bef": {
-      "hash": "{\"name\":\"Stainless Steel\",\"description\":\"Tree of life necklace and earrings combo\",\"price\":100,\"barcode\":\"SS6\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/00088132-11e5-414b-aa4b-e6d309c2625b.jpg\"}",
-      "fields": {
-        "name": "Stainless Steel",
-        "description": "Tree of life necklace and earrings combo",
-        "price": 100,
-        "barcode": "SS6",
-        "category": "Accessories",
-        "subcategory": "Necklace",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/00088132-11e5-414b-aa4b-e6d309c2625b.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796135061300-dad90d70-5989-49ed-bcbd-fbce68000edc",
-      "name": "Stainless Steel",
-      "syncedAt": "2026-12-01T14:24:29.618Z",
       "yocoStock": 1
     },
     "prod-a5a074a4-2e7f-4491-ab54-185c9c79fe11::Silver::One Size": {
