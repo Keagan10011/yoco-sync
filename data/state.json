@@ -5117,7 +5117,7 @@
       "yocoStock": 1
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Coco::9": {
-      "hash": "{\"name\":\"Safari vellies - Coco - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c9011226370coco\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg\"}",
+      "hash": "{\"name\":\"Safari vellies - Coco - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c9011226370coco\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg\"}",
       "fields": {
         "name": "Safari vellies - Coco - 9",
         "description": "Comfortable Safari Vellies for Men.",
@@ -5125,13 +5125,14 @@
         "barcode": "701610092635009c9011226370coco",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/adaaf537-f743-4456-b0f1-0b5146fedf3c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601333643-04b84085-b3a1-4241-8c1f-674a5c3372b7",
       "name": "Safari vellies - Coco - 9",
       "syncedAt": "2026-12-01T10:19:06.221Z",
-      "yocoStock": 4
+      "yocoStock": 3,
+      "saleCount": 1
     },
     "prod-a8d92159-7dbc-4b74-9f74-db95894f2280::Fawn::9": {
       "hash": "{\"name\":\"Safari vellies - Fawn - 9\",\"description\":\"Comfortable Safari Vellies for Men.\",\"price\":370,\"barcode\":\"701610092635009c9011226370fawn\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/34a61242-8337-4563-9cf9-1154b1f3b429.jpg\"}",
@@ -11314,7 +11315,7 @@
       "yocoStock": 1
     },
     "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Pink::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Pink - S\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"t201s261126100pink\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Pink - S\",\"description\":\"Daisy pattern ladies swim shorts\",\"price\":100,\"barcode\":\"t201s261126100pink\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Pink - S",
         "description": "Daisy pattern ladies swim shorts",
@@ -11322,12 +11323,12 @@
         "barcode": "t201s261126100pink",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4ca35f04-8ce1-4191-8132-96ce5b31d328.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795614600082-ab7ffa43-c189-40c0-be00-ad679d062a72",
       "name": "Linda's Fashion - Pink - S",
-      "syncedAt": "2026-11-26T06:38:54.754Z",
+      "syncedAt": "2026-12-12T09:38:30.099Z",
       "yocoStock": 0
     },
     "prod-c150797e-8af9-4f7e-bc85-3fb1b0ebc606::Pink::XL": {
@@ -11502,7 +11503,7 @@
       "saleCount": 1
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - M\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202m261126100navybluered\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - M\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202m261126100navybluered\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Navy Blue/Red - M",
         "description": "Loose Fit Ladies Swim Shorts",
@@ -11510,12 +11511,12 @@
         "barcode": "t202m261126100navybluered",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615161174-95ba487b-8088-4559-bffe-eba3b2df5899",
       "name": "Linda's Fashion - Navy Blue/Red - M",
-      "syncedAt": "2026-11-26T06:28:12.876Z",
+      "syncedAt": "2026-12-12T09:37:23.355Z",
       "yocoStock": 0
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::S": {
@@ -11536,7 +11537,7 @@
       "yocoStock": 1
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - XL\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202xl261126100navybluered\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - XL\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202xl261126100navybluered\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Navy Blue/Red - XL",
         "description": "Loose Fit Ladies Swim Shorts",
@@ -11544,31 +11545,13 @@
         "barcode": "t202xl261126100navybluered",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615219030-26797174-eb72-4291-ba68-3ed70132a2aa",
       "name": "Linda's Fashion - Navy Blue/Red - XL",
-      "syncedAt": "2026-11-26T06:28:29.419Z",
+      "syncedAt": "2026-12-12T09:37:35.417Z",
       "yocoStock": 0
-    },
-    "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::L": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - L\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202l261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
-      "fields": {
-        "name": "Linda's Fashion - Black - L",
-        "description": "Loose Ladies Swim Shorts",
-        "price": 100,
-        "barcode": "t202l261126100black",
-        "category": "Swimwear",
-        "subcategory": "Ladies Swim Shorts",
-        "stock": 0,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615279367-b2f1ce13-c4ee-4afb-a553-6aa8eb4801a3",
-      "name": "Linda's Fashion - Black - L",
-      "syncedAt": "2026-11-26T06:16:13.636Z",
-      "yocoStock": 0,
-      "saleCount": 1
     },
     "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::M": {
       "hash": "{\"name\":\"Linda's Fashion - Black - M\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202m261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
@@ -11586,23 +11569,6 @@
       "name": "Linda's Fashion - Black - M",
       "syncedAt": "2026-11-26T06:16:20.351Z",
       "yocoStock": 1
-    },
-    "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::S": {
-      "hash": "{\"name\":\"Linda's Fashion - Black - S\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202s261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
-      "fields": {
-        "name": "Linda's Fashion - Black - S",
-        "description": "Loose Ladies Swim Shorts",
-        "price": 100,
-        "barcode": "t202s261126100black",
-        "category": "Swimwear",
-        "subcategory": "Ladies Swim Shorts",
-        "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615336307-57a7adf5-654e-45e8-8ce4-29eae780cf22",
-      "name": "Linda's Fashion - Black - S",
-      "syncedAt": "2026-11-26T06:16:27.805Z",
-      "yocoStock": 0
     },
     "prod-e3d884de-a47f-494c-9478-cf0ff6670299::Black::XL": {
       "hash": "{\"name\":\"Linda's Fashion - Black - XL\",\"description\":\"Loose Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202xl261126100black\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55476b12-f358-48c6-863c-2d80f094e659.jpg\"}",
@@ -21199,7 +21165,7 @@
       "yocoStock": 2
     },
     "prod-730f5bfd-a7ab-4f31-8f89-6c798e427ec7::Grey::One Size": {
-      "hash": "{\"name\":\"Y&P Home - Grey - One Size\",\"description\":\"4 Piece Bath Set.\\nShowering Cap\\nBath Scrunchy\\nHair Clip\\nToothbrush & Toothpaste Holder\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Cosmetics\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52792f1a-31f6-493d-89d8-ae8c391b2fff.jpg\"}",
+      "hash": "{\"name\":\"Y&P Home - Grey - One Size\",\"description\":\"4 Piece Bath Set.\\nShowering Cap\\nBath Scrunchy\\nHair Clip\\nToothbrush & Toothpaste Holder\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Cosmetics\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52792f1a-31f6-493d-89d8-ae8c391b2fff.jpg\"}",
       "fields": {
         "name": "Y&P Home - Grey - One Size",
         "description": "4 Piece Bath Set.\nShowering Cap\nBath Scrunchy\nHair Clip\nToothbrush & Toothpaste Holder",
@@ -21207,13 +21173,13 @@
         "barcode": "",
         "category": "Other",
         "subcategory": "Cosmetics",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52792f1a-31f6-493d-89d8-ae8c391b2fff.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796378602712-1e27bc54-6e0e-416d-a5e7-d3c2e016aae8",
       "name": "Y&P Home - Grey - One Size",
-      "syncedAt": "2026-12-04T10:03:32.319Z",
-      "yocoStock": 3
+      "syncedAt": "2026-12-12T09:40:31.795Z",
+      "yocoStock": 2
     },
     "prod-730f5bfd-a7ab-4f31-8f89-6c798e427ec7::Pink::One Size": {
       "hash": "{\"name\":\"Y&P Home - Pink - One Size\",\"description\":\"4 Piece Bath Set.\\nShowering Cap\\nBath Scrunchy\\nHair Clip\\nToothbrush & Toothpaste Holder\",\"price\":50,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Cosmetics\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/72d9deb9-6a06-459c-96d5-eaacf45df25d.jpg\"}",
