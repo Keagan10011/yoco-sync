@@ -11932,7 +11932,7 @@
       "yocoStock": 1
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Cyan::One Size": {
-      "hash": "{\"name\":\"Play Bike - Cyan - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625cyan\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Cyan - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625cyan\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg\"}",
       "fields": {
         "name": "Play Bike - Cyan - One Size",
         "description": "Transforming Bikes in various colours.",
@@ -11940,16 +11940,17 @@
         "barcode": "pbonesize27112625cyan",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d76d3ce-9bc5-419f-bf97-72cd70278e6c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685450374-f7ad0809-00b8-4ef4-b972-d1862ed1de8e",
       "name": "Play Bike - Cyan - One Size",
       "syncedAt": "2026-12-11T11:55:50.989Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Teal::One Size": {
-      "hash": "{\"name\":\"Play Bike - Teal - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625teal\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/057335c6-7a91-491a-9e53-34519c8020a9.jpg\"}",
+      "hash": "{\"name\":\"Play Bike - Teal - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625teal\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/057335c6-7a91-491a-9e53-34519c8020a9.jpg\"}",
       "fields": {
         "name": "Play Bike - Teal - One Size",
         "description": "Transforming Bikes in various colours.",
@@ -11957,13 +11958,14 @@
         "barcode": "pbonesize27112625teal",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/057335c6-7a91-491a-9e53-34519c8020a9.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795685479544-76d3f22b-7d09-4878-9011-b62ab1d47f09",
       "name": "Play Bike - Teal - One Size",
       "syncedAt": "2026-11-27T08:01:26.038Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Purple::One Size": {
       "hash": "{\"name\":\"Play Bike - Purple - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625purple\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ebae47e4-390c-44d1-b8e4-f8f47c32045f.jpg\"}",
