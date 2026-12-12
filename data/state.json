@@ -3495,7 +3495,7 @@
       "yocoStock": 1
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::7": {
-      "hash": "{\"name\":\"Safari - Brown - 7\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c7011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
+      "hash": "{\"name\":\"Safari - Brown - 7\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c7011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
       "fields": {
         "name": "Safari - Brown - 7",
         "description": "Safari Men's Slip-On Vellies\nStock Code: 8041-C",
@@ -3503,13 +3503,14 @@
         "barcode": "8014c7011226520brown",
         "category": "Shoes",
         "subcategory": "Men's Vellies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601073124-cba1a67d-5abd-4468-8920-c486dc74571a",
       "name": "Safari - Brown - 7",
       "syncedAt": "2026-12-01T06:45:12.756Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-89928009-61dd-47ea-9e4b-49f1adf0262c::Brown::8": {
       "hash": "{\"name\":\"Safari - Brown - 8\",\"description\":\"Safari Men's Slip-On Vellies\\nStock Code: 8041-C\",\"price\":520,\"barcode\":\"8014c8011226520brown\",\"category\":\"Shoes\",\"subcategory\":\"Men's Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2a95feca-49fd-4045-8b75-1dcbe1e76029.jpg\"}",
