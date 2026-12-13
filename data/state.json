@@ -1295,7 +1295,7 @@
       "yocoStock": 1
     },
     "prod-e9d505b9-75f7-4e4e-a605-31835bb0507b::Black::42": {
-      "hash": "{\"name\":\"Glow - Black - 42\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024264201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
+      "hash": "{\"name\":\"Glow - Black - 42\",\"description\":\"Glow brand dresses\",\"price\":95,\"barcode\":\"l024264201122695black\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg\"}",
       "fields": {
         "name": "Glow - Black - 42",
         "description": "Glow brand dresses",
@@ -1303,13 +1303,14 @@
         "barcode": "l024264201122695black",
         "category": "Dresses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a7ad166e-0e35-4248-9f4e-8e9aaa792f7b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796132611273-0df4ebea-9b2f-4667-b907-528e818b5aa2",
       "name": "Glow - Black - 42",
       "syncedAt": "2026-12-03T06:57:39.764Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-2fddb330-de2e-462e-8990-a7f1cfc4901d::Sand::L": {
       "hash": "{\"name\":\"New Fashion - Sand - L\",\"description\":\"Thin Breathable Material Blouse\\n100% Polyester\",\"price\":200,\"barcode\":\"cx502l011226200sand\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aea3ca76-a37a-4f9d-b9e0-191817367197.jpg\"}",
@@ -1419,7 +1420,8 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122450894-d524c9a5-cc5f-4938-8732-065f79370d67",
       "name": "Bozz - Pink - XL",
       "syncedAt": "2026-12-01T11:22:49.461Z",
-      "yocoStock": 0
+      "yocoStock": -1,
+      "saleCount": 1
     },
     "prod-1efba7b0-a69b-4816-b9bd-b3bee4f87ccd::Pink::2XL": {
       "hash": "{\"name\":\"Bozz - Pink - 2XL\",\"description\":\"Colour stretchy blouses.\\n70% Polyester\\n30% Cotton\",\"price\":110,\"barcode\":\"bz28462xl011226110pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/87c5debd-4a38-4fc4-b5de-73d6231f7272.jpg\"}",
@@ -6578,7 +6580,7 @@
       "yocoStock": 1
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::L": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
       "fields": {
         "name": "New Fashion BonBon Blouse - Navy Blue - L",
         "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
@@ -6586,13 +6588,14 @@
         "barcode": "bonbonl011226110navyblue",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110678213-c1e4d72f-390e-4882-9242-cb49d09c0501",
       "name": "New Fashion BonBon Blouse - Navy Blue - L",
       "syncedAt": "2026-12-08T13:47:37.340Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::XL": {
       "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
@@ -7275,7 +7278,7 @@
       "baseline": true
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 8::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 8 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern8\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 8 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern8\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 8 - S/M",
         "description": "Various BomBon pattern pants\n100% Viscose",
@@ -7283,13 +7286,14 @@
         "barcode": "bonbonpantssm181126120pattern8",
         "category": "Pants",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796986971040-103e7865-8319-49a1-85d1-5de76edc63cf",
       "name": "BonBon Pants - Pattern 8 - S/M",
       "syncedAt": "2026-12-11T11:03:00.487Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 9::S/M": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 9 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern9\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc3be44f-ccb9-4bd2-bc62-02666d9e5656.jpg\"}",
@@ -10360,7 +10364,7 @@
       "yocoStock": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Dusty Pink::2XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Dusty Pink - 2XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11862xl261126120dustypink\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Dusty Pink - 2XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11862xl261126120dustypink\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Dusty Pink - 2XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -10368,13 +10372,14 @@
         "barcode": "f11862xl261126120dustypink",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c95f683-1420-41b0-8a1d-5f2a6c92985c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610331613-b9a995de-e990-4d02-8796-8a446ea1e53a",
       "name": "Linda's Fashion - Dusty Pink - 2XL",
       "syncedAt": "2026-11-26T07:04:19.998Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Olive Green::L": {
       "hash": "{\"name\":\"Linda's Fashion - Olive Green - L\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186l261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
@@ -12205,7 +12210,7 @@
       "yocoStock": 11
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 1::One Size": {
-      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern1\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8a92e966-1326-40cd-a905-bbac250cfd07.jpg\"}",
+      "hash": "{\"name\":\"Sunrise - Pattern 1 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern1\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8a92e966-1326-40cd-a905-bbac250cfd07.jpg\"}",
       "fields": {
         "name": "Sunrise - Pattern 1 - One Size",
         "description": "Have a relaxing time with these 5 different Diamond Dots",
@@ -12213,13 +12218,14 @@
         "barcode": "146448onesize27112650pattern1",
         "category": "Other",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8a92e966-1326-40cd-a905-bbac250cfd07.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795695824529-0dcf53b3-b891-40b8-92ad-c150a65f32d1",
       "name": "Sunrise - Pattern 1 - One Size",
       "syncedAt": "2026-11-27T07:28:25.007Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-5907f542-f0e2-44f0-bb2f-75258b0d51c5::Pattern 3::One Size": {
       "hash": "{\"name\":\"Sunrise - Pattern 3 - One Size\",\"description\":\"Have a relaxing time with these 5 different Diamond Dots\",\"price\":50,\"barcode\":\"146448onesize27112650pattern3\",\"category\":\"Other\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b9030a03-c52e-4ff3-ba19-c6c4dcb07d9c.jpg\"}",
@@ -12273,7 +12279,7 @@
       "yocoStock": 1
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Hyena::One Size": {
-      "hash": "{\"name\":\"Amazcolor - Hyena - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650hyena\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/499a7d6f-c9f0-425b-b931-f4b2b6ee61c7.jpg\"}",
+      "hash": "{\"name\":\"Amazcolor - Hyena - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650hyena\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/499a7d6f-c9f0-425b-b931-f4b2b6ee61c7.jpg\"}",
       "fields": {
         "name": "Amazcolor - Hyena - One Size",
         "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
@@ -12281,13 +12287,14 @@
         "barcode": "n298216onesize27112650hyena",
         "category": "Kids",
         "subcategory": "Art",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/499a7d6f-c9f0-425b-b931-f4b2b6ee61c7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697297229-eb30ca56-c2b0-4b5b-84a9-c672dc63c648",
       "name": "Amazcolor - Hyena - One Size",
       "syncedAt": "2026-11-27T06:26:42.045Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Rhino::One Size": {
       "hash": "{\"name\":\"Amazcolor - Rhino - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650rhino\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/78650d29-ca80-4e18-9684-d47abd7dadba.jpg\"}",
@@ -12324,7 +12331,7 @@
       "yocoStock": 1
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Leopard::One Size": {
-      "hash": "{\"name\":\"Amazcolor - Leopard - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650leopard\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7893727a-1eb2-4c5d-9f91-01f91db1a069.jpg\"}",
+      "hash": "{\"name\":\"Amazcolor - Leopard - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650leopard\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7893727a-1eb2-4c5d-9f91-01f91db1a069.jpg\"}",
       "fields": {
         "name": "Amazcolor - Leopard - One Size",
         "description": "Colouring for the Kids.\nPersonalize this apron by colouring it in.\nEasy-to-use fabric crayons.",
@@ -12332,13 +12339,14 @@
         "barcode": "n298216onesize27112650leopard",
         "category": "Kids",
         "subcategory": "Art",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7893727a-1eb2-4c5d-9f91-01f91db1a069.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795697377259-543832f2-c64e-4d4c-92f4-8e2c80a020f4",
       "name": "Amazcolor - Leopard - One Size",
       "syncedAt": "2026-11-27T06:27:02.146Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-99e42d27-f9b9-4eb4-85af-bd2b59247412::Elephant::One Size": {
       "hash": "{\"name\":\"Amazcolor - Elephant - One Size\",\"description\":\"Colouring for the Kids.\\nPersonalize this apron by colouring it in.\\nEasy-to-use fabric crayons.\",\"price\":50,\"barcode\":\"n298216onesize27112650elephant\",\"category\":\"Kids\",\"subcategory\":\"Art\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1345286-b347-4ae9-bb3b-d34cb6f6fcd7.jpg\"}",
@@ -12528,7 +12536,7 @@
       "yocoStock": 1
     },
     "prod-f8932d67-bf49-4b07-b8d2-f9858e1aa6d4": {
-      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Beautiful, durable Cotton Road Ladies Wallets.\",\"price\":180,\"barcode\":\"PL466-KA2-7\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9f36d483-7be5-48cf-b1aa-57ae0ce9fc51.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Beautiful, durable Cotton Road Ladies Wallets.\",\"price\":180,\"barcode\":\"PL466-KA2-7\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9f36d483-7be5-48cf-b1aa-57ae0ce9fc51.jpg\"}",
       "fields": {
         "name": "Cotton Road",
         "description": "Beautiful, durable Cotton Road Ladies Wallets.",
@@ -12536,13 +12544,14 @@
         "barcode": "PL466-KA2-7",
         "category": "Cotton Road",
         "subcategory": "Ladies Wallets",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/9f36d483-7be5-48cf-b1aa-57ae0ce9fc51.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795701776785-1e52cc1e-b327-423f-8100-a7014ba371da",
       "name": "Cotton Road",
       "syncedAt": "2026-11-26T14:03:05.024Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-81654a6f-ea32-4114-9667-17b14f7a3a62::Dark Brown::One Size": {
       "hash": "{\"name\":\"Cotton Road - Dark Brown - One Size\",\"description\":\"Small and durable Cotton Road Men's Card Holder and Wallet.\\nPocket Size.\",\"price\":100,\"barcode\":\"pl43671onesize261126100darkbrown\",\"category\":\"Cotton Road\",\"subcategory\":\"Men's Wallets\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ccdbc7ad-19d5-4e70-870f-8df17cb1a19e.jpg\"}",
@@ -22957,7 +22966,7 @@
       "yocoStock": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Purple::L": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Purple - L",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
@@ -22965,13 +22974,14 @@
         "barcode": "1026l101226160purple",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819500808-c048b2cc-5514-4304-9343-3e54ab5bcd38",
       "name": "Miaozixi Palazzo Pants - Purple - L",
       "syncedAt": "2026-12-10T08:19:11.796Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Purple::M": {
       "hash": "{\"name\":\"Miaozixi Palazzo Pants - Purple - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026m101226160purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c861e4ff-910d-4490-af24-52c161935526.jpg\"}",
@@ -23297,7 +23307,7 @@
       "yocoStock": 4
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Red::One Size": {
-      "hash": "{\"name\":\"Pressure Rotating Ball - Red - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620red\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/853ece81-d5ad-4401-b805-cc06b6cefa59.jpg\"}",
+      "hash": "{\"name\":\"Pressure Rotating Ball - Red - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620red\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/853ece81-d5ad-4401-b805-cc06b6cefa59.jpg\"}",
       "fields": {
         "name": "Pressure Rotating Ball - Red - One Size",
         "description": "Have some fun with this Pressure Rotating Ball",
@@ -23305,14 +23315,14 @@
         "barcode": "kl1808onesize10122620red",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/853ece81-d5ad-4401-b805-cc06b6cefa59.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796884265807-5bd57770-10a4-4246-b035-3e9328684879",
       "name": "Pressure Rotating Ball - Red - One Size",
       "syncedAt": "2026-12-10T12:26:51.376Z",
-      "yocoStock": 5,
-      "saleCount": 1
+      "yocoStock": 4,
+      "saleCount": 2
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Blue::One Size": {
       "hash": "{\"name\":\"Pressure Rotating Ball - Blue - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620blue\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/65c27098-f5b4-44e6-9092-0808a3293d6f.jpg\"}",
@@ -23333,7 +23343,7 @@
       "saleCount": 1
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Green::One Size": {
-      "hash": "{\"name\":\"Pressure Rotating Ball - Green - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620green\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caf8c3e-df49-4810-9744-a5cc4d9cb0c4.jpg\"}",
+      "hash": "{\"name\":\"Pressure Rotating Ball - Green - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620green\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caf8c3e-df49-4810-9744-a5cc4d9cb0c4.jpg\"}",
       "fields": {
         "name": "Pressure Rotating Ball - Green - One Size",
         "description": "Have some fun with this Pressure Rotating Ball",
@@ -23341,14 +23351,14 @@
         "barcode": "kl1808onesize10122620green",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caf8c3e-df49-4810-9744-a5cc4d9cb0c4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796884332394-37169653-b430-4387-9a18-1f1ff967f5d8",
       "name": "Pressure Rotating Ball - Green - One Size",
       "syncedAt": "2026-12-10T09:30:25.086Z",
-      "yocoStock": 5,
-      "saleCount": 1
+      "yocoStock": 4,
+      "saleCount": 2
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Purple::One Size": {
       "hash": "{\"name\":\"Pressure Rotating Ball - Purple - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620purple\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d46c0fea-661f-41f1-b3e0-524ef553716b.jpg\"}",
@@ -24809,7 +24819,7 @@
       "yocoStock": 1
     },
     "prod-5a4fc126-db08-45df-acd6-0f6025e35862": {
-      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Beautiful Cotton Road Ladies Wallet\",\"price\":180,\"barcode\":\"PL1945\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b636982f-febf-407f-8f66-2fe5039f89ad.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road\",\"description\":\"Beautiful Cotton Road Ladies Wallet\",\"price\":180,\"barcode\":\"PL1945\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b636982f-febf-407f-8f66-2fe5039f89ad.jpg\"}",
       "fields": {
         "name": "Cotton Road",
         "description": "Beautiful Cotton Road Ladies Wallet",
@@ -24817,13 +24827,14 @@
         "barcode": "PL1945",
         "category": "Cotton Road",
         "subcategory": "Ladies Wallets",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/b636982f-febf-407f-8f66-2fe5039f89ad.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795701776785-1e52cc1e-b327-423f-8100-a7014ba371da",
       "name": "Cotton Road",
       "syncedAt": "2026-12-12T08:08:22.662Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-58266290-a59c-40ac-a492-3bdaec0d83f5": {
       "hash": "{\"name\":\"Cotton Road\",\"description\":\"Cotton Road Ladies Wallets.\\nBe stylish and by me.\",\"price\":80,\"barcode\":\"P19164-8\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/babdef1a-3105-40d1-a22f-fd44eb445f4b.jpg\"}",
