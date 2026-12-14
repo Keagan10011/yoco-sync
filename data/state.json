@@ -21630,12 +21630,12 @@
       "saleCount": 1
     },
     "prod-128795ca-fe37-4e15-aa6e-70db14f66302::Grey::3": {
-      "hash": "{\"name\":\"Rain Boots - Grey - 3\",\"description\":\"Rain Boots\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/661f013f-8e97-49d0-b748-07d7531e6b29.jpg\"}",
+      "hash": "{\"name\":\"Rain Boots - Grey - 3\",\"description\":\"Rain Boots\",\"price\":120,\"barcode\":\"et24363141226120grey\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/661f013f-8e97-49d0-b748-07d7531e6b29.jpg\"}",
       "fields": {
         "name": "Rain Boots - Grey - 3",
         "description": "Rain Boots",
         "price": 120,
-        "barcode": "",
+        "barcode": "et24363141226120grey",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -21643,16 +21643,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796391995988-b41f5d17-0460-4c87-a616-1de042e72c37",
       "name": "Rain Boots - Grey - 3",
-      "syncedAt": "2026-12-04T13:46:43.545Z",
+      "syncedAt": "2026-12-14T11:13:10.919Z",
       "yocoStock": 1
     },
     "prod-128795ca-fe37-4e15-aa6e-70db14f66302::Black::6": {
-      "hash": "{\"name\":\"Rain Boots - Black - 6\",\"description\":\"Rain Boots\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11b5fa30-601a-4f45-ae6b-bcbe92a34b75.jpg\"}",
+      "hash": "{\"name\":\"Rain Boots - Black - 6\",\"description\":\"Rain Boots\",\"price\":120,\"barcode\":\"et24366141226120black\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11b5fa30-601a-4f45-ae6b-bcbe92a34b75.jpg\"}",
       "fields": {
         "name": "Rain Boots - Black - 6",
         "description": "Rain Boots",
         "price": 120,
-        "barcode": "",
+        "barcode": "et24366141226120black",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -21660,7 +21660,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796393050723-3e9fda96-145f-4e0c-b586-9ee49c87e6a7",
       "name": "Rain Boots - Black - 6",
-      "syncedAt": "2026-12-04T14:04:19.277Z",
+      "syncedAt": "2026-12-14T11:13:20.314Z",
       "yocoStock": 1
     },
     "prod-3e893be0-64d3-4598-91d8-545d4bc23744::Black::3": {
@@ -22174,12 +22174,12 @@
       "yocoStock": 1
     },
     "prod-cfdb2b88-4c89-4c37-a2c6-721b9ed55c8f::Khaki::6": {
-      "hash": "{\"name\":\"Honeymoon - Khaki - 6\",\"description\":\"Comfortable Ladies Ankle High Boots\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6a86847b-ea99-4a62-9848-b609caf61f9c.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Khaki - 6\",\"description\":\"Comfortable Ladies Ankle High Boots\",\"price\":300,\"barcode\":\"a866141226300khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6a86847b-ea99-4a62-9848-b609caf61f9c.jpg\"}",
       "fields": {
         "name": "Honeymoon - Khaki - 6",
         "description": "Comfortable Ladies Ankle High Boots",
         "price": 300,
-        "barcode": "",
+        "barcode": "a866141226300khaki",
         "category": "Shoes",
         "subcategory": "Ladies Boots",
         "stock": 1,
@@ -22187,16 +22187,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796730760587-64b5c531-57ce-47bc-9c0e-ba2a0b403c39",
       "name": "Honeymoon - Khaki - 6",
-      "syncedAt": "2026-12-08T11:52:49.585Z",
+      "syncedAt": "2026-12-14T11:12:02.808Z",
       "yocoStock": 1
     },
     "prod-cfdb2b88-4c89-4c37-a2c6-721b9ed55c8f::Coffee::4": {
-      "hash": "{\"name\":\"Honeymoon - Coffee - 4\",\"description\":\"Comfortable Ladies Ankle High Boots\",\"price\":300,\"barcode\":\"\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56f7cfca-5de3-4ee0-b50c-8fcb506b0224.jpg\"}",
+      "hash": "{\"name\":\"Honeymoon - Coffee - 4\",\"description\":\"Comfortable Ladies Ankle High Boots\",\"price\":300,\"barcode\":\"a864141226300coffee\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Boots\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56f7cfca-5de3-4ee0-b50c-8fcb506b0224.jpg\"}",
       "fields": {
         "name": "Honeymoon - Coffee - 4",
         "description": "Comfortable Ladies Ankle High Boots",
         "price": 300,
-        "barcode": "",
+        "barcode": "a864141226300coffee",
         "category": "Shoes",
         "subcategory": "Ladies Boots",
         "stock": 2,
@@ -22204,7 +22204,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796730797299-64801201-71cd-48a4-86c6-fce56a5e85b7",
       "name": "Honeymoon - Coffee - 4",
-      "syncedAt": "2026-12-08T11:53:25.594Z",
+      "syncedAt": "2026-12-14T11:12:12.591Z",
       "yocoStock": 2
     },
     "prod-6508ec57-0189-4f96-8669-5bf8c667b138": {
@@ -24974,12 +24974,12 @@
       "yocoStock": 1
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Tiger::M/L": {
-      "hash": "{\"name\":\"Ladies Underwear - Tiger - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5c568376-6940-4a09-ac4e-7d3dce86fc96.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - Tiger - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630tiger\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5c568376-6940-4a09-ac4e-7d3dce86fc96.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - Tiger - M/L",
         "description": "Ladies Underwear",
         "price": 30,
-        "barcode": "",
+        "barcode": "dh2064ml14122630tiger",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -24987,16 +24987,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237463936-092c8a19-161e-430f-983f-9f46b5581ea7",
       "name": "Ladies Underwear - Tiger - M/L",
-      "syncedAt": "2026-12-14T08:37:51.839Z",
+      "syncedAt": "2026-12-14T11:08:57.374Z",
       "yocoStock": 1
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::White/Black::M/L": {
-      "hash": "{\"name\":\"Ladies Underwear - White/Black - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e1572226-fb29-4b59-b5ef-2710af7ab29c.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - White/Black - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630whiteblack\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e1572226-fb29-4b59-b5ef-2710af7ab29c.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - White/Black - M/L",
         "description": "Ladies Underwear",
         "price": 30,
-        "barcode": "",
+        "barcode": "dh2064ml14122630whiteblack",
         "category": "Sale",
         "subcategory": "",
         "stock": 2,
@@ -25004,16 +25004,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237493869-cf6a00c7-535a-4980-bd2c-e8b6c61daa60",
       "name": "Ladies Underwear - White/Black - M/L",
-      "syncedAt": "2026-12-14T08:38:21.978Z",
+      "syncedAt": "2026-12-14T11:09:05.609Z",
       "yocoStock": 2
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::White/Black::XL/2XL": {
-      "hash": "{\"name\":\"Ladies Underwear - White/Black - XL/2XL\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e1572226-fb29-4b59-b5ef-2710af7ab29c.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - White/Black - XL/2XL\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064xl2xl14122630whiteblack\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e1572226-fb29-4b59-b5ef-2710af7ab29c.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - White/Black - XL/2XL",
         "description": "Ladies Underwear",
         "price": 30,
-        "barcode": "",
+        "barcode": "dh2064xl2xl14122630whiteblack",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -25021,16 +25021,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237524563-0a7d8738-78a8-4c4b-b9e3-5ca0bc7341d4",
       "name": "Ladies Underwear - White/Black - XL/2XL",
-      "syncedAt": "2026-12-14T08:38:52.959Z",
+      "syncedAt": "2026-12-14T11:09:12.172Z",
       "yocoStock": 1
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Dark Leopard Print::M/L": {
-      "hash": "{\"name\":\"Ladies Underwear - Dark Leopard Print - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - Dark Leopard Print - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630darkleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - Dark Leopard Print - M/L",
         "description": "Ladies Underwear",
         "price": 30,
-        "barcode": "",
+        "barcode": "dh2064ml14122630darkleopardprint",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -25038,16 +25038,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237555308-e4e1bdff-b460-441e-a938-95634c087972",
       "name": "Ladies Underwear - Dark Leopard Print - M/L",
-      "syncedAt": "2026-12-14T08:39:24.715Z",
+      "syncedAt": "2026-12-14T11:09:18.728Z",
       "yocoStock": 1
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Dark Leopard Print::XL/2XL": {
-      "hash": "{\"name\":\"Ladies Underwear - Dark Leopard Print - XL/2XL\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - Dark Leopard Print - XL/2XL\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064xl2xl14122630darkleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - Dark Leopard Print - XL/2XL",
         "description": "Ladies Underwear",
         "price": 30,
-        "barcode": "",
+        "barcode": "dh2064xl2xl14122630darkleopardprint",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -25055,16 +25055,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237586799-a352547a-89f4-49ba-98b2-89d6cb2d2962",
       "name": "Ladies Underwear - Dark Leopard Print - XL/2XL",
-      "syncedAt": "2026-12-14T08:39:55.388Z",
+      "syncedAt": "2026-12-14T11:09:28.462Z",
       "yocoStock": 1
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Light Leopard Print::M/L": {
-      "hash": "{\"name\":\"Ladies Underwear - Light Leopard Print - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec26a4d7-2d84-49bf-bfe4-b3df50db45e3.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - Light Leopard Print - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630lightleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec26a4d7-2d84-49bf-bfe4-b3df50db45e3.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - Light Leopard Print - M/L",
         "description": "Ladies Underwear",
         "price": 30,
-        "barcode": "",
+        "barcode": "dh2064ml14122630lightleopardprint",
         "category": "Sale",
         "subcategory": "",
         "stock": 1,
@@ -25072,7 +25072,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237619352-6410b184-ea0a-493f-8afb-2e0d86f0fcef",
       "name": "Ladies Underwear - Light Leopard Print - M/L",
-      "syncedAt": "2026-12-14T08:40:38.978Z",
+      "syncedAt": "2026-12-14T11:09:36.054Z",
       "yocoStock": 1
     },
     "prod-6f1359dd-d300-42f5-9ea2-e75884bae621": {
