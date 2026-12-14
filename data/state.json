@@ -188,7 +188,7 @@
       "yocoStock": 1
     },
     "prod-040d8c2e-9664-4cbd-9e0c-3ec577cf1a04": {
-      "hash": "{\"name\":\"H.Twenty One Fashion\",\"description\":\"Comfy Denim Pants.\",\"price\":170,\"barcode\":\"OY330S\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/44d38941-7dc1-4567-9869-ba0ae5570246.jpg\"}",
+      "hash": "{\"name\":\"H.Twenty One Fashion\",\"description\":\"Comfy Denim Pants.\",\"price\":170,\"barcode\":\"OY330S\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2252b067-0fa4-4952-9b82-5a7db5a08d9e.jpg\"}",
       "fields": {
         "name": "H.Twenty One Fashion",
         "description": "Comfy Denim Pants.",
@@ -197,11 +197,12 @@
         "category": "Denims",
         "subcategory": "Shorts",
         "stock": 1,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/44d38941-7dc1-4567-9869-ba0ae5570246.jpg"
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2252b067-0fa4-4952-9b82-5a7db5a08d9e.jpg"
       },
-      "yocoUrl": null,
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797236057965-7f3b4fa1-e1e1-4692-961b-7fa6f20fb2e4",
       "name": "H.Twenty One Fashion",
-      "baseline": true
+      "syncedAt": "2026-12-14T08:14:25.865Z",
+      "yocoStock": 1
     },
     "prod-a735a8f8-742c-4297-9738-f6287a613c8b": {
       "hash": "{\"name\":\"New Fashion\",\"description\":\"Light Material Loose Fit Blouse\\n35% Cotton\\n65% Polyester\",\"price\":200,\"barcode\":\"T68359\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/fd1c5360-7973-41c6-9d2a-d345a8381cf4.jpg\"}",
@@ -4049,7 +4050,7 @@
       "yocoStock": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Black::4": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Black - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Black - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Black - 4",
         "description": "Espadril Wedges",
@@ -4057,13 +4058,14 @@
         "barcode": "m1004011226200black",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121356030-36d04f9b-374b-4ca6-924e-56758c5b7b08",
       "name": "MOC MOC Wedges - Black - 4",
       "syncedAt": "2026-12-01T10:36:05.511Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Black::5": {
       "hash": "{\"name\":\"MOC MOC Wedges - Black - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
@@ -11988,7 +11990,7 @@
       "yocoStock": 4
     },
     "prod-abfa25de-1170-4ca3-8d02-6797cfac48e3": {
-      "hash": "{\"name\":\"Squishy Buns\",\"description\":\"Fun filled and rainbow coloured Squishy Buns.\",\"price\":30,\"barcode\":\"2196-1\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2ede082c-6472-4d78-bb72-be19249ddf17.jpg\"}",
+      "hash": "{\"name\":\"Squishy Buns\",\"description\":\"Fun filled and rainbow coloured Squishy Buns.\",\"price\":30,\"barcode\":\"2196-1\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2ede082c-6472-4d78-bb72-be19249ddf17.jpg\"}",
       "fields": {
         "name": "Squishy Buns",
         "description": "Fun filled and rainbow coloured Squishy Buns.",
@@ -11996,14 +11998,14 @@
         "barcode": "2196-1",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 5,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/2ede082c-6472-4d78-bb72-be19249ddf17.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795686930770-207864d2-4f2b-461a-97e7-90cba9b28d29",
       "name": "Squishy Buns",
       "syncedAt": "2026-12-10T14:10:19.091Z",
-      "yocoStock": 5,
-      "saleCount": 1
+      "yocoStock": 3,
+      "saleCount": 2
     },
     "prod-32017f51-5bf8-4a42-a68d-4a5801a8044a::Pink::One Size": {
       "hash": "{\"name\":\"Troocolor - Pink - One Size\",\"description\":\"Soft Fluffy Bunny Teddies.\\nShell: 100% Polyester\\nFiller: 100% PPF\\nAge 3+\",\"price\":100,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Teddies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6d0d51a6-005b-4ab2-8460-85a8c490f181.jpg\"}",
