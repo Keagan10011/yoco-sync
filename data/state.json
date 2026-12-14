@@ -449,10 +449,20 @@
       "baseline": true
     },
     "prod-60120359-bf4d-42e3-9e66-8f586c71d9cb::Pattern 5::2XL/3XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 5 - 2XL/3XL\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpants2xl3xl181126120pattern5\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c2f3623-8eea-4f2c-88bf-e28ae4ae0394.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"BonBon Pants - Pattern 5 - 2XL/3XL\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpants2xl3xl181126120pattern5\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c2f3623-8eea-4f2c-88bf-e28ae4ae0394.jpg\"}",
+      "fields": {
+        "name": "BonBon Pants - Pattern 5 - 2XL/3XL",
+        "description": "Various BomBon pattern pants\n100% Viscose",
+        "price": 120,
+        "barcode": "bonbonpants2xl3xl181126120pattern5",
+        "category": "Pants",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7c2f3623-8eea-4f2c-88bf-e28ae4ae0394.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797246133917-03bd56e0-5fa3-42a5-be0c-6cc2a8bd28c8",
       "name": "BonBon Pants - Pattern 5 - 2XL/3XL",
-      "baseline": true
+      "syncedAt": "2026-12-14T11:02:22.057Z"
     },
     "prod-60120359-bf4d-42e3-9e66-8f586c71d9cb::Pattern 6::2XL/3XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 6 - 2XL/3XL\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpants2xl3xl181126120pattern6\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/50a694ec-70ff-4e56-ba92-06936b76dba1.jpg\"}",
@@ -5068,10 +5078,20 @@
       "syncedAt": "2026-12-10T11:24:16.997Z"
     },
     "prod-f4a70553-2a9a-4fd8-a21e-eaa70c6f810d::Mustard Yellow::3XL": {
-      "hash": "{\"name\":\"Lunah - Mustard Yellow - 3XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuit3xl231126230mustardyellow\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/609895b0-621a-4aa0-af6a-ede0592bcf81.jpg\"}",
-      "yocoUrl": null,
+      "hash": "{\"name\":\"Lunah - Mustard Yellow - 3XL\",\"description\":\"100% Polyester\",\"price\":230,\"barcode\":\"a2903jumpsuit3xl231126230mustardyellow\",\"category\":\"Jumpsuit\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/609895b0-621a-4aa0-af6a-ede0592bcf81.jpg\"}",
+      "fields": {
+        "name": "Lunah - Mustard Yellow - 3XL",
+        "description": "100% Polyester",
+        "price": 230,
+        "barcode": "a2903jumpsuit3xl231126230mustardyellow",
+        "category": "Jumpsuit",
+        "subcategory": "",
+        "stock": 0,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/609895b0-621a-4aa0-af6a-ede0592bcf81.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797246164296-3f266734-1395-4b3a-8fd7-c699166253c2",
       "name": "Lunah - Mustard Yellow - 3XL",
-      "baseline": true
+      "syncedAt": "2026-12-14T11:02:55.277Z"
     },
     "prod-8f48150f-5858-46d1-859c-19152c1115b9::Black::One Size": {
       "hash": "{\"name\":\"Stretchy Spaghetti Tops - Black - One Size\",\"description\":\"Plain Stretchy Spaghetti Tops\",\"price\":50,\"barcode\":\"w008onesize20112650black\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/976e6246-b937-4928-9018-487337e24d11.jpg\"}",
@@ -23856,7 +23876,7 @@
       "yocoStock": 1
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 1::2XL/3XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz90112xl3xl101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz90112xl3xl101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - 2XL/3XL",
         "description": "Various Pattened BonBon Pants",
@@ -23864,16 +23884,16 @@
         "barcode": "wz90112xl3xl101226120pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796900101141-5add6248-bdb8-4d0a-a5e0-b2fb21867e82",
       "name": "BonBon Pants - Pattern 1 - 2XL/3XL",
-      "syncedAt": "2026-12-10T13:44:54.688Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-14T11:03:07.367Z",
+      "yocoStock": 1
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 2::2XL/3XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz90112xl3xl101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz90112xl3xl101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - 2XL/3XL",
         "description": "Various Pattened BonBon Pants",
@@ -23881,13 +23901,13 @@
         "barcode": "wz90112xl3xl101226120pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796900135291-700d9bf2-f3da-4730-844a-2d416434098d",
       "name": "BonBon Pants - Pattern 2 - 2XL/3XL",
-      "syncedAt": "2026-12-10T13:45:20.543Z",
-      "yocoStock": 4
+      "syncedAt": "2026-12-14T11:03:18.375Z",
+      "yocoStock": 3
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 3::2XL/3XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 3 - 2XL/3XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz90112xl3xl101226120pattern3\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b09fa5f7-bd9a-42ff-9cae-a09f3ce2ce40.jpg\"}",
