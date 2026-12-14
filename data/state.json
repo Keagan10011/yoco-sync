@@ -20701,12 +20701,12 @@
       "yocoStock": 0
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::7": {
-      "hash": "{\"name\":\"Goodie - Black - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Black - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011714122650black\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
       "fields": {
         "name": "Goodie - Black - 7",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011714122650black",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20714,16 +20714,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371364304-800347be-bf17-4dc1-ab09-f5a42870d6e2",
       "name": "Goodie - Black - 7",
-      "syncedAt": "2026-12-04T08:02:51.853Z",
+      "syncedAt": "2026-12-14T08:50:44.994Z",
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Black::9": {
-      "hash": "{\"name\":\"Goodie - Black - 9\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Black - 9\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011914122650black\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b5920e0d-8220-46e7-8a58-c78f4cec3837.jpg\"}",
       "fields": {
         "name": "Goodie - Black - 9",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011914122650black",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20731,16 +20731,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371390335-0926eef8-d984-4338-b81b-dddb05383cef",
       "name": "Goodie - Black - 9",
-      "syncedAt": "2026-12-04T08:03:18.179Z",
+      "syncedAt": "2026-12-14T08:50:54.240Z",
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::4": {
-      "hash": "{\"name\":\"Goodie - Cream - 4\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Cream - 4\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011414122650cream\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
       "fields": {
         "name": "Goodie - Cream - 4",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011414122650cream",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20748,16 +20748,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371416786-cb7f5b8e-6978-4d3b-a60c-619580b8143a",
       "name": "Goodie - Cream - 4",
-      "syncedAt": "2026-12-04T08:03:44.716Z",
+      "syncedAt": "2026-12-14T08:50:37.136Z",
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::5": {
-      "hash": "{\"name\":\"Goodie - Cream - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Cream - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011514122650cream\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
       "fields": {
         "name": "Goodie - Cream - 5",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011514122650cream",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20765,16 +20765,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371444039-dc2de595-e5fb-49dc-a1b4-bba46dbadb59",
       "name": "Goodie - Cream - 5",
-      "syncedAt": "2026-12-11T07:13:33.314Z",
+      "syncedAt": "2026-12-14T08:51:00.665Z",
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::6": {
-      "hash": "{\"name\":\"Goodie - Cream - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Cream - 6\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011614122650cream\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
       "fields": {
         "name": "Goodie - Cream - 6",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011614122650cream",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20782,16 +20782,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371470886-e782d9e3-a0f3-4dc6-863b-d884d563cbb0",
       "name": "Goodie - Cream - 6",
-      "syncedAt": "2026-12-04T08:04:38.716Z",
+      "syncedAt": "2026-12-14T08:51:07.122Z",
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::7": {
-      "hash": "{\"name\":\"Goodie - Cream - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Cream - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011714122650cream\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
       "fields": {
         "name": "Goodie - Cream - 7",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011714122650cream",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20799,16 +20799,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371497397-486a59df-4aa1-434f-9116-a6a7eafb9b89",
       "name": "Goodie - Cream - 7",
-      "syncedAt": "2026-12-11T07:13:44.693Z",
+      "syncedAt": "2026-12-14T08:51:13.427Z",
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Cream::8": {
-      "hash": "{\"name\":\"Goodie - Cream - 8\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Cream - 8\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011814122650cream\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa7488ac-26fa-44a3-8e5b-874145f9673b.jpg\"}",
       "fields": {
         "name": "Goodie - Cream - 8",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011814122650cream",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20816,16 +20816,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371524019-d60bd50b-8d7c-4a71-a2d1-fff15089d92d",
       "name": "Goodie - Cream - 8",
-      "syncedAt": "2026-12-04T08:05:31.930Z",
+      "syncedAt": "2026-12-14T08:51:20.191Z",
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Purple::5": {
-      "hash": "{\"name\":\"Goodie - Purple - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Purple - 5\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011514122650purple\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
       "fields": {
         "name": "Goodie - Purple - 5",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011514122650purple",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20833,16 +20833,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371550928-5d4bb412-1979-4ecc-8bce-776295dffc57",
       "name": "Goodie - Purple - 5",
-      "syncedAt": "2026-12-04T08:05:59.263Z",
+      "syncedAt": "2026-12-14T08:51:29.656Z",
       "yocoStock": 1
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Purple::7": {
-      "hash": "{\"name\":\"Goodie - Purple - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Purple - 7\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011714122650purple\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
       "fields": {
         "name": "Goodie - Purple - 7",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011714122650purple",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 2,
@@ -20850,16 +20850,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371578040-addc5ab5-ea9a-48f5-88c0-c330af6478c5",
       "name": "Goodie - Purple - 7",
-      "syncedAt": "2026-12-04T08:06:25.994Z",
+      "syncedAt": "2026-12-14T08:51:36.373Z",
       "yocoStock": 2
     },
     "prod-a602b784-64be-47c9-afa3-af5145bc1ac4::Purple::9": {
-      "hash": "{\"name\":\"Goodie - Purple - 9\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
+      "hash": "{\"name\":\"Goodie - Purple - 9\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx8011914122650purple\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eafbc946-ca3f-4991-8a3a-10aa5fd16139.jpg\"}",
       "fields": {
         "name": "Goodie - Purple - 9",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx8011914122650purple",
         "category": "Kids",
         "subcategory": "Crocs",
         "stock": 1,
@@ -20867,7 +20867,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796371604812-8ee7b45a-005b-4866-ae15-749d8bc8a11d",
       "name": "Goodie - Purple - 9",
-      "syncedAt": "2026-12-04T08:06:52.657Z",
+      "syncedAt": "2026-12-14T08:51:42.928Z",
       "yocoStock": 1
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Blue::10": {
@@ -21313,12 +21313,12 @@
       "yocoStock": 1
     },
     "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 1::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 1 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/95ff8775-6cef-4574-add0-d5b4db1550b4.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pattern 1 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern1\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/95ff8775-6cef-4574-add0-d5b4db1550b4.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pattern 1 - One Size",
         "description": "Beautiful light material Scarfs",
         "price": 100,
-        "barcode": "",
+        "barcode": "f30211onesize141226100pattern1",
         "category": "Cotton Road",
         "subcategory": "Scarfs",
         "stock": 2,
@@ -21326,16 +21326,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388161821-ddbe6ca0-1fec-4e56-8128-8386d797f064",
       "name": "Cotton Road - Pattern 1 - One Size",
-      "syncedAt": "2026-12-04T13:18:56.406Z",
+      "syncedAt": "2026-12-14T08:54:43.913Z",
       "yocoStock": 2
     },
     "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 2::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 2 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ba42e3-c7af-4525-945f-aad5a6731c07.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pattern 2 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern2\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ba42e3-c7af-4525-945f-aad5a6731c07.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pattern 2 - One Size",
         "description": "Beautiful light material Scarfs",
         "price": 100,
-        "barcode": "",
+        "barcode": "f30211onesize141226100pattern2",
         "category": "Cotton Road",
         "subcategory": "Scarfs",
         "stock": 2,
@@ -21343,16 +21343,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388366267-a42a49ee-6321-45b2-a02e-53003d82528f",
       "name": "Cotton Road - Pattern 2 - One Size",
-      "syncedAt": "2026-12-04T12:46:15.593Z",
+      "syncedAt": "2026-12-14T08:54:54.063Z",
       "yocoStock": 2
     },
     "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 3::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 3 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/062e8a96-8ea0-4ddc-b92c-a5e4002705ba.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pattern 3 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern3\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/062e8a96-8ea0-4ddc-b92c-a5e4002705ba.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pattern 3 - One Size",
         "description": "Beautiful light material Scarfs",
         "price": 100,
-        "barcode": "",
+        "barcode": "f30211onesize141226100pattern3",
         "category": "Cotton Road",
         "subcategory": "Scarfs",
         "stock": 2,
@@ -21360,16 +21360,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388395668-1b37609c-c4cd-4a1a-b397-c61b54dbfba3",
       "name": "Cotton Road - Pattern 3 - One Size",
-      "syncedAt": "2026-12-04T12:46:44.778Z",
+      "syncedAt": "2026-12-14T08:55:00.644Z",
       "yocoStock": 2
     },
     "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 4::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 4 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6edc3021-8d45-4995-ad8d-f404f31d86ec.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pattern 4 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern4\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6edc3021-8d45-4995-ad8d-f404f31d86ec.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pattern 4 - One Size",
         "description": "Beautiful light material Scarfs",
         "price": 100,
-        "barcode": "",
+        "barcode": "f30211onesize141226100pattern4",
         "category": "Cotton Road",
         "subcategory": "Scarfs",
         "stock": 2,
@@ -21377,16 +21377,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388425353-dc6d27da-4ee0-4a49-9cf8-c10b4769897d",
       "name": "Cotton Road - Pattern 4 - One Size",
-      "syncedAt": "2026-12-04T12:47:14.165Z",
+      "syncedAt": "2026-12-14T08:55:07.221Z",
       "yocoStock": 2
     },
     "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 5::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 5 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2c9f40c3-0566-40cd-a317-4de6c5cf46a5.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pattern 5 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern5\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2c9f40c3-0566-40cd-a317-4de6c5cf46a5.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pattern 5 - One Size",
         "description": "Beautiful light material Scarfs",
         "price": 100,
-        "barcode": "",
+        "barcode": "f30211onesize141226100pattern5",
         "category": "Cotton Road",
         "subcategory": "Scarfs",
         "stock": 2,
@@ -21394,7 +21394,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388455058-018aec60-92d7-4d45-9bff-2eeb7740821a",
       "name": "Cotton Road - Pattern 5 - One Size",
-      "syncedAt": "2026-12-04T12:47:44.076Z",
+      "syncedAt": "2026-12-14T08:55:15.561Z",
       "yocoStock": 2
     },
     "prod-b8d842b9-3c3e-4a78-82b5-38756c504456": {
