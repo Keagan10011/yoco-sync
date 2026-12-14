@@ -15127,7 +15127,7 @@
       "yocoStock": 2
     },
     "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d27053ae-5f7d-4da0-8116-64d874c8c3c6.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d27053ae-5f7d-4da0-8116-64d874c8c3c6.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "5.5cm long shell earrings.",
@@ -15135,13 +15135,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d27053ae-5f7d-4da0-8116-64d874c8c3c6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T06:40:55.670Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-9867e7e5-93be-481f-ad75-e601ebcc0a73::White::One Size": {
       "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"5.5cm long shell earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5cd732f9-9f78-427a-90b9-313409408f25.jpg\"}",
@@ -15212,7 +15213,7 @@
       "yocoStock": 2
     },
     "prod-43b22887-b069-4353-b49f-80e8a2dedd55::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08dae0c3-d7fa-40ae-b4e2-665e973882b4.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08dae0c3-d7fa-40ae-b4e2-665e973882b4.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Stylish Earings",
@@ -15220,13 +15221,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/08dae0c3-d7fa-40ae-b4e2-665e973882b4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T06:41:38.736Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-43b22887-b069-4353-b49f-80e8a2dedd55::White::One Size": {
       "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Stylish Earings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d39839d1-8817-4a2d-8444-dd9c8be5ec1e.jpg\"}",
@@ -15280,7 +15282,7 @@
       "yocoStock": 3
     },
     "prod-dda1aeca-1278-406e-b134-f6d46b9ea9d9::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish U shaped earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1b4129d-4929-4fb1-bf16-783d424dd7e6.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish U shaped earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1b4129d-4929-4fb1-bf16-783d424dd7e6.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Stylish U shaped earrings",
@@ -15288,13 +15290,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f1b4129d-4929-4fb1-bf16-783d424dd7e6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T07:10:40.888Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-dda1aeca-1278-406e-b134-f6d46b9ea9d9::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Stylish U shaped earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/da8764fb-75d7-4743-843c-66e2ec53cf82.jpg\"}",
@@ -15331,7 +15334,7 @@
       "yocoStock": 2
     },
     "prod-b121752c-531a-4ab1-8497-913ad1580276::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Star Fish stylish earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a998ac39-3a38-4af5-8663-6be04402aa10.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Star Fish stylish earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a998ac39-3a38-4af5-8663-6be04402aa10.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Star Fish stylish earrings",
@@ -15339,13 +15342,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a998ac39-3a38-4af5-8663-6be04402aa10.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T06:40:21.849Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-b121752c-531a-4ab1-8497-913ad1580276::Orange::One Size": {
       "hash": "{\"name\":\"Shining Girl - Orange - One Size\",\"description\":\"Star Fish stylish earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a2a94105-805d-46e0-b8ec-cdafb97f4a06.jpg\"}",
@@ -15399,7 +15403,7 @@
       "yocoStock": 2
     },
     "prod-4018ce90-9fb8-4111-928a-9597c49810b9::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish Shell Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f7e21749-c9c1-4ea8-8424-df1440e3c5a6.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish Shell Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f7e21749-c9c1-4ea8-8424-df1440e3c5a6.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Stylish Shell Earrings",
@@ -15407,13 +15411,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f7e21749-c9c1-4ea8-8424-df1440e3c5a6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T06:48:32.756Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-4018ce90-9fb8-4111-928a-9597c49810b9::White::One Size": {
       "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Stylish Shell Earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dfec603b-85c2-4736-befd-d1942f46686b.jpg\"}",
@@ -15484,7 +15489,7 @@
       "yocoStock": 2
     },
     "prod-c20d5137-5eb4-48f4-9352-9ff744a6c43e::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish J Hook earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2752ed50-8493-43d9-a807-fe1510e669c9.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish J Hook earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2752ed50-8493-43d9-a807-fe1510e669c9.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Stylish J Hook earrings",
@@ -15492,13 +15497,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2752ed50-8493-43d9-a807-fe1510e669c9.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T06:56:46.122Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-c20d5137-5eb4-48f4-9352-9ff744a6c43e::White::One Size": {
       "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Stylish J Hook earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/db12588d-cc60-47f2-aafb-73c927d5b806.jpg\"}",
@@ -15569,7 +15575,7 @@
       "yocoStock": 2
     },
     "prod-607401b9-c357-494d-ae5d-9ef30e5cc055::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish Leaf earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2d54235e-b52e-42f9-bc9a-745fb5e3d151.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish Leaf earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2d54235e-b52e-42f9-bc9a-745fb5e3d151.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Stylish Leaf earrings",
@@ -15577,13 +15583,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2d54235e-b52e-42f9-bc9a-745fb5e3d151.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T07:03:45.051Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-607401b9-c357-494d-ae5d-9ef30e5cc055::White::One Size": {
       "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Stylish Leaf earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c50db6a6-a809-4afa-ab31-0e603feefd72.jpg\"}",
@@ -15637,7 +15644,7 @@
       "yocoStock": 2
     },
     "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/22516fff-a258-4e7a-844a-f594642583d2.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/22516fff-a258-4e7a-844a-f594642583d2.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Stylish horse shoe earrings",
@@ -15645,13 +15652,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/22516fff-a258-4e7a-844a-f594642583d2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T07:20:26.847Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-d34ef94c-437a-4bd7-984d-7dba88594b71::White::One Size": {
       "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Stylish horse shoe earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f0672018-9a1a-4595-996a-f73a8ae0f74b.jpg\"}",
@@ -15739,7 +15747,7 @@
       "yocoStock": 3
     },
     "prod-1abcd4ba-e87b-402f-b6f2-40b262486f49::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish small Shell earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aff0d945-64c8-41d6-b29d-4f38f307c4ca.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish small Shell earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aff0d945-64c8-41d6-b29d-4f38f307c4ca.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Stylish small Shell earrings",
@@ -15747,13 +15755,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aff0d945-64c8-41d6-b29d-4f38f307c4ca.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T07:46:51.294Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-1abcd4ba-e87b-402f-b6f2-40b262486f49::White::One Size": {
       "hash": "{\"name\":\"Shining Girl - White - One Size\",\"description\":\"Stylish small Shell earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/566a0d61-c803-4707-bfa5-d4cb6cf10b04.jpg\"}",
@@ -15824,7 +15833,7 @@
       "yocoStock": 3
     },
     "prod-880a3d30-85de-4041-9369-e2013c777fd5::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d7a61c5d-ccb8-4f7b-8161-b0c4e1e86e37.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Stylish flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d7a61c5d-ccb8-4f7b-8161-b0c4e1e86e37.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Stylish flower earrings",
@@ -15832,13 +15841,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d7a61c5d-ccb8-4f7b-8161-b0c4e1e86e37.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T08:00:37.733Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-880a3d30-85de-4041-9369-e2013c777fd5::Black::One Size": {
       "hash": "{\"name\":\"Shining Girl - Black - One Size\",\"description\":\"Stylish flower earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d7ac1fc7-6c64-4687-b118-61654a8b0031.jpg\"}",
@@ -16659,7 +16669,7 @@
       "yocoStock": 1
     },
     "prod-c3fcfbcf-ab63-4738-9335-0bcb91e08fa1::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Beautiful round earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47a2f581-e497-4f11-903f-97e620dd4d2b.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Beautiful round earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47a2f581-e497-4f11-903f-97e620dd4d2b.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Beautiful round earrings",
@@ -16667,13 +16677,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/47a2f581-e497-4f11-903f-97e620dd4d2b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-11-30T11:37:48.465Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-c3fcfbcf-ab63-4738-9335-0bcb91e08fa1::Green::One Size": {
       "hash": "{\"name\":\"Shining Girl - Green - One Size\",\"description\":\"Beautiful round earrings\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/75a5993e-b989-4826-9737-e0c42f4be338.jpg\"}",
@@ -18062,7 +18073,7 @@
       "yocoStock": 1
     },
     "prod-9fb44691-2663-407c-94b0-4d0a9de1c6ae::Pink::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"4720f32onesize14122620pink\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11a816ba-32ba-4895-a355-87cfff894309.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Pink - One Size\",\"description\":\"Shining Girl Earrings\",\"price\":20,\"barcode\":\"4720f32onesize14122620pink\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11a816ba-32ba-4895-a355-87cfff894309.jpg\"}",
       "fields": {
         "name": "Shining Girl - Pink - One Size",
         "description": "Shining Girl Earrings",
@@ -18070,13 +18081,14 @@
         "barcode": "4720f32onesize14122620pink",
         "category": "Accessories",
         "subcategory": "Earrings",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/11a816ba-32ba-4895-a355-87cfff894309.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795789122093-0cde2102-d0a8-43e6-990e-94eb435c2b0d",
       "name": "Shining Girl - Pink - One Size",
       "syncedAt": "2026-12-14T08:40:56.935Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-92be4596-0fe8-4923-9ba7-d8a065ef9ef7::Yellow::One Size": {
       "hash": "{\"name\":\"Earrings - Yellow - One Size\",\"description\":\"Heart Earrings\",\"price\":20,\"barcode\":\"t4829onesize11122620yellow\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0c021102-8e39-4415-8b2a-be2167d29265.jpg\"}",
@@ -23328,7 +23340,7 @@
       "saleCount": 2
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Green::One Size": {
-      "hash": "{\"name\":\"Pressure Rotating Ball - Green - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620green\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caf8c3e-df49-4810-9744-a5cc4d9cb0c4.jpg\"}",
+      "hash": "{\"name\":\"Pressure Rotating Ball - Green - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620green\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caf8c3e-df49-4810-9744-a5cc4d9cb0c4.jpg\"}",
       "fields": {
         "name": "Pressure Rotating Ball - Green - One Size",
         "description": "Have some fun with this Pressure Rotating Ball",
@@ -23336,14 +23348,14 @@
         "barcode": "kl1808onesize10122620green",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caf8c3e-df49-4810-9744-a5cc4d9cb0c4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796884332394-37169653-b430-4387-9a18-1f1ff967f5d8",
       "name": "Pressure Rotating Ball - Green - One Size",
       "syncedAt": "2026-12-10T09:30:25.086Z",
-      "yocoStock": 4,
-      "saleCount": 2
+      "yocoStock": 3,
+      "saleCount": 3
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Purple::One Size": {
       "hash": "{\"name\":\"Pressure Rotating Ball - Purple - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620purple\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d46c0fea-661f-41f1-b3e0-524ef553716b.jpg\"}",
@@ -24975,7 +24987,7 @@
       "yocoStock": 1
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Dark Leopard Print::M/L": {
-      "hash": "{\"name\":\"Ladies Underwear - Dark Leopard Print - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630darkleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - Dark Leopard Print - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630darkleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - Dark Leopard Print - M/L",
         "description": "Ladies Underwear",
@@ -24983,16 +24995,16 @@
         "barcode": "dh2064ml14122630darkleopardprint",
         "category": "Sale",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237555308-e4e1bdff-b460-441e-a938-95634c087972",
       "name": "Ladies Underwear - Dark Leopard Print - M/L",
-      "syncedAt": "2026-12-14T11:09:18.728Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-14T12:08:31.706Z",
+      "yocoStock": 0
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Dark Leopard Print::XL/2XL": {
-      "hash": "{\"name\":\"Ladies Underwear - Dark Leopard Print - XL/2XL\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064xl2xl14122630darkleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - Dark Leopard Print - XL/2XL\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064xl2xl14122630darkleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - Dark Leopard Print - XL/2XL",
         "description": "Ladies Underwear",
@@ -25000,16 +25012,16 @@
         "barcode": "dh2064xl2xl14122630darkleopardprint",
         "category": "Sale",
         "subcategory": "",
-        "stock": 1,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1467fab8-371a-4415-a409-aace33258b58.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237586799-a352547a-89f4-49ba-98b2-89d6cb2d2962",
       "name": "Ladies Underwear - Dark Leopard Print - XL/2XL",
-      "syncedAt": "2026-12-14T11:09:28.462Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-14T12:08:05.619Z",
+      "yocoStock": 2
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Light Leopard Print::M/L": {
-      "hash": "{\"name\":\"Ladies Underwear - Light Leopard Print - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630lightleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec26a4d7-2d84-49bf-bfe4-b3df50db45e3.jpg\"}",
+      "hash": "{\"name\":\"Ladies Underwear - Light Leopard Print - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630lightleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec26a4d7-2d84-49bf-bfe4-b3df50db45e3.jpg\"}",
       "fields": {
         "name": "Ladies Underwear - Light Leopard Print - M/L",
         "description": "Ladies Underwear",
@@ -25017,13 +25029,13 @@
         "barcode": "dh2064ml14122630lightleopardprint",
         "category": "Sale",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec26a4d7-2d84-49bf-bfe4-b3df50db45e3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797237619352-6410b184-ea0a-493f-8afb-2e0d86f0fcef",
       "name": "Ladies Underwear - Light Leopard Print - M/L",
-      "syncedAt": "2026-12-14T11:09:36.054Z",
-      "yocoStock": 1
+      "syncedAt": "2026-12-14T12:08:19.246Z",
+      "yocoStock": 0
     },
     "prod-6f1359dd-d300-42f5-9ea2-e75884bae621": {
       "hash": "{\"name\":\"Ladies Underwear\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"DH2065\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/1ca8d166-1e8f-4eac-b166-905d6b3aafa9.png\"}",
@@ -25108,6 +25120,23 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797249426329-20ddb60a-b16b-4ec5-8887-071e6df7c1e9",
       "name": "Bag Strap",
       "syncedAt": "2026-12-14T11:57:14.847Z",
+      "yocoStock": 1
+    },
+    "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Light Leopard Print::XL/2XL": {
+      "hash": "{\"name\":\"Ladies Underwear - Light Leopard Print - XL/2XL\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064xl2xl14122630lightleopardprint\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec26a4d7-2d84-49bf-bfe4-b3df50db45e3.jpg\"}",
+      "fields": {
+        "name": "Ladies Underwear - Light Leopard Print - XL/2XL",
+        "description": "Ladies Underwear",
+        "price": 30,
+        "barcode": "dh2064xl2xl14122630lightleopardprint",
+        "category": "Sale",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ec26a4d7-2d84-49bf-bfe4-b3df50db45e3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797250063169-7bff2cc6-2c30-4fd1-9f41-d6d2fef7d3bf",
+      "name": "Ladies Underwear - Light Leopard Print - XL/2XL",
+      "syncedAt": "2026-12-14T12:08:45.113Z",
       "yocoStock": 1
     }
   },
