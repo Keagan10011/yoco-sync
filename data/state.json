@@ -19328,12 +19328,12 @@
       "yocoStock": 1
     },
     "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Blue::One Size": {
-      "hash": "{\"name\":\"Baby's Sun Hat - Blue - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ce43c1f9-b6a6-43ef-9471-1f9fb92158e5.jpg\"}",
+      "hash": "{\"name\":\"Baby's Sun Hat - Blue - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"m3787onesize14122640blue\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ce43c1f9-b6a6-43ef-9471-1f9fb92158e5.jpg\"}",
       "fields": {
         "name": "Baby's Sun Hat - Blue - One Size",
         "description": "Baby's Sun Hat\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3787onesize14122640blue",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 1,
@@ -19341,16 +19341,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796278930142-379ca5d5-77cd-4952-9888-ae2088ded23c",
       "name": "Baby's Sun Hat - Blue - One Size",
-      "syncedAt": "2026-12-03T06:22:20.050Z",
+      "syncedAt": "2026-12-14T12:55:00.332Z",
       "yocoStock": 1
     },
     "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Pink::One Size": {
-      "hash": "{\"name\":\"Baby's Sun Hat - Pink - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/811dc625-aec3-4f82-a5c6-1815006592dd.jpg\"}",
+      "hash": "{\"name\":\"Baby's Sun Hat - Pink - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"m3787onesize14122640pink\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/811dc625-aec3-4f82-a5c6-1815006592dd.jpg\"}",
       "fields": {
         "name": "Baby's Sun Hat - Pink - One Size",
         "description": "Baby's Sun Hat\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3787onesize14122640pink",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 3,
@@ -19358,16 +19358,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796279483887-879c03f5-7264-4c18-812d-087aab778bb3",
       "name": "Baby's Sun Hat - Pink - One Size",
-      "syncedAt": "2026-12-03T06:31:33.408Z",
+      "syncedAt": "2026-12-14T12:55:08.280Z",
       "yocoStock": 3
     },
     "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Beige::One Size": {
-      "hash": "{\"name\":\"Baby's Sun Hat - Beige - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/092beeeb-d602-4185-b45f-460046ffc5d5.jpg\"}",
+      "hash": "{\"name\":\"Baby's Sun Hat - Beige - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"m3787onesize14122640beige\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/092beeeb-d602-4185-b45f-460046ffc5d5.jpg\"}",
       "fields": {
         "name": "Baby's Sun Hat - Beige - One Size",
         "description": "Baby's Sun Hat\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3787onesize14122640beige",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 2,
@@ -19375,16 +19375,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796279514070-3b093db4-4aba-4cb4-802f-4df479a409bc",
       "name": "Baby's Sun Hat - Beige - One Size",
-      "syncedAt": "2026-12-03T06:32:03.502Z",
+      "syncedAt": "2026-12-14T12:55:16.318Z",
       "yocoStock": 2
     },
     "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Peach::One Size": {
-      "hash": "{\"name\":\"Baby's Sun Hat - Peach - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ce096d2c-2f0b-4d65-9b97-1c379f922821.jpg\"}",
+      "hash": "{\"name\":\"Baby's Sun Hat - Peach - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"m3787onesize14122640peach\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ce096d2c-2f0b-4d65-9b97-1c379f922821.jpg\"}",
       "fields": {
         "name": "Baby's Sun Hat - Peach - One Size",
         "description": "Baby's Sun Hat\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3787onesize14122640peach",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 2,
@@ -19392,16 +19392,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796279545066-b2244c7c-00c7-41ab-b762-04624d701841",
       "name": "Baby's Sun Hat - Peach - One Size",
-      "syncedAt": "2026-12-03T06:32:34.867Z",
+      "syncedAt": "2026-12-14T12:55:24.527Z",
       "yocoStock": 1
     },
     "prod-33169cb4-c9fb-4308-8de0-27a85fb15aae::Light Pink::One Size": {
-      "hash": "{\"name\":\"Baby's Sun Hat - Light Pink - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1421683e-7c86-4211-9211-3cf7466aabb4.jpg\"}",
+      "hash": "{\"name\":\"Baby's Sun Hat - Light Pink - One Size\",\"description\":\"Baby's Sun Hat\\n100% Polyester\",\"price\":40,\"barcode\":\"m3787onesize14122640lightpink\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1421683e-7c86-4211-9211-3cf7466aabb4.jpg\"}",
       "fields": {
         "name": "Baby's Sun Hat - Light Pink - One Size",
         "description": "Baby's Sun Hat\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3787onesize14122640lightpink",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 1,
@@ -19409,7 +19409,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796279575368-2efaa950-94cd-4050-b7b0-faeb422ad7b0",
       "name": "Baby's Sun Hat - Light Pink - One Size",
-      "syncedAt": "2026-12-03T06:33:04.869Z",
+      "syncedAt": "2026-12-14T12:55:35.714Z",
       "yocoStock": 0
     },
     "prod-e806fc01-d03c-4937-a695-1114ea585ade::Red::One Size": {
@@ -19464,12 +19464,12 @@
       "yocoStock": 2
     },
     "prod-e806fc01-d03c-4937-a695-1114ea585ade::Brown::One Size": {
-      "hash": "{\"name\":\"Baby Caps - Brown - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e7f75d32-e955-40ef-a248-854af31a5c77.jpg\"}",
+      "hash": "{\"name\":\"Baby Caps - Brown - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"m3786onesize14122640brown\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e7f75d32-e955-40ef-a248-854af31a5c77.jpg\"}",
       "fields": {
         "name": "Baby Caps - Brown - One Size",
         "description": "Baby Caps\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3786onesize14122640brown",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 1,
@@ -19477,16 +19477,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280908920-5c9a7424-8305-4e12-a713-5dbdf7326b9e",
       "name": "Baby Caps - Brown - One Size",
-      "syncedAt": "2026-12-03T06:55:20.018Z",
+      "syncedAt": "2026-12-14T12:46:08.144Z",
       "yocoStock": 1
     },
     "prod-e806fc01-d03c-4937-a695-1114ea585ade::Yellow::One Size": {
-      "hash": "{\"name\":\"Baby Caps - Yellow - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e1a3ea10-2498-4fe8-837b-cd1d99dfc575.jpg\"}",
+      "hash": "{\"name\":\"Baby Caps - Yellow - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"m3786onesize14122640yellow\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e1a3ea10-2498-4fe8-837b-cd1d99dfc575.jpg\"}",
       "fields": {
         "name": "Baby Caps - Yellow - One Size",
         "description": "Baby Caps\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3786onesize14122640yellow",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 2,
@@ -19494,7 +19494,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280941512-8a666a73-67b1-4672-99b0-a2fba364eca5",
       "name": "Baby Caps - Yellow - One Size",
-      "syncedAt": "2026-12-03T06:55:51.052Z",
+      "syncedAt": "2026-12-14T12:46:18.527Z",
       "yocoStock": 2
     },
     "prod-ba36ddcb-f762-4f85-81f2-8e2c64a3b2c1::Pink::One Size": {
