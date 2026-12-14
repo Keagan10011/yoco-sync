@@ -16583,12 +16583,12 @@
       "saleCount": 1
     },
     "prod-a0b79721-c456-4a0a-9981-1513f41ec6b0::Gold::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Gold - One Size\",\"description\":\"Gold and Silver coated earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f3f959fd-c7a0-4ab0-9b6b-6c44f5c6efb7.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Gold - One Size\",\"description\":\"Gold and Silver coated earrings.\",\"price\":20,\"barcode\":\"456249onesize14122620gold\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f3f959fd-c7a0-4ab0-9b6b-6c44f5c6efb7.jpg\"}",
       "fields": {
         "name": "Shining Girl - Gold - One Size",
         "description": "Gold and Silver coated earrings.",
         "price": 20,
-        "barcode": "",
+        "barcode": "456249onesize14122620gold",
         "category": "Accessories",
         "subcategory": "Earrings",
         "stock": 6,
@@ -16596,16 +16596,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036383789-195cd807-da33-4426-a2a9-8cec8c58b147",
       "name": "Shining Girl - Gold - One Size",
-      "syncedAt": "2026-11-30T11:00:43.246Z",
+      "syncedAt": "2026-12-14T14:04:11.035Z",
       "yocoStock": 6
     },
     "prod-a0b79721-c456-4a0a-9981-1513f41ec6b0::Silver::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Gold and Silver coated earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc112a55-7ce8-4514-984c-7527f75fbe90.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Gold and Silver coated earrings.\",\"price\":20,\"barcode\":\"456249onesize14122620silver\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc112a55-7ce8-4514-984c-7527f75fbe90.jpg\"}",
       "fields": {
         "name": "Shining Girl - Silver - One Size",
         "description": "Gold and Silver coated earrings.",
         "price": 20,
-        "barcode": "",
+        "barcode": "456249onesize14122620silver",
         "category": "Accessories",
         "subcategory": "Earrings",
         "stock": 6,
@@ -16613,7 +16613,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036418702-2a2ee1fb-65fe-4008-bba9-b7e1804d7afc",
       "name": "Shining Girl - Silver - One Size",
-      "syncedAt": "2026-11-30T11:00:27.626Z",
+      "syncedAt": "2026-12-14T14:04:20.537Z",
       "yocoStock": 6
     },
     "prod-d82cc48a-fc4b-4a35-ad90-fd71c5b1f058::Red::One Size": {
