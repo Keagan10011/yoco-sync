@@ -4202,7 +4202,7 @@
       "yocoStock": 2
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::4": {
-      "hash": "{\"name\":\"MOC MOC Wedges - White - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - White - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - White - 4",
         "description": "Espadril Wedges",
@@ -4210,14 +4210,14 @@
         "barcode": "m1004011226200white",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121628669-4dacdbc7-9da7-4e25-a920-9aee14a44719",
       "name": "MOC MOC Wedges - White - 4",
       "syncedAt": "2026-12-07T11:42:34.436Z",
-      "yocoStock": 1,
-      "saleCount": 1
+      "yocoStock": 0,
+      "saleCount": 2
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::White::5": {
       "hash": "{\"name\":\"MOC MOC Wedges - White - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200white\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e4deb8d1-0a03-4f2f-a3f0-8dffcffa96fd.jpg\"}",
@@ -17817,12 +17817,12 @@
       "yocoStock": 1
     },
     "prod-31cc90c9-eb43-43b0-b6f4-fdbc7706cdf2::Brown::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fcaba706-f01d-4b37-adaf-9b4e67b3dc34.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"b85012onesize141226270brown\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fcaba706-f01d-4b37-adaf-9b4e67b3dc34.jpg\"}",
       "fields": {
         "name": "Cotton Road - Brown - One Size",
         "description": "Ladies shoulder strap handbag",
         "price": 270,
-        "barcode": "",
+        "barcode": "b85012onesize141226270brown",
         "category": "Cotton Road",
         "subcategory": "Handbags",
         "stock": 1,
@@ -17830,16 +17830,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796126800718-5a44adbe-ded4-404d-a930-1084a1e06c54",
       "name": "Cotton Road - Brown - One Size",
-      "syncedAt": "2026-12-01T12:06:50.781Z",
+      "syncedAt": "2026-12-14T12:58:31.343Z",
       "yocoStock": 1
     },
     "prod-31cc90c9-eb43-43b0-b6f4-fdbc7706cdf2::Black::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2c65946-0836-421c-831f-c9e65b7bcd16.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"b85012onesize141226270black\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e2c65946-0836-421c-831f-c9e65b7bcd16.jpg\"}",
       "fields": {
         "name": "Cotton Road - Black - One Size",
         "description": "Ladies shoulder strap handbag",
         "price": 270,
-        "barcode": "",
+        "barcode": "b85012onesize141226270black",
         "category": "Cotton Road",
         "subcategory": "Handbags",
         "stock": 1,
@@ -17847,16 +17847,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796127180089-d525e9db-63c1-4a3f-b164-e1151a1b58ed",
       "name": "Cotton Road - Black - One Size",
-      "syncedAt": "2026-12-01T12:13:08.635Z",
+      "syncedAt": "2026-12-14T12:58:23.737Z",
       "yocoStock": 1
     },
     "prod-31cc90c9-eb43-43b0-b6f4-fdbc7706cdf2::Yellow::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Yellow - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d88fdb92-0afb-4776-9495-37757a2821fb.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Yellow - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"b85012onesize141226270yellow\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d88fdb92-0afb-4776-9495-37757a2821fb.jpg\"}",
       "fields": {
         "name": "Cotton Road - Yellow - One Size",
         "description": "Ladies shoulder strap handbag",
         "price": 270,
-        "barcode": "",
+        "barcode": "b85012onesize141226270yellow",
         "category": "Cotton Road",
         "subcategory": "Handbags",
         "stock": 1,
@@ -17864,7 +17864,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796127209010-6d66f30c-009d-4371-8348-6391945f72e2",
       "name": "Cotton Road - Yellow - One Size",
-      "syncedAt": "2026-12-01T12:13:37.947Z",
+      "syncedAt": "2026-12-14T12:58:38.999Z",
       "yocoStock": 1
     },
     "prod-280218cd-49d1-4d4f-8c70-f89eb7d8f6a2": {
