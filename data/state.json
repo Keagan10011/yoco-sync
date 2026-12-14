@@ -19413,12 +19413,12 @@
       "yocoStock": 0
     },
     "prod-e806fc01-d03c-4937-a695-1114ea585ade::Red::One Size": {
-      "hash": "{\"name\":\"Baby Caps - Red - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/80cc3049-dc61-4713-9c5e-7eb6b4a14b36.jpg\"}",
+      "hash": "{\"name\":\"Baby Caps - Red - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"m3786onesize14122640red\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/80cc3049-dc61-4713-9c5e-7eb6b4a14b36.jpg\"}",
       "fields": {
         "name": "Baby Caps - Red - One Size",
         "description": "Baby Caps\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3786onesize14122640red",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 2,
@@ -19426,16 +19426,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280641703-dd62064a-afa3-4cd4-b9ee-665152f17ee0",
       "name": "Baby Caps - Red - One Size",
-      "syncedAt": "2026-12-03T06:50:50.892Z",
+      "syncedAt": "2026-12-14T12:45:38.769Z",
       "yocoStock": 2
     },
     "prod-e806fc01-d03c-4937-a695-1114ea585ade::Pink::One Size": {
-      "hash": "{\"name\":\"Baby Caps - Pink - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0ff35227-60aa-4952-8a71-98783768fb70.jpg\"}",
+      "hash": "{\"name\":\"Baby Caps - Pink - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"m3786onesize14122640pink\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0ff35227-60aa-4952-8a71-98783768fb70.jpg\"}",
       "fields": {
         "name": "Baby Caps - Pink - One Size",
         "description": "Baby Caps\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3786onesize14122640pink",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 1,
@@ -19443,16 +19443,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280847076-85fe9bba-e31a-45bc-9e0b-990263afc3f9",
       "name": "Baby Caps - Pink - One Size",
-      "syncedAt": "2026-12-03T06:54:16.995Z",
+      "syncedAt": "2026-12-14T12:45:47.659Z",
       "yocoStock": 1
     },
     "prod-e806fc01-d03c-4937-a695-1114ea585ade::Beige::One Size": {
-      "hash": "{\"name\":\"Baby Caps - Beige - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cdc414ff-845b-4d8c-aeff-3d0ece042650.jpg\"}",
+      "hash": "{\"name\":\"Baby Caps - Beige - One Size\",\"description\":\"Baby Caps\\n100% Polyester\",\"price\":40,\"barcode\":\"m3786onesize14122640beige\",\"category\":\"Kids\",\"subcategory\":\"Hats\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/cdc414ff-845b-4d8c-aeff-3d0ece042650.jpg\"}",
       "fields": {
         "name": "Baby Caps - Beige - One Size",
         "description": "Baby Caps\n100% Polyester",
         "price": 40,
-        "barcode": "",
+        "barcode": "m3786onesize14122640beige",
         "category": "Kids",
         "subcategory": "Hats",
         "stock": 2,
@@ -19460,7 +19460,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796280878043-55b9979e-372d-4b32-b2fc-68cb4d471d2b",
       "name": "Baby Caps - Beige - One Size",
-      "syncedAt": "2026-12-03T06:54:47.529Z",
+      "syncedAt": "2026-12-14T12:45:58.461Z",
       "yocoStock": 2
     },
     "prod-e806fc01-d03c-4937-a695-1114ea585ade::Brown::One Size": {
@@ -21319,12 +21319,12 @@
       "yocoStock": 3
     },
     "prod-b10ca651-502d-4a6e-be44-853a5805b3a6::Pink::12": {
-      "hash": "{\"name\":\"Kids Rain Boots - Pink - 12\",\"description\":\"Kids Rain Boots\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/12db4883-2e36-4181-b9a1-1841990e3805.jpg\"}",
+      "hash": "{\"name\":\"Kids Rain Boots - Pink - 12\",\"description\":\"Kids Rain Boots\",\"price\":90,\"barcode\":\"et1681214122690pink\",\"category\":\"Kids\",\"subcategory\":\"Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/12db4883-2e36-4181-b9a1-1841990e3805.jpg\"}",
       "fields": {
         "name": "Kids Rain Boots - Pink - 12",
         "description": "Kids Rain Boots",
         "price": 90,
-        "barcode": "",
+        "barcode": "et1681214122690pink",
         "category": "Kids",
         "subcategory": "Boots",
         "stock": 1,
@@ -21332,16 +21332,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796386555647-e3ed6ba6-3356-4a40-9148-bf3d7282d71c",
       "name": "Kids Rain Boots - Pink - 12",
-      "syncedAt": "2026-12-04T12:16:04.485Z",
+      "syncedAt": "2026-12-14T12:43:07.735Z",
       "yocoStock": 1
     },
     "prod-b10ca651-502d-4a6e-be44-853a5805b3a6::Hot Pink::10": {
-      "hash": "{\"name\":\"Kids Rain Boots - Hot Pink - 10\",\"description\":\"Kids Rain Boots\",\"price\":90,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d840ae48-abc6-4ef0-b910-090c3990afd6.jpg\"}",
+      "hash": "{\"name\":\"Kids Rain Boots - Hot Pink - 10\",\"description\":\"Kids Rain Boots\",\"price\":90,\"barcode\":\"et1681014122690hotpink\",\"category\":\"Kids\",\"subcategory\":\"Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d840ae48-abc6-4ef0-b910-090c3990afd6.jpg\"}",
       "fields": {
         "name": "Kids Rain Boots - Hot Pink - 10",
         "description": "Kids Rain Boots",
         "price": 90,
-        "barcode": "",
+        "barcode": "et1681014122690hotpink",
         "category": "Kids",
         "subcategory": "Boots",
         "stock": 1,
@@ -21349,7 +21349,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796386928188-065bf07b-5e05-40c5-ab3c-5d38f74fc95d",
       "name": "Kids Rain Boots - Hot Pink - 10",
-      "syncedAt": "2026-12-04T12:22:17.621Z",
+      "syncedAt": "2026-12-14T12:43:18.563Z",
       "yocoStock": 1
     },
     "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 1::One Size": {
