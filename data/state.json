@@ -21272,12 +21272,12 @@
       "yocoStock": 1
     },
     "prod-46ffd4b2-1846-47c7-8c3f-aea0704e4457::Grey::One Size": {
-      "hash": "{\"name\":\"Leopard Print Belt - Grey - One Size\",\"description\":\"Leopard Print Belts\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/490d2d76-37ba-42c6-934b-8a869077925d.jpg\"}",
+      "hash": "{\"name\":\"Leopard Print Belt - Grey - One Size\",\"description\":\"Leopard Print Belts\",\"price\":80,\"barcode\":\"7715onesize14122680grey\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/490d2d76-37ba-42c6-934b-8a869077925d.jpg\"}",
       "fields": {
         "name": "Leopard Print Belt - Grey - One Size",
         "description": "Leopard Print Belts",
         "price": 80,
-        "barcode": "",
+        "barcode": "7715onesize14122680grey",
         "category": "Accessories",
         "subcategory": "Belts",
         "stock": 2,
@@ -21285,16 +21285,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796384757163-f61f84dd-64f1-4b41-b02f-8166899da671",
       "name": "Leopard Print Belt - Grey - One Size",
-      "syncedAt": "2026-12-04T13:40:08.562Z",
+      "syncedAt": "2026-12-14T11:24:26.608Z",
       "yocoStock": 2
     },
     "prod-46ffd4b2-1846-47c7-8c3f-aea0704e4457::Brown::One Size": {
-      "hash": "{\"name\":\"Leopard Print Belt - Brown - One Size\",\"description\":\"Leopard Print Belts\",\"price\":80,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52591f18-fd2e-4cbc-8ee9-5c808e4b9bff.jpg\"}",
+      "hash": "{\"name\":\"Leopard Print Belt - Brown - One Size\",\"description\":\"Leopard Print Belts\",\"price\":80,\"barcode\":\"7715onesize14122680brown\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52591f18-fd2e-4cbc-8ee9-5c808e4b9bff.jpg\"}",
       "fields": {
         "name": "Leopard Print Belt - Brown - One Size",
         "description": "Leopard Print Belts",
         "price": 80,
-        "barcode": "",
+        "barcode": "7715onesize14122680brown",
         "category": "Accessories",
         "subcategory": "Belts",
         "stock": 3,
@@ -21302,7 +21302,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796385310723-80ed0404-dfe0-45b2-88ea-88dbe4fc474f",
       "name": "Leopard Print Belt - Brown - One Size",
-      "syncedAt": "2026-12-04T13:40:15.910Z",
+      "syncedAt": "2026-12-14T11:24:33.714Z",
       "yocoStock": 3
     },
     "prod-b10ca651-502d-4a6e-be44-853a5805b3a6::Pink::12": {
@@ -21371,57 +21371,6 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388366267-a42a49ee-6321-45b2-a02e-53003d82528f",
       "name": "Cotton Road - Pattern 2 - One Size",
       "syncedAt": "2026-12-14T08:54:54.063Z",
-      "yocoStock": 2
-    },
-    "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 3::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 3 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern3\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/062e8a96-8ea0-4ddc-b92c-a5e4002705ba.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Pattern 3 - One Size",
-        "description": "Beautiful light material Scarfs",
-        "price": 100,
-        "barcode": "f30211onesize141226100pattern3",
-        "category": "Cotton Road",
-        "subcategory": "Scarfs",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/062e8a96-8ea0-4ddc-b92c-a5e4002705ba.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388395668-1b37609c-c4cd-4a1a-b397-c61b54dbfba3",
-      "name": "Cotton Road - Pattern 3 - One Size",
-      "syncedAt": "2026-12-14T08:55:00.644Z",
-      "yocoStock": 2
-    },
-    "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 4::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 4 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern4\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6edc3021-8d45-4995-ad8d-f404f31d86ec.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Pattern 4 - One Size",
-        "description": "Beautiful light material Scarfs",
-        "price": 100,
-        "barcode": "f30211onesize141226100pattern4",
-        "category": "Cotton Road",
-        "subcategory": "Scarfs",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6edc3021-8d45-4995-ad8d-f404f31d86ec.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388425353-dc6d27da-4ee0-4a49-9cf8-c10b4769897d",
-      "name": "Cotton Road - Pattern 4 - One Size",
-      "syncedAt": "2026-12-14T08:55:07.221Z",
-      "yocoStock": 2
-    },
-    "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 5::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 5 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern5\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2c9f40c3-0566-40cd-a317-4de6c5cf46a5.jpg\"}",
-      "fields": {
-        "name": "Cotton Road - Pattern 5 - One Size",
-        "description": "Beautiful light material Scarfs",
-        "price": 100,
-        "barcode": "f30211onesize141226100pattern5",
-        "category": "Cotton Road",
-        "subcategory": "Scarfs",
-        "stock": 2,
-        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2c9f40c3-0566-40cd-a317-4de6c5cf46a5.jpg"
-      },
-      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388455058-018aec60-92d7-4d45-9bff-2eeb7740821a",
-      "name": "Cotton Road - Pattern 5 - One Size",
-      "syncedAt": "2026-12-14T08:55:15.561Z",
       "yocoStock": 2
     },
     "prod-b8d842b9-3c3e-4a78-82b5-38756c504456": {
@@ -24326,12 +24275,12 @@
       "yocoStock": 1
     },
     "prod-8075cdcd-be6c-4c7e-9e6f-767edc95e2ce::Grey::One Size": {
-      "hash": "{\"name\":\"Belts - Grey - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8abc4350-519e-4cf4-ba98-0b2c3c31ea13.jpg\"}",
+      "hash": "{\"name\":\"Belts - Grey - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"beltsonesize14122650grey\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8abc4350-519e-4cf4-ba98-0b2c3c31ea13.jpg\"}",
       "fields": {
         "name": "Belts - Grey - One Size",
         "description": "Men's Belts\nLength 126.5cm Buckle included",
         "price": 50,
-        "barcode": "",
+        "barcode": "beltsonesize14122650grey",
         "category": "Accessories",
         "subcategory": "Belts",
         "stock": 1,
@@ -24339,16 +24288,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796975691715-9d777a1e-c7ac-4a74-a1f2-85581f38096d",
       "name": "Belts - Grey - One Size",
-      "syncedAt": "2026-12-11T07:55:00.880Z",
+      "syncedAt": "2026-12-14T11:18:48.514Z",
       "yocoStock": 1
     },
     "prod-8075cdcd-be6c-4c7e-9e6f-767edc95e2ce::Army Green 1::One Size": {
-      "hash": "{\"name\":\"Belts - Army Green 1 - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/51e120de-7ce2-4ea3-852f-afc78809c1f0.jpg\"}",
+      "hash": "{\"name\":\"Belts - Army Green 1 - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"beltsonesize14122650armygreen1\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/51e120de-7ce2-4ea3-852f-afc78809c1f0.jpg\"}",
       "fields": {
         "name": "Belts - Army Green 1 - One Size",
         "description": "Men's Belts\nLength 126.5cm Buckle included",
         "price": 50,
-        "barcode": "",
+        "barcode": "beltsonesize14122650armygreen1",
         "category": "Accessories",
         "subcategory": "Belts",
         "stock": 1,
@@ -24356,16 +24305,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796975726903-f31cd9be-d2ec-4273-af96-46bd640da96e",
       "name": "Belts - Army Green 1 - One Size",
-      "syncedAt": "2026-12-11T07:55:36.187Z",
+      "syncedAt": "2026-12-14T11:18:55.066Z",
       "yocoStock": 1
     },
     "prod-8075cdcd-be6c-4c7e-9e6f-767edc95e2ce::Army Green 2::One Size": {
-      "hash": "{\"name\":\"Belts - Army Green 2 - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/05997c6f-b980-41c0-87b9-60a7064d52c7.jpg\"}",
+      "hash": "{\"name\":\"Belts - Army Green 2 - One Size\",\"description\":\"Men's Belts\\nLength 126.5cm Buckle included\",\"price\":50,\"barcode\":\"beltsonesize14122650armygreen2\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/05997c6f-b980-41c0-87b9-60a7064d52c7.jpg\"}",
       "fields": {
         "name": "Belts - Army Green 2 - One Size",
         "description": "Men's Belts\nLength 126.5cm Buckle included",
         "price": 50,
-        "barcode": "",
+        "barcode": "beltsonesize14122650armygreen2",
         "category": "Accessories",
         "subcategory": "Belts",
         "stock": 1,
@@ -24373,7 +24322,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796975762208-72d13536-c512-4f25-b823-eb208dac235d",
       "name": "Belts - Army Green 2 - One Size",
-      "syncedAt": "2026-12-11T07:56:11.960Z",
+      "syncedAt": "2026-12-14T11:19:02.450Z",
       "yocoStock": 1
     },
     "prod-ba15b840-aa9f-4cf3-9e1f-001a03dd6da0": {
@@ -24923,12 +24872,12 @@
       "yocoStock": 1
     },
     "prod-29256291-b0d8-463b-969e-274abedbd254::Black::M": {
-      "hash": "{\"name\":\"JH PJ's - Black - M\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd991232-9428-4d5d-b5d9-1bc01e7b7d54.jpg\"}",
+      "hash": "{\"name\":\"JH PJ's - Black - M\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"tz0068m141226110black\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd991232-9428-4d5d-b5d9-1bc01e7b7d54.jpg\"}",
       "fields": {
         "name": "JH PJ's - Black - M",
         "description": "Comfy Ladies PJ Combo Set",
         "price": 110,
-        "barcode": "",
+        "barcode": "tz0068m141226110black",
         "category": "Other",
         "subcategory": "Combo Sets",
         "stock": 1,
@@ -24936,16 +24885,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797234171355-8080fafa-72f0-4891-bec0-f595c8d85487",
       "name": "JH PJ's - Black - M",
-      "syncedAt": "2026-12-14T07:42:59.087Z",
+      "syncedAt": "2026-12-14T11:20:41.031Z",
       "yocoStock": 1
     },
     "prod-29256291-b0d8-463b-969e-274abedbd254::Orange::M": {
-      "hash": "{\"name\":\"JH PJ's - Orange - M\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d1d0acb3-25fe-4c6d-88c9-5ffcdda3e171.jpg\"}",
+      "hash": "{\"name\":\"JH PJ's - Orange - M\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"tz0068m141226110orange\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d1d0acb3-25fe-4c6d-88c9-5ffcdda3e171.jpg\"}",
       "fields": {
         "name": "JH PJ's - Orange - M",
         "description": "Comfy Ladies PJ Combo Set",
         "price": 110,
-        "barcode": "",
+        "barcode": "tz0068m141226110orange",
         "category": "Other",
         "subcategory": "Combo Sets",
         "stock": 1,
@@ -24953,16 +24902,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797234201036-0becf2f3-0785-469a-a388-a724176e184b",
       "name": "JH PJ's - Orange - M",
-      "syncedAt": "2026-12-14T07:43:28.842Z",
+      "syncedAt": "2026-12-14T11:20:47.353Z",
       "yocoStock": 1
     },
     "prod-29256291-b0d8-463b-969e-274abedbd254::Maroon/Black::L": {
-      "hash": "{\"name\":\"JH PJ's - Maroon/Black - L\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/348f1aa8-916c-42f5-9086-99b19a80021e.jpg\"}",
+      "hash": "{\"name\":\"JH PJ's - Maroon/Black - L\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"tz0068l141226110maroonblack\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/348f1aa8-916c-42f5-9086-99b19a80021e.jpg\"}",
       "fields": {
         "name": "JH PJ's - Maroon/Black - L",
         "description": "Comfy Ladies PJ Combo Set",
         "price": 110,
-        "barcode": "",
+        "barcode": "tz0068l141226110maroonblack",
         "category": "Other",
         "subcategory": "Combo Sets",
         "stock": 1,
@@ -24970,7 +24919,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797234228457-e5c58751-a536-42d3-8a59-fa31f94d0ba2",
       "name": "JH PJ's - Maroon/Black - L",
-      "syncedAt": "2026-12-14T07:43:56.468Z",
+      "syncedAt": "2026-12-14T11:20:31.673Z",
       "yocoStock": 1
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Tiger::M/L": {
@@ -25091,6 +25040,56 @@
       "name": "Ladies Underwear",
       "syncedAt": "2026-12-14T08:43:33.926Z",
       "yocoStock": 2
+    },
+    "prod-00c0f5e9-1c8d-4e34-8f50-7187192480f8::Pattern 1::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Pattern 1 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6242dde6-fb50-4ad9-a448-434fb8d48147.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Pattern 1 - One Size",
+        "description": "Beautiful light material Scarfs",
+        "price": 100,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Scarfs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6242dde6-fb50-4ad9-a448-434fb8d48147.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388161821-ddbe6ca0-1fec-4e56-8128-8386d797f064",
+      "name": "Cotton Road - Pattern 1 - One Size",
+      "syncedAt": "2026-12-14T11:25:14.528Z",
+      "yocoStock": 2
+    },
+    "prod-00c0f5e9-1c8d-4e34-8f50-7187192480f8::Pattern 2::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Pattern 2 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1e0b3473-5e5c-4579-99b1-c97432de8de3.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Pattern 2 - One Size",
+        "description": "Beautiful light material Scarfs",
+        "price": 100,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Scarfs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1e0b3473-5e5c-4579-99b1-c97432de8de3.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388366267-a42a49ee-6321-45b2-a02e-53003d82528f",
+      "name": "Cotton Road - Pattern 2 - One Size",
+      "syncedAt": "2026-12-14T11:25:19.669Z",
+      "yocoStock": 2
+    },
+    "prod-00c0f5e9-1c8d-4e34-8f50-7187192480f8::Pettern 3::One Size": {
+      "hash": "{\"name\":\"Cotton Road - Pettern 3 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c1d8fb35-9255-4edb-a6a7-607a1b182998.jpg\"}",
+      "fields": {
+        "name": "Cotton Road - Pettern 3 - One Size",
+        "description": "Beautiful light material Scarfs",
+        "price": 100,
+        "barcode": "",
+        "category": "Cotton Road",
+        "subcategory": "Scarfs",
+        "stock": 2,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c1d8fb35-9255-4edb-a6a7-607a1b182998.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797247541478-837ec5d0-7e3e-4710-a1fb-dc029a566298",
+      "name": "Cotton Road - Pettern 3 - One Size",
+      "syncedAt": "2026-12-14T11:25:49.506Z"
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
