@@ -3248,7 +3248,7 @@
       "yocoStock": 2
     },
     "prod-adbaded5-2503-4d13-b860-7c79563a6bf5::Pattern 12::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 12 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern12\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55aef72a-dcdb-4bfe-992f-8eef83a10772.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 12 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern12\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55aef72a-dcdb-4bfe-992f-8eef83a10772.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 12 - L/XL",
         "description": "Various BomBon Pants\n100% Viscose",
@@ -3256,13 +3256,14 @@
         "barcode": "bonbonpantslxl181126120pattern12",
         "category": "Pants",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55aef72a-dcdb-4bfe-992f-8eef83a10772.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796987668578-7c0a3211-ed0a-46a5-92b1-d91f34908896",
       "name": "BonBon Pants - Pattern 12 - L/XL",
       "syncedAt": "2026-12-11T11:14:37.628Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-b70c81d7-3c74-42af-9a40-b69f1bf4fe06::Pattern::": {
       "hash": "{\"name\":\"BonBon Pants - Pattern\",\"description\":\"Bold abstract brushstroke print on a black base — playful splashes of peach, teal, yellow, white and soft brown, like paint strokes scattered all over.\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantsml171126120pattern\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d0b8a42b-83c4-4653-8913-3ee823cc6f43.jpg\"}",
