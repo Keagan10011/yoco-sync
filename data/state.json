@@ -11669,7 +11669,8 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795643112227-7dad6883-2047-447c-9f1a-a17fd59dcca0",
       "name": "Nail Kit - Purple",
       "syncedAt": "2026-12-11T07:57:06.745Z",
-      "yocoStock": 0
+      "yocoStock": -1,
+      "saleCount": 1
     },
     "prod-36a23427-b360-4b02-9221-f2d9f6c95cef::Mira::": {
       "hash": "{\"name\":\"K-Pop Demon Hunter Bracelets - Mira\",\"description\":\"Inside diameter 17cm but stretches to 19cm.\",\"price\":40,\"barcode\":\"kpopdemononesize27112640mira\",\"category\":\"Kids\",\"subcategory\":\"Bracelets\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aaaa1513-9d4a-4d44-bd6e-0da10812f47a.jpg\"}",
@@ -17992,12 +17993,12 @@
       "yocoStock": 1
     },
     "prod-9aa6e6f5-cecf-4388-8d0b-f8366fd7ca59::Gold::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Gold - One Size\",\"description\":\"Shining Girl Earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59bbc2f7-1e4a-411e-b6c1-b86ed7dbe53e.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Gold - One Size\",\"description\":\"Shining Girl Earrings.\",\"price\":20,\"barcode\":\"83a4onesize14122620gold\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/59bbc2f7-1e4a-411e-b6c1-b86ed7dbe53e.jpg\"}",
       "fields": {
         "name": "Shining Girl - Gold - One Size",
         "description": "Shining Girl Earrings.",
         "price": 20,
-        "barcode": "",
+        "barcode": "83a4onesize14122620gold",
         "category": "Accessories",
         "subcategory": "Earrings",
         "stock": 5,
@@ -18005,16 +18006,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036383789-195cd807-da33-4426-a2a9-8cec8c58b147",
       "name": "Shining Girl - Gold - One Size",
-      "syncedAt": "2026-12-01T12:58:31.583Z",
+      "syncedAt": "2026-12-14T11:56:18.048Z",
       "yocoStock": 6
     },
     "prod-9aa6e6f5-cecf-4388-8d0b-f8366fd7ca59::Silver::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Shining Girl Earrings.\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7b628e9f-40b0-400d-9b5c-978d4d2fa2d7.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Shining Girl Earrings.\",\"price\":20,\"barcode\":\"83a4onesize14122620silver\",\"category\":\"Accessories\",\"subcategory\":\"Earrings\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7b628e9f-40b0-400d-9b5c-978d4d2fa2d7.jpg\"}",
       "fields": {
         "name": "Shining Girl - Silver - One Size",
         "description": "Shining Girl Earrings.",
         "price": 20,
-        "barcode": "",
+        "barcode": "83a4onesize14122620silver",
         "category": "Accessories",
         "subcategory": "Earrings",
         "stock": 6,
@@ -18022,7 +18023,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796036418702-2a2ee1fb-65fe-4008-bba9-b7e1804d7afc",
       "name": "Shining Girl - Silver - One Size",
-      "syncedAt": "2026-12-01T13:01:25.844Z",
+      "syncedAt": "2026-12-14T11:56:26.254Z",
       "yocoStock": 6
     },
     "prod-9fb44691-2663-407c-94b0-4d0a9de1c6ae::Blue::One Size": {
@@ -20591,7 +20592,7 @@
       "saleCount": 1
     },
     "prod-9a689d1f-82cd-4334-97c5-e831546a3c6f": {
-      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":28,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
+      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":26,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
       "fields": {
         "name": "Eye Gel Patches",
         "description": "Spoil yourself with this affordable Eye Gel Patches.",
@@ -20599,14 +20600,14 @@
         "barcode": "Eye Patches",
         "category": "Beauty",
         "subcategory": "Facial",
-        "stock": 28,
+        "stock": 26,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366665260-88e1a151-39bd-4463-8141-4951781e3d01",
       "name": "Eye Gel Patches",
       "syncedAt": "2026-12-11T07:35:29.752Z",
-      "yocoStock": 28,
-      "saleCount": 1
+      "yocoStock": 26,
+      "saleCount": 2
     },
     "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 2::One Size": {
       "hash": "{\"name\":\"Hair Clips - Hair Clip 2 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg\"}",
@@ -23309,7 +23310,7 @@
       "saleCount": 2
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Blue::One Size": {
-      "hash": "{\"name\":\"Pressure Rotating Ball - Blue - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620blue\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/65c27098-f5b4-44e6-9092-0808a3293d6f.jpg\"}",
+      "hash": "{\"name\":\"Pressure Rotating Ball - Blue - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620blue\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/65c27098-f5b4-44e6-9092-0808a3293d6f.jpg\"}",
       "fields": {
         "name": "Pressure Rotating Ball - Blue - One Size",
         "description": "Have some fun with this Pressure Rotating Ball",
@@ -23317,14 +23318,14 @@
         "barcode": "kl1808onesize10122620blue",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/65c27098-f5b4-44e6-9092-0808a3293d6f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796884298626-415ef799-3bfc-4d46-ac50-6862de6a4fdf",
       "name": "Pressure Rotating Ball - Blue - One Size",
       "syncedAt": "2026-12-11T11:55:37.480Z",
-      "yocoStock": 3,
-      "saleCount": 1
+      "yocoStock": 2,
+      "saleCount": 2
     },
     "prod-2c345ef7-afe0-4009-90ee-aa5b3e075057::Green::One Size": {
       "hash": "{\"name\":\"Pressure Rotating Ball - Green - One Size\",\"description\":\"Have some fun with this Pressure Rotating Ball\",\"price\":20,\"barcode\":\"kl1808onesize10122620green\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caf8c3e-df49-4810-9744-a5cc4d9cb0c4.jpg\"}",
@@ -25091,6 +25092,23 @@
       "name": "Cotton Road - Pettern 3 - One Size",
       "syncedAt": "2026-12-14T11:27:24.851Z",
       "yocoStock": 2
+    },
+    "prod-49ecff9f-54b4-4a2a-83e7-b537054c1696": {
+      "hash": "{\"name\":\"Bag Strap\",\"description\":\"Bag Strap\",\"price\":80,\"barcode\":\"G5005\",\"category\":\"Accessories\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/abdaff04-6ac5-4318-a890-a815aa650f80.jpg\"}",
+      "fields": {
+        "name": "Bag Strap",
+        "description": "Bag Strap",
+        "price": 80,
+        "barcode": "G5005",
+        "category": "Accessories",
+        "subcategory": "",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/abdaff04-6ac5-4318-a890-a815aa650f80.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797249426329-20ddb60a-b16b-4ec5-8887-071e6df7c1e9",
+      "name": "Bag Strap",
+      "syncedAt": "2026-12-14T11:57:14.847Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
