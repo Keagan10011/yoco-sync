@@ -21221,12 +21221,12 @@
       "yocoStock": 3
     },
     "prod-422bdc76-2100-4ed7-b6c0-d06c294b3212::Grey::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Grey - One Size\",\"description\":\"Cotton Road Handbag Straps\",\"price\":80,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1df56580-a726-43cd-ac38-a69c2f3f30bb.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Grey - One Size\",\"description\":\"Cotton Road Handbag Straps\",\"price\":80,\"barcode\":\"cr002onesize14122680grey\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1df56580-a726-43cd-ac38-a69c2f3f30bb.jpg\"}",
       "fields": {
         "name": "Cotton Road - Grey - One Size",
         "description": "Cotton Road Handbag Straps",
         "price": 80,
-        "barcode": "",
+        "barcode": "cr002onesize14122680grey",
         "category": "Cotton Road",
         "subcategory": "Handbags",
         "stock": 1,
@@ -21234,16 +21234,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795699608017-f64273b7-efac-400d-bbb6-6559ba7be35c",
       "name": "Cotton Road - Grey - One Size",
-      "syncedAt": "2026-12-04T11:21:21.225Z",
+      "syncedAt": "2026-12-14T11:31:50.209Z",
       "yocoStock": 1
     },
     "prod-422bdc76-2100-4ed7-b6c0-d06c294b3212::Pink::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pink - One Size\",\"description\":\"Cotton Road Handbag Straps\",\"price\":80,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4dac712-2a8e-4850-bebd-6c2f4ad00ece.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pink - One Size\",\"description\":\"Cotton Road Handbag Straps\",\"price\":80,\"barcode\":\"cr002onesize14122680pink\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4dac712-2a8e-4850-bebd-6c2f4ad00ece.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pink - One Size",
         "description": "Cotton Road Handbag Straps",
         "price": 80,
-        "barcode": "",
+        "barcode": "cr002onesize14122680pink",
         "category": "Cotton Road",
         "subcategory": "Handbags",
         "stock": 1,
@@ -21251,16 +21251,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796383821108-322d1224-954a-4d11-a149-4c791f7f4367",
       "name": "Cotton Road - Pink - One Size",
-      "syncedAt": "2026-12-04T11:30:30.733Z",
+      "syncedAt": "2026-12-14T11:31:56.774Z",
       "yocoStock": 1
     },
     "prod-422bdc76-2100-4ed7-b6c0-d06c294b3212::Beige::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Beige - One Size\",\"description\":\"Cotton Road Handbag Straps\",\"price\":80,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ac7cd897-2613-4cbc-a8b7-ca567b6a6904.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Beige - One Size\",\"description\":\"Cotton Road Handbag Straps\",\"price\":80,\"barcode\":\"cr002onesize14122680beige\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ac7cd897-2613-4cbc-a8b7-ca567b6a6904.jpg\"}",
       "fields": {
         "name": "Cotton Road - Beige - One Size",
         "description": "Cotton Road Handbag Straps",
         "price": 80,
-        "barcode": "",
+        "barcode": "cr002onesize14122680beige",
         "category": "Cotton Road",
         "subcategory": "Handbags",
         "stock": 1,
@@ -21268,7 +21268,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796383850183-edd846cf-3e8e-499f-8ad9-7295d6244171",
       "name": "Cotton Road - Beige - One Size",
-      "syncedAt": "2026-12-04T11:30:58.966Z",
+      "syncedAt": "2026-12-14T11:32:03.808Z",
       "yocoStock": 1
     },
     "prod-46ffd4b2-1846-47c7-8c3f-aea0704e4457::Grey::One Size": {
@@ -21354,7 +21354,7 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388161821-ddbe6ca0-1fec-4e56-8128-8386d797f064",
       "name": "Cotton Road - Pattern 1 - One Size",
       "syncedAt": "2026-12-14T08:54:43.913Z",
-      "yocoStock": 2
+      "yocoStock": 3
     },
     "prod-472823a8-2bce-4cd6-a7b1-3deea319c9d4::Pattern 2::One Size": {
       "hash": "{\"name\":\"Cotton Road - Pattern 2 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30211onesize141226100pattern2\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ba42e3-c7af-4525-945f-aad5a6731c07.jpg\"}",
@@ -24411,12 +24411,12 @@
       "yocoStock": 1
     },
     "prod-9acfc1c4-f5f6-4578-a046-85353ba2fc50::White::L": {
-      "hash": "{\"name\":\"Angel Heat - White - L\",\"description\":\"Colorful Ladies Blous3\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56cd5028-e249-4e52-882f-1c82f5c05863.jpg\"}",
+      "hash": "{\"name\":\"Angel Heat - White - L\",\"description\":\"Colorful Ladies Blous3\",\"price\":200,\"barcode\":\"dy2422l141226200white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56cd5028-e249-4e52-882f-1c82f5c05863.jpg\"}",
       "fields": {
         "name": "Angel Heat - White - L",
         "description": "Colorful Ladies Blous3",
         "price": 200,
-        "barcode": "",
+        "barcode": "dy2422l141226200white",
         "category": "Blouses",
         "subcategory": "",
         "stock": 1,
@@ -24424,16 +24424,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796977855964-dea7cc98-3fa3-4f13-892e-c9bdeb0f9957",
       "name": "Angel Heat - White - L",
-      "syncedAt": "2026-12-11T08:31:05.162Z",
+      "syncedAt": "2026-12-14T11:35:48.930Z",
       "yocoStock": 1
     },
     "prod-9acfc1c4-f5f6-4578-a046-85353ba2fc50::White::2XL": {
-      "hash": "{\"name\":\"Angel Heat - White - 2XL\",\"description\":\"Colorful Ladies Blous3\",\"price\":200,\"barcode\":\"\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56cd5028-e249-4e52-882f-1c82f5c05863.jpg\"}",
+      "hash": "{\"name\":\"Angel Heat - White - 2XL\",\"description\":\"Colorful Ladies Blous3\",\"price\":200,\"barcode\":\"dy24222xl141226200white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/56cd5028-e249-4e52-882f-1c82f5c05863.jpg\"}",
       "fields": {
         "name": "Angel Heat - White - 2XL",
         "description": "Colorful Ladies Blous3",
         "price": 200,
-        "barcode": "",
+        "barcode": "dy24222xl141226200white",
         "category": "Blouses",
         "subcategory": "",
         "stock": 1,
@@ -24441,7 +24441,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796977891376-e79f0dd7-d96b-4518-8b9f-600ecf8cd23d",
       "name": "Angel Heat - White - 2XL",
-      "syncedAt": "2026-12-11T08:31:41.548Z",
+      "syncedAt": "2026-12-14T11:35:55.556Z",
       "yocoStock": 1
     },
     "prod-79b21386-ffac-4aa9-b60c-46029c2c66f5::Grey::L": {
@@ -25042,29 +25042,29 @@
       "yocoStock": 2
     },
     "prod-00c0f5e9-1c8d-4e34-8f50-7187192480f8::Pattern 1::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 1 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6242dde6-fb50-4ad9-a448-434fb8d48147.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pattern 1 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30299s2onesize141226100pattern1\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6242dde6-fb50-4ad9-a448-434fb8d48147.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pattern 1 - One Size",
         "description": "Beautiful light material Scarfs",
         "price": 100,
-        "barcode": "",
+        "barcode": "f30299s2onesize141226100pattern1",
         "category": "Cotton Road",
         "subcategory": "Scarfs",
-        "stock": 2,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6242dde6-fb50-4ad9-a448-434fb8d48147.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388161821-ddbe6ca0-1fec-4e56-8128-8386d797f064",
       "name": "Cotton Road - Pattern 1 - One Size",
-      "syncedAt": "2026-12-14T11:25:14.528Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-14T11:34:32.167Z",
+      "yocoStock": 3
     },
     "prod-00c0f5e9-1c8d-4e34-8f50-7187192480f8::Pattern 2::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pattern 2 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1e0b3473-5e5c-4579-99b1-c97432de8de3.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pattern 2 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30299s2onesize141226100pattern2\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1e0b3473-5e5c-4579-99b1-c97432de8de3.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pattern 2 - One Size",
         "description": "Beautiful light material Scarfs",
         "price": 100,
-        "barcode": "",
+        "barcode": "f30299s2onesize141226100pattern2",
         "category": "Cotton Road",
         "subcategory": "Scarfs",
         "stock": 2,
@@ -25072,16 +25072,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796388366267-a42a49ee-6321-45b2-a02e-53003d82528f",
       "name": "Cotton Road - Pattern 2 - One Size",
-      "syncedAt": "2026-12-14T11:25:19.669Z",
+      "syncedAt": "2026-12-14T11:27:18.434Z",
       "yocoStock": 2
     },
     "prod-00c0f5e9-1c8d-4e34-8f50-7187192480f8::Pettern 3::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Pettern 3 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c1d8fb35-9255-4edb-a6a7-607a1b182998.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Pettern 3 - One Size\",\"description\":\"Beautiful light material Scarfs\",\"price\":100,\"barcode\":\"f30299s2onesize141226100pettern3\",\"category\":\"Cotton Road\",\"subcategory\":\"Scarfs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c1d8fb35-9255-4edb-a6a7-607a1b182998.jpg\"}",
       "fields": {
         "name": "Cotton Road - Pettern 3 - One Size",
         "description": "Beautiful light material Scarfs",
         "price": 100,
-        "barcode": "",
+        "barcode": "f30299s2onesize141226100pettern3",
         "category": "Cotton Road",
         "subcategory": "Scarfs",
         "stock": 2,
@@ -25089,7 +25089,8 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797247541478-837ec5d0-7e3e-4710-a1fb-dc029a566298",
       "name": "Cotton Road - Pettern 3 - One Size",
-      "syncedAt": "2026-12-14T11:25:49.506Z"
+      "syncedAt": "2026-12-14T11:27:24.851Z",
+      "yocoStock": 2
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
