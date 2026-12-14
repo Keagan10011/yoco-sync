@@ -19808,12 +19808,12 @@
       "yocoStock": 1
     },
     "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Yellow/Peach/Pink::5-7": {
-      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 5-7\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 5-7\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"t50565714122645yellowpeachpink\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
       "fields": {
         "name": "Buloss - Yellow/Peach/Pink - 5-7",
         "description": "3 Piece Girls Underwear.\nCombo 1- Yellow, Peach & Pink\nCombo 2- Hot Pink, Purple & Turquoise",
         "price": 45,
-        "barcode": "",
+        "barcode": "t50565714122645yellowpeachpink",
         "category": "Kids",
         "subcategory": "Underwear",
         "stock": 1,
@@ -19821,16 +19821,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796292281566-389cb914-b907-42ec-a668-20efb1383333",
       "name": "Buloss - Yellow/Peach/Pink - 5-7",
-      "syncedAt": "2026-12-03T10:04:50.935Z",
+      "syncedAt": "2026-12-14T11:37:27.331Z",
       "yocoStock": 1
     },
     "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Yellow/Peach/Pink::10-12": {
-      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 10-12\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 10-12\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"t5056101214122645yellowpeachpink\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
       "fields": {
         "name": "Buloss - Yellow/Peach/Pink - 10-12",
         "description": "3 Piece Girls Underwear.\nCombo 1- Yellow, Peach & Pink\nCombo 2- Hot Pink, Purple & Turquoise",
         "price": 45,
-        "barcode": "",
+        "barcode": "t5056101214122645yellowpeachpink",
         "category": "Kids",
         "subcategory": "Underwear",
         "stock": 2,
@@ -19838,16 +19838,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796292983318-5ae180ac-e785-4ee1-b91a-cc80a5e7d396",
       "name": "Buloss - Yellow/Peach/Pink - 10-12",
-      "syncedAt": "2026-12-11T07:29:59.758Z",
+      "syncedAt": "2026-12-14T11:37:34.254Z",
       "yocoStock": 2
     },
     "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Hot P/Turquoise/Purple::8-10": {
-      "hash": "{\"name\":\"Buloss - Hot P/Turquoise/Purple - 8-10\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1846984-0a9e-40e3-acd4-d7868b9749ae.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Hot P/Turquoise/Purple - 8-10\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"t505681014122645hotpturquoisepurple\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b1846984-0a9e-40e3-acd4-d7868b9749ae.jpg\"}",
       "fields": {
         "name": "Buloss - Hot P/Turquoise/Purple - 8-10",
         "description": "3 Piece Girls Underwear.\nCombo 1- Yellow, Peach & Pink\nCombo 2- Hot Pink, Purple & Turquoise",
         "price": 45,
-        "barcode": "",
+        "barcode": "t505681014122645hotpturquoisepurple",
         "category": "Kids",
         "subcategory": "Underwear",
         "stock": 2,
@@ -19855,7 +19855,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796293016930-c092a4eb-7b9a-4dbd-ac8a-6ec9a1767e4d",
       "name": "Buloss - Hot P/Turquoise/Purple - 8-10",
-      "syncedAt": "2026-12-03T10:17:06.801Z",
+      "syncedAt": "2026-12-14T11:37:41.090Z",
       "yocoStock": 2
     },
     "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Grey::2": {
@@ -20063,12 +20063,12 @@
       "yocoStock": 2
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Grey::8": {
-      "hash": "{\"name\":\"Infant Slip-on Shoes - Grey - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984f27d7-97cc-46af-9f1f-578842c4f520.jpg\"}",
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Grey - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"0139infant814122680grey\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984f27d7-97cc-46af-9f1f-578842c4f520.jpg\"}",
       "fields": {
         "name": "Infant Slip-on Shoes - Grey - 8",
         "description": "Stretchy slip-on shoes for Infants.",
         "price": 80,
-        "barcode": "",
+        "barcode": "0139infant814122680grey",
         "category": "Kids",
         "subcategory": "Infant Slip-on Shoes",
         "stock": 1,
@@ -20076,7 +20076,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303545636-fcb9ee4b-7710-44b1-9991-8f0c5583457c",
       "name": "Infant Slip-on Shoes - Grey - 8",
-      "syncedAt": "2026-12-03T13:12:33.323Z",
+      "syncedAt": "2026-12-14T11:40:28.792Z",
       "yocoStock": 1
     },
     "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Navy Blue::2": {
@@ -20165,12 +20165,12 @@
       "yocoStock": 1
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Grey::9": {
-      "hash": "{\"name\":\"Infant Slip-on Shoes - Grey - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984f27d7-97cc-46af-9f1f-578842c4f520.jpg\"}",
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Grey - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"0139infant914122680grey\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/984f27d7-97cc-46af-9f1f-578842c4f520.jpg\"}",
       "fields": {
         "name": "Infant Slip-on Shoes - Grey - 9",
         "description": "Stretchy slip-on shoes for Infants.",
         "price": 80,
-        "barcode": "",
+        "barcode": "0139infant914122680grey",
         "category": "Kids",
         "subcategory": "Infant Slip-on Shoes",
         "stock": 1,
@@ -20178,16 +20178,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303711682-912f6f42-54af-4314-b7d3-acc4952106a9",
       "name": "Infant Slip-on Shoes - Grey - 9",
-      "syncedAt": "2026-12-03T13:15:19.263Z",
+      "syncedAt": "2026-12-14T11:40:38.267Z",
       "yocoStock": 1
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Pink::9": {
-      "hash": "{\"name\":\"Infant Slip-on Shoes - Pink - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcff2e2d-00d4-477f-9ee1-29e397fd1668.jpg\"}",
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Pink - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"0139infant914122680pink\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcff2e2d-00d4-477f-9ee1-29e397fd1668.jpg\"}",
       "fields": {
         "name": "Infant Slip-on Shoes - Pink - 9",
         "description": "Stretchy slip-on shoes for Infants.",
         "price": 80,
-        "barcode": "",
+        "barcode": "0139infant914122680pink",
         "category": "Kids",
         "subcategory": "Infant Slip-on Shoes",
         "stock": 1,
@@ -20195,16 +20195,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303738513-8ebcf00d-013a-49c8-99f7-33a72867c8ba",
       "name": "Infant Slip-on Shoes - Pink - 9",
-      "syncedAt": "2026-12-03T13:15:46.932Z",
+      "syncedAt": "2026-12-14T11:40:44.684Z",
       "yocoStock": 1
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Pink::9.5": {
-      "hash": "{\"name\":\"Infant Slip-on Shoes - Pink - 9.5\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcff2e2d-00d4-477f-9ee1-29e397fd1668.jpg\"}",
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Pink - 9.5\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"0139infant9514122680pink\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bcff2e2d-00d4-477f-9ee1-29e397fd1668.jpg\"}",
       "fields": {
         "name": "Infant Slip-on Shoes - Pink - 9.5",
         "description": "Stretchy slip-on shoes for Infants.",
         "price": 80,
-        "barcode": "",
+        "barcode": "0139infant9514122680pink",
         "category": "Kids",
         "subcategory": "Infant Slip-on Shoes",
         "stock": 1,
@@ -20212,16 +20212,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303766573-45210c9f-595a-4d01-84ca-b60cb98f643f",
       "name": "Infant Slip-on Shoes - Pink - 9.5",
-      "syncedAt": "2026-12-03T13:16:14.375Z",
+      "syncedAt": "2026-12-14T11:40:51.322Z",
       "yocoStock": 1
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Black::8": {
-      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"0139infant814122680black\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
       "fields": {
         "name": "Infant Slip-on Shoes - Black - 8",
         "description": "Stretchy slip-on shoes for Infants.",
         "price": 80,
-        "barcode": "",
+        "barcode": "0139infant814122680black",
         "category": "Kids",
         "subcategory": "Infant Slip-on Shoes",
         "stock": 2,
@@ -20229,16 +20229,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303794206-06004c6c-9009-47cb-b864-473870049e11",
       "name": "Infant Slip-on Shoes - Black - 8",
-      "syncedAt": "2026-12-03T13:16:42.324Z",
+      "syncedAt": "2026-12-14T11:40:58.254Z",
       "yocoStock": 2
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Black::9": {
-      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 9\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"0139infant914122680black\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
       "fields": {
         "name": "Infant Slip-on Shoes - Black - 9",
         "description": "Stretchy slip-on shoes for Infants.",
         "price": 80,
-        "barcode": "",
+        "barcode": "0139infant914122680black",
         "category": "Kids",
         "subcategory": "Infant Slip-on Shoes",
         "stock": 4,
@@ -20246,16 +20246,16 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303821525-7d1bbac5-4f33-478e-97a9-2415d5af621d",
       "name": "Infant Slip-on Shoes - Black - 9",
-      "syncedAt": "2026-12-03T13:17:09.300Z",
+      "syncedAt": "2026-12-14T11:41:05.341Z",
       "yocoStock": 4
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Black::9.5": {
-      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 9.5\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Black - 9.5\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"0139infant9514122680black\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/854e0ae4-7513-4a16-b7ac-090c48b16e99.jpg\"}",
       "fields": {
         "name": "Infant Slip-on Shoes - Black - 9.5",
         "description": "Stretchy slip-on shoes for Infants.",
         "price": 80,
-        "barcode": "",
+        "barcode": "0139infant9514122680black",
         "category": "Kids",
         "subcategory": "Infant Slip-on Shoes",
         "stock": 1,
@@ -20263,7 +20263,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303848344-e5a5841d-9507-495e-abc6-5a3285eba4b5",
       "name": "Infant Slip-on Shoes - Black - 9.5",
-      "syncedAt": "2026-12-03T13:17:35.994Z",
+      "syncedAt": "2026-12-14T11:41:15.375Z",
       "yocoStock": 1
     },
     "prod-f8e19438-19a8-48ce-892a-162d539da51c::Black::6": {
@@ -20335,12 +20335,12 @@
       "yocoStock": 4
     },
     "prod-878c253a-9019-411e-840a-40d342ead1a0::Navy Blue::8": {
-      "hash": "{\"name\":\"Infant Slip-on Shoes - Navy Blue - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a2702362-1f7c-4989-909f-ba2874846809.jpg\"}",
+      "hash": "{\"name\":\"Infant Slip-on Shoes - Navy Blue - 8\",\"description\":\"Stretchy slip-on shoes for Infants.\",\"price\":80,\"barcode\":\"0139infant814122680navyblue\",\"category\":\"Kids\",\"subcategory\":\"Infant Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a2702362-1f7c-4989-909f-ba2874846809.jpg\"}",
       "fields": {
         "name": "Infant Slip-on Shoes - Navy Blue - 8",
         "description": "Stretchy slip-on shoes for Infants.",
         "price": 80,
-        "barcode": "",
+        "barcode": "0139infant814122680navyblue",
         "category": "Kids",
         "subcategory": "Infant Slip-on Shoes",
         "stock": 1,
@@ -20348,7 +20348,7 @@
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796303998414-572278ba-f627-4ec5-a616-22eb702cdaf4",
       "name": "Infant Slip-on Shoes - Navy Blue - 8",
-      "syncedAt": "2026-12-03T13:20:06.607Z",
+      "syncedAt": "2026-12-14T11:41:21.958Z",
       "yocoStock": 1
     },
     "prod-2f64ff05-aed2-4950-8ae7-b62093251cc5::Pink/White::3-4": {
