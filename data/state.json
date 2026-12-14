@@ -25138,6 +25138,23 @@
       "name": "Ladies Underwear - Light Leopard Print - XL/2XL",
       "syncedAt": "2026-12-14T12:08:45.113Z",
       "yocoStock": 1
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Navy Blue::12.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Navy Blue - 12.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"015012514122690navyblue\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4441daf4-39f4-4a56-80c4-63bd0c0d572b.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Navy Blue - 12.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "015012514122690navyblue",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4441daf4-39f4-4a56-80c4-63bd0c0d572b.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797254623343-18acf640-8bd6-4d59-96e0-c6997c344cc8",
+      "name": "Junior Slip-on Shoes - Navy Blue - 12.5",
+      "syncedAt": "2026-12-14T13:24:09.334Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
