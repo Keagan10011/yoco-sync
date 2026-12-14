@@ -25155,6 +25155,23 @@
       "name": "Junior Slip-on Shoes - Navy Blue - 12.5",
       "syncedAt": "2026-12-14T13:24:09.334Z",
       "yocoStock": 1
+    },
+    "prod-1d682c61-3869-499f-8b78-e9d1258b428c::Black::3.5": {
+      "hash": "{\"name\":\"Junior Slip-on Shoes - Black - 3.5\",\"description\":\"Stretchy slip-on shoes for Junior Kid's.\",\"price\":90,\"barcode\":\"01503514122690black\",\"category\":\"Kids\",\"subcategory\":\"Junior Slip-on Shoes\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg\"}",
+      "fields": {
+        "name": "Junior Slip-on Shoes - Black - 3.5",
+        "description": "Stretchy slip-on shoes for Junior Kid's.",
+        "price": 90,
+        "barcode": "01503514122690black",
+        "category": "Kids",
+        "subcategory": "Junior Slip-on Shoes",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6bbef648-18ea-4841-ad21-e691bb35e39a.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797255889474-e8a562b2-b1bd-4cd5-b0d4-13a228aacedf",
+      "name": "Junior Slip-on Shoes - Black - 3.5",
+      "syncedAt": "2026-12-14T13:45:17.580Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
