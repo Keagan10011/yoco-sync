@@ -24886,6 +24886,57 @@
       "name": "PAIER - Black - 5",
       "syncedAt": "2026-12-12T10:05:46.401Z",
       "yocoStock": 1
+    },
+    "prod-29256291-b0d8-463b-969e-274abedbd254::Black::M": {
+      "hash": "{\"name\":\"JH PJ's - Black - M\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd991232-9428-4d5d-b5d9-1bc01e7b7d54.jpg\"}",
+      "fields": {
+        "name": "JH PJ's - Black - M",
+        "description": "Comfy Ladies PJ Combo Set",
+        "price": 110,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "Combo Sets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd991232-9428-4d5d-b5d9-1bc01e7b7d54.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797234171355-8080fafa-72f0-4891-bec0-f595c8d85487",
+      "name": "JH PJ's - Black - M",
+      "syncedAt": "2026-12-14T07:42:59.087Z",
+      "yocoStock": 1
+    },
+    "prod-29256291-b0d8-463b-969e-274abedbd254::Orange::M": {
+      "hash": "{\"name\":\"JH PJ's - Orange - M\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d1d0acb3-25fe-4c6d-88c9-5ffcdda3e171.jpg\"}",
+      "fields": {
+        "name": "JH PJ's - Orange - M",
+        "description": "Comfy Ladies PJ Combo Set",
+        "price": 110,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "Combo Sets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d1d0acb3-25fe-4c6d-88c9-5ffcdda3e171.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797234201036-0becf2f3-0785-469a-a388-a724176e184b",
+      "name": "JH PJ's - Orange - M",
+      "syncedAt": "2026-12-14T07:43:28.842Z",
+      "yocoStock": 1
+    },
+    "prod-29256291-b0d8-463b-969e-274abedbd254::Maroon/Black::L": {
+      "hash": "{\"name\":\"JH PJ's - Maroon/Black - L\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/348f1aa8-916c-42f5-9086-99b19a80021e.jpg\"}",
+      "fields": {
+        "name": "JH PJ's - Maroon/Black - L",
+        "description": "Comfy Ladies PJ Combo Set",
+        "price": 110,
+        "barcode": "",
+        "category": "Other",
+        "subcategory": "Combo Sets",
+        "stock": 1,
+        "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/348f1aa8-916c-42f5-9086-99b19a80021e.jpg"
+      },
+      "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797234228457-e5c58751-a536-42d3-8a59-fa31f94d0ba2",
+      "name": "JH PJ's - Maroon/Black - L",
+      "syncedAt": "2026-12-14T07:43:56.468Z",
+      "yocoStock": 1
     }
   },
   "startedAt": "2026-11-24T12:51:36.562Z",
