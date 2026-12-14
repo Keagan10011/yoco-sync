@@ -21109,21 +21109,21 @@
       "yocoStock": 1
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Cream::12": {
-      "hash": "{\"name\":\"Kids Crocs - Cream - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
+      "hash": "{\"name\":\"Kids Crocs - Cream - 12\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx6111214122650cream\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
       "fields": {
         "name": "Kids Crocs - Cream - 12",
         "description": "Comfy Kids Crocs with detachable Jibbitz.",
         "price": 50,
-        "barcode": "",
+        "barcode": "mx6111214122650cream",
         "category": "Kids",
         "subcategory": "Crocs",
-        "stock": 0,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796377670422-a30d9be9-facf-491e-adf3-1eb614029d50",
       "name": "Kids Crocs - Cream - 12",
-      "syncedAt": "2026-12-11T07:13:22.294Z",
-      "yocoStock": 0
+      "syncedAt": "2026-12-14T09:00:18.241Z",
+      "yocoStock": 1
     },
     "prod-975a2ecb-da56-4e1b-b4ad-d8f713b2001b::Cream::13": {
       "hash": "{\"name\":\"Kids Crocs - Cream - 13\",\"description\":\"Comfy Kids Crocs with detachable Jibbitz.\",\"price\":50,\"barcode\":\"mx6111314122650cream\",\"category\":\"Kids\",\"subcategory\":\"Crocs\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/587899cf-dcf0-452a-80f0-7f3742bd629a.jpg\"}",
