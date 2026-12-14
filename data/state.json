@@ -739,7 +739,7 @@
       "yocoStock": 2
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::White::3XL": {
-      "hash": "{\"name\":\"Bozz - White - 3XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200white3xl011226200white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
+      "hash": "{\"name\":\"Bozz - White - 3XL\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200white3xl011226200white\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg\"}",
       "fields": {
         "name": "Bozz - White - 3XL",
         "description": "Beautiful plain blouse with a loose fit.\n70% Polyester\n30% Cotton",
@@ -747,13 +747,14 @@
         "barcode": "bz51072xl080926200white3xl011226200white",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e9dcf438-cae5-4e43-8615-883caea30cf5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796116463393-61f5d62a-f59a-4b78-8045-c2c8b0582af9",
       "name": "Bozz - White - 3XL",
       "syncedAt": "2026-12-01T09:14:32.942Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-6fdec843-590a-417e-902a-a5aa5568ff4d::Dusty Pink::L": {
       "hash": "{\"name\":\"Bozz - Dusty Pink - L\",\"description\":\"Beautiful plain blouse with a loose fit.\\n70% Polyester\\n30% Cotton\",\"price\":200,\"barcode\":\"bz51072xl080926200whitel011226200dustypink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9aa8a0a7-49b8-4531-baae-9f08ddf8f384.jpg\"}",
@@ -2690,7 +2691,7 @@
       "yocoStock": 2
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::2XL": {
-      "hash": "{\"name\":\"Future Stars - Red - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Red - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
       "fields": {
         "name": "Future Stars - Red - 2XL",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
@@ -2698,13 +2699,14 @@
         "barcode": "sh0082xl011226120red",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111461420-6ac23824-4ecc-4bbe-a61c-1a69067d0cbb",
       "name": "Future Stars - Red - 2XL",
       "syncedAt": "2026-12-11T08:04:18.611Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Pink::2XL": {
       "hash": "{\"name\":\"Future Stars - Pink - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120pink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bb100159-f436-497d-a2e3-d0e360f21acd.jpg\"}",
@@ -20549,7 +20551,7 @@
       "yocoStock": 3
     },
     "prod-39182b87-152f-4e62-94d9-e48abc6cce10": {
-      "hash": "{\"name\":\"Collagen Face Mask\",\"description\":\"Pamper yourself with this affordable Collagen Face Mask\",\"price\":10,\"barcode\":\"Face Mask\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":60,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg\"}",
+      "hash": "{\"name\":\"Collagen Face Mask\",\"description\":\"Pamper yourself with this affordable Collagen Face Mask\",\"price\":10,\"barcode\":\"Face Mask\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":50,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg\"}",
       "fields": {
         "name": "Collagen Face Mask",
         "description": "Pamper yourself with this affordable Collagen Face Mask",
@@ -20557,16 +20559,17 @@
         "barcode": "Face Mask",
         "category": "Beauty",
         "subcategory": "Facial",
-        "stock": 60,
+        "stock": 50,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366631922-de2dd33b-11e9-44df-9c1c-2e1543159b38",
       "name": "Collagen Face Mask",
       "syncedAt": "2026-12-11T07:34:21.666Z",
-      "yocoStock": 60
+      "yocoStock": 50,
+      "saleCount": 1
     },
     "prod-9a689d1f-82cd-4334-97c5-e831546a3c6f": {
-      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":38,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
+      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":28,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
       "fields": {
         "name": "Eye Gel Patches",
         "description": "Spoil yourself with this affordable Eye Gel Patches.",
@@ -20574,13 +20577,14 @@
         "barcode": "Eye Patches",
         "category": "Beauty",
         "subcategory": "Facial",
-        "stock": 38,
+        "stock": 28,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366665260-88e1a151-39bd-4463-8141-4951781e3d01",
       "name": "Eye Gel Patches",
       "syncedAt": "2026-12-11T07:35:29.752Z",
-      "yocoStock": 38
+      "yocoStock": 28,
+      "saleCount": 1
     },
     "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 2::One Size": {
       "hash": "{\"name\":\"Hair Clips - Hair Clip 2 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg\"}",
@@ -21586,7 +21590,7 @@
       "yocoStock": 1
     },
     "prod-f77d73d4-fff5-4083-9e99-6a432376e100": {
-      "hash": "{\"name\":\"Jewelry Box\",\"description\":\"Plain black jewelry box\",\"price\":70,\"barcode\":\"WYP25165\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/deb94306-2f4e-432c-97c2-e050c3ea43ac.jpg\"}",
+      "hash": "{\"name\":\"Jewelry Box\",\"description\":\"Plain black jewelry box\",\"price\":70,\"barcode\":\"WYP25165\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/deb94306-2f4e-432c-97c2-e050c3ea43ac.jpg\"}",
       "fields": {
         "name": "Jewelry Box",
         "description": "Plain black jewelry box",
@@ -21594,13 +21598,14 @@
         "barcode": "WYP25165",
         "category": "Sale",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/deb94306-2f4e-432c-97c2-e050c3ea43ac.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796391075875-9d8c1eb0-a60d-49a9-a427-dd060833c62c",
       "name": "Jewelry Box",
       "syncedAt": "2026-12-04T13:31:24.267Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-128795ca-fe37-4e15-aa6e-70db14f66302::Grey::3": {
       "hash": "{\"name\":\"Rain Boots - Grey - 3\",\"description\":\"Rain Boots\",\"price\":120,\"barcode\":\"\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/661f013f-8e97-49d0-b748-07d7531e6b29.jpg\"}",
@@ -22521,7 +22526,7 @@
       "yocoStock": 2
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Grey::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645grey\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d6658fe0-1346-4d71-b8b6-a1db7b13a4a7.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Grey - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645grey\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d6658fe0-1346-4d71-b8b6-a1db7b13a4a7.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Grey - One Size",
         "description": "Foldable Hiar Drying Towels",
@@ -22529,13 +22534,14 @@
         "barcode": "7208onesize11122645grey",
         "category": "Accessories",
         "subcategory": "Hair",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d6658fe0-1346-4d71-b8b6-a1db7b13a4a7.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796809348320-4103d9a2-8251-4ba7-a9fd-ccf7577de1f4",
       "name": "Y&P Beauty - Grey - One Size",
       "syncedAt": "2026-12-11T10:34:46.472Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Pink::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Pink - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645pink\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0e06128a-8731-4fff-a23f-d1108fa07347.jpg\"}",
@@ -22606,7 +22612,7 @@
       "yocoStock": 2
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 1::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - L/XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011lxl101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - L/XL\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011lxl101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - L/XL",
         "description": "Various Pattened BonBon Pants",
@@ -22614,13 +22620,14 @@
         "barcode": "wz9011lxl101226120pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/16b48830-a5a3-4885-80e1-a4e49268ed07.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816660676-b398e837-79d3-4ed3-b285-a138b544a158",
       "name": "BonBon Pants - Pattern 1 - L/XL",
       "syncedAt": "2026-12-10T13:44:35.593Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-6d970297-373e-4ba4-a04f-5ff89a0ffba1::Pattern 2::S/M": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Various Pattened BonBon Pants\",\"price\":120,\"barcode\":\"wz9011sm101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fe5c68e2-f8dc-4e1e-806e-cf7d453dcb5b.jpg\"}",
@@ -22708,7 +22715,7 @@
       "yocoStock": 5
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 1::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016lxl101226100pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016lxl101226100pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - L/XL",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
@@ -22716,13 +22723,14 @@
         "barcode": "wz9016lxl101226100pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/98222168-bc8a-4879-97f4-0d0da46e1711.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796816960225-bb58802c-6a49-4549-8b49-ea1f2433d78c",
       "name": "BonBon Pants - Pattern 1 - L/XL",
       "syncedAt": "2026-12-10T09:46:25.498Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::S/M": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016sm101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
