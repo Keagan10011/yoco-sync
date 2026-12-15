@@ -3633,7 +3633,7 @@
       "yocoStock": 1
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Olive Green::S/M": {
-      "hash": "{\"name\":\"Buloss - Olive Green - S/M\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53sm231126140olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Olive Green - S/M\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53sm231126140olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg\"}",
       "fields": {
         "name": "Buloss - Olive Green - S/M",
         "description": "Various Coloured Cargo Pants\nSmall Fit\n92% Polyester\n8% Spandex",
@@ -3641,13 +3641,14 @@
         "barcode": "tr53sm231126140olivegreen",
         "category": "Pants",
         "subcategory": "",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796905838930-b8e4ebc2-57de-4734-8461-84f9eae794fc",
       "name": "Buloss - Olive Green - S/M",
       "syncedAt": "2026-12-10T12:30:47.684Z",
-      "yocoStock": 4
+      "yocoStock": 3,
+      "saleCount": 1
     },
     "prod-a2792967-0213-4093-a816-6e429ec87713::Olive Green::L/XL": {
       "hash": "{\"name\":\"Buloss - Olive Green - L/XL\",\"description\":\"Various Coloured Cargo Pants\\nSmall Fit\\n92% Polyester\\n8% Spandex\",\"price\":140,\"barcode\":\"tr53lxl231126140olivegreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5bace380-3bac-4838-8132-35e5aedf786b.jpg\"}",
@@ -18749,7 +18750,7 @@
       "yocoStock": 1
     },
     "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Green::2XL": {
-      "hash": "{\"name\":\"Active Man - Green - 2XL\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"10462xl031226100green\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c040250-491d-4d8d-b47a-b72552824e10.jpg\"}",
+      "hash": "{\"name\":\"Active Man - Green - 2XL\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"10462xl031226100green\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c040250-491d-4d8d-b47a-b72552824e10.jpg\"}",
       "fields": {
         "name": "Active Man - Green - 2XL",
         "description": "Active Men T-Shirt\n73% Cotton\n27% Polyester",
@@ -18757,13 +18758,14 @@
         "barcode": "10462xl031226100green",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c040250-491d-4d8d-b47a-b72552824e10.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796208829134-d661d3bc-4d44-4a9e-8119-5405dc78ed4a",
       "name": "Active Man - Green - 2XL",
       "syncedAt": "2026-12-03T12:18:08.801Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Khaki::S": {
       "hash": "{\"name\":\"Active Man - Khaki - S\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"1046s031226100khaki\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e628fa11-0478-47ca-9085-a070d096a4f0.jpg\"}",
