@@ -3243,7 +3243,7 @@
       "yocoStock": 2
     },
     "prod-adbaded5-2503-4d13-b860-7c79563a6bf5::Pattern 11::L/XL": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 11 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern11\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa5c593d-f9a8-4aca-88b0-5047997ae6b9.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 11 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern11\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa5c593d-f9a8-4aca-88b0-5047997ae6b9.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 11 - L/XL",
         "description": "Various BomBon Pants\n100% Viscose",
@@ -3251,14 +3251,14 @@
         "barcode": "bonbonpantslxl181126120pattern11",
         "category": "Pants",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa5c593d-f9a8-4aca-88b0-5047997ae6b9.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796987630613-515ab3b2-5a9b-4648-8672-9a7c9d299b21",
       "name": "BonBon Pants - Pattern 11 - L/XL",
       "syncedAt": "2026-12-11T11:14:00.041Z",
-      "yocoStock": 1,
-      "saleCount": 1
+      "yocoStock": 0,
+      "saleCount": 2
     },
     "prod-adbaded5-2503-4d13-b860-7c79563a6bf5::Pattern 12::L/XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 12 - L/XL\",\"description\":\"Various BomBon Pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantslxl181126120pattern12\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/55aef72a-dcdb-4bfe-992f-8eef83a10772.jpg\"}",
@@ -3890,7 +3890,7 @@
       "syncedAt": "2026-12-08T12:13:44.768Z"
     },
     "prod-829d8972-26d6-4c26-bae4-bf78cec09204::Pink 2::XL": {
-      "hash": "{\"name\":\"Teeni Fashion - Pink 2 - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl191126120pink2\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg\"}",
+      "hash": "{\"name\":\"Teeni Fashion - Pink 2 - XL\",\"description\":\"Ladies T-Shirt\\n75% Polyester\\n25% Cotton\",\"price\":120,\"barcode\":\"a2620xl191126120pink2\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg\"}",
       "fields": {
         "name": "Teeni Fashion - Pink 2 - XL",
         "description": "Ladies T-Shirt\n75% Polyester\n25% Cotton",
@@ -3898,13 +3898,14 @@
         "barcode": "a2620xl191126120pink2",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8b02c95b-8e77-495c-b076-b293f2344a69.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796731946019-a55cbb6b-48d5-48fb-81ba-86cad858e89e",
       "name": "Teeni Fashion - Pink 2 - XL",
       "syncedAt": "2026-12-08T12:12:34.158Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-f3f08f52-7624-4622-82de-a684ae57f664::Red::XL": {
       "hash": "{\"name\":\"NFC Short Capri Pants - Red - XL\",\"description\":\"Fashionable Short Capri Spandex Pants\",\"price\":180,\"barcode\":\"5116xl191126180red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b517dd33-b77c-4c5a-9ad8-d9872742f700.jpg\"}",
@@ -8890,7 +8891,7 @@
       "yocoStock": 2
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Dark Blue::8": {
-      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
+      "hash": "{\"name\":\"Fashion Love Rose - Dark Blue - 8\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1238271126130darkblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg\"}",
       "fields": {
         "name": "Fashion Love Rose - Dark Blue - 8",
         "description": "Comfortable Ladies Sneakers\nTake 2 sizes bigger than your original size.",
@@ -8898,13 +8899,14 @@
         "barcode": "1238271126130darkblue",
         "category": "Shoes",
         "subcategory": "Ladies Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c96a9713-f052-4c7d-9dab-e954c2de1d88.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795586069249-0816373e-bb09-46f8-b02a-a9a63b88e0fd",
       "name": "Fashion Love Rose - Dark Blue - 8",
       "syncedAt": "2026-12-08T08:20:12.125Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-d5a47bea-a7fa-4578-9a85-67242074020f::Light Blue::3": {
       "hash": "{\"name\":\"Fashion Love Rose - Light Blue - 3\",\"description\":\"Comfortable Ladies Sneakers\\nTake 2 sizes bigger than your original size.\",\"price\":130,\"barcode\":\"1233271126130lightblue\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6603da3d-ae2e-45ee-8381-926b6b025a23.jpg\"}",
@@ -10087,7 +10089,7 @@
       "yocoStock": 0
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Sky Blue::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Sky Blue - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120skyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Sky Blue - XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f1186xl261126120skyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Sky Blue - XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -10095,13 +10097,14 @@
         "barcode": "f1186xl261126120skyblue",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795609757814-fc1e9494-b14f-4de4-a0aa-4effae58c40d",
       "name": "Linda's Fashion - Sky Blue - XL",
       "syncedAt": "2026-11-26T07:02:13.257Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Sky Blue::2XL": {
       "hash": "{\"name\":\"Linda's Fashion - Sky Blue - 2XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11862xl261126120skyblue\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8962afa1-9c54-44d0-b709-c745d1001372.jpg\"}",
@@ -19835,7 +19838,7 @@
       "yocoStock": 1
     },
     "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Yellow/Peach/Pink::5-7": {
-      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 5-7\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"t50565714122645yellowpeachpink\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
+      "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 5-7\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"t50565714122645yellowpeachpink\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
       "fields": {
         "name": "Buloss - Yellow/Peach/Pink - 5-7",
         "description": "3 Piece Girls Underwear.\nCombo 1- Yellow, Peach & Pink\nCombo 2- Hot Pink, Purple & Turquoise",
@@ -19843,13 +19846,14 @@
         "barcode": "t50565714122645yellowpeachpink",
         "category": "Kids",
         "subcategory": "Underwear",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796292281566-389cb914-b907-42ec-a668-20efb1383333",
       "name": "Buloss - Yellow/Peach/Pink - 5-7",
       "syncedAt": "2026-12-14T11:37:27.331Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-4c8f6b56-eee9-4d14-8d71-2031a6f81a30::Yellow/Peach/Pink::10-12": {
       "hash": "{\"name\":\"Buloss - Yellow/Peach/Pink - 10-12\",\"description\":\"3 Piece Girls Underwear.\\nCombo 1- Yellow, Peach & Pink\\nCombo 2- Hot Pink, Purple & Turquoise\",\"price\":45,\"barcode\":\"t5056101214122645yellowpeachpink\",\"category\":\"Kids\",\"subcategory\":\"Underwear\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/000617a7-08eb-44c9-9dd5-63bc0bb44e7e.jpg\"}",
