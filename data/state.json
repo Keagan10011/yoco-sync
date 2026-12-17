@@ -16534,7 +16534,7 @@
       "yocoStock": 3
     },
     "prod-7a192b6e-0cb2-4192-81cc-2aebc4ad9d10::Grey Leopard::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Grey Leopard - One Size\",\"description\":\"4 different style scrunchies\",\"price\":20,\"barcode\":\"b3770onesize14122620greyleopard\",\"category\":\"Accessories\",\"subcategory\":\"Scrunchies\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3626c15a-78f6-4532-8c0e-59eda293252e.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Grey Leopard - One Size\",\"description\":\"4 different style scrunchies\",\"price\":20,\"barcode\":\"b3770onesize14122620greyleopard\",\"category\":\"Accessories\",\"subcategory\":\"Scrunchies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3626c15a-78f6-4532-8c0e-59eda293252e.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Grey Leopard - One Size",
         "description": "4 different style scrunchies",
@@ -16542,13 +16542,14 @@
         "barcode": "b3770onesize14122620greyleopard",
         "category": "Accessories",
         "subcategory": "Scrunchies",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3626c15a-78f6-4532-8c0e-59eda293252e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796035371713-b4f9c059-9ddd-4e26-857a-72282041cd10",
       "name": "Y&P Beauty - Grey Leopard - One Size",
       "syncedAt": "2026-12-14T14:17:15.290Z",
-      "yocoStock": 5
+      "yocoStock": 4,
+      "saleCount": 1
     },
     "prod-7a192b6e-0cb2-4192-81cc-2aebc4ad9d10::Light Leopard::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Light Leopard - One Size\",\"description\":\"4 different style scrunchies\",\"price\":20,\"barcode\":\"b3770onesize14122620lightleopard\",\"category\":\"Accessories\",\"subcategory\":\"Scrunchies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a06a160c-9326-40a6-ab5d-24d49361f782.jpg\"}",
@@ -20594,7 +20595,7 @@
       "yocoStock": 1
     },
     "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 1::One Size": {
-      "hash": "{\"name\":\"Hair Clips - Hair Clip 1 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3eeaeff7-8fd3-4426-bca5-4851b04e29b8.jpg\"}",
+      "hash": "{\"name\":\"Hair Clips - Hair Clip 1 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3eeaeff7-8fd3-4426-bca5-4851b04e29b8.jpg\"}",
       "fields": {
         "name": "Hair Clips - Hair Clip 1 - One Size",
         "description": "Various coloured and shapes of Hair Clips",
@@ -20602,13 +20603,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Hair Clips",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3eeaeff7-8fd3-4426-bca5-4851b04e29b8.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366081738-b6802b7b-2346-461a-98a9-fbb37a7d464d",
       "name": "Hair Clips - Hair Clip 1 - One Size",
       "syncedAt": "2026-12-04T06:34:50.790Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-39182b87-152f-4e62-94d9-e48abc6cce10": {
       "hash": "{\"name\":\"Collagen Face Mask\",\"description\":\"Pamper yourself with this affordable Collagen Face Mask\",\"price\":10,\"barcode\":\"Face Mask\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":50,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/67240075-4b59-410f-87af-5d82cc648360.jpg\"}",
@@ -20647,7 +20649,7 @@
       "saleCount": 2
     },
     "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 2::One Size": {
-      "hash": "{\"name\":\"Hair Clips - Hair Clip 2 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg\"}",
+      "hash": "{\"name\":\"Hair Clips - Hair Clip 2 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg\"}",
       "fields": {
         "name": "Hair Clips - Hair Clip 2 - One Size",
         "description": "Various coloured and shapes of Hair Clips",
@@ -20655,13 +20657,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Hair Clips",
-        "stock": 7,
+        "stock": 6,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366698790-19221c7a-ad4a-412e-a1b5-1f5ef5db39e5",
       "name": "Hair Clips - Hair Clip 2 - One Size",
       "syncedAt": "2026-12-04T06:45:08.758Z",
-      "yocoStock": 7
+      "yocoStock": 6,
+      "saleCount": 1
     },
     "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 3::One Size": {
       "hash": "{\"name\":\"Hair Clips - Hair Clip 3 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/13b38bef-edf8-4bc8-abe6-07b910cc36fc.jpg\"}",
