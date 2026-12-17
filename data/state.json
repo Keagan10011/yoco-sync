@@ -7602,7 +7602,7 @@
       "yocoStock": 0
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::9": {
-      "hash": "{\"name\":\"Fliegen - Grey - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Grey - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
       "fields": {
         "name": "Fliegen - Grey - 9",
         "description": "Multi Colour Men's Sneakers",
@@ -7610,13 +7610,14 @@
         "barcode": "m21059011226130grey",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111109723-e065641a-a384-4a59-b0b7-4982ffa9e7fc",
       "name": "Fliegen - Grey - 9",
       "syncedAt": "2026-12-03T10:17:37.034Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::Grey::10": {
       "hash": "{\"name\":\"Fliegen - Grey - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130grey\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/828779cf-d5eb-441d-ad31-6bd5fe886ea5.jpg\"}",
@@ -7705,7 +7706,7 @@
       "saleCount": 1
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::9": {
-      "hash": "{\"name\":\"Fliegen - White - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
       "fields": {
         "name": "Fliegen - White - 9",
         "description": "Multi Colour Men's Sneakers",
@@ -7713,13 +7714,14 @@
         "barcode": "m21059011226130white",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111275337-06ea9a30-a5bf-4814-945a-1c8eba7bcc6a",
       "name": "Fliegen - White - 9",
       "syncedAt": "2026-12-03T10:17:58.575Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::10": {
       "hash": "{\"name\":\"Fliegen - White - 10\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m210510011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
