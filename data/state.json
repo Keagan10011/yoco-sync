@@ -5923,7 +5923,7 @@
       "yocoStock": 1
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Black::4": {
-      "hash": "{\"name\":\"PAIER - Black - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50401122670black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
+      "hash": "{\"name\":\"PAIER - Black - 4\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50401122670black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
       "fields": {
         "name": "PAIER - Black - 4",
         "description": "PAIER Sandals",
@@ -5931,13 +5931,14 @@
         "barcode": "d50401122670black",
         "category": "Sandals",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122787940-d1f1b45a-9875-494a-90ad-39629e950278",
       "name": "PAIER - Black - 4",
       "syncedAt": "2026-12-01T10:59:56.341Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-953c5f9c-d893-435f-ba7a-55699563ccb4::Black::5": {
       "hash": "{\"name\":\"PAIER - Black - 5\",\"description\":\"PAIER Sandals\",\"price\":70,\"barcode\":\"d50503122670black\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d8aa81da-4d8b-48dd-93a9-a198540f8978.jpg\"}",
