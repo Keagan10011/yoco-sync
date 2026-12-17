@@ -22550,7 +22550,7 @@
       "saleCount": 1
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Pink::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Pink - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645pink\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0e06128a-8731-4fff-a23f-d1108fa07347.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Pink - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645pink\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0e06128a-8731-4fff-a23f-d1108fa07347.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Pink - One Size",
         "description": "Foldable Hiar Drying Towels",
@@ -22558,13 +22558,14 @@
         "barcode": "7208onesize11122645pink",
         "category": "Accessories",
         "subcategory": "Hair",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0e06128a-8731-4fff-a23f-d1108fa07347.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796809383673-9a559d83-e299-4274-a764-aca9597c8613",
       "name": "Y&P Beauty - Pink - One Size",
       "syncedAt": "2026-12-11T10:22:15.791Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-b5ce527d-fdbf-4580-a4d9-d9e1b5dc4d39::Beige::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Beige - One Size\",\"description\":\"Foldable Hiar Drying Towels\",\"price\":45,\"barcode\":\"7208onesize11122645beige\",\"category\":\"Accessories\",\"subcategory\":\"Hair\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/051d12dd-191e-496d-92a6-f944a56e7ddc.jpg\"}",
