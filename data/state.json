@@ -17868,7 +17868,7 @@
       "yocoStock": 1
     },
     "prod-31cc90c9-eb43-43b0-b6f4-fdbc7706cdf2::Yellow::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Yellow - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"b85012onesize141226270yellow\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d88fdb92-0afb-4776-9495-37757a2821fb.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Yellow - One Size\",\"description\":\"Ladies shoulder strap handbag\",\"price\":270,\"barcode\":\"b85012onesize141226270yellow\",\"category\":\"Cotton Road\",\"subcategory\":\"Handbags\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d88fdb92-0afb-4776-9495-37757a2821fb.jpg\"}",
       "fields": {
         "name": "Cotton Road - Yellow - One Size",
         "description": "Ladies shoulder strap handbag",
@@ -17876,13 +17876,14 @@
         "barcode": "b85012onesize141226270yellow",
         "category": "Cotton Road",
         "subcategory": "Handbags",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/d88fdb92-0afb-4776-9495-37757a2821fb.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796127209010-6d66f30c-009d-4371-8348-6391945f72e2",
       "name": "Cotton Road - Yellow - One Size",
       "syncedAt": "2026-12-14T12:58:38.999Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-280218cd-49d1-4d4f-8c70-f89eb7d8f6a2": {
       "hash": "{\"name\":\"Cotton Road\",\"description\":\"Ladies Cotton Road Wallet\",\"price\":140,\"barcode\":\"P5063\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/c3146027-fb15-474e-af24-8bdd59a3a717.jpg\"}",
