@@ -23643,7 +23643,7 @@
       "yocoStock": 2
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::38": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 38\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510338101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Blue - 38\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510338101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
         "name": "Blue Sky - Blue - 38",
         "description": "Ladies Denim Shorts",
@@ -23651,14 +23651,14 @@
         "barcode": "ry9510338101226180blue",
         "category": "Denims",
         "subcategory": "Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796893875864-858b7884-f6d4-4e20-a9c8-1aca55e8e635",
       "name": "Blue Sky - Blue - 38",
       "syncedAt": "2026-12-10T11:51:35.865Z",
-      "yocoStock": 1,
-      "saleCount": 1
+      "yocoStock": 0,
+      "saleCount": 2
     },
     "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::30": {
       "hash": "{\"name\":\"Blue Sky - Denim - 30\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114630101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
