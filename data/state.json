@@ -5472,7 +5472,7 @@
       "yocoStock": 1
     },
     "prod-06d0be24-2b05-456c-b9c9-ffbc0b189d5e::Khaki::8": {
-      "hash": "{\"name\":\"Anna - Khaki - 8\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20158011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
+      "hash": "{\"name\":\"Anna - Khaki - 8\",\"description\":\"Comfortable & Durable Anna Ladies Vellies.\\nStock Code: 2015\",\"price\":380,\"barcode\":\"20158011226380khaki\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg\"}",
       "fields": {
         "name": "Anna - Khaki - 8",
         "description": "Comfortable & Durable Anna Ladies Vellies.\nStock Code: 2015",
@@ -5480,13 +5480,14 @@
         "barcode": "20158011226380khaki",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1000baec-735b-41d5-9e0b-4d9e1fc62920.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795601813901-a655f357-5d05-4f47-8634-e8f1aeb843f8",
       "name": "Anna - Khaki - 8",
       "syncedAt": "2026-12-01T11:08:19.646Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-41ffe07c-e06b-467c-8625-ceea5a38749b::Pattern 4::One Size": {
       "hash": "{\"name\":\"BonBon Dresses - Pattern 4 - One Size\",\"description\":\"Various patterns available\",\"price\":130,\"barcode\":\"bonbondressesonesize231126130pattern4\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2143c30c-4e05-46f6-85dc-7324f306ec38.jpg\"}",
@@ -5564,7 +5565,7 @@
       "yocoStock": 3
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Tan::6": {
-      "hash": "{\"name\":\"Hygrade - Tan - 6\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"30166011226320tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
+      "hash": "{\"name\":\"Hygrade - Tan - 6\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"30166011226320tan\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg\"}",
       "fields": {
         "name": "Hygrade - Tan - 6",
         "description": "Comfortable & Durable Hygrade Women's Vellies\nStock Code: 3016",
@@ -5572,13 +5573,14 @@
         "barcode": "30166011226320tan",
         "category": "Shoes",
         "subcategory": "Ladies Vellies",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ff2cd86f-7389-4af8-a3c9-7ef82f71ecb4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795600778848-8d8c1f08-f33c-4782-83c6-f394a30759a6",
       "name": "Hygrade - Tan - 6",
       "syncedAt": "2026-12-08T11:03:09.414Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-1b986bda-41be-4465-a152-8f663f68cfe4::Brown::4": {
       "hash": "{\"name\":\"Hygrade - Brown - 4\",\"description\":\"Comfortable & Durable Hygrade Women's Vellies\\nStock Code: 3016\",\"price\":320,\"barcode\":\"30164011226320brown\",\"category\":\"Shoes\",\"subcategory\":\"Ladies Vellies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5d9590c2-e574-432b-8f7e-7c037e943540.jpg\"}",
