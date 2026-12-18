@@ -8217,7 +8217,7 @@
       "yocoStock": 3
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Black::6": {
-      "hash": "{\"name\":\"Fliegen - Black - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - Black - 6\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21046271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
       "fields": {
         "name": "Fliegen - Black - 6",
         "description": "Various Colourful Sneakers",
@@ -8225,13 +8225,14 @@
         "barcode": "w21046271126130black",
         "category": "Shoes",
         "subcategory": "Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795584763726-ebc16512-5d9c-4167-9464-6056fd9ccc95",
       "name": "Fliegen - Black - 6",
       "syncedAt": "2026-12-07T11:39:41.224Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-8f1903aa-a5e9-450f-bc3d-28f8d8c6f0e5::Black::8": {
       "hash": "{\"name\":\"Fliegen - Black - 8\",\"description\":\"Various Colourful Sneakers\",\"price\":130,\"barcode\":\"w21048271126130black\",\"category\":\"Shoes\",\"subcategory\":\"Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9bcc454c-054d-4fcf-9a88-025fc3e3e069.jpg\"}",
@@ -17211,7 +17212,7 @@
       "yocoStock": 5
     },
     "prod-5db91be7-3e6f-4815-81da-0c18dbefed79::Silver::One Size": {
-      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Stainless Steel Heart Shaped Necklaces\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eeed6a4a-2460-4295-a565-94df135be088.jpg\"}",
+      "hash": "{\"name\":\"Shining Girl - Silver - One Size\",\"description\":\"Stainless Steel Heart Shaped Necklaces\",\"price\":30,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eeed6a4a-2460-4295-a565-94df135be088.jpg\"}",
       "fields": {
         "name": "Shining Girl - Silver - One Size",
         "description": "Stainless Steel Heart Shaped Necklaces",
@@ -17219,13 +17220,14 @@
         "barcode": "",
         "category": "Accessories",
         "subcategory": "Necklace",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/eeed6a4a-2460-4295-a565-94df135be088.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796048391848-1d6cadc4-7e7e-497f-81dc-fbc2505916e3",
       "name": "Shining Girl - Silver - One Size",
       "syncedAt": "2026-11-30T14:20:00.108Z",
-      "yocoStock": 5
+      "yocoStock": 4,
+      "saleCount": 1
     },
     "prod-6b782fe1-1dff-450c-a4d1-9c76a92eaade": {
       "hash": "{\"name\":\"Stainless Steel\",\"description\":\"Stainless Steel bow shaped necklace\",\"price\":30,\"barcode\":\"436300-16\",\"category\":\"Accessories\",\"subcategory\":\"Necklace\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/f99faea3-02eb-4a4d-aefe-53a27aa863e4.jpg\"}",
@@ -22502,7 +22504,7 @@
       "yocoStock": 2
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Silver::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Silver - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640silver\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6c055b6-1292-4473-85b1-0f00a20421a4.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Silver - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640silver\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6c055b6-1292-4473-85b1-0f00a20421a4.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Silver - One Size",
         "description": "9.5cm x 10cm Diamond Pettern Jewelry Boxes",
@@ -22510,13 +22512,14 @@
         "barcode": "wyp267003onesize11122640silver",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6c055b6-1292-4473-85b1-0f00a20421a4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796807938623-ec73221d-6d33-43d9-96ba-911cb54a710c",
       "name": "Y&P Beauty - Silver - One Size",
       "syncedAt": "2026-12-11T09:14:34.902Z",
-      "yocoStock": 4
+      "yocoStock": 3,
+      "saleCount": 1
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Light Pink::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Light Pink - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640lightpink\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92ca5b5d-e7df-4b3f-ac4f-13ae13f4eb3e.jpg\"}",
@@ -22835,7 +22838,7 @@
       "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::L": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Blue - L",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
@@ -22843,13 +22846,14 @@
         "barcode": "1026l101226160blue",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819162705-ab64ac5d-1d44-475a-b636-8e51f81f56f2",
       "name": "Miaozixi Palazzo Pants - Blue - L",
       "syncedAt": "2026-12-10T08:17:47.788Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::M": {
       "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - M\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026m101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
