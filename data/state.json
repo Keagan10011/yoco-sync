@@ -11903,7 +11903,7 @@
       "yocoStock": 0
     },
     "prod-a0e15ee6-352a-4d01-94fe-57ba03f9a20c": {
-      "hash": "{\"name\":\"Magic Gummy Blocks\",\"description\":\"Have fun by building your house with these Magic Gummy Blocks.\\nSimply wash with gentle soap & water.\\nAges 3+\",\"price\":95,\"barcode\":\"G2628A\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/820729bb-3c86-4cba-86af-c58d9828e728.jpg\"}",
+      "hash": "{\"name\":\"Magic Gummy Blocks\",\"description\":\"Have fun by building your house with these Magic Gummy Blocks.\\nSimply wash with gentle soap & water.\\nAges 3+\",\"price\":95,\"barcode\":\"G2628A\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/820729bb-3c86-4cba-86af-c58d9828e728.jpg\"}",
       "fields": {
         "name": "Magic Gummy Blocks",
         "description": "Have fun by building your house with these Magic Gummy Blocks.\nSimply wash with gentle soap & water.\nAges 3+",
@@ -11911,13 +11911,13 @@
         "barcode": "G2628A",
         "category": "Kids",
         "subcategory": "Toys",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/820729bb-3c86-4cba-86af-c58d9828e728.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795683101757-48934136-7454-4aea-abd7-b6eb424f4a5e",
       "name": "Magic Gummy Blocks",
-      "syncedAt": "2026-12-10T14:04:13.411Z",
-      "yocoStock": 2
+      "syncedAt": "2026-12-18T10:19:44.781Z",
+      "yocoStock": 1
     },
     "prod-d9462c26-5802-4b8e-a2ca-0ec6c659ed31::Red::One Size": {
       "hash": "{\"name\":\"Play Bike - Red - One Size\",\"description\":\"Transforming Bikes in various colours.\",\"price\":25,\"barcode\":\"pbonesize27112625red\",\"category\":\"Kids\",\"subcategory\":\"Toys\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24516a9f-65c0-4198-9343-a520806faf00.jpg\"}",
