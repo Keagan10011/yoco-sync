@@ -22415,7 +22415,7 @@
       "yocoStock": 2
     },
     "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Beige::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Beige - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640beige\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e550ae7-31e6-45e3-a9e4-5be1bbadb310.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Beige - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640beige\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e550ae7-31e6-45e3-a9e4-5be1bbadb310.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Beige - One Size",
         "description": "9.5cm x 10cm Snake Skin Pettern Jewelry Boxes",
@@ -22423,13 +22423,14 @@
         "barcode": "wyp267006onesize11122640beige",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e550ae7-31e6-45e3-a9e4-5be1bbadb310.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806423932-182967c9-a51c-45c6-b477-a80cc3521287",
       "name": "Y&P Beauty - Beige - One Size",
       "syncedAt": "2026-12-11T09:43:28.696Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Black::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640black\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e84c9eaa-ca01-4b94-9da7-9eac87a96e2b.jpg\"}",
@@ -22760,7 +22761,7 @@
       "saleCount": 3
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016sm101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016sm101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - S/M",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
@@ -22768,14 +22769,14 @@
         "barcode": "wz9016sm101226100pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817030007-53cf01d1-16a4-4559-9ccc-101e301e59c7",
       "name": "BonBon Pants - Pattern 2 - S/M",
       "syncedAt": "2026-12-10T09:46:40.798Z",
-      "yocoStock": 3,
-      "saleCount": 1
+      "yocoStock": 2,
+      "saleCount": 2
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::L/XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016lxl101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
