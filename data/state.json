@@ -7691,7 +7691,7 @@
       "yocoStock": 0
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::8": {
-      "hash": "{\"name\":\"Fliegen - White - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
+      "hash": "{\"name\":\"Fliegen - White - 8\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21058011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
       "fields": {
         "name": "Fliegen - White - 8",
         "description": "Multi Colour Men's Sneakers",
@@ -7699,14 +7699,14 @@
         "barcode": "m21058011226130white",
         "category": "Shoes",
         "subcategory": "Men's Sneakers",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111247678-26e826c0-8505-4cfe-9031-4353b8da2783",
       "name": "Fliegen - White - 8",
       "syncedAt": "2026-12-01T07:47:35.934Z",
-      "yocoStock": 1,
-      "saleCount": 1
+      "yocoStock": 0,
+      "saleCount": 2
     },
     "prod-3a21b16f-1639-4996-a24e-ab6188687f40::White::9": {
       "hash": "{\"name\":\"Fliegen - White - 9\",\"description\":\"Multi Colour Men's Sneakers\",\"price\":130,\"barcode\":\"m21059011226130white\",\"category\":\"Shoes\",\"subcategory\":\"Men's Sneakers\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4e75860-c195-4f1a-9658-331908009c24.jpg\"}",
