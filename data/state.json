@@ -1837,7 +1837,7 @@
       "yocoStock": 1
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Orange::XL": {
-      "hash": "{\"name\":\"New Fashion - Orange - XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm128xl011226200orange\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Orange - XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm128xl011226200orange\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
       "fields": {
         "name": "New Fashion - Orange - XL",
         "description": "New Fashion loose fit, flowy blouses.\n75% Cotton\n20% Linen\n5% Elastane",
@@ -1845,13 +1845,14 @@
         "barcode": "hm128xl011226200orange",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796117462891-14f5eb5c-7dec-43f8-9a3c-1bd7a40139d0",
       "name": "New Fashion - Orange - XL",
       "syncedAt": "2026-12-01T09:31:12.434Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-34cefd3a-5ff0-44f6-a8e1-9266f695b604::Orange::2XL": {
       "hash": "{\"name\":\"New Fashion - Orange - 2XL\",\"description\":\"New Fashion loose fit, flowy blouses.\\n75% Cotton\\n20% Linen\\n5% Elastane\",\"price\":200,\"barcode\":\"hm1282xl011226200orange\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/4a1a5817-9f91-4891-a81f-49f75b0dd42f.jpg\"}",
@@ -6901,7 +6902,7 @@
       "yocoStock": 1
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Red::XL": {
-      "hash": "{\"name\":\"New Fashion - Red - XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t16938xl011226200red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Red - XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t16938xl011226200red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
       "fields": {
         "name": "New Fashion - Red - XL",
         "description": "Solid Coloured Thin Material Loose Fit\n35% Cotton \n65% Polyester",
@@ -6909,13 +6910,14 @@
         "barcode": "t16938xl011226200red",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796126297819-b764c7e3-7bbb-4533-95ec-fb9fd155e341",
       "name": "New Fashion - Red - XL",
       "syncedAt": "2026-12-01T11:58:27.083Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-f5842376-5c59-47f5-9f5e-81adad3a44ef::Red::2XL": {
       "hash": "{\"name\":\"New Fashion - Red - 2XL\",\"description\":\"Solid Coloured Thin Material Loose Fit\\n35% Cotton \\n65% Polyester\",\"price\":200,\"barcode\":\"t169382xl011226200red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5282fb4a-5f81-4116-a18e-d9938836d88b.jpg\"}",
@@ -10972,7 +10974,7 @@
       "yocoStock": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Navy Blue::2XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - 2XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1912xl261126130navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0708ad2e-6561-467c-8c86-383a559b3dc3.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Navy Blue - 2XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1912xl261126130navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0708ad2e-6561-467c-8c86-383a559b3dc3.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Navy Blue - 2XL",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -10980,13 +10982,14 @@
         "barcode": "f1912xl261126130navyblue",
         "category": "Tops",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0708ad2e-6561-467c-8c86-383a559b3dc3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795612972203-1ab3b18f-167d-4041-aca1-3234c25045d5",
       "name": "Linda's Fashion - Navy Blue - 2XL",
       "syncedAt": "2026-11-26T07:16:31.733Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Navy Blue::3XL": {
       "hash": "{\"name\":\"Linda's Fashion - Navy Blue - 3XL\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f1913xl261126130navyblue\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0708ad2e-6561-467c-8c86-383a559b3dc3.jpg\"}",
@@ -11127,7 +11130,7 @@
       "saleCount": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Pink::M": {
-      "hash": "{\"name\":\"Linda's Fashion - Light Pink - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Light Pink - M\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191m261126130lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Light Pink - M",
         "description": "Various Coloured Ladies Tops\n95% Cotton \n5% Polyester\nTake a bigger size then your original size. Fit is small.",
@@ -11135,13 +11138,14 @@
         "barcode": "f191m261126130lightpink",
         "category": "Tops",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795613245914-e43f087e-9996-4190-95f3-3140adbeac97",
       "name": "Linda's Fashion - Light Pink - M",
       "syncedAt": "2026-12-08T12:47:31.778Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-208ab9f6-adac-40cf-b330-2dfb927483ff::Light Pink::S": {
       "hash": "{\"name\":\"Linda's Fashion - Light Pink - S\",\"description\":\"Various Coloured Ladies Tops\\n95% Cotton \\n5% Polyester\\nTake a bigger size then your original size. Fit is small.\",\"price\":130,\"barcode\":\"f191s261126130lightpink\",\"category\":\"Tops\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c9e11e4-c0fc-4e30-9fa7-77497c39ffc2.jpg\"}",
@@ -11467,7 +11471,7 @@
       "yocoStock": 1
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::White/Blue::M": {
-      "hash": "{\"name\":\"Linda's Fashion - White/Blue - M\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202m261126100whiteblue\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - White/Blue - M\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202m261126100whiteblue\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - White/Blue - M",
         "description": "Loose Fit Ladies Swim Shorts",
@@ -11475,13 +11479,14 @@
         "barcode": "t202m261126100whiteblue",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615042821-946e8b7b-bffd-49e0-a74d-409e27d44f8c",
       "name": "Linda's Fashion - White/Blue - M",
       "syncedAt": "2026-11-26T06:27:38.335Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::White/Blue::S": {
       "hash": "{\"name\":\"Linda's Fashion - White/Blue - S\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202s261126100whiteblue\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
@@ -19221,7 +19226,7 @@
       "yocoStock": 1
     },
     "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::30": {
-      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899130031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
+      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899130031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
       "fields": {
         "name": "QXL Fashion - Tan/Brown Camo - 30",
         "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
@@ -19229,16 +19234,17 @@
         "barcode": "899130031226175tanbrowncamo",
         "category": "Pants",
         "subcategory": "Men's",
-        "stock": 5,
+        "stock": 4,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219923396-5a2fc273-6f4e-4e30-b056-8f8e30a4516b",
       "name": "QXL Fashion - Tan/Brown Camo - 30",
       "syncedAt": "2026-12-10T10:01:48.543Z",
-      "yocoStock": 5
+      "yocoStock": 4,
+      "saleCount": 1
     },
     "prod-c183a2d3-5c69-4813-9077-346a75abdbd0::Dark Green Camo::30": {
-      "hash": "{\"name\":\"JIU Design - Dark Green Camo - 30\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"k02030031226240darkgreencamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
+      "hash": "{\"name\":\"JIU Design - Dark Green Camo - 30\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"k02030031226240darkgreencamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
       "fields": {
         "name": "JIU Design - Dark Green Camo - 30",
         "description": "Men's Green Camo Pants\n95% Cotton\n5% Polyester",
@@ -19246,13 +19252,14 @@
         "barcode": "k02030031226240darkgreencamo",
         "category": "Pants",
         "subcategory": "Men's",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219958191-01f4449c-fc2b-4e24-8abb-0453cb53f112",
       "name": "JIU Design - Dark Green Camo - 30",
       "syncedAt": "2026-12-03T12:19:32.643Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::32": {
       "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 32\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899132031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
@@ -22753,7 +22760,7 @@
       "saleCount": 3
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016sm101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 2 - S/M\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016sm101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 2 - S/M",
         "description": "Comfortable Thin BonBon Pants.\nNo Pockets. \nSmaller make.",
@@ -22761,13 +22768,14 @@
         "barcode": "wz9016sm101226100pattern2",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817030007-53cf01d1-16a4-4559-9ccc-101e301e59c7",
       "name": "BonBon Pants - Pattern 2 - S/M",
       "syncedAt": "2026-12-10T09:46:40.798Z",
-      "yocoStock": 4
+      "yocoStock": 3,
+      "saleCount": 1
     },
     "prod-9ba67202-27ff-4ddd-9ca6-35655f4c4795::Pattern 2::L/XL": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 2 - L/XL\",\"description\":\"Comfortable Thin BonBon Pants.\\nNo Pockets. \\nSmaller make.\",\"price\":100,\"barcode\":\"wz9016lxl101226100pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1caea14a-a8d2-47ff-bfe9-b33a804e66fa.jpg\"}",
@@ -22788,7 +22796,7 @@
       "saleCount": 1
     },
     "prod-ac3b9bcd-9c2c-4e2e-92d5-9dd2e8e5b0cd::Pattern 1::One Size": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - One Size\",\"description\":\"Comfortable, Thin, Breathable material.\",\"price\":120,\"barcode\":\"gb18401onesize101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":8,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f108d217-7a90-491b-b68f-56bef3e89a51.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 1 - One Size\",\"description\":\"Comfortable, Thin, Breathable material.\",\"price\":120,\"barcode\":\"gb18401onesize101226120pattern1\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":7,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f108d217-7a90-491b-b68f-56bef3e89a51.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 1 - One Size",
         "description": "Comfortable, Thin, Breathable material.",
@@ -22796,14 +22804,14 @@
         "barcode": "gb18401onesize101226120pattern1",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 8,
+        "stock": 7,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f108d217-7a90-491b-b68f-56bef3e89a51.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796817204311-4f37645b-d388-48ec-b6d2-8aae79bf2ea7",
       "name": "BonBon Pants - Pattern 1 - One Size",
       "syncedAt": "2026-12-10T09:41:44.908Z",
-      "yocoStock": 8,
-      "saleCount": 2
+      "yocoStock": 7,
+      "saleCount": 3
     },
     "prod-ac3b9bcd-9c2c-4e2e-92d5-9dd2e8e5b0cd::Pattern 2::One Size": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 2 - One Size\",\"description\":\"Comfortable, Thin, Breathable material.\",\"price\":120,\"barcode\":\"gb18401onesize101226120pattern2\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":9,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ea6ee5b3-bf87-444b-9882-9457cee35484.jpg\"}",
@@ -24593,7 +24601,8 @@
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1745413185298-5c708bd8-7ee0-4840-aa3e-299a687c807c",
       "name": "Stainless Steel Bracelet - Silver",
       "syncedAt": "2026-12-11T13:53:37.367Z",
-      "yocoStock": 0
+      "yocoStock": -1,
+      "saleCount": 1
     },
     "prod-10b56de9-4c3d-4ae2-a264-175c6d8fe4d2::Silver::": {
       "hash": "{\"name\":\"Stainless Steel Bracelet - Silver\",\"description\":\"Stainless Steel smooth, polished bangle.\",\"price\":80,\"barcode\":\"ssd870onesize11122680silver\",\"category\":\"Accessories\",\"subcategory\":\"Bracelets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8f1e7047-09f7-4b4c-8ddf-834a6c984bd5.jpg\"}",
