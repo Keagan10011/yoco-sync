@@ -6560,7 +6560,7 @@
       "yocoStock": 3
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Green::L": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
       "fields": {
         "name": "New Fashion BonBon Blouse - Green - L",
         "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
@@ -6568,13 +6568,14 @@
         "barcode": "bonbonl011226110green",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110515036-ad0b8011-bbf2-412c-9eed-c5cae9f81d73",
       "name": "New Fashion BonBon Blouse - Green - L",
       "syncedAt": "2026-12-01T07:35:24.333Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Green::XL": {
       "hash": "{\"name\":\"New Fashion BonBon Blouse - Green - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110green\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/bc52ae42-bf6d-45f0-b9ab-0161e3a302a0.jpg\"}",
