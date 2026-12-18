@@ -12499,7 +12499,7 @@
       "yocoStock": 1
     },
     "prod-4fbac467-d1c1-4464-940d-75bcaa575111::Black::One Size": {
-      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Beautiful, durable Cotton Road Ladies Wallets\",\"price\":90,\"barcode\":\"p19202onesize26112690black\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a67e7670-807a-492d-b313-79d88d844a46.jpg\"}",
+      "hash": "{\"name\":\"Cotton Road - Black - One Size\",\"description\":\"Beautiful, durable Cotton Road Ladies Wallets\",\"price\":90,\"barcode\":\"p19202onesize26112690black\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a67e7670-807a-492d-b313-79d88d844a46.jpg\"}",
       "fields": {
         "name": "Cotton Road - Black - One Size",
         "description": "Beautiful, durable Cotton Road Ladies Wallets",
@@ -12507,13 +12507,14 @@
         "barcode": "p19202onesize26112690black",
         "category": "Cotton Road",
         "subcategory": "Ladies Wallets",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a67e7670-807a-492d-b313-79d88d844a46.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795701038078-1a246aec-56a2-4832-ab7e-583496c5ac38",
       "name": "Cotton Road - Black - One Size",
       "syncedAt": "2026-11-26T13:52:08.352Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-4fbac467-d1c1-4464-940d-75bcaa575111::Brown::One Size": {
       "hash": "{\"name\":\"Cotton Road - Brown - One Size\",\"description\":\"Beautiful, durable Cotton Road Ladies Wallets\",\"price\":90,\"barcode\":\"p19202onesize26112690brown\",\"category\":\"Cotton Road\",\"subcategory\":\"Ladies Wallets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/269e0c19-52a1-4249-b201-10542da17b43.jpg\"}",
@@ -21333,7 +21334,7 @@
       "yocoStock": 2
     },
     "prod-46ffd4b2-1846-47c7-8c3f-aea0704e4457::Brown::One Size": {
-      "hash": "{\"name\":\"Leopard Print Belt - Brown - One Size\",\"description\":\"Leopard Print Belts\",\"price\":80,\"barcode\":\"7715onesize14122680brown\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52591f18-fd2e-4cbc-8ee9-5c808e4b9bff.jpg\"}",
+      "hash": "{\"name\":\"Leopard Print Belt - Brown - One Size\",\"description\":\"Leopard Print Belts\",\"price\":80,\"barcode\":\"7715onesize14122680brown\",\"category\":\"Accessories\",\"subcategory\":\"Belts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52591f18-fd2e-4cbc-8ee9-5c808e4b9bff.jpg\"}",
       "fields": {
         "name": "Leopard Print Belt - Brown - One Size",
         "description": "Leopard Print Belts",
@@ -21341,13 +21342,14 @@
         "barcode": "7715onesize14122680brown",
         "category": "Accessories",
         "subcategory": "Belts",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/52591f18-fd2e-4cbc-8ee9-5c808e4b9bff.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796385310723-80ed0404-dfe0-45b2-88ea-88dbe4fc474f",
       "name": "Leopard Print Belt - Brown - One Size",
       "syncedAt": "2026-12-14T11:24:33.714Z",
-      "yocoStock": 3
+      "yocoStock": 2,
+      "saleCount": 1
     },
     "prod-b10ca651-502d-4a6e-be44-853a5805b3a6::Pink::12": {
       "hash": "{\"name\":\"Kids Rain Boots - Pink - 12\",\"description\":\"Kids Rain Boots\",\"price\":90,\"barcode\":\"et1681214122690pink\",\"category\":\"Kids\",\"subcategory\":\"Boots\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/12db4883-2e36-4181-b9a1-1841990e3805.jpg\"}",
