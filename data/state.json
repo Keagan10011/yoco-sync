@@ -4120,7 +4120,7 @@
       "saleCount": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Khaki::3": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Khaki - 3",
         "description": "Espadril Wedges",
@@ -4128,13 +4128,14 @@
         "barcode": "m1003011226200khaki",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121478808-6f792e8e-afa1-42b3-9e25-4eb02a97e0f4",
       "name": "MOC MOC Wedges - Khaki - 3",
       "syncedAt": "2026-12-07T11:41:58.900Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Khaki::4": {
       "hash": "{\"name\":\"MOC MOC Wedges - Khaki - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200khaki\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2da12cf-8c64-46f0-96e2-301755110850.jpg\"}",
@@ -4276,7 +4277,7 @@
       "yocoStock": 0
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::3": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 3\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1003011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Dark Teal - 3",
         "description": "Espadril Wedges",
@@ -4284,13 +4285,14 @@
         "barcode": "m1003011226200darkteal",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122612365-a5c390be-567c-499c-94b0-437cf3a37be5",
       "name": "MOC MOC Wedges - Dark Teal - 3",
       "syncedAt": "2026-12-01T10:57:01.789Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::4": {
       "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 4\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1004011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
@@ -7313,7 +7315,7 @@
       "baseline": true
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 8::S/M": {
-      "hash": "{\"name\":\"BonBon Pants - Pattern 8 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern8\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg\"}",
+      "hash": "{\"name\":\"BonBon Pants - Pattern 8 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern8\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg\"}",
       "fields": {
         "name": "BonBon Pants - Pattern 8 - S/M",
         "description": "Various BomBon pattern pants\n100% Viscose",
@@ -7321,14 +7323,14 @@
         "barcode": "bonbonpantssm181126120pattern8",
         "category": "Pants",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6c97b3de-8a2b-44f7-82cc-4738e47a5c17.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796986971040-103e7865-8319-49a1-85d1-5de76edc63cf",
       "name": "BonBon Pants - Pattern 8 - S/M",
       "syncedAt": "2026-12-11T11:03:00.487Z",
-      "yocoStock": 1,
-      "saleCount": 1
+      "yocoStock": 0,
+      "saleCount": 2
     },
     "prod-e25f3f4c-612f-4a5e-8f2c-d9ab3fa1b8ce::Pattern 9::S/M": {
       "hash": "{\"name\":\"BonBon Pants - Pattern 9 - S/M\",\"description\":\"Various BomBon pattern pants\\n100% Viscose\",\"price\":120,\"barcode\":\"bonbonpantssm181126120pattern9\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc3be44f-ccb9-4bd2-bc62-02666d9e5656.jpg\"}",
