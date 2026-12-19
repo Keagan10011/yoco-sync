@@ -2685,7 +2685,7 @@
       "yocoStock": 0
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::S": {
-      "hash": "{\"name\":\"Future Stars - Red - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008s011226120red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
+      "hash": "{\"name\":\"Future Stars - Red - S\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh008s011226120red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
       "fields": {
         "name": "Future Stars - Red - S",
         "description": "Future Star Tops\n35% Cotton\n65% Polyester",
@@ -2693,13 +2693,14 @@
         "barcode": "sh008s011226120red",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111429944-4a34a6e6-61d9-4c31-9cd6-d7ee49dab4e7",
       "name": "Future Stars - Red - S",
       "syncedAt": "2026-12-11T08:04:08.895Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-7f37b98a-741c-4d14-9e71-02d4f281811e::Red::2XL": {
       "hash": "{\"name\":\"Future Stars - Red - 2XL\",\"description\":\"Future Star Tops\\n35% Cotton\\n65% Polyester\",\"price\":120,\"barcode\":\"sh0082xl011226120red\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/aa8585f9-1783-443a-ade3-48c29965afdc.jpg\"}",
