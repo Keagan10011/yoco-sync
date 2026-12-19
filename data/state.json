@@ -22400,7 +22400,7 @@
       "yocoStock": 2
     },
     "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Nude::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Nude - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640nude\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8d751bc-74af-4f75-a25f-d2fa21e55d46.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Nude - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640nude\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8d751bc-74af-4f75-a25f-d2fa21e55d46.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Nude - One Size",
         "description": "9.5cm x 10cm Snake Skin Pettern Jewelry Boxes",
@@ -22408,13 +22408,14 @@
         "barcode": "wyp267006onesize11122640nude",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b8d751bc-74af-4f75-a25f-d2fa21e55d46.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806350383-782ea5b9-3508-4b9b-8b29-40f49a1dd880",
       "name": "Y&P Beauty - Nude - One Size",
       "syncedAt": "2026-12-11T09:43:11.799Z",
-      "yocoStock": 4
+      "yocoStock": 3,
+      "saleCount": 1
     },
     "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Sand::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Sand - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640sand\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5930f6a9-f3a6-4fb2-8e7c-d0ba48df8f67.jpg\"}",
@@ -22452,7 +22453,7 @@
       "saleCount": 1
     },
     "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Black::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640black\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e84c9eaa-ca01-4b94-9da7-9eac87a96e2b.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640black\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e84c9eaa-ca01-4b94-9da7-9eac87a96e2b.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Black - One Size",
         "description": "9.5cm x 10cm Snake Skin Pettern Jewelry Boxes",
@@ -22460,16 +22461,17 @@
         "barcode": "wyp267006onesize11122640black",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/e84c9eaa-ca01-4b94-9da7-9eac87a96e2b.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806460218-e7d69b41-8409-4191-900f-9ed9edc6e69d",
       "name": "Y&P Beauty - Black - One Size",
       "syncedAt": "2026-12-11T09:43:36.596Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-ee3d174e-9484-4501-b84b-7b3e013265ec::Stone::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Stone - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640stone\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c8af157-f447-4c67-aeec-bad0f96b2095.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Stone - One Size\",\"description\":\"9.5cm x 10cm Snake Skin Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267006onesize11122640stone\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c8af157-f447-4c67-aeec-bad0f96b2095.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Stone - One Size",
         "description": "9.5cm x 10cm Snake Skin Pettern Jewelry Boxes",
@@ -22477,16 +22479,17 @@
         "barcode": "wyp267006onesize11122640stone",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1c8af157-f447-4c67-aeec-bad0f96b2095.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806495104-32f16d3c-dff9-4b2b-baff-2448d7fb791d",
       "name": "Y&P Beauty - Stone - One Size",
       "syncedAt": "2026-12-11T09:43:44.187Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Black::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640black\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c5786f40-fe4d-40b8-8df9-0a76a194819f.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Black - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640black\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c5786f40-fe4d-40b8-8df9-0a76a194819f.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Black - One Size",
         "description": "9.5cm x 10cm Diamond Pettern Jewelry Boxes",
@@ -22494,13 +22497,14 @@
         "barcode": "wyp267003onesize11122640black",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c5786f40-fe4d-40b8-8df9-0a76a194819f.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796806460218-e7d69b41-8409-4191-900f-9ed9edc6e69d",
       "name": "Y&P Beauty - Black - One Size",
       "syncedAt": "2026-12-11T09:14:19.234Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Bronze::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Bronze - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640bronze\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/70f26d91-3b04-4091-b36d-f27e3e6aa1a2.jpg\"}",
@@ -22520,7 +22524,7 @@
       "yocoStock": 2
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Silver::One Size": {
-      "hash": "{\"name\":\"Y&P Beauty - Silver - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640silver\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6c055b6-1292-4473-85b1-0f00a20421a4.jpg\"}",
+      "hash": "{\"name\":\"Y&P Beauty - Silver - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640silver\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6c055b6-1292-4473-85b1-0f00a20421a4.jpg\"}",
       "fields": {
         "name": "Y&P Beauty - Silver - One Size",
         "description": "9.5cm x 10cm Diamond Pettern Jewelry Boxes",
@@ -22528,14 +22532,14 @@
         "barcode": "wyp267003onesize11122640silver",
         "category": "Accessories",
         "subcategory": "Jewelry Box",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/a6c055b6-1292-4473-85b1-0f00a20421a4.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796807938623-ec73221d-6d33-43d9-96ba-911cb54a710c",
       "name": "Y&P Beauty - Silver - One Size",
       "syncedAt": "2026-12-11T09:14:34.902Z",
-      "yocoStock": 3,
-      "saleCount": 1
+      "yocoStock": 2,
+      "saleCount": 2
     },
     "prod-105a291e-7873-4e40-a2dc-13dcba651639::Light Pink::One Size": {
       "hash": "{\"name\":\"Y&P Beauty - Light Pink - One Size\",\"description\":\"9.5cm x 10cm Diamond Pettern Jewelry Boxes\",\"price\":40,\"barcode\":\"wyp267003onesize11122640lightpink\",\"category\":\"Accessories\",\"subcategory\":\"Jewelry Box\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/92ca5b5d-e7df-4b3f-ac4f-13ae13f4eb3e.jpg\"}",
