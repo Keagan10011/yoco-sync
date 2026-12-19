@@ -23615,7 +23615,7 @@
       "yocoStock": 1
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::White::One Size": {
-      "hash": "{\"name\":\"Buloss - White - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b72a5a09-8a1a-4a0e-9a95-e1b754d28d58.jpg\"}",
+      "hash": "{\"name\":\"Buloss - White - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100white\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b72a5a09-8a1a-4a0e-9a95-e1b754d28d58.jpg\"}",
       "fields": {
         "name": "Buloss - White - One Size",
         "description": "Loose Fit Breathable Material Ladies Pants.\n85% Polyester\n15% Cotton",
@@ -23623,13 +23623,14 @@
         "barcode": "tr13onesize101226100white",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/b72a5a09-8a1a-4a0e-9a95-e1b754d28d58.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796890612933-1368a6fb-5928-4043-aef9-8ac2800d48f2",
       "name": "Buloss - White - One Size",
       "syncedAt": "2026-12-10T09:19:33.815Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-c0c55abf-2a20-46cb-a1bb-53e71213e43a::Purple::One Size": {
       "hash": "{\"name\":\"Buloss - Purple - One Size\",\"description\":\"Loose Fit Breathable Material Ladies Pants.\\n85% Polyester\\n15% Cotton\",\"price\":100,\"barcode\":\"tr13onesize101226100purple\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/62a4315a-d335-4af0-a556-8d46f61219eb.jpg\"}",
