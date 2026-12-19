@@ -10482,7 +10482,7 @@
       "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Olive Green::2XL": {
-      "hash": "{\"name\":\"Linda's Fashion - Olive Green - 2XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11862xl261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - Olive Green - 2XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11862xl261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - Olive Green - 2XL",
         "description": "Stretchy Ladies Tank Tops\n95% Cotton\n5% Polyester",
@@ -10490,13 +10490,14 @@
         "barcode": "f11862xl261126120olivegreen",
         "category": "Tops",
         "subcategory": "Ladies Tank Tops",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795610459351-5e5a4e59-3b3e-4ef1-90a2-8f769dc6eaae",
       "name": "Linda's Fashion - Olive Green - 2XL",
       "syncedAt": "2026-11-26T07:04:48.739Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-fadce235-2af0-4842-8c2f-d490a84891d7::Olive Green::3XL": {
       "hash": "{\"name\":\"Linda's Fashion - Olive Green - 3XL\",\"description\":\"Stretchy Ladies Tank Tops\\n95% Cotton\\n5% Polyester\",\"price\":120,\"barcode\":\"f11863xl261126120olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Ladies Tank Tops\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/7d565bb4-b5f6-4f79-baf7-06e4af4e7867.jpg\"}",
@@ -11510,7 +11511,7 @@
       "yocoStock": 1
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::White/Blue::XL": {
-      "hash": "{\"name\":\"Linda's Fashion - White/Blue - XL\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202xl261126100whiteblue\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
+      "hash": "{\"name\":\"Linda's Fashion - White/Blue - XL\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202xl261126100whiteblue\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg\"}",
       "fields": {
         "name": "Linda's Fashion - White/Blue - XL",
         "description": "Loose Fit Ladies Swim Shorts",
@@ -11518,13 +11519,14 @@
         "barcode": "t202xl261126100whiteblue",
         "category": "Swimwear",
         "subcategory": "Ladies Swim Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/703c11b2-80ed-4adf-af24-deac0cbc3c30.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1795615100698-70676bb0-3803-4247-9f8f-5dc2ca26d49e",
       "name": "Linda's Fashion - White/Blue - XL",
       "syncedAt": "2026-11-26T06:27:55.620Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-6da9adac-d0be-48f4-a690-8dc22b9d5c29::Navy Blue/Red::L": {
       "hash": "{\"name\":\"Linda's Fashion - Navy Blue/Red - L\",\"description\":\"Loose Fit Ladies Swim Shorts\",\"price\":100,\"barcode\":\"t202l261126100navybluered\",\"category\":\"Swimwear\",\"subcategory\":\"Ladies Swim Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/798e4d9b-51f9-4d0e-80d9-425a7616c29c.jpg\"}",
