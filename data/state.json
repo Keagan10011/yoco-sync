@@ -2634,7 +2634,7 @@
       "yocoStock": 3
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::L/XL": {
-      "hash": "{\"name\":\"Danielle Spandex Pants - Red - L/XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a7lxl111226100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
+      "hash": "{\"name\":\"Danielle Spandex Pants - Red - L/XL\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a7lxl111226100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
       "fields": {
         "name": "Danielle Spandex Pants - Red - L/XL",
         "description": "Red Gym, Training, and Activewear Tights. \n92% Polyester\n8% Spandex",
@@ -2642,13 +2642,14 @@
         "barcode": "a7lxl111226100red",
         "category": "Pants",
         "subcategory": "",
-        "stock": 4,
+        "stock": 3,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796801594519-4cf3328f-e96e-45ef-8cfa-b330310e699c",
       "name": "Danielle Spandex Pants - Red - L/XL",
       "syncedAt": "2026-12-11T09:00:26.607Z",
-      "yocoStock": 4
+      "yocoStock": 3,
+      "saleCount": 1
     },
     "prod-780a785e-a3d9-4fbe-91f1-eea953a2f7f1::Red::S/M": {
       "hash": "{\"name\":\"Danielle Spandex Pants - Red - S/M\",\"description\":\"Red Gym, Training, and Activewear Tights. \\n92% Polyester\\n8% Spandex\",\"price\":100,\"barcode\":\"a7sm111226100red\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6dfb872b-8c0b-475f-9970-05d791bd4bc5.jpg\"}",
@@ -4535,7 +4536,7 @@
       "yocoStock": 1
     },
     "prod-d70ce978-6894-40d0-83c4-f5a211ce9963::Bright Abstract::2XL": {
-      "hash": "{\"name\":\"New Fashion - Bright Abstract - 2XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm1342xl011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Bright Abstract - 2XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm1342xl011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
       "fields": {
         "name": "New Fashion - Bright Abstract - 2XL",
         "description": "Bright Abstract see through Blouse.\n65% Cotton\n35% Polyester",
@@ -4543,13 +4544,14 @@
         "barcode": "hm1342xl011226250brightabstract",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108249858-46e50c88-3082-4a85-a86a-200371a55467",
       "name": "New Fashion - Bright Abstract - 2XL",
       "syncedAt": "2026-12-01T06:57:39.000Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-4597e988-2b72-4353-b410-fb97e6a183cc::Khaki::2XL": {
       "hash": "{\"name\":\"NFC Knee Length Capri Pants - Khaki - 2XL\",\"description\":\"Fashionable Knee Length Capri Spandex Pants\",\"price\":200,\"barcode\":\"51182xl191126200khaki\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/24f6de04-a947-40d1-9225-53a773724ac9.jpg\"}",
