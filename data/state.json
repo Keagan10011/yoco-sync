@@ -4519,7 +4519,7 @@
       "yocoStock": 1
     },
     "prod-d70ce978-6894-40d0-83c4-f5a211ce9963::Bright Abstract::XL": {
-      "hash": "{\"name\":\"New Fashion - Bright Abstract - XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134xl011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
+      "hash": "{\"name\":\"New Fashion - Bright Abstract - XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm134xl011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
       "fields": {
         "name": "New Fashion - Bright Abstract - XL",
         "description": "Bright Abstract see through Blouse.\n65% Cotton\n35% Polyester",
@@ -4527,13 +4527,14 @@
         "barcode": "hm134xl011226250brightabstract",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796108218890-6400fe7f-b9ba-417e-9337-e093605c2b30",
       "name": "New Fashion - Bright Abstract - XL",
       "syncedAt": "2026-12-01T06:57:07.667Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-d70ce978-6894-40d0-83c4-f5a211ce9963::Bright Abstract::2XL": {
       "hash": "{\"name\":\"New Fashion - Bright Abstract - 2XL\",\"description\":\"Bright Abstract see through Blouse.\\n65% Cotton\\n35% Polyester\",\"price\":250,\"barcode\":\"hm1342xl011226250brightabstract\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/dc1f97ad-3a6e-41fd-9b85-71c24995d685.jpg\"}",
