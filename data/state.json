@@ -22975,7 +22975,7 @@
       "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Blue::3XL": {
-      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10263xl101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
+      "hash": "{\"name\":\"Miaozixi Palazzo Pants - Blue - 3XL\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"10263xl101226160blue\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg\"}",
       "fields": {
         "name": "Miaozixi Palazzo Pants - Blue - 3XL",
         "description": "Wide Leg Palazzo Pants.\n35% Cotton\n65% Polyester",
@@ -22983,13 +22983,14 @@
         "barcode": "10263xl101226160blue",
         "category": "Pants",
         "subcategory": "Ladies",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/ae529bf3-efd0-415e-9b0d-e641e62be17d.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796819296912-96adb9cc-995a-453c-bb22-fa0d4db0988d",
       "name": "Miaozixi Palazzo Pants - Blue - 3XL",
       "syncedAt": "2026-12-10T08:18:22.506Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-44efb061-6ce7-408b-b80a-0cd06be1e116::Green::L": {
       "hash": "{\"name\":\"Miaozixi Palazzo Pants - Green - L\",\"description\":\"Wide Leg Palazzo Pants.\\n35% Cotton\\n65% Polyester\",\"price\":160,\"barcode\":\"1026l101226160green\",\"category\":\"Pants\",\"subcategory\":\"Ladies\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f2d9660d-2820-4c27-b5a4-d125f6a66ee6.jpg\"}",
