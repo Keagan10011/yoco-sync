@@ -20700,7 +20700,7 @@
       "saleCount": 2
     },
     "prod-9a689d1f-82cd-4334-97c5-e831546a3c6f": {
-      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":21,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
+      "hash": "{\"name\":\"Eye Gel Patches\",\"description\":\"Spoil yourself with this affordable Eye Gel Patches.\",\"price\":5,\"barcode\":\"Eye Patches\",\"category\":\"Beauty\",\"subcategory\":\"Facial\",\"stock\":13,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg\"}",
       "fields": {
         "name": "Eye Gel Patches",
         "description": "Spoil yourself with this affordable Eye Gel Patches.",
@@ -20708,14 +20708,14 @@
         "barcode": "Eye Patches",
         "category": "Beauty",
         "subcategory": "Facial",
-        "stock": 21,
+        "stock": 13,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/854dc667-9045-43b1-adc0-e0899da80822.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796366665260-88e1a151-39bd-4463-8141-4951781e3d01",
       "name": "Eye Gel Patches",
       "syncedAt": "2026-12-11T07:35:29.752Z",
-      "yocoStock": 21,
-      "saleCount": 3
+      "yocoStock": 13,
+      "saleCount": 4
     },
     "prod-79de11ff-8d17-4117-b887-ac44e26b6a3b::Hair Clip 2::One Size": {
       "hash": "{\"name\":\"Hair Clips - Hair Clip 2 - One Size\",\"description\":\"Various coloured and shapes of Hair Clips\",\"price\":20,\"barcode\":\"\",\"category\":\"Accessories\",\"subcategory\":\"Hair Clips\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9cc8994f-d438-4634-9367-c4d3ab684982.jpg\"}",
@@ -23705,7 +23705,7 @@
       "yocoStock": 1
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::32": {
-      "hash": "{\"name\":\"Blue Sky - Blue - 32\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510332101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Blue - 32\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510332101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
       "fields": {
         "name": "Blue Sky - Blue - 32",
         "description": "Ladies Denim Shorts",
@@ -23713,14 +23713,14 @@
         "barcode": "ry9510332101226180blue",
         "category": "Denims",
         "subcategory": "Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796893777802-5801e767-ddab-4dbd-a7b8-90218b5358df",
       "name": "Blue Sky - Blue - 32",
       "syncedAt": "2026-12-10T11:51:10.684Z",
-      "yocoStock": 1,
-      "saleCount": 1
+      "yocoStock": 0,
+      "saleCount": 2
     },
     "prod-991102af-3a61-4558-ab0e-59cd914a8cb0::Blue::36": {
       "hash": "{\"name\":\"Blue Sky - Blue - 36\",\"description\":\"Ladies Denim Shorts\",\"price\":180,\"barcode\":\"ry9510336101226180blue\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/3e2f8fe0-25dd-4899-81da-f1c8165efd61.jpg\"}",
@@ -25050,7 +25050,7 @@
       "yocoStock": 1
     },
     "prod-29256291-b0d8-463b-969e-274abedbd254::Maroon/Black::L": {
-      "hash": "{\"name\":\"JH PJ's - Maroon/Black - L\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"tz0068l141226110maroonblack\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/348f1aa8-916c-42f5-9086-99b19a80021e.jpg\"}",
+      "hash": "{\"name\":\"JH PJ's - Maroon/Black - L\",\"description\":\"Comfy Ladies PJ Combo Set\",\"price\":110,\"barcode\":\"tz0068l141226110maroonblack\",\"category\":\"Other\",\"subcategory\":\"Combo Sets\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/348f1aa8-916c-42f5-9086-99b19a80021e.jpg\"}",
       "fields": {
         "name": "JH PJ's - Maroon/Black - L",
         "description": "Comfy Ladies PJ Combo Set",
@@ -25058,13 +25058,14 @@
         "barcode": "tz0068l141226110maroonblack",
         "category": "Other",
         "subcategory": "Combo Sets",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/348f1aa8-916c-42f5-9086-99b19a80021e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1797234228457-e5c58751-a536-42d3-8a59-fa31f94d0ba2",
       "name": "JH PJ's - Maroon/Black - L",
       "syncedAt": "2026-12-14T11:20:31.673Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-a1b59011-4c6b-4149-9cd5-0beaa2616e7d::Tiger::M/L": {
       "hash": "{\"name\":\"Ladies Underwear - Tiger - M/L\",\"description\":\"Ladies Underwear\",\"price\":30,\"barcode\":\"dh2064ml14122630tiger\",\"category\":\"Sale\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5c568376-6940-4a09-ac4e-7d3dce86fc96.jpg\"}",
