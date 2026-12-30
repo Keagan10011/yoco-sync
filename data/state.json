@@ -4092,7 +4092,7 @@
       "saleCount": 1
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Black::5": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Black - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Black - 5\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1005011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Black - 5",
         "description": "Espadril Wedges",
@@ -4100,14 +4100,14 @@
         "barcode": "m1005011226200black",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796121419258-2ee94c21-a769-4de8-b660-b1f09a175b75",
       "name": "MOC MOC Wedges - Black - 5",
       "syncedAt": "2026-12-07T11:41:36.222Z",
-      "yocoStock": 2,
-      "saleCount": 1
+      "yocoStock": 1,
+      "saleCount": 2
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Black::6": {
       "hash": "{\"name\":\"MOC MOC Wedges - Black - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200black\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/04ee94ad-58b2-492d-bed9-33c34643dec6.jpg\"}",
