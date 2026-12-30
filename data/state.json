@@ -3377,7 +3377,7 @@
       "yocoStock": 1
     },
     "prod-822e3f1f-6e48-4954-8c6a-444fed105267::Pattern 2::L": {
-      "hash": "{\"name\":\"Future Star - Pattern 2 - L\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110l231126180pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg\"}",
+      "hash": "{\"name\":\"Future Star - Pattern 2 - L\",\"description\":\"Good breathable dress\",\"price\":180,\"barcode\":\"dr110l231126180pattern2\",\"category\":\"Dresses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg\"}",
       "fields": {
         "name": "Future Star - Pattern 2 - L",
         "description": "Good breathable dress",
@@ -3385,13 +3385,14 @@
         "barcode": "dr110l231126180pattern2",
         "category": "Dresses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/46bcc860-585c-46c9-9d78-284f56c16b06.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796652556308-9e03bb27-b974-46f2-9d1c-9251f2037239",
       "name": "Future Star - Pattern 2 - L",
       "syncedAt": "2026-12-07T14:09:24.888Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-083190b3-8516-4326-8677-b575df238331::Army Green::L": {
       "hash": "{\"name\":\"New Fashion - Army Green - L\",\"description\":\"Stretchy Cargo Pants\",\"price\":200,\"barcode\":\"yz920l201126200armygreen\",\"category\":\"Pants\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/6799a1e3-8a8c-4924-a409-703361ef71e9.jpg\"}",
@@ -18759,7 +18760,7 @@
       "yocoStock": 1
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Olive Green::M": {
-      "hash": "{\"name\":\"Fashion - Olive Green - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001m031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
+      "hash": "{\"name\":\"Fashion - Olive Green - M\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001m031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
       "fields": {
         "name": "Fashion - Olive Green - M",
         "description": "Men's T-Shirt\n40% Cotton\n60% Polyester",
@@ -18767,13 +18768,14 @@
         "barcode": "22001m031226125olivegreen",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796206232902-940c26ef-9108-4679-84e9-d3a9783776b6",
       "name": "Fashion - Olive Green - M",
       "syncedAt": "2026-12-03T12:17:39.942Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-ba7b1fb4-9a39-44a6-ae59-a25b1a2b3421::Olive Green::S": {
       "hash": "{\"name\":\"Fashion - Olive Green - S\",\"description\":\"Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22001s031226125olivegreen\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/2deac087-02d1-4692-8dbf-b4e7277a56cc.jpg\"}",
@@ -18810,7 +18812,7 @@
       "yocoStock": 1
     },
     "prod-109968fd-3e8c-429c-805c-a8ab86b78025::Pink::M": {
-      "hash": "{\"name\":\"Fashion - Pink - M\",\"description\":\"Printed Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22004m031226125pink\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ebd5f3c-9c10-404c-aa53-8243e2ab526c.jpg\"}",
+      "hash": "{\"name\":\"Fashion - Pink - M\",\"description\":\"Printed Men's T-Shirt\\n40% Cotton\\n60% Polyester\",\"price\":125,\"barcode\":\"22004m031226125pink\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ebd5f3c-9c10-404c-aa53-8243e2ab526c.jpg\"}",
       "fields": {
         "name": "Fashion - Pink - M",
         "description": "Printed Men's T-Shirt\n40% Cotton\n60% Polyester",
@@ -18818,13 +18820,14 @@
         "barcode": "22004m031226125pink",
         "category": "Tops",
         "subcategory": "Men's T-Shirt",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/8ebd5f3c-9c10-404c-aa53-8243e2ab526c.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796208795278-1a58d357-1ce0-4879-9fd7-40baecd43c5d",
       "name": "Fashion - Pink - M",
       "syncedAt": "2026-12-03T12:16:42.434Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-0bdf44bc-2a3d-49a5-b3c2-696b909929c8::Green::2XL": {
       "hash": "{\"name\":\"Active Man - Green - 2XL\",\"description\":\"Active Men T-Shirt\\n73% Cotton\\n27% Polyester\",\"price\":100,\"barcode\":\"10462xl031226100green\",\"category\":\"Tops\",\"subcategory\":\"Men's T-Shirt\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/9c040250-491d-4d8d-b47a-b72552824e10.jpg\"}",
@@ -19266,7 +19269,7 @@
       "yocoStock": 1
     },
     "prod-2a5de3cc-488a-4419-bcf0-93cc65d03fdb::Tan/Green Camo::32": {
-      "hash": "{\"name\":\"Classic New Fashion - Tan/Green Camo - 32\",\"description\":\"Light Brown Camo Pants\\n100% Cotton\",\"price\":240,\"barcode\":\"586232031226240tangreencamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1732eb72-de38-4797-a426-e4cfa68330cf.jpg\"}",
+      "hash": "{\"name\":\"Classic New Fashion - Tan/Green Camo - 32\",\"description\":\"Light Brown Camo Pants\\n100% Cotton\",\"price\":240,\"barcode\":\"586232031226240tangreencamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1732eb72-de38-4797-a426-e4cfa68330cf.jpg\"}",
       "fields": {
         "name": "Classic New Fashion - Tan/Green Camo - 32",
         "description": "Light Brown Camo Pants\n100% Cotton",
@@ -19274,13 +19277,14 @@
         "barcode": "586232031226240tangreencamo",
         "category": "Pants",
         "subcategory": "Men's",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1732eb72-de38-4797-a426-e4cfa68330cf.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219888179-164a6d05-6ae6-45a7-8d43-8afaaa35458a",
       "name": "Classic New Fashion - Tan/Green Camo - 32",
       "syncedAt": "2026-12-03T12:19:18.662Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::30": {
       "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 30\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899130031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":4,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
@@ -19319,7 +19323,7 @@
       "saleCount": 1
     },
     "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::32": {
-      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 32\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899132031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":6,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
+      "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 32\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899132031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":5,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
       "fields": {
         "name": "QXL Fashion - Tan/Brown Camo - 32",
         "description": "Army Green Camo Men's Shorts.\n98% Cotton\n2% Spandex",
@@ -19327,13 +19331,14 @@
         "barcode": "899132031226175tanbrowncamo",
         "category": "Pants",
         "subcategory": "Men's",
-        "stock": 6,
+        "stock": 5,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796219992613-d0087665-dbd2-42e7-b334-fb754672678e",
       "name": "QXL Fashion - Tan/Brown Camo - 32",
       "syncedAt": "2026-12-03T12:19:04.810Z",
-      "yocoStock": 6
+      "yocoStock": 5,
+      "saleCount": 1
     },
     "prod-6779ccc8-d741-4440-b2f1-ff1cadec5722::Tan/Brown Camo::34": {
       "hash": "{\"name\":\"QXL Fashion - Tan/Brown Camo - 34\",\"description\":\"Army Green Camo Men's Shorts.\\n98% Cotton\\n2% Spandex\",\"price\":175,\"barcode\":\"899134031226175tanbrowncamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5efc65d1-535c-4630-a715-6e63d070de19.jpg\"}",
@@ -19370,7 +19375,7 @@
       "yocoStock": 2
     },
     "prod-c183a2d3-5c69-4813-9077-346a75abdbd0::Dark Green Camo::32": {
-      "hash": "{\"name\":\"JIU Design - Dark Green Camo - 32\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"k02032031226240darkgreencamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
+      "hash": "{\"name\":\"JIU Design - Dark Green Camo - 32\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"k02032031226240darkgreencamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
       "fields": {
         "name": "JIU Design - Dark Green Camo - 32",
         "description": "Men's Green Camo Pants\n95% Cotton\n5% Polyester",
@@ -19378,13 +19383,14 @@
         "barcode": "k02032031226240darkgreencamo",
         "category": "Pants",
         "subcategory": "Men's",
-        "stock": 2,
+        "stock": 1,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796220093036-a18f4856-ece3-44b2-9b58-c19e5a98edaf",
       "name": "JIU Design - Dark Green Camo - 32",
       "syncedAt": "2026-12-03T12:19:48.480Z",
-      "yocoStock": 2
+      "yocoStock": 1,
+      "saleCount": 1
     },
     "prod-c183a2d3-5c69-4813-9077-346a75abdbd0::Dark Green Camo::38": {
       "hash": "{\"name\":\"JIU Design - Dark Green Camo - 38\",\"description\":\"Men's Green Camo Pants\\n95% Cotton\\n5% Polyester\",\"price\":240,\"barcode\":\"k02038031226240darkgreencamo\",\"category\":\"Pants\",\"subcategory\":\"Men's\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/1255148d-90cf-43a1-829f-f9f925a23687.jpg\"}",
