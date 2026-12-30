@@ -6683,7 +6683,7 @@
       "yocoStock": 1
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Light Pink::XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Light Pink - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110lightpink\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg\"}",
       "fields": {
         "name": "New Fashion BonBon Blouse - Light Pink - XL",
         "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
@@ -6691,17 +6691,17 @@
         "barcode": "bonbonxl011226110lightpink",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/c4455780-7ea5-4649-9367-52b5871ed7a0.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111740699-21ed1d3f-8985-4115-aea2-ebbb81c2096b",
       "name": "New Fashion BonBon Blouse - Light Pink - XL",
       "syncedAt": "2026-12-08T13:47:49.273Z",
-      "yocoStock": 1,
-      "saleCount": 1
+      "yocoStock": 0,
+      "saleCount": 2
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Powder Blue::XL": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Powder Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110powderblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5495ba2e-2e05-4a8a-8dc2-b546a95bb4bf.jpg\"}",
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Powder Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110powderblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5495ba2e-2e05-4a8a-8dc2-b546a95bb4bf.jpg\"}",
       "fields": {
         "name": "New Fashion BonBon Blouse - Powder Blue - XL",
         "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
@@ -6709,13 +6709,14 @@
         "barcode": "bonbonxl011226110powderblue",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/5495ba2e-2e05-4a8a-8dc2-b546a95bb4bf.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796111773695-69a35448-1d93-449e-aeae-869aa91ac0e5",
       "name": "New Fashion BonBon Blouse - Powder Blue - XL",
       "syncedAt": "2026-12-01T07:56:22.256Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-81ed2b9b-7a1a-427a-9cee-953a15549be0::Black::7": {
       "hash": "{\"name\":\"QING - Black - 7\",\"description\":\"Comfortable Sandals\",\"price\":100,\"barcode\":\"\",\"category\":\"Sandals\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0f2961eb-efb1-4365-891c-b29e40e1157b.jpg\"}",
@@ -23828,7 +23829,7 @@
       "yocoStock": 1
     },
     "prod-839ecd73-3372-4524-ada7-8d346c2fd238::Denim::38": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114638101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114638101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 38",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
@@ -23836,13 +23837,14 @@
         "barcode": "95114638101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/f9759f33-2b5f-4b5d-b11d-a40de0fa848a.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894717277-5d70c2a5-2d53-42a5-a79f-b88adc2f63da",
       "name": "Blue Sky - Denim - 38",
       "syncedAt": "2026-12-10T10:30:16.911Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::32": {
       "hash": "{\"name\":\"Blue Sky - Denim - 32\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114132101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
@@ -23897,7 +23899,7 @@
       "yocoStock": 1
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::38": {
-      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114138101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
+      "hash": "{\"name\":\"Blue Sky - Denim - 38\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114138101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
       "fields": {
         "name": "Blue Sky - Denim - 38",
         "description": "Comfortable Short Denims\n75% Cotton\n23% Polyester\n2% Elastane",
@@ -23905,13 +23907,14 @@
         "barcode": "95114138101226200denim",
         "category": "Denims",
         "subcategory": "Shorts",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796894717277-5d70c2a5-2d53-42a5-a79f-b88adc2f63da",
       "name": "Blue Sky - Denim - 38",
       "syncedAt": "2026-12-10T10:28:23.607Z",
-      "yocoStock": 1
+      "yocoStock": 0,
+      "saleCount": 1
     },
     "prod-28a46399-26f4-4db3-8d1a-943fe3d3d76b::Denim::30": {
       "hash": "{\"name\":\"Blue Sky - Denim - 30\",\"description\":\"Comfortable Short Denims\\n75% Cotton\\n23% Polyester\\n2% Elastane\",\"price\":200,\"barcode\":\"95114130101226200denim\",\"category\":\"Denims\",\"subcategory\":\"Shorts\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fa8ad433-1047-45e5-8d38-b96e56505cf3.jpg\"}",
