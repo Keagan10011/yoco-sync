@@ -6632,7 +6632,7 @@
       "yocoStock": 1
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::L": {
-      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
+      "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - L\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":0,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
       "fields": {
         "name": "New Fashion BonBon Blouse - Navy Blue - L",
         "description": "Beautiful and colourful blouses with different patterns and flowers.\n65% Polyester\n35% Cotton",
@@ -6640,14 +6640,14 @@
         "barcode": "bonbonl011226110navyblue",
         "category": "Blouses",
         "subcategory": "",
-        "stock": 1,
+        "stock": 0,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796110678213-c1e4d72f-390e-4882-9242-cb49d09c0501",
       "name": "New Fashion BonBon Blouse - Navy Blue - L",
       "syncedAt": "2026-12-08T13:47:37.340Z",
-      "yocoStock": 1,
-      "saleCount": 1
+      "yocoStock": 0,
+      "saleCount": 2
     },
     "prod-02225664-a6bf-4eb3-aeba-cdde43a54a52::Navy Blue::XL": {
       "hash": "{\"name\":\"New Fashion BonBon Blouse - Navy Blue - XL\",\"description\":\"Beautiful and colourful blouses with different patterns and flowers.\\n65% Polyester\\n35% Cotton\",\"price\":110,\"barcode\":\"bonbonxl011226110navyblue\",\"category\":\"Blouses\",\"subcategory\":\"\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/fd4e989c-5804-419a-90b7-bfb1580e250e.jpg\"}",
