@@ -4341,7 +4341,7 @@
       "yocoStock": 8
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::6": {
-      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":3,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
+      "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 6\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1006011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":2,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
       "fields": {
         "name": "MOC MOC Wedges - Dark Teal - 6",
         "description": "Espadril Wedges",
@@ -4349,14 +4349,14 @@
         "barcode": "m1006011226200darkteal",
         "category": "Sandals",
         "subcategory": "Wedges",
-        "stock": 3,
+        "stock": 2,
         "image": "https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg"
       },
       "yocoUrl": "https://app.yoco.com/products/product/edit?uuid=1796122700436-ce5d5570-8041-4084-8e56-2176c06690a4",
       "name": "MOC MOC Wedges - Dark Teal - 6",
       "syncedAt": "2026-12-07T11:43:21.512Z",
-      "yocoStock": 3,
-      "saleCount": 1
+      "yocoStock": 2,
+      "saleCount": 2
     },
     "prod-9c9b61b6-c136-4d93-9337-136b16c62990::Dark Teal::7": {
       "hash": "{\"name\":\"MOC MOC Wedges - Dark Teal - 7\",\"description\":\"Espadril Wedges\",\"price\":200,\"barcode\":\"m1007011226200darkteal\",\"category\":\"Sandals\",\"subcategory\":\"Wedges\",\"stock\":1,\"image\":\"https://nfhkhpsyeisxaeccrwhz.supabase.co/storage/v1/object/public/product-images/products/colors/0371259f-e5be-4ed8-b0b4-f772c3913a84.jpg\"}",
